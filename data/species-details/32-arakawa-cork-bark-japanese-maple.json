@@ -1,0 +1,108 @@
+{
+  "id": 32,
+  "common_name": "Arakawa Cork Bark Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Arakawa'"
+  ],
+  "other_name": [
+    "Rough-Bark Japanese Maple",
+    "Arakawa Ukon"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Arakawa",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 15,
+      "max_value": 15,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "7",
+    "max": "7"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=32&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=32&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "Full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=32&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": null,
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": "Spring",
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Arakawa Cork Bark Japanese Maple (Acer palmatum 'Arakawa') is an amazing tree to include in any garden. With year-round interest, it has beautiful foliage and an unusual bark. The delicate, five-lobed leaves are bright green in summer, changing to orange and yellow in autumn. Its bark is striking with thick, corky ridges, giving an element of rugged beauty. Plus, it's great for small spaces since it only grows to 5m high and only takes around 10 years to reach its full size. Add it to a sunny but sheltered spot for the best performance.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/32_acer_palmatum_arakawa/og/2560px-Montagnac-Acer-palmatum_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144124Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90b43722a6887bc499d0400f52ea7a0d2559e0d39ada6b53ecb9f8b96e664073",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/32_acer_palmatum_arakawa/regular/2560px-Montagnac-Acer-palmatum_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144124Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b95d4bb02111669a6e961aadf9a09cabd08ff992c5733f7e31c1497daed74652",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/32_acer_palmatum_arakawa/medium/2560px-Montagnac-Acer-palmatum_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144124Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00f19067f0c1401ed8886633beb71a96f5e858ad45b86f8e4c1080ae83f13780",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/32_acer_palmatum_arakawa/small/2560px-Montagnac-Acer-palmatum_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144124Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8cfc054df3924565f4c842ac7503bff725460a80f9593fd90165b757b5c4e4f2",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/32_acer_palmatum_arakawa/thumbnail/2560px-Montagnac-Acer-palmatum_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144124Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08d605ef929944df5742103fda6fa479062bd8f5dd46d95f300ba20f225d9604"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

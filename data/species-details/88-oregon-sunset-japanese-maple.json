@@ -1,0 +1,107 @@
+{
+  "id": 88,
+  "common_name": "Oregon Sunset Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Oregon Sunset'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Oregon Sunset",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 4,
+      "max_value": 4,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "5",
+    "max": "5"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=88&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=88&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=88&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Oregon Sunset Japanese Maple (Acer palmatum 'Oregon Sunset') is an amazing tree because of its unique physical characteristics. Its foliage is a blend of bright yellow and orange, with hints of cranberry and pink throughout, resulting in an eye-catching display of color all season. Its small size and low height of just 10-15 feet makes it perfect for small gardens or containers. Oregon Sunset also has low maintenance requirements. With regular pruning and fertilizing, it puts on a show of striking foliage and spectacular shape. Whether you grow it in your garden or as a bonsai, this tree is sure to bring life and beauty to your outdoor space.",
+  "default_image": {
+    "license": 451,
+    "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/og/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=981a3be9fb11bfde1914bf9e6fde3e3f172198c0c7d99f5edf42fa90bd58cd35",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/regular/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17ef1135bb5bd591b9cc707cf2dc53515937fd47de6d09c20eab6cf4a3d41a68",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/medium/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6504c3cb003cb9085392fad01fe5341a7f4ed2a4d3cb0ff908f364845ce47a24",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/small/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e03cd78b87a5070bc59243c1fadaff5ec7e28dfcba82ccf6dc14f8e3993bfbb",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/thumbnail/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c135ed52694b3107aa7b6ffa257f675bda510fc9b4e84f7b912fb1c5b51c7d28"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

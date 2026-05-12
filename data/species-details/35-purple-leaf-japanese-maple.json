@@ -1,0 +1,126 @@
+{
+  "id": 35,
+  "common_name": "Purple-Leaf Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Atropurpureum'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Atropurpureum",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=35&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=35&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"5-7\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "leaves",
+      "color": [
+        "red-translucent"
+      ]
+    },
+    {
+      "part": "veins",
+      "color": [
+        "red"
+      ]
+    },
+    {
+      "part": "stem",
+      "color": [
+        "light-brown"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=35&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Purple-Leaf Japanese Maple is one of the most popular small trees you can own in your garden. With its bold and beautiful foliage, it can add to any garden’s style. During spring and early summer its leaves are a vibrant shade of red and turn to a purple hue when cooler temperatures arrive. This tree also has plenty of other features that make it an amazing choice. Its upright form is especially nice if you’re looking for a small tree that can cover up an ugly fence. Plus, it’s disease resistant and requires minimal maintenance, which is a bonus. It’s no wonder why this Maple species is so popular!",
+  "default_image": {
+    "license": 4,
+    "license_name": "Attribution License",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/35_acer_palmatum_atropurpureum/og/5656874577_617188e307_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144132Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b914c29ec7712357a183e21007a55c2c0dec9def4bf1ea6fb0bfcc778aa93d56",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/35_acer_palmatum_atropurpureum/regular/5656874577_617188e307_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144132Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=addcd30180f1a277bf8832d013fbb893463e1649d2c9650dfceff3ffd8049931",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/35_acer_palmatum_atropurpureum/medium/5656874577_617188e307_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144132Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cd20f4d4c8404ba512fcd2eb9575bc81fa501ced6aa7efd5cc82b955e80bf5d",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/35_acer_palmatum_atropurpureum/small/5656874577_617188e307_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144132Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da151616b2f6d43393e08468049bceb619f1c3672e1e948b6590467108246168",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/35_acer_palmatum_atropurpureum/thumbnail/5656874577_617188e307_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144132Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db568e01fd80a3c54cc9c69a1f2936c2ba213d0299299ea2025c090d407d6d91"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

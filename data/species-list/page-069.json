@@ -1,0 +1,747 @@
+{
+  "data": [
+    {
+      "id": 2041,
+      "common_name": "silverbush",
+      "scientific_name": [
+        "Convolvulus cneorum"
+      ],
+      "other_name": [],
+      "family": "Convolvulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cneorum",
+      "genus": "Convolvulus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2041_convolvulus_cneorum/og/2560px-Convolvulus_cneorum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c152df64a8e83d29118fe522c97c6a096ded456c8cff0eaa349c985777410af",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2041_convolvulus_cneorum/regular/2560px-Convolvulus_cneorum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=078822853c71f7ff6fc13dbefe516c1438f54b53f92f4257992a9ca9cff9fb22",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2041_convolvulus_cneorum/medium/2560px-Convolvulus_cneorum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=074fd155ee40648df72977e8ddef5c5d026d5ec6480989920d8ffb6584d2b945",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2041_convolvulus_cneorum/small/2560px-Convolvulus_cneorum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=405736387aface51a8b959779bf617d72a3276161e7f70260c8c17fde28fb5e5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2041_convolvulus_cneorum/thumbnail/2560px-Convolvulus_cneorum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c87f050f041524ebd1fcb15778aa67a29376875691b74eca62a58920a63aef96"
+      }
+    },
+    {
+      "id": 2042,
+      "common_name": "bindweed",
+      "scientific_name": [
+        "Convolvulus tricolor"
+      ],
+      "other_name": [],
+      "family": "Convolvulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tricolor",
+      "genus": "Convolvulus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2042_convolvulus_tricolor/og/19356693111_968c587203_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f04189dc1fc79e886ecb1e1307a53cf50b3c50a72851442f7dce82777cb0406"
+      }
+    },
+    {
+      "id": 2043,
+      "common_name": "Black Cloud Mirror Bush",
+      "scientific_name": [
+        "Coprosma 'Black Cloud'"
+      ],
+      "other_name": [],
+      "family": "Rubiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Black Cloud",
+      "variety": null,
+      "species_epithet": "'Black",
+      "genus": "Coprosma",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2043_coprosma_black_cloud/og/5922642222_19030318da_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea75ecf00f86b2c2b124a478a3fbbe18ec4303c77783105f9daedac929f8cc09",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2043_coprosma_black_cloud/regular/5922642222_19030318da_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37139b5e66647366a409c01776a3d992d1c810709a3d1168cb251e77961933fc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2043_coprosma_black_cloud/medium/5922642222_19030318da_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d16eb9c2138e51b9d07f30d50cadcc83d7caea4438e963de13a7272fe5684742",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2043_coprosma_black_cloud/small/5922642222_19030318da_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8c3a1c36bcc9b464caf344d933a179a5857f58c998a8a655c56facbf218fdff",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2043_coprosma_black_cloud/thumbnail/5922642222_19030318da_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6cea31ad5be082fe094367a2992d2a9ab0a97094ec9ada9474ac53593dffc09"
+      }
+    },
+    {
+      "id": 2044,
+      "common_name": "cabbage tree",
+      "scientific_name": [
+        "Cordyline australis 'Salsa'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Salsa",
+      "variety": null,
+      "species_epithet": "australis",
+      "genus": "Cordyline",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2044_cordyline_australis_salsa/og/Cordyline_australis_27Red_Sensation27_Plant_1900px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=814bcefd19a5c48ad591c48199009f70502d2d2aa7ff7f1f565920f4b7bd0859",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2044_cordyline_australis_salsa/regular/Cordyline_australis_27Red_Sensation27_Plant_1900px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=249fae70596b5743065a297c7b3c3637df408f9396ed2bdfa78472096060af97",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2044_cordyline_australis_salsa/medium/Cordyline_australis_27Red_Sensation27_Plant_1900px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64462f2870e47514f43ca9c7904c224edbc7ba134c4777302212ed85ef59c88e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2044_cordyline_australis_salsa/small/Cordyline_australis_27Red_Sensation27_Plant_1900px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63ed87be266fa4da9074587ffc997aa84fedb225a59462ec39a990cc24cc120d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2044_cordyline_australis_salsa/thumbnail/Cordyline_australis_27Red_Sensation27_Plant_1900px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed500e82500d508acd5fc9a14df4bf7a5343bb1d87d5f14c7d1308c6cf369e57"
+      }
+    },
+    {
+      "id": 2045,
+      "common_name": "cabbage tree",
+      "scientific_name": [
+        "Cordyline fruticosa"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fruticosa",
+      "genus": "Cordyline",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2045_cordyline_fruticosa/og/2560px-Cordyline_fruticosa_Rubra_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d385a96c834b5b651b6e8a01b72fba31f0992989fb389db91a97ed34214fa66",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2045_cordyline_fruticosa/regular/2560px-Cordyline_fruticosa_Rubra_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=510a41c2fb76cf885d52606ae60a48bbdb4553ba229d2c8f2d7275c2e9138dfe",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2045_cordyline_fruticosa/medium/2560px-Cordyline_fruticosa_Rubra_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8368f5bd32dd71fef23b130cce236bd8596b67565db3fd852cee132b2fdd7d44",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2045_cordyline_fruticosa/small/2560px-Cordyline_fruticosa_Rubra_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fa2d55e6d8e228d3aaeafcd2e03f99625b6587fab6f0c83635708f658dc0e9b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2045_cordyline_fruticosa/thumbnail/2560px-Cordyline_fruticosa_Rubra_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a6d472cf95bd6cd23058e23c44d3e75410105acd12b5be3b645858003be2300"
+      }
+    },
+    {
+      "id": 2046,
+      "common_name": "mountain palm",
+      "scientific_name": [
+        "Cordyline indivisa"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "indivisa",
+      "genus": "Cordyline",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2046_cordyline_indivisa/og/3528331298_df72e751a4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=346c2369d16fbfa78924e7a566cee5c7c96fd85c34c27ed418121a63742bc482"
+      }
+    },
+    {
+      "id": 2047,
+      "common_name": "ear-leaved tickseed",
+      "scientific_name": [
+        "Coreopsis auriculata 'Nana'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nana",
+      "variety": null,
+      "species_epithet": "auriculata",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2047_coreopsis_auriculata_nana/og/1971324341_d79a58e3a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64bf3be93b30cadabccd68381d391f6879dc88401f79ec9a8bec0c28c5ab2398",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2047_coreopsis_auriculata_nana/regular/1971324341_d79a58e3a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd75b33ee25bc8e4a7e40d672b864dab600b97242a08755f5c709357c1d7b301",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2047_coreopsis_auriculata_nana/medium/1971324341_d79a58e3a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7cd0008a807b3b3861c2476c5609f0dfdd9940d971b6b40103de531aadddaffc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2047_coreopsis_auriculata_nana/small/1971324341_d79a58e3a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b928baeef7011f9d66b452ec3d9e9e6777df564275b4b3ed3ff4d5387fc2598",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2047_coreopsis_auriculata_nana/thumbnail/1971324341_d79a58e3a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a870a54a24f93e9fb77857991a0d27511879e191101ab53230379886beaee152"
+      }
+    },
+    {
+      "id": 2048,
+      "common_name": "ear-leaved tickseed",
+      "scientific_name": [
+        "Coreopsis auriculata 'Zamphir'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Zamphir",
+      "variety": null,
+      "species_epithet": "auriculata",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2048_coreopsis_auriculata_zamphir/og/13347018794_58c9ae9200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9576c4322b8711e3efbcfb85b60aedafb09453b64fa0fd3e9e51f7c36a55bbeb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2048_coreopsis_auriculata_zamphir/regular/13347018794_58c9ae9200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b3321ddedfb16d9a0eb6ac6407d01b79a3ab07dfa89b9d58673b0436c8d37ed",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2048_coreopsis_auriculata_zamphir/medium/13347018794_58c9ae9200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9488fa3ad7e847e905a0b52823761d27830bc72c3b9b481f25a6345313ebbfea",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2048_coreopsis_auriculata_zamphir/small/13347018794_58c9ae9200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=436ce79678a7b5325925896ab88abf54f6622d3d755606f8b7386187c04ccbee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2048_coreopsis_auriculata_zamphir/thumbnail/13347018794_58c9ae9200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec660666014c7330da3614e24c54f9bd0f423674b8f4be8811630dc1fa7dabf5"
+      }
+    },
+    {
+      "id": 2049,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Autumn Blush'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Autumn Blush",
+      "variety": null,
+      "species_epithet": "'Autumn",
+      "genus": "Coreopsis",
+      "default_image": null
+    },
+    {
+      "id": 2050,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Creme Brulee'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Creme Brulee",
+      "variety": null,
+      "species_epithet": "'Creme",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2050_coreopsis_creme_brulee/og/50464441696_3559ff808d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1455fc73cd937a226bf26acace166e02966d5528e1b8037ec400219cf72459f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2050_coreopsis_creme_brulee/regular/50464441696_3559ff808d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f3ee33975334fa19867043a0f6c0e4bcd950a99f07f443d851d9cab3d79a99b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2050_coreopsis_creme_brulee/medium/50464441696_3559ff808d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25ab2a195308c6536ae78b6f0404fd6e78a96df2acb58cc57b1df74fc147fcf2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2050_coreopsis_creme_brulee/small/50464441696_3559ff808d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80f7007ede80070b4485315b11af8f99f5ff1efb62cd705909e3acb84363e741",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2050_coreopsis_creme_brulee/thumbnail/50464441696_3559ff808d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad52ddb179591eb92a4de60df82cbe7fac36d4322cf711cfb162a28910e5651a"
+      }
+    },
+    {
+      "id": 2051,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Gold Nugget'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Nugget",
+      "variety": null,
+      "species_epithet": "'Gold",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2051_coreopsis_gold_nugget/og/coreopsis-yellow-red-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de99831cc6c344126c50b52397f431f6617aaeb89761a12b060bded7cba6af32",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2051_coreopsis_gold_nugget/regular/coreopsis-yellow-red-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a3ef416652543862ec38d8acf941d3acb5b61d3ff0e1acf873cc7d6555badb7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2051_coreopsis_gold_nugget/medium/coreopsis-yellow-red-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e46ff71ba185460709e833d19f726469aa1f98094a1e4409fd5ef4b8e158ae53",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2051_coreopsis_gold_nugget/small/coreopsis-yellow-red-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=daf0e30bcd5e8ffe8557a998130f2f046e25f955acd2998b21c486206492adef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2051_coreopsis_gold_nugget/thumbnail/coreopsis-yellow-red-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1be998d06f38d23b156b30be9cc636c6ee9332097ca6f219ef7e4316fedc081"
+      }
+    },
+    {
+      "id": 2052,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Goldfink'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Goldfink",
+      "variety": null,
+      "species_epithet": "'Goldfink'",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2052_coreopsis_goldfink/og/52534573588_4041277b56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d91ef66c9299d021c9cc2eb76a953699393397626b5e3d9ffe645d38f826ccc2"
+      }
+    },
+    {
+      "id": 2053,
+      "common_name": "large-flowered tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2053_coreopsis_grandiflora/og/4727228506_8c81831cae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27eb1ac2d8542df0c33737891bf274481e005c35e85776095fdb8966ee36703f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2053_coreopsis_grandiflora/regular/4727228506_8c81831cae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43fad5a481cd46db328a8591cc65fb1df6db4108ec4afefccb8b34dda8a28a6b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2053_coreopsis_grandiflora/medium/4727228506_8c81831cae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4c2bd3b2f2e5c131494a862de99b0753b94d52033b5df4f3f2e7c805943107e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2053_coreopsis_grandiflora/small/4727228506_8c81831cae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a50ddc70998fbeba1d00e45278f019df815611d5db9b6c52857603d54cc23c8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2053_coreopsis_grandiflora/thumbnail/4727228506_8c81831cae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acf08dabcbeb7f30bdf2fc68d37cbe42ea9f38c8bb99261467e3b70a3a1ca0d8"
+      }
+    },
+    {
+      "id": 2054,
+      "common_name": "large-flowered tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora 'Domino'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Domino",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2054_coreopsis_grandiflora_domino/og/CoreopsisGrandiflora001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fc9055518023a747bae6e6b5b6e9a1ceaffe47b14135e478a4e9e77fcdbcf04",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2054_coreopsis_grandiflora_domino/regular/CoreopsisGrandiflora001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5c3ca0ecaca1fec5a5f9674a02a343148638cb15eee18d94e3e7eab3b758646",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2054_coreopsis_grandiflora_domino/medium/CoreopsisGrandiflora001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=691cd125752d0475d52a79fb8e3549736c068747331e1b9545596087b583989a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2054_coreopsis_grandiflora_domino/small/CoreopsisGrandiflora001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90d6e764dfc18e275992253755c7dfe3ed8028b406a078bcf06ead910c82cc13",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2054_coreopsis_grandiflora_domino/thumbnail/CoreopsisGrandiflora001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d840b073f3fcbe49c6f82337ee1fdc907c471c006a7f1947e61bba6677f39ec3"
+      }
+    },
+    {
+      "id": 2055,
+      "common_name": "large-flowered tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora 'Early Sunrise'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Early Sunrise",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2055_coreopsis_grandiflora_early_sunrise/og/Yellow_vibrant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8881271575a74f25a4007a14321416e8e010bb6630009d3068ab6a8c2e9eb69",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2055_coreopsis_grandiflora_early_sunrise/regular/Yellow_vibrant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=270c938e2e802b8bc7f8d4c3a858c052b32f62b9336201fb835993c130e97f4d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2055_coreopsis_grandiflora_early_sunrise/medium/Yellow_vibrant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7eba5527ab0bd15b0489a09bb20cb8b1d011ca17a3387d0b3f03163c8e45f93b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2055_coreopsis_grandiflora_early_sunrise/small/Yellow_vibrant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcae9fc4df3f664a7cf498d09d4c78db9d527aa83496f18af003efa2c18cf573",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2055_coreopsis_grandiflora_early_sunrise/thumbnail/Yellow_vibrant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccb4fbed3f1a609c1060f09084e9c47f32de306b5f1e2c0e2b5051ce35ee31dd"
+      }
+    },
+    {
+      "id": 2056,
+      "common_name": "large-flowered tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora 'Mayfield Giant'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mayfield Giant",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2056_coreopsis_grandiflora_mayfield_giant/og/1536px-Flowers_of_Coreopsis_lanceolata_20180517.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa0e2887e5e58425e16231085fc161dd3e9b7e3cd9789213584f8c6d0ee30663",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2056_coreopsis_grandiflora_mayfield_giant/regular/1536px-Flowers_of_Coreopsis_lanceolata_20180517.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74c957c9508a7b457b38348bf49486b2529c7614f75076c2c98f7ff99ccd61d7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2056_coreopsis_grandiflora_mayfield_giant/medium/1536px-Flowers_of_Coreopsis_lanceolata_20180517.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f97a86238a239a5f675ff3c59fe213c870bdb1993e10a9d6532f1996f637e4c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2056_coreopsis_grandiflora_mayfield_giant/small/1536px-Flowers_of_Coreopsis_lanceolata_20180517.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22c65ed9379b6977e0230ee7250cd916c8a892b8e8260fb8ff5e68957bf6e1a9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2056_coreopsis_grandiflora_mayfield_giant/thumbnail/1536px-Flowers_of_Coreopsis_lanceolata_20180517.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d61eb662213e06f8f03a627bf2db628148880d09aaa47709033bc991f58401ab"
+      }
+    },
+    {
+      "id": 2057,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora SUN UP"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2057_coreopsis_grandiflora_sun_up/og/52534573588_4041277b56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6bff3c3510e1008c51ff10c42e04f1c1576091794b0eb99dfe53ace3e26ccde"
+      }
+    },
+    {
+      "id": 2058,
+      "common_name": "large-flowered tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora 'Sundancer'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sundancer",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2058_coreopsis_grandiflora_sundancer/og/2560px-Coreopsis_grandiflora_Sunray_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe662e17db9804d230d81ef8f79f0634588a8e23d60be28d4a8f6dbfe35557d2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2058_coreopsis_grandiflora_sundancer/regular/2560px-Coreopsis_grandiflora_Sunray_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ea8e5f27a19d4f5831277ab8a1ff5465f1fc5bd73ae9a12199f5d30db92e9ea",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2058_coreopsis_grandiflora_sundancer/medium/2560px-Coreopsis_grandiflora_Sunray_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3214883ce45e5f210bede5f49131a87012111e23410d1c9846014b90835ac903",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2058_coreopsis_grandiflora_sundancer/small/2560px-Coreopsis_grandiflora_Sunray_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62587b8a8c79c6d14a32cc67fb0e1b7f714a7881cd184d044802dbe3a2973197",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2058_coreopsis_grandiflora_sundancer/thumbnail/2560px-Coreopsis_grandiflora_Sunray_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab88de77ad9896407603f00a8a02cba1be3e885389cb6c04e3d543bff6ed501b"
+      }
+    },
+    {
+      "id": 2059,
+      "common_name": "large-flowered tickseed",
+      "scientific_name": [
+        "Coreopsis grandiflora 'Walcoreop' FLYING SAUCERS"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Walcoreop",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2059_coreopsis_grandiflora_walcoreop_flying_saucers/og/flower-perennial-plant-green.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4731e31c4b464eaf946832b6aec16bc84b1b58f14277449c403e4be8bf9f0e6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2059_coreopsis_grandiflora_walcoreop_flying_saucers/regular/flower-perennial-plant-green.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47676289b936f0d4f4d5b12895731fa243a1b54981c8250ef3e34267622a6782",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2059_coreopsis_grandiflora_walcoreop_flying_saucers/medium/flower-perennial-plant-green.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=712ae1682f55986c45b74042edd5220443e207a329371227b4591f1b43ba8977",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2059_coreopsis_grandiflora_walcoreop_flying_saucers/small/flower-perennial-plant-green.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=984ac881159759dc10698c4f441d9e03f648a6d2980067673adc6f9dfd7f7419",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2059_coreopsis_grandiflora_walcoreop_flying_saucers/thumbnail/flower-perennial-plant-green.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4105a769450183287edaf0b207da62fe2255c42ca9f5f1d40418bc3a068a8cc9"
+      }
+    },
+    {
+      "id": 2060,
+      "common_name": "fringeleaf tickseed",
+      "scientific_name": [
+        "Coreopsis integrifolia"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "integrifolia",
+      "genus": "Coreopsis",
+      "default_image": null
+    },
+    {
+      "id": 2061,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Jethro Tull'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jethro Tull",
+      "variety": null,
+      "species_epithet": "'Jethro",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2061_coreopsis_jethro_tull/og/14288032847_f2d034d68e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a31cc560833e2dbc8b218777e6961c09375ecfcfecd19628410ec704f5321e9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2061_coreopsis_jethro_tull/regular/14288032847_f2d034d68e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69fca8413dbf88887e3fd8f4324c5eed615e91c2b46ae35cd0578f04d8b6fcc0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2061_coreopsis_jethro_tull/medium/14288032847_f2d034d68e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79a042e29675c1164493370fa9c0d11c496844222d4a5863abef177748652b50",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2061_coreopsis_jethro_tull/small/14288032847_f2d034d68e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c5d679406ddb2eb617bdb94bde47b1e5bb36faafe653ede3f146c57003ca0fc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2061_coreopsis_jethro_tull/thumbnail/14288032847_f2d034d68e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6ab668a81dc768b664162a65eb23d64ce395932ca8b6789d409931095d1e88e"
+      }
+    },
+    {
+      "id": 2062,
+      "common_name": "lanceleaf coreopsis",
+      "scientific_name": [
+        "Coreopsis lanceolata"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lanceolata",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2062_coreopsis_lanceolata/og/Coreopsis_lanceolata2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=066478cc1d8c06ad7006508f79ff86eb6e3bf3bdbfd34aebabec7c926cadcf34",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2062_coreopsis_lanceolata/regular/Coreopsis_lanceolata2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9504ce0a03890bdd45eaa41b973f5dec0bb501af50a721fa561e1fd120b03e71",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2062_coreopsis_lanceolata/medium/Coreopsis_lanceolata2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eba5d7c97ce6df3c3969dfa24b10d62d6e368ab9fe9238568e164680d6bb1718",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2062_coreopsis_lanceolata/small/Coreopsis_lanceolata2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c27444fc53033b8e1abfc0189e232a0dea213d2127604e458beb7c8c12a5b7e9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2062_coreopsis_lanceolata/thumbnail/Coreopsis_lanceolata2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2e4f1ae1f19345745a9150debd27021fb9e0483946127c5a2b9dd3f537be366"
+      }
+    },
+    {
+      "id": 2063,
+      "common_name": "lanceleaf coreopsis",
+      "scientific_name": [
+        "Coreopsis lanceolata 'Summer Sprite'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summer Sprite",
+      "variety": null,
+      "species_epithet": "lanceolata",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2063_coreopsis_lanceolata_summer_sprite/og/2240px-Coreopsis_lanceolata_UMFS_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdd61ecf7aa0b36bf359f1653d4ea3af8d5df1ecd165314a6b082295cf10aa05",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2063_coreopsis_lanceolata_summer_sprite/regular/2240px-Coreopsis_lanceolata_UMFS_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20d90f4470b93b6b48b990cc3913e4a0624964876636d2f148acbfc4a2fa32b7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2063_coreopsis_lanceolata_summer_sprite/medium/2240px-Coreopsis_lanceolata_UMFS_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f71a71309f37e8d51f23e7e01b8fdb0dd407c5c9ab5de898416ca652763378c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2063_coreopsis_lanceolata_summer_sprite/small/2240px-Coreopsis_lanceolata_UMFS_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c26ef44f46cd6d79db19207c7e5cb6a59a857bdc5373d48fcaeb92f1696faac",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2063_coreopsis_lanceolata_summer_sprite/thumbnail/2240px-Coreopsis_lanceolata_UMFS_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=859035bacad1f50208f4813a8ef65d841d46f49b4840016c00aa0c0a49fee442"
+      }
+    },
+    {
+      "id": 2064,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Lightning Flash'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lightning Flash",
+      "variety": null,
+      "species_epithet": "'Lightning",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2064_coreopsis_lightning_flash/og/52610664744_edee9636e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46868f079a90337891844fa3b4b8fbdbaccbd77215d6fe79d0f06c94deb78b0b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2064_coreopsis_lightning_flash/regular/52610664744_edee9636e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17df7796bf61898026b732aeb81bfd71dd777fc4135793827435020fcd1873e8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2064_coreopsis_lightning_flash/medium/52610664744_edee9636e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fddb7575708c27e6d5ade367f67b1d4116e702f1ea151e0bfd0a0b19680528b5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2064_coreopsis_lightning_flash/small/52610664744_edee9636e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6978599d81218952da2193af9f5f336c922553e67a2ebe1cca0955a4f6c7188c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2064_coreopsis_lightning_flash/thumbnail/52610664744_edee9636e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea9b4f41178e028d808993138e4972fb76b773409ee85ed15e0ab11934819ab3"
+      }
+    },
+    {
+      "id": 2065,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis LI'L BANG GOLDILOCKS"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "LI'L",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2065_coreopsis_lil_bang_goldilocks/og/c65f88501c724ef3d1d8286f27d9-1595783.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ad55a3a0924d8be11cd2e5d17255e7652f5fea0a5b781cb38d971bb947246b5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2065_coreopsis_lil_bang_goldilocks/regular/c65f88501c724ef3d1d8286f27d9-1595783.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dd2349fb7198d0cfb134585f88fbd2324cdd7f63e1a3bc0df88315acda2e059",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2065_coreopsis_lil_bang_goldilocks/medium/c65f88501c724ef3d1d8286f27d9-1595783.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=795d8d3a44a3ac4ed9f2cf5f8cbed06b30ee2c303eb62114c1f5c1d23efe5959",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2065_coreopsis_lil_bang_goldilocks/small/c65f88501c724ef3d1d8286f27d9-1595783.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97d80436556f9b1c47a9a7b7005f3541d47cf4ee0fa7eb10b3f6d1b34a66b41d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2065_coreopsis_lil_bang_goldilocks/thumbnail/c65f88501c724ef3d1d8286f27d9-1595783.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5672cbdbfb7284cb571017cc05706c236f160588e6428b76499a327150b162b7"
+      }
+    },
+    {
+      "id": 2066,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Limerock Ruby'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Limerock Ruby",
+      "variety": null,
+      "species_epithet": "'Limerock",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2066_coreopsis_limerock_ruby/og/4885989455_3fcbd0b137_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89db1aa8c28fa8b9bca9e2a83beb941eef95b8a2d6bc1dfa0f206e631045aabc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2066_coreopsis_limerock_ruby/regular/4885989455_3fcbd0b137_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09e758cbaa208092c75fab258dffbdcea794e64decbb80b3c24b20582c74b7b5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2066_coreopsis_limerock_ruby/medium/4885989455_3fcbd0b137_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d4fd2a49afddd28d88d5389d2457df60d3a178905c921d9e7ac04ae3bafc9dd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2066_coreopsis_limerock_ruby/small/4885989455_3fcbd0b137_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3fdad356fcbdbba4b8625d06dfb4e4ef90daed3879ed171353c1ea8f8572baf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2066_coreopsis_limerock_ruby/thumbnail/4885989455_3fcbd0b137_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab236e0e7b1bb3faef7038890c712222c2dadf5eee094e77045e8d53cc3e41e0"
+      }
+    },
+    {
+      "id": 2067,
+      "common_name": "greater tickseed",
+      "scientific_name": [
+        "Coreopsis major"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "major",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2067_coreopsis_major/og/18376948593_cd1cfa0bd8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1fe2bbd46f9a359a603759b39ae41c02930f8f71fc19e55822a90a90290cf88",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2067_coreopsis_major/regular/18376948593_cd1cfa0bd8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aac133e4328985e4b3537b7f953b4c802a1044e715898b5521d9d1b2186750e6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2067_coreopsis_major/medium/18376948593_cd1cfa0bd8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e8ae37e5725d7ac1b7796fe4919eaf8b855e729cac8d31d9f50d8b9fd09aa84",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2067_coreopsis_major/small/18376948593_cd1cfa0bd8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8af29d25d67a7ee1c432a1371b57c4d7d237201512c480c47e26c43873724e50",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2067_coreopsis_major/thumbnail/18376948593_cd1cfa0bd8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dff4520402c05fbb8e3c8e4e4f229f468b1a8959d9c86be15d36ed7c804dff52"
+      }
+    },
+    {
+      "id": 2068,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Mercury Rising'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mercury Rising",
+      "variety": null,
+      "species_epithet": "'Mercury",
+      "genus": "Coreopsis",
+      "default_image": null
+    },
+    {
+      "id": 2069,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis 'Moonlight'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Moonlight",
+      "variety": null,
+      "species_epithet": "'Moonlight'",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2069_coreopsis_moonlight/og/52132397541_9f3e50a8a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79704dc761b6f915cdd98525125f2bdd049f2a1f6b5c226bf88002f64e5efe4b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2069_coreopsis_moonlight/regular/52132397541_9f3e50a8a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17c7eeb3d310028a168a452e0f87904e63635b86b3d516435a9e1104ac98b1e2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2069_coreopsis_moonlight/medium/52132397541_9f3e50a8a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d612de32f5fa51dff5c861878af5057f9ce24968cf4032d6819b21ea05304543",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2069_coreopsis_moonlight/small/52132397541_9f3e50a8a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f14a4cc23d746673f70ef2a6f211241f0f7f28f8bea0b311005708e8e97f82e2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2069_coreopsis_moonlight/thumbnail/52132397541_9f3e50a8a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47a7dfbb96434e4000f52c5ec43f314b26b52d82669b30c64dc2d0c3728ecca7"
+      }
+    },
+    {
+      "id": 2070,
+      "common_name": "tickseed",
+      "scientific_name": [
+        "Coreopsis palmata"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "palmata",
+      "genus": "Coreopsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2070_coreopsis_palmata/og/25873405600_e59b317141_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63d2e536d97b1c081a5088fc86c91044e4fcbccccfb265b111c7e88d435cc55d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2070_coreopsis_palmata/regular/25873405600_e59b317141_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c9e391412e161387992d405ac18cdf345ca07e1e08a508d0d9e9bbebe38e97a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2070_coreopsis_palmata/medium/25873405600_e59b317141_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8142defcc638308c9bb174f27a6c8375484ddacc8e9d0aa1be0f78f7481964bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2070_coreopsis_palmata/small/25873405600_e59b317141_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=edb30c732991fef415fbfb083aba5e14f4760283cefd39aad53452e023d192e9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2070_coreopsis_palmata/thumbnail/25873405600_e59b317141_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=310fc817fb8c25c5d3ba38197233d47aca4ee247033e56d2278d0f5a52fe8afe"
+      }
+    }
+  ],
+  "to": 2070,
+  "per_page": 30,
+  "current_page": 69,
+  "from": 2041,
+  "last_page": 337,
+  "total": 10102
+}

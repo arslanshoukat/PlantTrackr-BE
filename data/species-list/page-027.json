@@ -1,0 +1,796 @@
+{
+  "data": [
+    {
+      "id": 781,
+      "common_name": "shining blue star",
+      "scientific_name": [
+        "Amsonia illustris"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "illustris",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/781_amsonia_illustris/og/9200879238_416df5a6b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c387e706396f4fc0447f3ee1d5372bbef38636136296f71b9b1dc1888c5aa4b8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/781_amsonia_illustris/regular/9200879238_416df5a6b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f1433742e78b1b3eafc74b876bd0bed9c33654118c5a9952b83f2547b468121",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/781_amsonia_illustris/medium/9200879238_416df5a6b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b826fd0e396420619f777cad1b189ea101d8730fda48cab089e79a0761de0dcf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/781_amsonia_illustris/small/9200879238_416df5a6b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afe5a4e20c98c31f20b802b5e4ac1092006cd05e6f111543609bcd5ef29344f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/781_amsonia_illustris/thumbnail/9200879238_416df5a6b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=715c803bcca797161ef6cf7497f70137dd83217bf5f30f1f4842cad028378c92"
+      }
+    },
+    {
+      "id": 782,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia 'Midway to Montana'"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Midway to Montana",
+      "variety": null,
+      "species_epithet": "'Midway",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 9,
+        "license_name": "Public Domain Dedication (CC0)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/782_amsonia_midway_to_montana/og/52281845620_d088952af3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9105a6b0e087a2863f1064c8c40c0d87bc7ffee3a44f728d2ebedc21019fa30a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/782_amsonia_midway_to_montana/regular/52281845620_d088952af3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f41384bda1444f57c83e63c28857589a170731d8dab04f121ca0356dc1a4c45",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/782_amsonia_midway_to_montana/medium/52281845620_d088952af3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13a7635c162345de6b1f10f1c609cf87dfd6253d95b16f5530ff1d4cad53f181",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/782_amsonia_midway_to_montana/small/52281845620_d088952af3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e072b007b4a1f9236285b7090101d0c208f94f529352d56b93394fb225c65036",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/782_amsonia_midway_to_montana/thumbnail/52281845620_d088952af3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e6ff859201797fc81bd2976da9d88a758dcd632297ccd8944319656f424d8c4"
+      }
+    },
+    {
+      "id": 783,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia 'Seaford Skies'"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Seaford Skies",
+      "variety": null,
+      "species_epithet": "'Seaford",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/783_amsonia_seaford_skies/og/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3519fa02d93e4c6f35dfc669e19b52536a8e3001e22399f8210a814e43249f34",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/783_amsonia_seaford_skies/regular/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32fae3aaca1bd895aa5d035402c6ea0aeedc5943ec32878baffe553b50e16c2b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/783_amsonia_seaford_skies/medium/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39f5f4aa234086e4a6e89ba3629b4c27be76e5c751bebc24d3305fd8d5f63a3c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/783_amsonia_seaford_skies/small/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67c476ce136ba262dfd42e91f92a0cb10c10dd14fa11efa5a1e4d8fdc61521db",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/783_amsonia_seaford_skies/thumbnail/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf939ba3e50d543c992f7e459fdc9fa88c45f39a12dcc3bb052dce6cbd7a4d1e"
+      }
+    },
+    {
+      "id": 784,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia 'Starstruck'"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Starstruck",
+      "variety": null,
+      "species_epithet": "'Starstruck'",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/784_amsonia_starstruck/og/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54b3ffd0c11bc0e55e4d51eada0a7dafc60c7a29f04820b81da8fb8b2df9d16f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/784_amsonia_starstruck/regular/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc04352713e7bd3bf3ddffeb448bf68032f0810fefa5148122d1f3cc40cba487",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/784_amsonia_starstruck/medium/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08a19187e51e5241127b35376246b137c2b748ed8daab421be1ba1512eec1657",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/784_amsonia_starstruck/small/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62e4574985cef54f9b002f3e929845ada258f1b38f5a2ed510fefc18dd76db8d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/784_amsonia_starstruck/thumbnail/Amsonia-tabernaemontana-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44039f294124328418116589f3e65efd5bf808092bf002e1407914b485de1201"
+      }
+    },
+    {
+      "id": 785,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia tabernaemontana"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tabernaemontana",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/785_amsonia_tabernaemontana/og/52112822044_620f4a359e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4475ef080df0d70db74649aee2a1bd545419f8216736fa1765f3b47df4652c3d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/785_amsonia_tabernaemontana/regular/52112822044_620f4a359e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb8be7488832ca548d635119bc2ff21000c49232a18011e4f392416c5e9da0dd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/785_amsonia_tabernaemontana/medium/52112822044_620f4a359e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ceff9914a1a298c04059402a4d23249dfdf6f3973e892329bfddaea64ab901c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/785_amsonia_tabernaemontana/small/52112822044_620f4a359e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06e958e77e4ef522d5dff1a911985584c7a6defd0d661b161004cd8412fb6ab3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/785_amsonia_tabernaemontana/thumbnail/52112822044_620f4a359e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8159151cd37e8f3f27c29e578dda5ba4bd119774b4cdb31c011be6385f729e5f"
+      }
+    },
+    {
+      "id": 786,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia tabernaemontana 'Montana'"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Montana",
+      "variety": null,
+      "species_epithet": "tabernaemontana",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/786_amsonia_tabernaemontana_montana/og/Amsonia_tabernaemontana_Blue_Ice_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7a02d3fc16615ea42e2de680097d5ba7814acc15185390812557a21f0e4feea",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/786_amsonia_tabernaemontana_montana/regular/Amsonia_tabernaemontana_Blue_Ice_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3510fdd8dc0944766b6ebec6449e26abfa8f833ea9aaef23a9af070fdcc7f612",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/786_amsonia_tabernaemontana_montana/medium/Amsonia_tabernaemontana_Blue_Ice_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f723cc4a414c86bc0f0487eeabed292be1f5cc7fe9f981c8ff83ea28da227d4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/786_amsonia_tabernaemontana_montana/small/Amsonia_tabernaemontana_Blue_Ice_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72142981375e3721b1fa8d12792ed83d70ef1295851674d722eae73e6024fdf1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/786_amsonia_tabernaemontana_montana/thumbnail/Amsonia_tabernaemontana_Blue_Ice_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02bf5beb8449cdf44d9fbf7cdb3c5507fd5cc76cda38d06576e8fcb7ad91cea2"
+      }
+    },
+    {
+      "id": 787,
+      "common_name": "dwarf blue star",
+      "scientific_name": [
+        "Amsonia tabernaemontana 'Short Stack'"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Short Stack",
+      "variety": null,
+      "species_epithet": "tabernaemontana",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/787_amsonia_tabernaemontana_short_stack/og/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a25325bfe3ff1fd40ea5608c683345f481561a42b8ee4deffcc7d106c1d065ea",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/787_amsonia_tabernaemontana_short_stack/regular/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=366b28e3e05edc0e566122430dbf93acc5d53784926cc5299dccc455b774d9fe",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/787_amsonia_tabernaemontana_short_stack/medium/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92acaa11814bdf816d799de4cc791539efc46bb6253bf84a019acc65b91b2f5c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/787_amsonia_tabernaemontana_short_stack/small/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8fcd8e9ff41e5164f650bc85d82241111a3bd92b56b40926d957040681b53462",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/787_amsonia_tabernaemontana_short_stack/thumbnail/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28a4f92048733586783bc2111a295aa6f77de74c56e214fc544d10d5c26aa4a6"
+      }
+    },
+    {
+      "id": 788,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia tabernaemontana 'Storm Cloud'"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Storm Cloud",
+      "variety": null,
+      "species_epithet": "tabernaemontana",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/788_amsonia_tabernaemontana_storm_cloud/og/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd05e6dd5d6a122e3613ba7e111b6c1507cddda9805b35060e23d82d29589d1d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/788_amsonia_tabernaemontana_storm_cloud/regular/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=773d027c5910eb3e3d226c390163cb88da5d7cf4282255a914940a520b0582d4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/788_amsonia_tabernaemontana_storm_cloud/medium/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f41084e798a6cc00fec949fe97e914e7f945cd7784b822aa59fa4d20dd7dc6ad",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/788_amsonia_tabernaemontana_storm_cloud/small/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=167a58a2e29956ef5a103049744ec90e560f810b6e3ef4c2acf37620528743b2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/788_amsonia_tabernaemontana_storm_cloud/thumbnail/Amsonia_tabernaemontana_Blue_Ice_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b98fcd045eec5d8ffc55a8390682cad5abff320948d71e717ca5bc2b2c8af66"
+      }
+    },
+    {
+      "id": 789,
+      "common_name": "blue star",
+      "scientific_name": [
+        "Amsonia tabernaemontana var. salicifolia"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. salicifolia",
+      "species_epithet": "tabernaemontana",
+      "genus": "Amsonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/789_amsonia_tabernaemontana_var_salicifolia/og/33513881814_1dd810b855_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=386a7bc230f9b9c3784c2cc7d60557f1afe5e0166f090fb2675b84c4b6f92bfb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/789_amsonia_tabernaemontana_var_salicifolia/regular/33513881814_1dd810b855_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebdc8a5c0bc408b2a8aa8d0775a2d0950367e38ac10c001ebae5dd09316865e0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/789_amsonia_tabernaemontana_var_salicifolia/medium/33513881814_1dd810b855_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9dbe8e658b67270eedddbbac54164e795f8e2c3046517ddafdb24535e88c186",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/789_amsonia_tabernaemontana_var_salicifolia/small/33513881814_1dd810b855_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95b081e6283675a8905da488513e1cedf48b24e9ab09d7d1c95d8e76020edb65",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/789_amsonia_tabernaemontana_var_salicifolia/thumbnail/33513881814_1dd810b855_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8da9a14bef1b57a325938eb885a74db501ab741c9daca5a3b354be68849f0033"
+      }
+    },
+    {
+      "id": 790,
+      "common_name": "blue pimpernel",
+      "scientific_name": [
+        "Anagallis monelli"
+      ],
+      "other_name": [],
+      "family": "Primulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "monelli",
+      "genus": "Anagallis",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/790_anagallis_monelli/og/49401044388_fc4c474cef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=224d2d7f64ae3677f7e9743438cb246577934824761c0da2be3b3bbc5c7664a1"
+      }
+    },
+    {
+      "id": 791,
+      "common_name": "pineapple",
+      "scientific_name": [
+        "Ananas comosus"
+      ],
+      "other_name": [],
+      "family": "Bromeliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "comosus",
+      "genus": "Ananas",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/791_ananas_comosus/og/34419208613_3b3d2ae347_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e236569adf067ed8557d0d4231a53927879f618f417f75daf01bdf09b2e8d05b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/791_ananas_comosus/regular/34419208613_3b3d2ae347_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17d0eea795b60226397b1ac155f2c89632924cdf7e360ac2d3328e646efa20b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/791_ananas_comosus/medium/34419208613_3b3d2ae347_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8bc2bdb283237dafb172cf0cd1963250b053e441b2f25dff90200dc3f12db04",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/791_ananas_comosus/small/34419208613_3b3d2ae347_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7375c1714f1b6b58ce248d8a2eb87602dcd1b594b91988493534531a42934ca",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/791_ananas_comosus/thumbnail/34419208613_3b3d2ae347_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a405101afc712a17c4bb7a795d6848c5d1254bb55cc6599854dec83a2234f286"
+      }
+    },
+    {
+      "id": 792,
+      "common_name": "pineapple",
+      "scientific_name": [
+        "Ananas comosus 'Sugarloaf'"
+      ],
+      "other_name": [],
+      "family": "Bromeliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sugarloaf",
+      "variety": null,
+      "species_epithet": "comosus",
+      "genus": "Ananas",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/792_ananas_comosus_sugarloaf/og/25144772325_c1d9d73dab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=376454f34e69196f5cdccd8ebed2c3a6dfa26fb172ea5debd9e09c8b3b6e2d3b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/792_ananas_comosus_sugarloaf/regular/25144772325_c1d9d73dab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40b9d70fab191cdd5fcff379c923c2c301981fa8873c6999a4be81afce52fc95",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/792_ananas_comosus_sugarloaf/medium/25144772325_c1d9d73dab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5b2ce586c8a89ca8991a6f865e530bc797a88a1b0579db06da97c35b4dd6658",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/792_ananas_comosus_sugarloaf/small/25144772325_c1d9d73dab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf9316adf28b191355fe4bd20c3abdb2b6da6351ea83bc172f46c71842ab3019",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/792_ananas_comosus_sugarloaf/thumbnail/25144772325_c1d9d73dab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5484a710e452aa1f910a30126a28f7ea4061c2689bd12dd2dceddd089927e686"
+      }
+    },
+    {
+      "id": 793,
+      "common_name": "variegated pineapple",
+      "scientific_name": [
+        "Ananas comosus var. variegatus"
+      ],
+      "other_name": [],
+      "family": "Bromeliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. variegatus",
+      "species_epithet": "comosus",
+      "genus": "Ananas",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/793_ananas_comosus_var_variegatus/og/3084408454_c0938466ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef4a14424d83da53636bd28a6e986543333268b5641febbc4f89b386943df194",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/793_ananas_comosus_var_variegatus/regular/3084408454_c0938466ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=566fb48d2a4cf3295515615aa7db8ff79f2c99e2801fa380eda18048a11b9990",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/793_ananas_comosus_var_variegatus/medium/3084408454_c0938466ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06859259400b549b9e6b659c00d5dc1bf585036aee74d964c7ed17cfc4d08f20",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/793_ananas_comosus_var_variegatus/small/3084408454_c0938466ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c60176f890c3b2cbd9c351cf595b2fc08cee8dfa1404d9b3243407af0481019f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/793_ananas_comosus_var_variegatus/thumbnail/3084408454_c0938466ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fae11f06e0e3c98eaba19cfef214a095bfec08bb5273c29868c4211b1c2b4aab"
+      }
+    },
+    {
+      "id": 794,
+      "common_name": "pearly everlasting",
+      "scientific_name": [
+        "Anaphalis margaritacea"
+      ],
+      "other_name": [
+        "Western Pearly Everlasting"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "margaritacea",
+      "genus": "Anaphalis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/794_anaphalis_margaritacea/og/51637179515_76fcd9a6e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=563a92dcae81b95bfbb975f79f028b8a775f286e14315bc8a1f08b66fe4959ba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/794_anaphalis_margaritacea/regular/51637179515_76fcd9a6e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=269b8be24197a5adb2bdeab27114a7fc3a4393db09b37b48d65b17b9b07f21c0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/794_anaphalis_margaritacea/medium/51637179515_76fcd9a6e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48cade544989f0cbac80583e8b7be7aeb335a4e6e049b0b564b9de55e3f7e0ad",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/794_anaphalis_margaritacea/small/51637179515_76fcd9a6e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8cc0052024dc5babee588a97f4ddf3308f5e7374901886d617a00fdde9d535ba",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/794_anaphalis_margaritacea/thumbnail/51637179515_76fcd9a6e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c44a6455fb0cc537ac447c2f6513fef5900ff4aab6390ca57d280fdc4a3779f"
+      }
+    },
+    {
+      "id": 795,
+      "common_name": "pearly everlasting",
+      "scientific_name": [
+        "Anaphalis triplinervis"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "triplinervis",
+      "genus": "Anaphalis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/795_anaphalis_triplinervis/og/2048px-Anaphalis_triplinervis-IMG_6150.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28f868700c86e1e082c5c6fd8af13cdb749c23adcde70d32bae35d4ac0fcaab6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/795_anaphalis_triplinervis/regular/2048px-Anaphalis_triplinervis-IMG_6150.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=248a4f75dcc95121eb2de7e638abca5aab00d6e3818fa97c0b2cdbfda7d6d319",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/795_anaphalis_triplinervis/medium/2048px-Anaphalis_triplinervis-IMG_6150.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5861b3fd4e926024fd6abbcabe4102e09079358d41fabb870fc17319276151ff",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/795_anaphalis_triplinervis/small/2048px-Anaphalis_triplinervis-IMG_6150.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1e9d742e9a1b1f3fb697e2aefc88860f9477a3312f66f27966a214a11ae005b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/795_anaphalis_triplinervis/thumbnail/2048px-Anaphalis_triplinervis-IMG_6150.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f731a797d9a9b6d344239b20f07b5bbcb0035ecbfeb797b3f83ea55e3ba8c991"
+      }
+    },
+    {
+      "id": 796,
+      "common_name": "blue bugloss",
+      "scientific_name": [
+        "Anchusa azurea"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "azurea",
+      "genus": "Anchusa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/796_anchusa_azurea/og/51160919913_307408ffe1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a3076aa573246e86becab3687427bab28a1c67489290f73bc51011ddead2ecb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/796_anchusa_azurea/regular/51160919913_307408ffe1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d3a304ea3faa3d52dca7f9388123af1953c4ffdd7a9b6901c605c42668f2ff9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/796_anchusa_azurea/medium/51160919913_307408ffe1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b0db30394f6b46061d32651113fe907ede78611677e65f720436d5364ebe996",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/796_anchusa_azurea/small/51160919913_307408ffe1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3c1712e623162921844ea9456df1d3eb8049a94db03567f2e370a427dbe7bf7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/796_anchusa_azurea/thumbnail/51160919913_307408ffe1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7d3bdf103a39da90293ea63ce0203350e0ee6fe3f7ff516da03d12535a18eeb"
+      }
+    },
+    {
+      "id": 797,
+      "common_name": "blue bugloss",
+      "scientific_name": [
+        "Anchusa azurea 'Dropmore'"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dropmore",
+      "variety": null,
+      "species_epithet": "azurea",
+      "genus": "Anchusa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/797_anchusa_azurea_dropmore/og/44413734642_f9dce68433_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7acb6bf9ba4db9e601801377b86490cbdcd669e67bc350b7d9f1f6b6d7cccc5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/797_anchusa_azurea_dropmore/regular/44413734642_f9dce68433_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6da477326c07f386b28c4ad1fa45d217becb5daba35fc2cb20b4f8ee6d30d4e0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/797_anchusa_azurea_dropmore/medium/44413734642_f9dce68433_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51278712114be78eaad2fd95f05b7696317507f21f4dd49007bc36ac70561258",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/797_anchusa_azurea_dropmore/small/44413734642_f9dce68433_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6331a6a6e13fc06f55286c8772daab5feb43a77bad7c4ad340d2ac8776df808",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/797_anchusa_azurea_dropmore/thumbnail/44413734642_f9dce68433_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1df598c8326b8dea2832b5ccd3eaafff1056e64e6496905f725cd462dad6c8e1"
+      }
+    },
+    {
+      "id": 798,
+      "common_name": "blue bugloss",
+      "scientific_name": [
+        "Anchusa azurea 'Loddon Royalist'"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Loddon Royalist",
+      "variety": null,
+      "species_epithet": "azurea",
+      "genus": "Anchusa",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/798_anchusa_azurea_loddon_royalist/og/Buglossoides_purpurocaeruleum02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac6641fb44f2ae08f98187669eef42474f29c2bcdb180d2fe1b1a9944dbfe51a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/798_anchusa_azurea_loddon_royalist/regular/Buglossoides_purpurocaeruleum02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc8b3074023cc8c762e73f8e46862415e55aee48549818d3b11a85a3f183e8bb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/798_anchusa_azurea_loddon_royalist/medium/Buglossoides_purpurocaeruleum02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e86709c72791d7aa5c263eef591a8ea59c310840446048e9d18897e665c2a86",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/798_anchusa_azurea_loddon_royalist/small/Buglossoides_purpurocaeruleum02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b82038c076562a9b657419a32465c45dc7f8af6888b791cd38ae9bc05216f0c3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/798_anchusa_azurea_loddon_royalist/thumbnail/Buglossoides_purpurocaeruleum02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72c1861902a5484ea074039766236b80f41f7a0873d7465a4af38c3135e893a5"
+      }
+    },
+    {
+      "id": 799,
+      "common_name": "bluestem",
+      "scientific_name": [
+        "Andropogon capillipes 'Valdosta Blue'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Valdosta Blue",
+      "variety": null,
+      "species_epithet": "capillipes",
+      "genus": "Andropogon",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/799_andropogon_capillipes_valdosta_blue/og/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d71a30857efb268d93d5b3de17249e52cc6036dc9fdd7df236334ebf8212bf2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/799_andropogon_capillipes_valdosta_blue/regular/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a14b9f92ff4c122016800fa59bbf53b1b98d01c43f2eb106c8b3fe1a618471c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/799_andropogon_capillipes_valdosta_blue/medium/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9af2c5141e4bdd6b96a9487c20db51912975d6566effab047c2ae27065cfbfd7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/799_andropogon_capillipes_valdosta_blue/small/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a91b6b75e3361c40bbc720a5c117e145a53fbd0da209149c8e1e660f8720e2ac",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/799_andropogon_capillipes_valdosta_blue/thumbnail/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0fd3d9e7ff8045b912d3604347d2202a057543ae37ca321a7f7153289a3e4e4"
+      }
+    },
+    {
+      "id": 800,
+      "common_name": "big blue stem",
+      "scientific_name": [
+        "Andropogon gerardii"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gerardii",
+      "genus": "Andropogon",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/800_andropogon_gerardii/og/48666647122_e3f737af92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3b90c0a15d18dce095bda87155e45814e6931e85d6f42ff7b3620b4d4f36ae6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/800_andropogon_gerardii/regular/48666647122_e3f737af92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a2658642c3cf40b4af4b5c9fa368e971b16f56cdff68cbe15ccd5b83f28ac49",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/800_andropogon_gerardii/medium/48666647122_e3f737af92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87c1ddcd61a444fd459713400fc0fc4e08435a4bef47c1621aed4f214d99068d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/800_andropogon_gerardii/small/48666647122_e3f737af92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43847c824d5ca2474d2c4942e099ba31598b9cebe31344fa56b8330cf1ef4087",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/800_andropogon_gerardii/thumbnail/48666647122_e3f737af92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c50d219a5c631f0df320e589618c522b467336e9d9fb87a7ed002541765953d"
+      }
+    },
+    {
+      "id": 801,
+      "common_name": "big blue stem",
+      "scientific_name": [
+        "Andropogon gerardii 'Blackhawks'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blackhawks",
+      "variety": null,
+      "species_epithet": "gerardii",
+      "genus": "Andropogon",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/801_andropogon_gerardii_blackhawks/og/48861101783_1a37768f23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17373b42de76a48ddfd455f0d7339c38af93c77cca341532ad6ccb92f3be55d5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/801_andropogon_gerardii_blackhawks/regular/48861101783_1a37768f23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7acb15fc4e3e952eb4e1fd0d4db4257827a72f29d982d7d82a3f99a65ea3cd36",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/801_andropogon_gerardii_blackhawks/medium/48861101783_1a37768f23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5918650d7d465af1e45a5284f1979f04141a721243a02d89bab0559d387348a5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/801_andropogon_gerardii_blackhawks/small/48861101783_1a37768f23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c5fcaea2b8e543da82677069c642b4240b09a54ab9958c632c6b6bdd5d49ab2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/801_andropogon_gerardii_blackhawks/thumbnail/48861101783_1a37768f23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8768aad9f2fd2ef82084e41db26a6e6c5925fa25270c9475d40d178c17880475"
+      }
+    },
+    {
+      "id": 802,
+      "common_name": "big blue stem",
+      "scientific_name": [
+        "Andropogon gerardii 'Dancing Wind'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dancing Wind",
+      "variety": null,
+      "species_epithet": "gerardii",
+      "genus": "Andropogon",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/802_andropogon_gerardii_dancing_wind/og/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fecc242c65cb2a7d6ccf6183202fa01a33a673bf1c971f0b7b2f212f81702811",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/802_andropogon_gerardii_dancing_wind/regular/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29a53cf918de8b9a2a8d1e19452705ac2ee2aa12e2bcc62a57e23c5f07308d29",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/802_andropogon_gerardii_dancing_wind/medium/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8eb455651b3724c56351bda6dd877b3692b95976b8247ea6ed59c1f2d1740cce",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/802_andropogon_gerardii_dancing_wind/small/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b3496f3deecfcb8783bdf66145189007f5dd367e6c219be767fd89280a243b1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/802_andropogon_gerardii_dancing_wind/thumbnail/48666137008_7f8da5fb3a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9da816d553878f994bb9e3f1a9cee527890867e97a68a23b32ff7adb8ceb77d4"
+      }
+    },
+    {
+      "id": 803,
+      "common_name": "big blue stem",
+      "scientific_name": [
+        "Andropogon gerardii 'Red October'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red October",
+      "variety": null,
+      "species_epithet": "gerardii",
+      "genus": "Andropogon",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/803_andropogon_gerardii_red_october/og/190909_065_Chicago_Botanic_Gdn_-_Bulb_Gdn2C_Andropogon_gerardii_27Blackhawks27_Purple-leaf_Big_Bluestem_Grass2C_Juniperus_x_pfitzeriana_27Pfitzeriana_Ozark27_Juniper_284886110178329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec4771b264f68be4f251f05f493a9d676928d80d2b97716e9c6e39eb1272c7df",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/803_andropogon_gerardii_red_october/regular/190909_065_Chicago_Botanic_Gdn_-_Bulb_Gdn2C_Andropogon_gerardii_27Blackhawks27_Purple-leaf_Big_Bluestem_Grass2C_Juniperus_x_pfitzeriana_27Pfitzeriana_Ozark27_Juniper_284886110178329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4910761beeac63794c85b107944df614a6a833126576efcfee87527ee0153e4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/803_andropogon_gerardii_red_october/medium/190909_065_Chicago_Botanic_Gdn_-_Bulb_Gdn2C_Andropogon_gerardii_27Blackhawks27_Purple-leaf_Big_Bluestem_Grass2C_Juniperus_x_pfitzeriana_27Pfitzeriana_Ozark27_Juniper_284886110178329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bdcef2dc3e614c525157a84bc1c9f9ee11063acba4825cf284267d498b533e5f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/803_andropogon_gerardii_red_october/small/190909_065_Chicago_Botanic_Gdn_-_Bulb_Gdn2C_Andropogon_gerardii_27Blackhawks27_Purple-leaf_Big_Bluestem_Grass2C_Juniperus_x_pfitzeriana_27Pfitzeriana_Ozark27_Juniper_284886110178329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16c97834a6ff482282abfc7698798ce82bf7296df52abc338c0eef3913cc3e52",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/803_andropogon_gerardii_red_october/thumbnail/190909_065_Chicago_Botanic_Gdn_-_Bulb_Gdn2C_Andropogon_gerardii_27Blackhawks27_Purple-leaf_Big_Bluestem_Grass2C_Juniperus_x_pfitzeriana_27Pfitzeriana_Ozark27_Juniper_284886110178329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d58d311a61aba23ce8aaf92516906a6c5a2ca4c6cef6ed580798c10209f696a"
+      }
+    },
+    {
+      "id": 804,
+      "common_name": "bushy bluestem",
+      "scientific_name": [
+        "Andropogon glomeratus"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glomeratus",
+      "genus": "Andropogon",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/804_andropogon_glomeratus/og/25246448476_718627bf93_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a5364b0df2b63ba7027381497e37df74babcd0533c36c6e7b20ab353d94ea7b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/804_andropogon_glomeratus/regular/25246448476_718627bf93_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9938d0a1785c14cd82e525df67de88c0ca6683c667275cc62e22a5f56ec5a560",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/804_andropogon_glomeratus/medium/25246448476_718627bf93_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6800d56cf82c53aea6159b030a82b53d0f3da6ccc589cfc62f302fc9b399487",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/804_andropogon_glomeratus/small/25246448476_718627bf93_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac8cd6adf184f1942be4c2f89f605c50283b221fd67474825fc5dfc059fa8e88",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/804_andropogon_glomeratus/thumbnail/25246448476_718627bf93_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f4b41f2a72f7208214271f5030f633d43c70f442d713de8894639d188cf34ed"
+      }
+    },
+    {
+      "id": 805,
+      "common_name": "Roundleaf Liverleaf",
+      "scientific_name": [
+        "Anemone americana"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americana",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/805_anemone_americana/og/26956083207_fbdd787ef8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e666155e20414f9404e3798383d2ddf2719002c3299a3d1e8342aac53daf1e4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/805_anemone_americana/regular/26956083207_fbdd787ef8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f88655b5da7877c716b1ba444e53c53df7d46414c35010cd72ae9841a83a3205",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/805_anemone_americana/medium/26956083207_fbdd787ef8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7e4ea7d2ccf3128ab544d16da9192ec451f050b93a262339b278986b7d62b7ce",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/805_anemone_americana/small/26956083207_fbdd787ef8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b85af2e07001590078e549bcb1c1bf5ee2b825224d2eabb6d7daa41ab9d3d844",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/805_anemone_americana/thumbnail/26956083207_fbdd787ef8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90d9c2839f2d10d77c8e010cfe9d79068f6422ad88e1eaf230935af5f0dc810d"
+      }
+    },
+    {
+      "id": 806,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone blanda"
+      ],
+      "other_name": [
+        "blue wood anemone"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "blanda",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/806_anemone_blanda/og/51001349652_f014611b16_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec980c362dbde9629b41b110826a8c21af3aecc3b06bb39ab8926377564c86d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/806_anemone_blanda/regular/51001349652_f014611b16_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2bb0da74cce0cc6ff750b055071eefd53b2a0ec8cd3a7f04d39795212728e8a7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/806_anemone_blanda/medium/51001349652_f014611b16_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8c6e2086247f072bd9bf501cb7aa8d83f9f4baafe8ba23cb4e68d8ada796cc4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/806_anemone_blanda/small/51001349652_f014611b16_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d53373a7ed1cc4275aeb07b600a3afa8496fba4a324918392690521900e9b2cc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/806_anemone_blanda/thumbnail/51001349652_f014611b16_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adb2d0d7acf63e8a86c27ea41ee90b50712d35561a4b8390445382983894113a"
+      }
+    },
+    {
+      "id": 807,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone blanda 'Blue Shades'"
+      ],
+      "other_name": [
+        "blue wood anemone"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Shades",
+      "variety": null,
+      "species_epithet": "blanda",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/807_anemone_blanda_blue_shades/og/9200911248_d94496dba9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9f59ece255d21bc52198fd7fd6b91e5812fac2a0b41d0a0937dfddc27c1d776",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/807_anemone_blanda_blue_shades/regular/9200911248_d94496dba9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db976db89ab789c6aa5444319f1868f27e48f4c957139a1779bfc0747c74f9cf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/807_anemone_blanda_blue_shades/medium/9200911248_d94496dba9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35f90eb4ab52e67a3eaf8bd1bdf531ef1771e478c3a26c43b872d3466dab67cb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/807_anemone_blanda_blue_shades/small/9200911248_d94496dba9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da583979a72257d49fb76ec5192b3fff53caae58037e341b5c234bcfe6979329",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/807_anemone_blanda_blue_shades/thumbnail/9200911248_d94496dba9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c564d8d3576ab3a0f408002a566e0d03c4da04fa5a6fbfb17bbd9407e08d14fd"
+      }
+    },
+    {
+      "id": 808,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone blanda 'Blue Star'"
+      ],
+      "other_name": [
+        "blue wood anemone"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Star",
+      "variety": null,
+      "species_epithet": "blanda",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/808_anemone_blanda_blue_star/og/anemone-blanda-flower-anemone-blue.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51fbb68990a2d4a0e9a21671fb3eeb9c9a5e7305a7ccd8c5d74c10929f7ad8fc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/808_anemone_blanda_blue_star/regular/anemone-blanda-flower-anemone-blue.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03408ce30955391bf184e7231ee60d43b653fdee7ff9c74ef817e65acf2e6023",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/808_anemone_blanda_blue_star/medium/anemone-blanda-flower-anemone-blue.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf26901664916aa4c965a273d528e82dc9981a0fa2cc01ef2f2011c8339b79a4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/808_anemone_blanda_blue_star/small/anemone-blanda-flower-anemone-blue.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf45ba05354e91d4ff4c017bd22562ce8f94e319b387243cb848064bdfef874c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/808_anemone_blanda_blue_star/thumbnail/anemone-blanda-flower-anemone-blue.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9c982953dff24bd9ac4123abfea01f0870d3830bdfb53017bdd08dd6a24b140"
+      }
+    },
+    {
+      "id": 809,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone blanda 'White Splendour'"
+      ],
+      "other_name": [
+        "blue wood anemone"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "White Splendour",
+      "variety": null,
+      "species_epithet": "blanda",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/809_anemone_blanda_white_splendour/og/15814358472_a7f25a6bc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbfaf344e6fca9fa9c1d70b8394957c646489bad5f431a39453a0ec1ccefd423",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/809_anemone_blanda_white_splendour/regular/15814358472_a7f25a6bc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32fd400cd16442611b53e1107d939e827e2420056aa890d20fffe649018399f0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/809_anemone_blanda_white_splendour/medium/15814358472_a7f25a6bc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=574adc716cb69d342e9ff926bc2fe03ae0d0d1b7665fae6693a583ed4bb0b94c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/809_anemone_blanda_white_splendour/small/15814358472_a7f25a6bc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=390f70c643059f12e8cfe4329d4563091700984545fd13d4bd6d1e223856c82d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/809_anemone_blanda_white_splendour/thumbnail/15814358472_a7f25a6bc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=461606a7a10e74637986b2794c4c1a873a139b3b14f91632dd57d47655ced658"
+      }
+    },
+    {
+      "id": 810,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone canadensis"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "canadensis",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/810_anemone_canadensis/og/49993258343_935bc589eb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82e15597c557debece1f51f8c131f9d652baccbbd084cea19caebb518e892e4c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/810_anemone_canadensis/regular/49993258343_935bc589eb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35e130ffb390e2a9f05a38da4bf7a670265f9fc4cfd7d7a6f298ffe73e54ac92",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/810_anemone_canadensis/medium/49993258343_935bc589eb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c03e66fa34f3e5c580604e1a6a099f4641502601c5b38cd34dc3fda8cfbc736",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/810_anemone_canadensis/small/49993258343_935bc589eb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbf559f9a7742cd79fcfe242144e2f1778d03e92426cdef1086f41b050ffabb9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/810_anemone_canadensis/thumbnail/49993258343_935bc589eb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133310Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6966bdc210956054ebc7ecdddf6e4574a2fe9653bbed5cf8ac747b09f19480b4"
+      }
+    }
+  ],
+  "to": 810,
+  "per_page": 30,
+  "current_page": 27,
+  "from": 781,
+  "last_page": 337,
+  "total": 10102
+}

@@ -1,0 +1,761 @@
+{
+  "data": [
+    {
+      "id": 61,
+      "common_name": "Hogyoku Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Hogyoku'"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hogyoku",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/61_acer_palmatum_hogyoku/og/2560px-Kyoto_Japan0431.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=503d2215eaebdb7cf4c803189b2202c0e2ad5a0131f43a57250da5ddf37bbd62",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/61_acer_palmatum_hogyoku/regular/2560px-Kyoto_Japan0431.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b44e92c4dc5d5f84b42c43049d3d5229da59c24bd183482c95c55f3bf1387e6d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/61_acer_palmatum_hogyoku/medium/2560px-Kyoto_Japan0431.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12e99622c869fca8c703a5b3ac62f12d5a8913febf76a30135199ad6f87e8dda",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/61_acer_palmatum_hogyoku/small/2560px-Kyoto_Japan0431.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86307d7fe0a8e8902bb4c5ab1dd00a4ebc47bdf9454c528eafd3679ec484c565",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/61_acer_palmatum_hogyoku/thumbnail/2560px-Kyoto_Japan0431.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa31704c0ba4d08d0c0d627b8106995e9d11bd89249bc3d083edc90b1985e8ed"
+      }
+    },
+    {
+      "id": 62,
+      "common_name": "Hubb's Red Willow Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Hubb's Red Willow'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hubb",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/62_acer_palmatum_hubbs_red_willow/og/800px-Acer_Palmatum_27Red_Pygmy27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=046b8faf748eea699297c86a285343fd4d78c321e248a7c17fc5d7aecf6e1913",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/62_acer_palmatum_hubbs_red_willow/regular/800px-Acer_Palmatum_27Red_Pygmy27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6014cd23deab904bb59a2d3be26503d14832759eb6999729405eee12ec7fc2ed",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/62_acer_palmatum_hubbs_red_willow/medium/800px-Acer_Palmatum_27Red_Pygmy27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9c283994529b13548396345187520fcecc38e3847768a7b8c6bc67e5f04c209",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/62_acer_palmatum_hubbs_red_willow/small/800px-Acer_Palmatum_27Red_Pygmy27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53712e352bf71b101c33eab755f1d3fb7fad2c749b42b9187f9b6af3cb501aa7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/62_acer_palmatum_hubbs_red_willow/thumbnail/800px-Acer_Palmatum_27Red_Pygmy27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb3baec83aab32951558a6f6f5de496178a2231ae9700bf10aeecb1b939f04a7"
+      }
+    },
+    {
+      "id": 63,
+      "common_name": "Iijima Sunago Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Iijima Sunago'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Iijima Sunago",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/63_acer_palmatum_iijima_sunago/og/Acer_palmatum_27Oshio_beni27_-_JPG1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ceeba79fd21ad0a09606ea70daae256bb7ad828ea1d47ca2855aa5010be9daa9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/63_acer_palmatum_iijima_sunago/regular/Acer_palmatum_27Oshio_beni27_-_JPG1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69552403737dca4818329b6c0b5691eab5317cdad7321f31177f083c912d55bc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/63_acer_palmatum_iijima_sunago/medium/Acer_palmatum_27Oshio_beni27_-_JPG1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f1a8516b68d37cb24cf4420233a7dbcc901275bdfd8e7c5a489f9af16dd3a58",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/63_acer_palmatum_iijima_sunago/small/Acer_palmatum_27Oshio_beni27_-_JPG1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8c1c2226d506ecc4909582989d81d5eb5a69ce14ca0f9042c2b3e04aa8aa2c9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/63_acer_palmatum_iijima_sunago/thumbnail/Acer_palmatum_27Oshio_beni27_-_JPG1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e37597819b9fdfa57aa8fb0553c9495d6a650e9209f04a75e7ec238cd5cbeda2"
+      }
+    },
+    {
+      "id": 64,
+      "common_name": "Inaba Shidare Cutleaf Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Inaba Shidare'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Inaba Shidare",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/64_acer_palmatum_inaba_shidare/og/2560px-Acer_palmatum_var._dissectum_27Inaba-shidare27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c61d43284d113d16ac3426757b04dcad340cd0dd6533dff76a9ff7da562832f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/64_acer_palmatum_inaba_shidare/regular/2560px-Acer_palmatum_var._dissectum_27Inaba-shidare27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c0ed59ee7a35f54197e74a29250681256e13e1952c216e077fb19c5fa3cfce1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/64_acer_palmatum_inaba_shidare/medium/2560px-Acer_palmatum_var._dissectum_27Inaba-shidare27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9aef6bcd038291cc199260e0c9887baee9e4635b2dcf4a8a4b09aac9809185b1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/64_acer_palmatum_inaba_shidare/small/2560px-Acer_palmatum_var._dissectum_27Inaba-shidare27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c3ccc5e90ffb6f7ae62f7e00ca2e10f04ade8cfbffaf803d7735f4fba2f17e4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/64_acer_palmatum_inaba_shidare/thumbnail/2560px-Acer_palmatum_var._dissectum_27Inaba-shidare27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cfbfa04fc924015275909136074514ee1f732e11594084590078da8b5f97edf"
+      }
+    },
+    {
+      "id": 65,
+      "common_name": "Inazuma Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Inazuma'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Inazuma",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/65_acer_palmatum_inazuma/og/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd03cfb03de56acbd75ff534088f2c0d4041ec905f4545f043188adc2d927b2a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/65_acer_palmatum_inazuma/regular/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06bb4b84a857797a6b5d097825dfabea20d5697eb40d3e8d230d5f9c44a53f2f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/65_acer_palmatum_inazuma/medium/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=724edb940843e0c25695bcb33a8ae882caa66cbf8a77949d28159b834be8a107",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/65_acer_palmatum_inazuma/small/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f5667e93b6869f9f37638fbb62a1bafb4ca4b93a98443b4f1f53dd24218ca7b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/65_acer_palmatum_inazuma/thumbnail/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4bd2b56f1c7be07db86bab3dc3b73d1d56cff11507116179a6aae3e24350f28"
+      }
+    },
+    {
+      "id": 66,
+      "common_name": "Jiro Shidare Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Jiro Shidare'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jiro Shidare",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/66_acer_palmatum_jiro_shidare/og/Acer_palmatum_Eddisbury_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1efb0f35ac7a8198c7412bb933b83a45d6496b0b12a280253c500ee7350bb046",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/66_acer_palmatum_jiro_shidare/regular/Acer_palmatum_Eddisbury_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df5b3fc4087a7a7c8c7f5dc0dbf4d525ddae9a57b8efd77f6b9721d27ca22bb3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/66_acer_palmatum_jiro_shidare/medium/Acer_palmatum_Eddisbury_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f991d5bcc2ec841dd56ae4eb0c0d8109ad9a065d2250e4d05c1074139cc89314",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/66_acer_palmatum_jiro_shidare/small/Acer_palmatum_Eddisbury_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f03bbd717c980f9585ac41246c39902a68077b6a2267f9b252ae41af78c645e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/66_acer_palmatum_jiro_shidare/thumbnail/Acer_palmatum_Eddisbury_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd01aca4867a9d226f2ef752b028f12b840f38996bd52beb239d6691de0afbd5"
+      }
+    },
+    {
+      "id": 67,
+      "common_name": "Kagiri Nishiki Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Kagiri Nishiki'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kagiri Nishiki",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/67_acer_palmatum_kagiri_nishiki/og/800px-Acer_palmatum_27Kagiri-nishiki27_sunlit_branch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01f930cbb507877e59378c3292a3549be1eabd8671eb8472f61d8080861a74d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/67_acer_palmatum_kagiri_nishiki/regular/800px-Acer_palmatum_27Kagiri-nishiki27_sunlit_branch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d535f26e540b12c54747d1a182472a792cf450336c9a691d0ab54e89a982672c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/67_acer_palmatum_kagiri_nishiki/medium/800px-Acer_palmatum_27Kagiri-nishiki27_sunlit_branch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d9d5f169a16c9005c66a9acb00c61459ea2a671be2181c8950d776859021ecd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/67_acer_palmatum_kagiri_nishiki/small/800px-Acer_palmatum_27Kagiri-nishiki27_sunlit_branch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9019d0b439dda41bf0031a867a8bd81e989d09a8844d1dee6f54b2e7971b10a0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/67_acer_palmatum_kagiri_nishiki/thumbnail/800px-Acer_palmatum_27Kagiri-nishiki27_sunlit_branch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee1c0c7e164f863a87c1e4c5859e19e025b94be42366adf40a827f350dcbcb16"
+      }
+    },
+    {
+      "id": 68,
+      "common_name": "Kamagata Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Kamagata'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kamagata",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": null
+    },
+    {
+      "id": 69,
+      "common_name": "Kandy Kitchen Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Kandy Kitchen'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kandy Kitchen",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/69_acer_palmatum_kandy_kitchen/og/51150061025_29f690d490_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b34282cb0ab4dcf750bf69501383ce8879a393e48f4327ba7e73256d6f0d31ec",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/69_acer_palmatum_kandy_kitchen/regular/51150061025_29f690d490_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac0b79f483fabc6eab517a1c9f3ca5d838e89dfd257397d901acf5f8cc6e5de0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/69_acer_palmatum_kandy_kitchen/medium/51150061025_29f690d490_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=832772af0e16f8d5693ed8f050ee52930f34aa68cef77667b965401548573337",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/69_acer_palmatum_kandy_kitchen/small/51150061025_29f690d490_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06e02d9615b23c413ad3e8daa19cfc57558537350b48023fe007186fb241d0ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/69_acer_palmatum_kandy_kitchen/thumbnail/51150061025_29f690d490_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ab0a2f24840c17f6fe3401cdb102ed972266a136a9ff3c9473c58ffd17c5430"
+      }
+    },
+    {
+      "id": 70,
+      "common_name": "Karasu Gawa Japanese Maple*",
+      "scientific_name": [
+        "Acer palmatum 'Karasu Gawa'"
+      ],
+      "other_name": [
+        "Karasugawa"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Karasu Gawa",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": null
+    },
+    {
+      "id": 71,
+      "common_name": "Kasagi Yama Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Kasagi Yama'"
+      ],
+      "other_name": [
+        "Kasagiyama Japanese Maple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kasagi Yama",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": null
+    },
+    {
+      "id": 72,
+      "common_name": "Katsura Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Katsura'"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Katsura",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/72_acer_palmatum_katsura/og/33974454551_0965ae099b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5f51241082d06bd9a04db11ebc162e8a7feefcb83c90d30d327bae02fdd4355"
+      }
+    },
+    {
+      "id": 73,
+      "common_name": "Kiri Nishiki Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Kiri Nishiki'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kiri Nishiki",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/73_acer_palmatum_kiri_nishiki/og/Acer_palmatum_var._dissectum_Green_Mist_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9205183d0e8cfc306a82a8c2725909f699612a0ca975d96472bfae136abe7c1f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/73_acer_palmatum_kiri_nishiki/regular/Acer_palmatum_var._dissectum_Green_Mist_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ad156c908d656ef0e3d3d8b94595127b189e9f9b65627147e26d15ae36d5cc4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/73_acer_palmatum_kiri_nishiki/medium/Acer_palmatum_var._dissectum_Green_Mist_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c64ccd878c3b9d7d5ee7bfa218d64b7f75f5c7863619164dc006e301e6c1e825",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/73_acer_palmatum_kiri_nishiki/small/Acer_palmatum_var._dissectum_Green_Mist_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d56c79d1f1239756402910d28a0b7328feccb22de5917c169a4953bf8cfd4043",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/73_acer_palmatum_kiri_nishiki/thumbnail/Acer_palmatum_var._dissectum_Green_Mist_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8856c4fd4a5137a46d634be9a9ca06d5ad4ff6daa7c81042fb476e3ed529dfdd"
+      }
+    },
+    {
+      "id": 74,
+      "common_name": "Kiyohime Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Kiyohime'"
+      ],
+      "other_name": [
+        "Kiyo Hime"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kiyohime",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/74_acer_palmatum_kiyohime/og/pexels-photo-5745584.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f63693e809dd8cd2284de13501a7cbdb1249d8552b7e6dc29afa507010495c7c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/74_acer_palmatum_kiyohime/regular/pexels-photo-5745584.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d62b0b7ed0c285dae3bae0b91d6b07f03eff8a1a4461725f80287a2a940aba46",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/74_acer_palmatum_kiyohime/medium/pexels-photo-5745584.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3b7d17e96fa935bebcc5e96d37dab20350a5908e6ee9c93e9f54ed42d5e37ec",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/74_acer_palmatum_kiyohime/small/pexels-photo-5745584.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6524063a63b4cc07b7f67a8ec12b076515747b097b4cd7c85feac45d87acba71",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/74_acer_palmatum_kiyohime/thumbnail/pexels-photo-5745584.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15e766eb2a9b82a1f89dc2e02bb3c1bf57285f17898b5790535334db43e5551b"
+      }
+    },
+    {
+      "id": 75,
+      "common_name": "Koshibori Nishiki Japanese Maple*",
+      "scientific_name": [
+        "Acer palmatum 'Koshibori Nishiki'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Koshibori Nishiki",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": null
+    },
+    {
+      "id": 76,
+      "common_name": "Koto No Ito Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Koto No Ito'"
+      ],
+      "other_name": [
+        "Harp String",
+        "Koto-No-Ito"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Koto No Ito",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/76_acer_palmatum_koto_no_ito/og/Acer_palmatum_27Linearilobum27_JPG1L.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=335299abbc3552f31bd0230535d6e9c6238a8ea1d24cf5e58165c477f3d2e77d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/76_acer_palmatum_koto_no_ito/regular/Acer_palmatum_27Linearilobum27_JPG1L.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7766f6ea8ccdf56705e3eb0e318b4b5ae1cd0dd6b9b2cd734b565f389d4fcfc3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/76_acer_palmatum_koto_no_ito/medium/Acer_palmatum_27Linearilobum27_JPG1L.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb29a429f94900e139fc4b114b3e9775bbcc6d45e6e2687f0d4b70d9417b671b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/76_acer_palmatum_koto_no_ito/small/Acer_palmatum_27Linearilobum27_JPG1L.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc522da213ff0243d4b28355a4aedf8e5acee8d86b69dc7d148b693db3b3b65d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/76_acer_palmatum_koto_no_ito/thumbnail/Acer_palmatum_27Linearilobum27_JPG1L.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f6499280bdd4bb6ea1e98d5c8ccd95c068da1c5e4179ebce5d5e7f3a858e962"
+      }
+    },
+    {
+      "id": 77,
+      "common_name": "Linearilobum Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Linearilobum'"
+      ],
+      "other_name": [
+        "Bamboo-Leaf Japanese Maple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Linearilobum",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/77_acer_palmatum_linearilobum/og/3466572143_4470363413_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe7d42d2602e519dec8d330e7ead78fb7f3cdea55508fa18c15db24497a8a6bc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/77_acer_palmatum_linearilobum/regular/3466572143_4470363413_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5004a9186da2d111c847c949de81eaab112822b7b156ca4d0ba7ed0fbdaaf68",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/77_acer_palmatum_linearilobum/medium/3466572143_4470363413_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebf1a269bc987820723ef46a229b5959eb4cc2e2de1f15e2c056b02e9587092d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/77_acer_palmatum_linearilobum/small/3466572143_4470363413_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=230f65a0c44edb9fd4c544b32e1b6075c2d98c151043bf204ffe544d6eed4a12",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/77_acer_palmatum_linearilobum/thumbnail/3466572143_4470363413_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=509f5fe49112630dccd33a9fda304af49f4d9cf613c3da20061d064b572d1426"
+      }
+    },
+    {
+      "id": 78,
+      "common_name": "Margaret Bee Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Margaret Bee'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Margaret Bee",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/78_acer_palmatum_margaret_bee/og/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b65d283acfeb86e3dcf066943b993214720be20ec1305eba79a1abf0db6328e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/78_acer_palmatum_margaret_bee/regular/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0378da6d1afa3b3b405066071106e94b976e781ffb3709d3e6f1b5969605ff8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/78_acer_palmatum_margaret_bee/medium/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=642216ba7f70ff7bec8d71e8cc74f98ca2e6f1e43253f8fba6a0672519040209",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/78_acer_palmatum_margaret_bee/small/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bc855c39446918971805ac402ec3559142580fc917ffa4d27b0a63e96261cc1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/78_acer_palmatum_margaret_bee/thumbnail/Acer_palmatum_28Japanese_maple_tree29_3_284904402847329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ea538835cf1533a6aecb297da246ed4f63a768710cd01fa86db5d1b69ef2a44"
+      }
+    },
+    {
+      "id": 79,
+      "common_name": "Mikawa Yatsubusa Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Mikawa Yatsubusa'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mikawa Yatsubusa",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/79_acer_palmatum_mikawa_yatsubusa/og/2560px-Acer_palmatum_27Kashima_Yatsubusa27_-_Asticou_Azalea_Garden_-_Northeast_Harbor2C_Maine_-_DSC03516.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0c97b9422d2f73bca8a3a08d27b616aeeb2e0c443fac41b594db7c04c4065e5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/79_acer_palmatum_mikawa_yatsubusa/regular/2560px-Acer_palmatum_27Kashima_Yatsubusa27_-_Asticou_Azalea_Garden_-_Northeast_Harbor2C_Maine_-_DSC03516.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f91c4f26ecc6104e049be0debe221751b845fd249434552e659a28c025dd932",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/79_acer_palmatum_mikawa_yatsubusa/medium/2560px-Acer_palmatum_27Kashima_Yatsubusa27_-_Asticou_Azalea_Garden_-_Northeast_Harbor2C_Maine_-_DSC03516.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f23a74367a4310d9f69a395d10f0219f2290fa17dbeee88bece732789733be50",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/79_acer_palmatum_mikawa_yatsubusa/small/2560px-Acer_palmatum_27Kashima_Yatsubusa27_-_Asticou_Azalea_Garden_-_Northeast_Harbor2C_Maine_-_DSC03516.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e64f0f957b31f59b980e0de8410abfbe71dd2127eb390790f18c98df47d63bb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/79_acer_palmatum_mikawa_yatsubusa/thumbnail/2560px-Acer_palmatum_27Kashima_Yatsubusa27_-_Asticou_Azalea_Garden_-_Northeast_Harbor2C_Maine_-_DSC03516.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=efb2252d16dcaddfc47eae6793b1de653ee787c5a73b590c6d05bd5b6514db27"
+      }
+    },
+    {
+      "id": 80,
+      "common_name": "Mikazuki Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Mikazuki'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mikazuki",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": null
+    },
+    {
+      "id": 81,
+      "common_name": "Moonfire Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Moonfire'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Moonfire",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/81_acer_palmatum_moonfire/og/4846299174_5cb4e644ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fd2ccda01ff686f15bcab439314c408c1a2b476d9ec536ad54aad479440c10e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/81_acer_palmatum_moonfire/regular/4846299174_5cb4e644ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59d937e4333672f80ca756c79f3ee02a855941ce1a50c23153178967450f5fc0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/81_acer_palmatum_moonfire/medium/4846299174_5cb4e644ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc420e388b76a286aa55d2fb69afb05f3693741645eb95cb6dbe59eff1e54ee1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/81_acer_palmatum_moonfire/small/4846299174_5cb4e644ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce6f88a3065407accefb57ac3e24c256b87db508b0c4e27565ca764d4eb40802",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/81_acer_palmatum_moonfire/thumbnail/4846299174_5cb4e644ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a97951f45e369b67ac2cdd567c821dcc29f8a40b8475225e532268c75778c71"
+      }
+    },
+    {
+      "id": 82,
+      "common_name": "Nishiki Gawa Japanese Maple*",
+      "scientific_name": [
+        "Acer palmatum 'Nishiki Gawa'"
+      ],
+      "other_name": [
+        "Pine Bark Maple"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nishiki Gawa",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/og/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9db6d1c772a07380c4e41c3d7c6f284707f0195b9157178ae0899c0fee1f80ad",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/regular/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e43f7931bc501a0a87031392b65de70d0496fe6c5ebe543413894d9f7614189d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/medium/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcf503eb9e31cd87f99de6b93b430927ffd331c0eb0ffec54b60af7bcd125169",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/small/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=095cc291271579c034085b864fc0d045bde8b843cacae4514f8bed012657205b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/thumbnail/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=132e1b382cc468b1a9d5b54578fd97af8e354cd029c0553f2fa99e5508914d68"
+      }
+    },
+    {
+      "id": 83,
+      "common_name": "Nuresagi Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Nuresagi'"
+      ],
+      "other_name": [
+        "Wet Heron Japanese Maple"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nuresagi",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/83_acer_palmatum_nuresagi/og/Acer_palmatum_27Nuresagi27_JPG1c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a74833306a6e794fbdb61296ce90e68653d8699a02e0e80ee113fbd7555e6bd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/83_acer_palmatum_nuresagi/regular/Acer_palmatum_27Nuresagi27_JPG1c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b36ac2232448e9dce1db3469b3b64927ad5298f697e84705bb7b4d1df654a2e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/83_acer_palmatum_nuresagi/medium/Acer_palmatum_27Nuresagi27_JPG1c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6463a3c1690352d1c019fbe2810ac4a3bbcceb2d46e8d8be289c320cd455e89",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/83_acer_palmatum_nuresagi/small/Acer_palmatum_27Nuresagi27_JPG1c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1948460d36f11931f89522654a619c3b5bc47a2b02bb541a7a8afb632d6836ce",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/83_acer_palmatum_nuresagi/thumbnail/Acer_palmatum_27Nuresagi27_JPG1c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6241cd63d94a255b98ecd6b6c80c48c0bd1c1c6e0299f5b87b059822d5dcdf72"
+      }
+    },
+    {
+      "id": 84,
+      "common_name": "Okagami Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Okagami'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Okagami",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/84_acer_palmatum_okagami/og/4555737792_4363d30713_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62540a58170bd893b74c2a95aa8d4016e1a7aa7498e45e16dc8d81c8bdc7259a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/84_acer_palmatum_okagami/regular/4555737792_4363d30713_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68f8243b56fc85e2320aff74459677112487afc81a4dedc323bb5e4ee6fff68e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/84_acer_palmatum_okagami/medium/4555737792_4363d30713_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=247ba52dbbfef4217e30098b0043e44ba6cadedbab99a9101fa9f7121d046ddc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/84_acer_palmatum_okagami/small/4555737792_4363d30713_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94846110533805ccaf2bfc43409705a8985f6f93337645b5999ca67e7c785e0a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/84_acer_palmatum_okagami/thumbnail/4555737792_4363d30713_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90fafe6e94c70b274d065b0b857471963aa29f24a1157fd2a93778bb4904896b"
+      }
+    },
+    {
+      "id": 85,
+      "common_name": "Okushimo Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Okushimo'"
+      ],
+      "other_name": [
+        "Okushimu",
+        "Pepper and Salt Japanese Maple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Okushimo",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/og/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6266cc0ccac8b8237c4c3e336e9c3370686b0fe5bedf59b918687edfcfd67a59",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/regular/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=930ebaa94f584ecd6a9a606d0832d5bf931726f99bea6ec99e18e63bd35fd57d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/medium/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69b9561b8c2d0407ce7b3ad255af26adff1356372d9e4d50ccf0d54a35f1a2dc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/small/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12ace5574df629f775362abbaa285b8e45576cfb78097a7ccdc0d9ae08e6c5c2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/thumbnail/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ff37a2241923b3ffc4934d7884fb1cebe4f2cb5245556370899e03288bd3931"
+      }
+    },
+    {
+      "id": 86,
+      "common_name": "Orange Dream Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Orange Dream'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Orange Dream",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/86_acer_palmatum_orange_dream/og/2560px-Acer_palmatum_27Orange_Dream27_-_2020-05-08_-_Andy_Mabbett_-_13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25f8dba6a6b56b0ac894ba0915af05089000f2f683318c3fb2daba0fef914ce8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/86_acer_palmatum_orange_dream/regular/2560px-Acer_palmatum_27Orange_Dream27_-_2020-05-08_-_Andy_Mabbett_-_13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0fbb49ad1a89e3e3857075d07ada261fa0f3cb5118dbbcd48397e6cc5ec0e79",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/86_acer_palmatum_orange_dream/medium/2560px-Acer_palmatum_27Orange_Dream27_-_2020-05-08_-_Andy_Mabbett_-_13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f05ca2c9c618cf54a8431d1a326d735b41eca27484c56715b313cbf64b85de35",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/86_acer_palmatum_orange_dream/small/2560px-Acer_palmatum_27Orange_Dream27_-_2020-05-08_-_Andy_Mabbett_-_13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbd9b773d7c1e561c0bc1d672739de325851ddb1930585ee312b476a6e73f8ba",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/86_acer_palmatum_orange_dream/thumbnail/2560px-Acer_palmatum_27Orange_Dream27_-_2020-05-08_-_Andy_Mabbett_-_13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6dffc2590a81a07a4a9ddb05490fc315126f082e022b14444c7987ee34af1bbc"
+      }
+    },
+    {
+      "id": 87,
+      "common_name": "Orangeola Cutleaf Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Orangeola'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Orangeola",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/87_acer_palmatum_orangeola/og/4715310180_346e3f1ccb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20ddb0028858c23ae67dee72770f5724abd35f3742e053584740dc32abcd8fe4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/87_acer_palmatum_orangeola/regular/4715310180_346e3f1ccb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a761b15902ac0b7a08cd07d9e2f20ba9738df9be4326ef9f59aa0ef6e8a90fd4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/87_acer_palmatum_orangeola/medium/4715310180_346e3f1ccb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fcdc9f3b7022a4207515a2250fd7c8eedf2af80a442aec0b2531a2985f07fb7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/87_acer_palmatum_orangeola/small/4715310180_346e3f1ccb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d08cd1f7d9369a16bba1f0622666ac38dfad87334a8c0a2fa9059ba2d9b6595",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/87_acer_palmatum_orangeola/thumbnail/4715310180_346e3f1ccb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7822c9da76262fcaba37165fcb2b4e66efc3f4a6e2ef45b35c404f94da48911a"
+      }
+    },
+    {
+      "id": 88,
+      "common_name": "Oregon Sunset Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Oregon Sunset'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Oregon Sunset",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/og/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04631cbb21b3f5f5aa5ec6271735df16f30a39771bfbd588ef99d435cd81f327",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/regular/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6635cad8614b3201993ff6baa13cfc39f9cbf597ac5081a5a2b8a901b5f90cd0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/medium/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d59c2139067e92f7ddecffd293ff67ae5fc7882fc0973377f9298a13a4ea6108",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/small/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=965c3d4614aecbd7b753e270f78508e6fb14087b5de9e8e7066b2a2fd6e61959",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/88_acer_palmatum_oregon_sunset/thumbnail/autumn-leaves-leaves-autumn-the-leaves-deciduous-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f296a2edfa3c22d81d336665df79edebca855191d7d986965688af03795cd48"
+      }
+    },
+    {
+      "id": 89,
+      "common_name": "Oridono Nishiki Japanese Maple*",
+      "scientific_name": [
+        "Acer palmatum 'Oridono Nishiki'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Oridono Nishiki",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/89_acer_palmatum_oridono_nishiki/og/Acer_palmatum_Oridono_nishiki_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41c24c163e75d7cf0d1a70b99fb3ab4ec83cd69232658d157c271eb26f26e1da",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/89_acer_palmatum_oridono_nishiki/regular/Acer_palmatum_Oridono_nishiki_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=123acfef26208acca51fae11b48cd8664f7542c82719035c2022ae1fdda4922b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/89_acer_palmatum_oridono_nishiki/medium/Acer_palmatum_Oridono_nishiki_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=267bc72691fc8acd90eb2dd4545aa79867dd298eb0493b11b3bb27ee65b9c2e4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/89_acer_palmatum_oridono_nishiki/small/Acer_palmatum_Oridono_nishiki_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34323507d79a160a853f64042a755400b04cee3c6c80e988be9db43ac3a16821",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/89_acer_palmatum_oridono_nishiki/thumbnail/Acer_palmatum_Oridono_nishiki_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbd3dfcff7b59ff752d642ced8433d7245316bf57237b93f4958162d1ca898d3"
+      }
+    },
+    {
+      "id": 90,
+      "common_name": "Ornatum Japanese Maple*",
+      "scientific_name": [
+        "Acer palmatum 'Ornatum'"
+      ],
+      "other_name": [
+        "Dissectum Ornatum"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ornatum",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/90_acer_palmatum_ornatum/og/Acer_palmatum_var._dissectum_Ornatum_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72216a0df659a8b3eee8be985ed74a1ce180a61ef2d084e30f9997a936f3a944",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/90_acer_palmatum_ornatum/regular/Acer_palmatum_var._dissectum_Ornatum_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6574d26d31d11ada6759a563659acd376dd8017b18ab49798cf2f5e5f315f94b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/90_acer_palmatum_ornatum/medium/Acer_palmatum_var._dissectum_Ornatum_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7571c6caaa960137c2c3287a2f8ce84985c431b41b34529bd4e7ef95ab7c7d3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/90_acer_palmatum_ornatum/small/Acer_palmatum_var._dissectum_Ornatum_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2131bac06c50bd1b59a36e1a3e9374b7c7f121bdef9ccaec26f0efa4d225363f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/90_acer_palmatum_ornatum/thumbnail/Acer_palmatum_var._dissectum_Ornatum_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133202Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f975bfebd087abebed5fef7df4fd5166df4b712f1a5a6ea6057b5f63f21e083a"
+      }
+    }
+  ],
+  "to": 90,
+  "per_page": 30,
+  "current_page": 3,
+  "from": 61,
+  "last_page": 337,
+  "total": 10102
+}

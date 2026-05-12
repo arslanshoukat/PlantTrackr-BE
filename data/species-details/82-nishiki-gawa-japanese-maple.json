@@ -1,0 +1,111 @@
+{
+  "id": 82,
+  "common_name": "Nishiki Gawa Japanese Maple*",
+  "scientific_name": [
+    "Acer palmatum 'Nishiki Gawa'"
+  ],
+  "other_name": [
+    "Pine Bark Maple"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Nishiki Gawa",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 15,
+      "max_value": 15,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=82&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=82&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": false,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=82&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": "Spring",
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Nishiki Gawa Japanese Maple is a truly special tree. Its ornamental leaves, comprised of striking shades of pink and cream, create a stunning centrepiece for any garden. Its unique foliage pattern allows it to capture light, transforming the landscape with ever-shifting shapes of orange and red in autumn. With its moderate growth rate, this stunning tree is an ideal choice for those who want an impressive focal point in the garden. Hardy and versatile, the Nishiki Gawa Japanese Maple is undeniably eye-catching.",
+  "default_image": {
+    "license": 451,
+    "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/og/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b89261157fd5b89e3412414f5eba82edc02dd56a3083039cf1efaeaa7320824f",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/regular/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5a0c851ba4fec67c132bab2ad0dc23e83ad670985fd277115f4bfd4f84f6f30",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/medium/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a760de8a62a20000e2b29a4ab29ee93ef08c4be42ef709e477aee38062d7872",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/small/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fc81a9e120727ea8e89fdea8225a999473008b8f8c54d30480816ab7b44e81c",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/82_acer_palmatum_nishiki_gawa/thumbnail/pexels-photo-4977537.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=171759289ccfe95be57d69d8b79f462c6790b22b1da09c4a1122c82a47bd63c0"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

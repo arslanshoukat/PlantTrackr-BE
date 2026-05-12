@@ -1,0 +1,781 @@
+{
+  "data": [
+    {
+      "id": 2971,
+      "common_name": "meadowsweet",
+      "scientific_name": [
+        "Filipendula ulmaria"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ulmaria",
+      "genus": "Filipendula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2971_filipendula_ulmaria/og/51339307289_4ef146bf8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4507e69dd061214b27c81d82e52a7bf820fddc01a4083112e8e32afc7ce8bad8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2971_filipendula_ulmaria/regular/51339307289_4ef146bf8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f325a5b534bd7f6cb4993749784272f1de4a5dae1c0c223c55ea79cc64b9467",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2971_filipendula_ulmaria/medium/51339307289_4ef146bf8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b3374a2dc61654ffac8c2c2a9d87c405bfeebe8d224c50f9b6bbbb1f87039c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2971_filipendula_ulmaria/small/51339307289_4ef146bf8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bde1c0ad4b95eaf1d7b44d4e18eacc295ea94b222098b7ee4dcee7b91297d29",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2971_filipendula_ulmaria/thumbnail/51339307289_4ef146bf8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7096a1b78487bd3e5aeeb099682e1926d0af8a0517e1fc844fe95351996d1311"
+      }
+    },
+    {
+      "id": 2972,
+      "common_name": "meadowsweet",
+      "scientific_name": [
+        "Filipendula ulmaria 'Aurea'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "ulmaria",
+      "genus": "Filipendula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2972_filipendula_ulmaria_aurea/og/49949465237_a477231922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=400642d14f8c6f44399778b8e29dc30089f8a5139de479bf0ac327265e05c784",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2972_filipendula_ulmaria_aurea/regular/49949465237_a477231922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8fd258e4bef0da48a4da35270d1bfdc925c662c65d2a1257ecd97154fb9ebce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2972_filipendula_ulmaria_aurea/medium/49949465237_a477231922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=501111bc0891159c0f188bb4e877746c19894e743009be05852a52f6ea1268a9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2972_filipendula_ulmaria_aurea/small/49949465237_a477231922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ecba6496800a641626acbb1159c8898d8429801e13d7e32af40f2a23dc66920",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2972_filipendula_ulmaria_aurea/thumbnail/49949465237_a477231922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4441dcaad1b4f50f77cbd444bb7e99f8afa838eaec93daa061fd9e112b9f4142"
+      }
+    },
+    {
+      "id": 2973,
+      "common_name": "meadowsweet",
+      "scientific_name": [
+        "Filipendula ulmaria 'Variegata'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegata",
+      "variety": null,
+      "species_epithet": "ulmaria",
+      "genus": "Filipendula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2973_filipendula_ulmaria_variegata/og/51189796733_2b3948bccf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f41b3a8ab87b5d0a47115d095c427b1b584ca94e0d3ddc6cc2bf194008fb0a66",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2973_filipendula_ulmaria_variegata/regular/51189796733_2b3948bccf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27a5989e63ab583a58cd092753f7f27dcc51df057333fedb55f11df6ff05cbb2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2973_filipendula_ulmaria_variegata/medium/51189796733_2b3948bccf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eed8ee4d52890dbe340eb48663757448d3defd636ec39e83ea0875b53fb946f0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2973_filipendula_ulmaria_variegata/small/51189796733_2b3948bccf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a7790ededddbb7c869edb9f9d33ca4015f86ac7930c08566f7106040a66ee36",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2973_filipendula_ulmaria_variegata/thumbnail/51189796733_2b3948bccf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c30580427d78c2c50c8086d0464aa3f539097ccceca89ed87231e9cb25e5aebe"
+      }
+    },
+    {
+      "id": 2974,
+      "common_name": "dropwort",
+      "scientific_name": [
+        "Filipendula vulgaris"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "vulgaris",
+      "genus": "Filipendula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2974_filipendula_vulgaris/og/35924537233_4a6eea83ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0729f8ae6f764e61011afbe345f8f036fe37debb928d30cc968009695ebd8477",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2974_filipendula_vulgaris/regular/35924537233_4a6eea83ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c772fe3d3d263710f4872f038a2a23d74997fd5df701bc6a4c0329e899749e6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2974_filipendula_vulgaris/medium/35924537233_4a6eea83ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6be60a7c90d3e8e401bd0413d12c5d676e1402ec6bfb9c989daf11f4278c9bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2974_filipendula_vulgaris/small/35924537233_4a6eea83ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=511bb0d4d54032ca8fa74925939eb3a73d91f253729781ac00b61431828d28c2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2974_filipendula_vulgaris/thumbnail/35924537233_4a6eea83ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64f435bd32f0623232757687d1197bd556a7b5645f2fa17c2621aa52c8840643"
+      }
+    },
+    {
+      "id": 2975,
+      "common_name": "dropwort",
+      "scientific_name": [
+        "Filipendula vulgaris 'Multiplex'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Multiplex",
+      "variety": null,
+      "species_epithet": "vulgaris",
+      "genus": "Filipendula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2975_filipendula_vulgaris_multiplex/og/9187614702_fdb7352983_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fec0b70957fa924f2688d1af84321fd08acbae828ba1d3f34916ed533c0953a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2975_filipendula_vulgaris_multiplex/regular/9187614702_fdb7352983_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9f16842565f887cd3d1ec88168c681bd42e3062094be5eb589d87de35b2ba43",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2975_filipendula_vulgaris_multiplex/medium/9187614702_fdb7352983_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b2c8d1a063ad5c409a1dc8293d9de0d1e52911eae960123c75fe5e80f16cae5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2975_filipendula_vulgaris_multiplex/small/9187614702_fdb7352983_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30ada2bc2a915f398621baee8105eea2bf2b7b0bf67bffec49c65486be635111",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2975_filipendula_vulgaris_multiplex/thumbnail/9187614702_fdb7352983_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d54f86d8c2bce68a74288952cae7e782c5f2a95cb72b581781076d592ae4600"
+      }
+    },
+    {
+      "id": 2976,
+      "common_name": "Nerve Plant",
+      "scientific_name": [
+        "Fittonia albivenis (Argyroneura Group)"
+      ],
+      "other_name": [],
+      "family": "Acanthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "albivenis",
+      "genus": "Fittonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2976_fittonia_albivenis_argyroneura_group/og/31305214210_9ba80cb730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c08b68bb97e9f32d23ad5a656533ebc35b13cc9b40916ac00040067d59c32fb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2976_fittonia_albivenis_argyroneura_group/regular/31305214210_9ba80cb730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=939eba7ceed42765b6e77a384a5cab44b606f1edbc8e0f07006793ab4ab157cf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2976_fittonia_albivenis_argyroneura_group/medium/31305214210_9ba80cb730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb6891f3f1290cc36b86368510ff71cd629a9ccfb54fd2cf128d9820a845a4af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2976_fittonia_albivenis_argyroneura_group/small/31305214210_9ba80cb730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a99881c4a0bd0d5ca7cbf8001b9e256c96dfe42a39cfe0016b1d12012c8990e9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2976_fittonia_albivenis_argyroneura_group/thumbnail/31305214210_9ba80cb730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7734e13c15c8f3a6b575193d909352a8a846d73622a8285496ca61bacadfc71d"
+      }
+    },
+    {
+      "id": 2977,
+      "common_name": "yi yè qiu",
+      "scientific_name": [
+        "Flueggea suffruticosa"
+      ],
+      "other_name": [],
+      "family": "Phyllanthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "suffruticosa",
+      "genus": "Flueggea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2977_flueggea_suffruticosa/og/2560px-Flueggea_suffruticosa_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f4a309b78c85c85238239c51409ccdba85ebb06a1b8958f27c26a4674d28231",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2977_flueggea_suffruticosa/regular/2560px-Flueggea_suffruticosa_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bdcf7afef775fc971b5ec2005d4dc516213e9ee836650d3311fc1ac865161db0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2977_flueggea_suffruticosa/medium/2560px-Flueggea_suffruticosa_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c5dc13ab62c9f15294648a994b6d861a845f711ec2bf9b82532efe411243e63",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2977_flueggea_suffruticosa/small/2560px-Flueggea_suffruticosa_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccd11efcfc6213a87ca92fd6781c6347554108a76c8240991319e0a5e62fb735",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2977_flueggea_suffruticosa/thumbnail/2560px-Flueggea_suffruticosa_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f008d71d892196d4cac357f54cf972564fb27028b3f5c8411927c57ae79f27d"
+      }
+    },
+    {
+      "id": 2978,
+      "common_name": "sweet fennel",
+      "scientific_name": [
+        "Foeniculum vulgare"
+      ],
+      "other_name": [],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "vulgare",
+      "genus": "Foeniculum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2978_foeniculum_vulgare/og/52216230274_ff3a047be4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60a29b3a6e51676f617c91c416d560d26131645401a1ef09794662e1d573b058",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2978_foeniculum_vulgare/regular/52216230274_ff3a047be4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22363015e742dcd800469cef1903a9dc434622669a680dfe37faf6e5610dcc3d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2978_foeniculum_vulgare/medium/52216230274_ff3a047be4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00b43ba94dece6c4495b5747ed20f6bfee5ceed95c502eb8e47754fe10221fbb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2978_foeniculum_vulgare/small/52216230274_ff3a047be4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8c19a62b1a241773a8f65e9e75fb6dec0f404e52e8fc4567aa4b2c6fde97ac2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2978_foeniculum_vulgare/thumbnail/52216230274_ff3a047be4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=086e81f83e555b16ae491160937b4e262fc034ee4ba7aa39e15ef7462d65760b"
+      }
+    },
+    {
+      "id": 2979,
+      "common_name": "fennel",
+      "scientific_name": [
+        "Foeniculum vulgare 'Purpureum'"
+      ],
+      "other_name": [],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purpureum",
+      "variety": null,
+      "species_epithet": "vulgare",
+      "genus": "Foeniculum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2979_foeniculum_vulgare_purpureum/og/51874779314_75d688231a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14349cc88040757ad1825b451f2db3a3a0bcd3a3815d0313c2444d64035d5e71",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2979_foeniculum_vulgare_purpureum/regular/51874779314_75d688231a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e147e34742e4c24254712d7ff474e559230602e2551239e7b3fcb16cf65feb94",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2979_foeniculum_vulgare_purpureum/medium/51874779314_75d688231a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=673a72ee05e979be801b25637ef5fe6745ae40cbd2ccd6d5bd2366f5de624c9f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2979_foeniculum_vulgare_purpureum/small/51874779314_75d688231a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9a427293aaade3517206df3c0b7f260d3370eeb5b16936d3d62437e1d935bb1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2979_foeniculum_vulgare_purpureum/thumbnail/51874779314_75d688231a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e50ed2aafd0d0ea5e191360469bc3f59b8331fbf41e46828a005dd8e9de5fa22"
+      }
+    },
+    {
+      "id": 2980,
+      "common_name": "fennel",
+      "scientific_name": [
+        "Foeniculum vulgare 'Smokey'"
+      ],
+      "other_name": [],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Smokey",
+      "variety": null,
+      "species_epithet": "vulgare",
+      "genus": "Foeniculum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2980_foeniculum_vulgare_smokey/og/1280px-Foeniculum_vulgare_E.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2454446da5f5179d2427a2d0f067248626d3125aff3484f67c5537d51421135c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2980_foeniculum_vulgare_smokey/regular/1280px-Foeniculum_vulgare_E.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21e9f6d4a2cb1819d6c421ca1cb12c34c3917d164d056ab720c736b58d2a340b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2980_foeniculum_vulgare_smokey/medium/1280px-Foeniculum_vulgare_E.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d545e18b8f9bacd82498fb336006bde303ea2243fef80b50e99bb38567cd316",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2980_foeniculum_vulgare_smokey/small/1280px-Foeniculum_vulgare_E.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=664d2c3df8e6690912492680a6a6ff7b7db6da70d229fa21665be0442801679f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2980_foeniculum_vulgare_smokey/thumbnail/1280px-Foeniculum_vulgare_E.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c9cb4d65ce3627eb0dd82a07186486382ddb0461206d339e49ee4c7da3a888a"
+      }
+    },
+    {
+      "id": 2981,
+      "common_name": "fokienia",
+      "scientific_name": [
+        "Fokienia hodginsii"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hodginsii",
+      "genus": "Fokienia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2981_fokienia_hodginsii/og/Fokienia_hodginsii_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e23599d42231449f310cfa520f14935c049f5888ea9aad2c9ccec9254527593e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2981_fokienia_hodginsii/regular/Fokienia_hodginsii_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a9316333577cf2dc9b28de0ae2a856c26296ab2d7bd7caefb25d0109d72f504",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2981_fokienia_hodginsii/medium/Fokienia_hodginsii_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccc87728f653e84f41973f79a7e53e9bebf6933b6b6db82f543b0b4905b8c744",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2981_fokienia_hodginsii/small/Fokienia_hodginsii_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae41bc3cc1565e92639d733df553fb5f5e3c1ffc86708c0e557b275731dade9d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2981_fokienia_hodginsii/thumbnail/Fokienia_hodginsii_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=636fb7441ef2c8b44c060d46ea9a9e15b90bb6245736885651feeb2d53cd2805"
+      }
+    },
+    {
+      "id": 2982,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia 'Arnold Dwarf'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arnold Dwarf",
+      "variety": null,
+      "species_epithet": "'Arnold",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2982_forsythia_arnold_dwarf/og/pexels-photo-7461404.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09d41c106ce5175c76c11b1cd1d17bace7a5390206c65a01d098b7b67c5b4f47",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2982_forsythia_arnold_dwarf/regular/pexels-photo-7461404.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=382bcd1215e68c28534ad67eb4527f04a63314bdeb072caf30eeb0a914f09d29",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2982_forsythia_arnold_dwarf/medium/pexels-photo-7461404.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=302fa55a26f79b9da8f97751e80bd01749e01418c907018014026328e517b962",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2982_forsythia_arnold_dwarf/small/pexels-photo-7461404.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3444cba8799ffe3cb22e891c20fea5125b99f021928d8705c6cc0efbb1564697",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2982_forsythia_arnold_dwarf/thumbnail/pexels-photo-7461404.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38eaf9164edd62e87162657117e92244676b7a45b8dcdb9b146e4a9485031113"
+      }
+    },
+    {
+      "id": 2983,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia 'Courtacour' GOLDILOCKS"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Courtacour",
+      "variety": null,
+      "species_epithet": "'Courtacour'",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2983_forsythia_courtacour_goldilocks/og/52051721986_b6e005f235_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d89b9ff149c24a8fbb27da3a43e4d1a2d83170905ab88a775067a3140de455d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2983_forsythia_courtacour_goldilocks/regular/52051721986_b6e005f235_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9471b1ef65af665368ccb5dc86deb4c418ef9941a08060b25330002fb321b72d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2983_forsythia_courtacour_goldilocks/medium/52051721986_b6e005f235_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6d56240e635ebf9e4c934ffc94d9a6b78199c91168cf286f292cdbf172bb901",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2983_forsythia_courtacour_goldilocks/small/52051721986_b6e005f235_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cb9047ffb66540dc215b6459117df3031f4379ae30024de27b5ec7286772210",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2983_forsythia_courtacour_goldilocks/thumbnail/52051721986_b6e005f235_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41c4cd3c1794500fe9e2763e42441971e5d329079987933b5244da010c5ec23d"
+      }
+    },
+    {
+      "id": 2984,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia 'Courtasol' GOLD TIDE"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Courtasol",
+      "variety": null,
+      "species_epithet": "'Courtasol'",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2984_forsythia_courtasol_gold_tide/og/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d94d9e218ebafb4de699c787ccee186e9cf5c300849ba993d9d6a14ec216440",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2984_forsythia_courtasol_gold_tide/regular/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0649a840f30bd6950ae2c856a78db031adbc4a80da5b0ac36e0ef62198937ea8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2984_forsythia_courtasol_gold_tide/medium/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a241ce7ba440791b8ee4b895df2ecaf3ee1ddcbe916576d0f83ab3abb10c7110",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2984_forsythia_courtasol_gold_tide/small/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff7f5e0675a0f8572c0fd45da87591d5f99874ed7a92ed65db130d8c8076b23d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2984_forsythia_courtasol_gold_tide/thumbnail/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=010222d85db3ff92199d8eb866bc375563a6fff28321d2bb7a8136269a121dcf"
+      }
+    },
+    {
+      "id": 2985,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia 'Fiesta'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fiesta",
+      "variety": null,
+      "species_epithet": "'Fiesta'",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2985_forsythia_fiesta/og/27738333626_3c1f8f7be2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8687a5d597ec22bebfcf387364768836b0c8a4abb327989ac68fda92488c74f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2985_forsythia_fiesta/regular/27738333626_3c1f8f7be2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6eaa5b376ee1bcaf727c973f11ee95955fd3f1f42eaa6ff58902d8417f8830b7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2985_forsythia_fiesta/medium/27738333626_3c1f8f7be2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8db34fc7b8b287ba890c9d0eaba1363fcf148581bed9ef38ab06258fc0a28ba",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2985_forsythia_fiesta/small/27738333626_3c1f8f7be2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=955b7e7042db4466dbfbdd6a2eda300fe0204a0b74ee6ae4de7111be4f8e256c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2985_forsythia_fiesta/thumbnail/27738333626_3c1f8f7be2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7387283214a0c26dcb48075aa713e1eaffcad007355feeaca51dd5e7b761d34"
+      }
+    },
+    {
+      "id": 2986,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia 'Happy Centennial'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Happy Centennial",
+      "variety": null,
+      "species_epithet": "'Happy",
+      "genus": "Forsythia",
+      "default_image": null
+    },
+    {
+      "id": 2987,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Arnold Giant'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arnold Giant",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2987_forsythia_intermedia_arnold_giant/og/20160408Forsythia_x_intermedia1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54c9c2edd57b37aa4e2c5943f74eafe554d814cc3248710393613f354ce70dc6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2987_forsythia_intermedia_arnold_giant/regular/20160408Forsythia_x_intermedia1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50d37ebaa3a0bc79dfb995f7c663a4c93c5edb12c6f82fcc2ccd91557e5a0c11",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2987_forsythia_intermedia_arnold_giant/medium/20160408Forsythia_x_intermedia1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1b533c2f4d738152629ff00e8f913339350e8282e167a5b2d0d6d50a9d3f132",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2987_forsythia_intermedia_arnold_giant/small/20160408Forsythia_x_intermedia1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ba468df07bde1b925b41e0a89a415fcd11ff96a250a94cfe5bd6375bae7f980",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2987_forsythia_intermedia_arnold_giant/thumbnail/20160408Forsythia_x_intermedia1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9826a73de860f56171d250716d1fc3d113a34ad7e707d2e4b0757bb3b27199aa"
+      }
+    },
+    {
+      "id": 2988,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Courdijau' GOLDEN PEEP"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Courdijau",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2988_forsythia_intermedia_courdijau_golden_peep/og/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6e0e3b84ef0153ceb3ac64943feeb3ffec26ddf2f8c1b21e9283520df6d42a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2988_forsythia_intermedia_courdijau_golden_peep/regular/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2485c6c7b05a770a912fd498af1bef269944269caac648626a6655dbb69e7d9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2988_forsythia_intermedia_courdijau_golden_peep/medium/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdc9d55b42e09e48411503653aa45448cc8306206450394fd9b808f0d3d2702f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2988_forsythia_intermedia_courdijau_golden_peep/small/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f6918fcd9754921ea5239ea069c95aa08d09043cd04d420438d9395356305eb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2988_forsythia_intermedia_courdijau_golden_peep/thumbnail/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28f727a4d12509666e5204f1024287108ad7dbe0cd9523a60024458a51724a35"
+      }
+    },
+    {
+      "id": 2989,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Flojor' MINIGOLD"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Flojor",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2989_forsythia_intermedia_flojor_minigold/og/4527384747_74ee433a1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=193ec3bf2f28de535e8e7ab92bbd0179853aece4cd436edb837092928d6da3b7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2989_forsythia_intermedia_flojor_minigold/regular/4527384747_74ee433a1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56b3a2864afd3f79585ec95da3ace5e96acf2a0a71bb2490581d2422caabc5de",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2989_forsythia_intermedia_flojor_minigold/medium/4527384747_74ee433a1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=571d8b0069080d1232031f3f4bb436d456f37436cb4240ac71a82ea71b464bf4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2989_forsythia_intermedia_flojor_minigold/small/4527384747_74ee433a1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=420f757058706adf48365a74e8460e6752e85d353862dc9ae3ec542f0210e55b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2989_forsythia_intermedia_flojor_minigold/thumbnail/4527384747_74ee433a1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6dc024bbf5e89200a1bc5b3efe34a0cc9078dcf708f7a30f748b370b5b6d60a0"
+      }
+    },
+    {
+      "id": 2990,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Gold Leaf'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Leaf",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2990_forsythia_intermedia_gold_leaf/og/52036567415_22ee79de8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19a79f2303bc8256230c57480ef897a2c84a962b1cc792cba4cac3b904b07af7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2990_forsythia_intermedia_gold_leaf/regular/52036567415_22ee79de8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54aeae95bde177c982d7d43871bc8ce37d3a881e02edca2eaf1a52949ec1c0e2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2990_forsythia_intermedia_gold_leaf/medium/52036567415_22ee79de8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ed5e15bc6d34bfed2f6d25e0a3957bbcdfe1a4f0dcfbb4c67e7948e04e25dec",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2990_forsythia_intermedia_gold_leaf/small/52036567415_22ee79de8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0a443f0fd5989bd08e8f4264d16ddba59462edc34eb0237c97026293be8c26e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2990_forsythia_intermedia_gold_leaf/thumbnail/52036567415_22ee79de8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47d0ddef13e7707f298ae13c0796d608aa4c5bd8b59e6e2782fa469cfe75108b"
+      }
+    },
+    {
+      "id": 2991,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Kolgold' MAGICAL GOLD"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kolgold",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2991_forsythia_intermedia_kolgold_magical_gold/og/4528015512_578958f7a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba203a632684dfdfc78985106621aad0e0f192ea2a4938b955038b097a168d74",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2991_forsythia_intermedia_kolgold_magical_gold/regular/4528015512_578958f7a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3691325fadea6f0c1f913d72238f52a0c64671ab6370ca7d581774c19bc70dba",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2991_forsythia_intermedia_kolgold_magical_gold/medium/4528015512_578958f7a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3898084572ce1311c9d38da05109bc859457226f9664db75ab7b09d80b050668",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2991_forsythia_intermedia_kolgold_magical_gold/small/4528015512_578958f7a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79b3f95d06e1059cfa9f776e376eddb000bc995d13f1da578d4144fb714abe0b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2991_forsythia_intermedia_kolgold_magical_gold/thumbnail/4528015512_578958f7a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf8c4ffbd42f21a325b6f620b10a530a0b77036230c3240063949ce22d80ccf5"
+      }
+    },
+    {
+      "id": 2992,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Lynwood Variety'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lynwood Variety",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2992_forsythia_intermedia_lynwood_variety/og/26367694312_017a6fa365_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce256bccca1cc160aa275c2c124ff40e872287891264f1f9f660252314540560",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2992_forsythia_intermedia_lynwood_variety/regular/26367694312_017a6fa365_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a2d7fa6fb737a09289de8b524de1fe87050af1749fa4509264783e7349bbdfc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2992_forsythia_intermedia_lynwood_variety/medium/26367694312_017a6fa365_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3adaf968254e7bcfa957464c025bac33c094eedf630593cf9388faa39966e3ce",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2992_forsythia_intermedia_lynwood_variety/small/26367694312_017a6fa365_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec5529b651b17b9206097453f0c89cff52be345447f65baa4333d2f9e489a948",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2992_forsythia_intermedia_lynwood_variety/thumbnail/26367694312_017a6fa365_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c62e0d399febba86d7d913510f4aa679b2b8ff95ba5f67e0697a6cf246a88fb4"
+      }
+    },
+    {
+      "id": 2993,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Mindor' SHOW OFF"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mindor",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2993_forsythia_intermedia_mindor_show_off/og/Forsythia_intermedia_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f414834875b1ee724e3b472385b1ceff03fdf1d29911ee1e6d7eef54d1fb9a23",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2993_forsythia_intermedia_mindor_show_off/regular/Forsythia_intermedia_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=321096a2aa236f6817c91a6c22144d1f9166e708fff691ea9babee5eb268cfff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2993_forsythia_intermedia_mindor_show_off/medium/Forsythia_intermedia_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9899599607fba284a316694e3f18912aad87b860390b9b518eebd0cdb5ad7fa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2993_forsythia_intermedia_mindor_show_off/small/Forsythia_intermedia_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21eaba9483fa1c49a81381aa766e1fd5fa5cb79cfa3df85596b7b2260410c93e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2993_forsythia_intermedia_mindor_show_off/thumbnail/Forsythia_intermedia_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8172bd74a5a2c6a07fe66484c058f46695ba1a8b2d97a5beaaf15d327e724ff"
+      }
+    },
+    {
+      "id": 2994,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Sunrise'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sunrise",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2994_forsythia_intermedia_sunrise/og/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67815c4bfd3423ad61fe2e3b985f73858f02975a7adb56a1d8d31c8fb716b98e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2994_forsythia_intermedia_sunrise/regular/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db1a1bd2a12b1c27c3e3f0836853af48e5c1cb626b193e24e584420b5457faca",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2994_forsythia_intermedia_sunrise/medium/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e566d41f3190454be407030521cd029cf8757a6ba65fa31303cd687bdb975071",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2994_forsythia_intermedia_sunrise/small/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e870bc86a29a6047531374021310ce7674ec3f28b021e82e95045962a043939",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2994_forsythia_intermedia_sunrise/thumbnail/4592591556_84b8f7f51b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad8aa998e90c04ec75f52f89475f84de48d9615b29f95d668643ef64613974fb"
+      }
+    },
+    {
+      "id": 2995,
+      "common_name": "border forsythia",
+      "scientific_name": [
+        "Forsythia intermedia 'Variegata'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegata",
+      "variety": null,
+      "species_epithet": "intermedia",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2995_forsythia_intermedia_variegata/og/Forsythia_-intermedia-golden-times2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1659f66d8ecaa04dcab15dc1a3b68f4f8fbe74bcfeb583daa71489f8f986342a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2995_forsythia_intermedia_variegata/regular/Forsythia_-intermedia-golden-times2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed757e2805a71241606fe8a293c3401f504831a8f8409c5fe49ddcafb13befc5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2995_forsythia_intermedia_variegata/medium/Forsythia_-intermedia-golden-times2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=984ab4245243f86f97f1e428f3ad5d4f6c782bde97fe84b3e4931494523b7404",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2995_forsythia_intermedia_variegata/small/Forsythia_-intermedia-golden-times2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e28858eea22a057f774284a0c16fbdf0c1a1b854e5eeac8b499a25e6e841b14c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2995_forsythia_intermedia_variegata/thumbnail/Forsythia_-intermedia-golden-times2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=429600ded554cbf97061351eadba9e6a9d2fa2fb1eedb55cf85a62cf00eb6563"
+      }
+    },
+    {
+      "id": 2996,
+      "common_name": "forsythia",
+      "scientific_name": [
+        "Forsythia 'Meadowlark'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Meadowlark",
+      "variety": null,
+      "species_epithet": "'Meadowlark'",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2996_forsythia_meadowlark/og/forsythia-aesthetic-branches-gold-lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=311ff171263d9987cf5372198380bc2d758bbe39250d0302a81c9204453d7d52",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2996_forsythia_meadowlark/regular/forsythia-aesthetic-branches-gold-lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c55f296b9511ea11fea138a871fe5ffc12e9ade43ef810e056e87400885f27e0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2996_forsythia_meadowlark/medium/forsythia-aesthetic-branches-gold-lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e4ec49f76827757da243266f5da5da9f35b7c82a9eda3b80dade6050a1b8e3c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2996_forsythia_meadowlark/small/forsythia-aesthetic-branches-gold-lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea84002880a215562a62d902edb417c6ac621eec144f1adc702d299a41f9acf1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2996_forsythia_meadowlark/thumbnail/forsythia-aesthetic-branches-gold-lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffca00b0028ffc938c755cc1ca70c7b129b2458d46611894889f4f31b8376d63"
+      }
+    },
+    {
+      "id": 2997,
+      "common_name": "Korean forsythia",
+      "scientific_name": [
+        "Forsythia ovata"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ovata",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2997_forsythia_ovata/og/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2c8c82589c81217e499b7e4e2a0ac8a6cc99af216461f3aeb9c2c4d9362fc85",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2997_forsythia_ovata/regular/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f291b096c9f60b12a6e0d6a17e2a0963a91feda2f4e471a820533af5a88f8912",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2997_forsythia_ovata/medium/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c45f88f5fa147760fa3f55079d07fcefc94ca4527db1cd988e78f50faf15fb21",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2997_forsythia_ovata/small/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d695fde242299327905e75599e87f73e247c575134b39459a7197bbe9ca4e931",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2997_forsythia_ovata/thumbnail/forsythia-gold-lilac-flower-blossom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdc942309b81f1d967ea29c6a516d53614ec4df071dae694b07308ae8765b011"
+      }
+    },
+    {
+      "id": 2998,
+      "common_name": "weeping forsythia",
+      "scientific_name": [
+        "Forsythia suspensa"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "suspensa",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2998_forsythia_suspensa/og/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0049bd26a35cd29b027ee026dd07b89fe7b4c5c5d56a856ab4319253b5a17e51",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2998_forsythia_suspensa/regular/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b91dfee7d26d06212903a9e83e8b72fb94194f6daaee2683884395beb9d46be",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2998_forsythia_suspensa/medium/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=767ac54283c41f49e9b0fd1621bdda952393f870f5cc48bbde4aefa7d5bec0ee",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2998_forsythia_suspensa/small/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17a55e1a7ccffd1ab8e459ddc5689d1d27ab375d7bd359ce465bd57c11ce8cf3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2998_forsythia_suspensa/thumbnail/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8f1bd93c589c56e072d9afa6f1f3504388a539d706cf4cdba7ad75e6fa3f5be"
+      }
+    },
+    {
+      "id": 2999,
+      "common_name": "greenstem forsythia",
+      "scientific_name": [
+        "Forsythia viridissima 'Border Gem'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Border Gem",
+      "variety": null,
+      "species_epithet": "viridissima",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2999_forsythia_viridissima_border_gem/og/yellow-forsythia-spring-oliwkowate.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14dfb340bc00a3d36354aeb703bfb6c2406ddc651969a688f2e4d22f3fe44107",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2999_forsythia_viridissima_border_gem/regular/yellow-forsythia-spring-oliwkowate.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18993581821b34cdf268933757e3e57eda0930977888e1e07fbec60d33df5278",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2999_forsythia_viridissima_border_gem/medium/yellow-forsythia-spring-oliwkowate.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9c4d28b5ab654521d1340f511c213b2d7150174dd516b2e58127b07e2088636",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2999_forsythia_viridissima_border_gem/small/yellow-forsythia-spring-oliwkowate.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a5e8d31197e256bdef9c83a129bfec147c9f7cdd4c6caa4d44528b10fc9be5b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2999_forsythia_viridissima_border_gem/thumbnail/yellow-forsythia-spring-oliwkowate.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4a80ea50aea9621ab60fb2e62c171f391ff7e6eea409e5b24d05fb4f2ac4c08"
+      }
+    },
+    {
+      "id": 3000,
+      "common_name": "greenstem forsythia",
+      "scientific_name": [
+        "Forsythia viridissima 'Bronxensis'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bronxensis",
+      "variety": null,
+      "species_epithet": "viridissima",
+      "genus": "Forsythia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3000_forsythia_viridissima_bronxensis/og/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f1e6b986e6ebdf26a8bc806a25a57bba19a5e35c9659a991916d098ff9e5b9a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3000_forsythia_viridissima_bronxensis/regular/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=960da041cb65dddc35a797e6f1f58a0a82afaaf27737fd2449c71df5ad48b9d1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3000_forsythia_viridissima_bronxensis/medium/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9908f315628323fde91c905bb16db86e578e8a91fd14acc0733ca5e207b4bd7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3000_forsythia_viridissima_bronxensis/small/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7bf0c841a05b0c1383474d8ba12044b1705dff530a23c82c1cc79028c01ef73",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3000_forsythia_viridissima_bronxensis/thumbnail/26170857033_214e4fbb27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T143757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77eff22e93f2ffdee946498b14daf482d95f8ab4974a95fded37325ba87dd6b8"
+      }
+    }
+  ],
+  "to": 3000,
+  "per_page": 30,
+  "current_page": 100,
+  "from": 2971,
+  "last_page": 337,
+  "total": 10102
+}

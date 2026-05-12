@@ -1,0 +1,705 @@
+{
+  "data": [
+    {
+      "id": 2431,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'Rubin'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rubin",
+      "variety": null,
+      "species_epithet": "'Rubin'",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2432,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'Siskin Clock'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Siskin Clock",
+      "variety": null,
+      "species_epithet": "'Siskin",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2433,
+      "common_name": "carnation",
+      "scientific_name": [
+        "Dianthus 'Spangled Star'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Spangled Star",
+      "variety": null,
+      "species_epithet": "'Spangled",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2433_dianthus_spangled_star/og/3492689891_bfd25e36f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3f9eb1d87732855903e46a445cf755c65f909705f90bfc823d991d5b5a22b40",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2433_dianthus_spangled_star/regular/3492689891_bfd25e36f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b4f02079acb1d6d3fdc3f96511a272abbb8ee81fa6c79fbf22ec80d5a68c2bc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2433_dianthus_spangled_star/medium/3492689891_bfd25e36f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4495f15f2476c842982304fd6f1ed3b5e884b3bd0409f17a9926153d69390bf2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2433_dianthus_spangled_star/small/3492689891_bfd25e36f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=194f4aabfa4ad62345558609c2a3ca51af4771d184d9180edae12624cf4e4f14",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2433_dianthus_spangled_star/thumbnail/3492689891_bfd25e36f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a479e79ffb05ea86b7a161b75cc411b67e313fa75d7aa40ae755aab2ef43569"
+      }
+    },
+    {
+      "id": 2434,
+      "common_name": "sweet William",
+      "scientific_name": [
+        "Dianthus 'Stagirond' RONDO"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Stagirond",
+      "variety": null,
+      "species_epithet": "'Stagirond'",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2434_dianthus_stagirond_rondo/og/52608863762_65e4a44d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52b4642edaab5ae83acba0dd447d87ddb7fe370ccb76df9c23c464958ff5227b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2434_dianthus_stagirond_rondo/regular/52608863762_65e4a44d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97df3ac48638da9f107807638838813bd4c356cd9081d65f4e5b4c9e8bb7100f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2434_dianthus_stagirond_rondo/medium/52608863762_65e4a44d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ba7c68c696a375cb33d6b8551b4272f3a0b28e1a2318a47a5b8e25443f5e167",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2434_dianthus_stagirond_rondo/small/52608863762_65e4a44d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4efc53d90200e5e3d4d8ef018ba44e0f996672761a57dc354a84a1eefe3b530c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2434_dianthus_stagirond_rondo/thumbnail/52608863762_65e4a44d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffe6719e601e78361ab7319594bb79a18ba00680933ab3bdc940c7f01c410698"
+      }
+    },
+    {
+      "id": 2435,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'Sunflor Chocolate'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sunflor Chocolate",
+      "variety": null,
+      "species_epithet": "'Sunflor",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2436,
+      "common_name": "carnation",
+      "scientific_name": [
+        "Dianthus superbus"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "superbus",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2436_dianthus_superbus/og/8941669495_da8d705be9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab83c68bcadd225f3193e0e3c03a85f22c621581f448838223cbd9769990c94e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2436_dianthus_superbus/regular/8941669495_da8d705be9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=562d7d713a9efe99d39b0de86d97d312dcf1e296df98337c1fd2ff0a616b6e9d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2436_dianthus_superbus/medium/8941669495_da8d705be9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73b18c0267383694a76e3072b5fa573ebcd0e9f97a6756f0d6f188cbf6f59029",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2436_dianthus_superbus/small/8941669495_da8d705be9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c885827015ee87713c501f64c8a8d8f6e952d88b78b109fb806b64d0205a9b00",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2436_dianthus_superbus/thumbnail/8941669495_da8d705be9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60013354e5401d07dd5dc6f8aa9880d817ae6a8fdd037e8240045b98574737f2"
+      }
+    },
+    {
+      "id": 2437,
+      "common_name": "fringed pink",
+      "scientific_name": [
+        "Dianthus superbus 'Crimsonia'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Crimsonia",
+      "variety": null,
+      "species_epithet": "superbus",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2438,
+      "common_name": "carnation",
+      "scientific_name": [
+        "Dianthus 'Supra Purple'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Supra Purple",
+      "variety": null,
+      "species_epithet": "'Supra",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2438_dianthus_supra_purple/og/Dianthus_superbus_subsp_longicalycinus1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30e09de5ca427ff0328f14fbf1ed9c635ffacf548bcf91c5cd6478a63e26f57f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2438_dianthus_supra_purple/regular/Dianthus_superbus_subsp_longicalycinus1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=519c6eb695d2049edf12e12c3567271738417d9ac63056559ac38be344d8f202",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2438_dianthus_supra_purple/medium/Dianthus_superbus_subsp_longicalycinus1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7cf0068d44f964b2d5a93ddb57627828d98ce4f5bda7d09be199d033d9508f0a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2438_dianthus_supra_purple/small/Dianthus_superbus_subsp_longicalycinus1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcba74ecf5c646210500c4b964e651d35853d417b7d6e15359de6035b2ec690e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2438_dianthus_supra_purple/thumbnail/Dianthus_superbus_subsp_longicalycinus1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=317902d0e0a15f5f001e1ab9e382580fcafed725f16eb80aa7436b4b471f3470"
+      }
+    },
+    {
+      "id": 2439,
+      "common_name": "carnation",
+      "scientific_name": [
+        "Dianthus 'Valda Kitty' DEVON COTTAGE RUBY'S TUESDAY"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Valda Kitty",
+      "variety": null,
+      "species_epithet": "'Valda",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2439_dianthus_valda_kitty_devon_cottage_rubys_tuesday/og/52581628239_500272a291_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8dbf8f61f4e1b0bb7c774e36afd6b717d88d3d68f42e048306e06c1de1244db",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2439_dianthus_valda_kitty_devon_cottage_rubys_tuesday/regular/52581628239_500272a291_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=344ff4ae049f5fd19fed90f3058deec6a7c3a5f890091e142bc2785c63a24264",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2439_dianthus_valda_kitty_devon_cottage_rubys_tuesday/medium/52581628239_500272a291_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74b5d4dfe88159b60746683597d3f8af4992db0b5c6f10ade0823d2e0e46658c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2439_dianthus_valda_kitty_devon_cottage_rubys_tuesday/small/52581628239_500272a291_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dff771ff4267daa65374ec62b0e42451daab3c65a1c0940bae4f5e146dad751b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2439_dianthus_valda_kitty_devon_cottage_rubys_tuesday/thumbnail/52581628239_500272a291_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0ba563ec47dcecdbc73cb22465f2a1c05eb137401327401be04cd9f31eb3ab6"
+      }
+    },
+    {
+      "id": 2440,
+      "common_name": "carnation",
+      "scientific_name": [
+        "Dianthus 'Valda Louise' ROSIE CHEEKS"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Valda Louise",
+      "variety": null,
+      "species_epithet": "'Valda",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2441,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'Wicked Witch'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wicked Witch",
+      "variety": null,
+      "species_epithet": "'Wicked",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2442,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'WP Passion'"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "WP Passion",
+      "variety": null,
+      "species_epithet": "'WP",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2442_dianthus_wp_passion/og/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd455315391300688e48066c296f61e7135eb0c8cb8cbd864336f3e4cdee0ee4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2442_dianthus_wp_passion/regular/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=524c88d387a4e59afff8ddb9476ab610c435380d377a8b7e7fd693971e243cd9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2442_dianthus_wp_passion/medium/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c899d8c1e9d0f581c4d54cd3ece4de540e5e300340cee089876e302cea39963",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2442_dianthus_wp_passion/small/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b295d7cde7fa4932158a5f4e3df73afba6521d8660f18ca83ec161bf387c258",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2442_dianthus_wp_passion/thumbnail/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=887b169f86dff1a56c753d5e51e8924325b992f9ef607e5779eeb2dbad551590"
+      }
+    },
+    {
+      "id": 2443,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'WP05 Yves' SCENT FIRST COCONUT SURPRISE"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "WP05 Yves",
+      "variety": null,
+      "species_epithet": "'WP05",
+      "genus": "Dianthus",
+      "default_image": null
+    },
+    {
+      "id": 2444,
+      "common_name": "pink",
+      "scientific_name": [
+        "Dianthus 'Wp10 Sab06' EARLY BIRD CHILI"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wp10 Sab06",
+      "variety": null,
+      "species_epithet": "'Wp10",
+      "genus": "Dianthus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2444_dianthus_wp10_sab06_early_bird_chili/og/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=620f366fe90e9e9942282e5774d5ad14149c3199af2f180712846127784db6d2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2444_dianthus_wp10_sab06_early_bird_chili/regular/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e30274e19d4234e66aaefb69d86068137a6051fe046345f88282ec5f437f1f86",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2444_dianthus_wp10_sab06_early_bird_chili/medium/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=265f01211d58ba1ab0687dc5c0eb7604eb7b7576f5644ca7b38f7b8f05d478de",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2444_dianthus_wp10_sab06_early_bird_chili/small/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5694e89fe36c81cc44747644fc5a67a324d8761807bb3251f18e66329dae051",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2444_dianthus_wp10_sab06_early_bird_chili/thumbnail/Red_Carnation_Flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8dd9d21ee8ed837ad5eabff615fb0ebd6f8e2faced2af3c7395ee00f2fdfdcbf"
+      }
+    },
+    {
+      "id": 2445,
+      "common_name": "American beakgrain",
+      "scientific_name": [
+        "Diarrhena americana"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americana",
+      "genus": "Diarrhena",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2445_diarrhena_americana/og/2879506620_640ec99e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c658083a58de25ac80400631b2950901c8fc459c96555a0474f622139d450e47",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2445_diarrhena_americana/regular/2879506620_640ec99e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=066bd6c2fe3a2398455c93b55a927853dac821d80eb86a94c7f3c04309e25803",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2445_diarrhena_americana/medium/2879506620_640ec99e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8e0c246ef6446cfafff39bb5a1b0f2ec4b8eab3f04c556612277d267ba90bdb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2445_diarrhena_americana/small/2879506620_640ec99e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7d8f6d59ec5e42cb5fb2ebdd37bfb00300b7779c8b44e4753a9f305c6e2ddb6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2445_diarrhena_americana/thumbnail/2879506620_640ec99e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d394d07b316212e1350395abd63fc18ee645215291b468f3d8464438be0dcf59"
+      }
+    },
+    {
+      "id": 2446,
+      "common_name": "diarrhena",
+      "scientific_name": [
+        "Diarrhena mandshurica"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "mandshurica",
+      "genus": "Diarrhena",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2446_diarrhena_mandshurica/og/Diarrhena_mandshurica_41602261.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a63a78f0722fc2908f3cf7dd8f6db802f339e9b7ac4a96361c867c196e1b74a9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2446_diarrhena_mandshurica/regular/Diarrhena_mandshurica_41602261.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f445187ddb95bd466bbd700d8ed2a5867f6e0db8a512789647ee346dcb7dbe9f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2446_diarrhena_mandshurica/medium/Diarrhena_mandshurica_41602261.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11726c599d02df4dbc91337f4417cb03df23a497c3c52dd64a6fa2d737f32688",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2446_diarrhena_mandshurica/small/Diarrhena_mandshurica_41602261.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df3f4e1bf3ce75f6b619e95704e6716ba20c9ee025f81b531ce03f86f7173a6f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2446_diarrhena_mandshurica/thumbnail/Diarrhena_mandshurica_41602261.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c4ed78c64e285718a2ffd7cc579217b3569da18f8e490da1c9bb99078f02c0d"
+      }
+    },
+    {
+      "id": 2447,
+      "common_name": "American beakgrain",
+      "scientific_name": [
+        "Diarrhena obovata"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "obovata",
+      "genus": "Diarrhena",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2447_diarrhena_obovata/og/Rostraria_cristata_leaf_280329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8193a31fe9ff1e63f444172087ea86caea483573e108e05b8bf50eeec3a1dcb7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2447_diarrhena_obovata/regular/Rostraria_cristata_leaf_280329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5f4cfdd7983885c8b3de6169e0c19f5c09cd9d204c8aa0fc620c25ff872153f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2447_diarrhena_obovata/medium/Rostraria_cristata_leaf_280329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21f7a51772037f0849d2d3f7622f9a8d4256fb06a56495267ee4d7dcea7d5ddd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2447_diarrhena_obovata/small/Rostraria_cristata_leaf_280329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9fb958f5d1cad232afd4998ee34af70160d3149c99ea8e6e69a2d251cb11cfc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2447_diarrhena_obovata/thumbnail/Rostraria_cristata_leaf_280329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c590ddac8cd10bce37f00d8965c0e33df44418b9fd57ec9a6e8f1bf89337f702"
+      }
+    },
+    {
+      "id": 2448,
+      "common_name": "twinspur",
+      "scientific_name": [
+        "Diascia barberae"
+      ],
+      "other_name": [],
+      "family": "Scrophulariaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "barberae",
+      "genus": "Diascia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2448_diascia_barberae/og/35866312631_7c0fe0a0d0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15a3edf98b608f3d612801169530c5ca64e78492e83e45c3669277b467bfe4fc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2448_diascia_barberae/regular/35866312631_7c0fe0a0d0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6de30f6f2a071e7c4e66b7fd3c2b1493c32cb8afdbc0ef2e5126a3ea8b4e7e86",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2448_diascia_barberae/medium/35866312631_7c0fe0a0d0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7bfa72b279cbaa86820d508dcd47be5902708c4fab2f681cdf1d401ba4b43746",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2448_diascia_barberae/small/35866312631_7c0fe0a0d0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6278abc395079163cbb511094c1f5ace3339fe9bb109018730a2a8dc6af9679c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2448_diascia_barberae/thumbnail/35866312631_7c0fe0a0d0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7aa594ac8f9d37f58c40e628719651e18a4ae810f41d0fab3f32d41b4330feeb"
+      }
+    },
+    {
+      "id": 2449,
+      "common_name": "diascia",
+      "scientific_name": [
+        "Diascia integerrima 'Coral Canyon'"
+      ],
+      "other_name": [],
+      "family": "Scrophulariaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Coral Canyon",
+      "variety": null,
+      "species_epithet": "integerrima",
+      "genus": "Diascia",
+      "default_image": null
+    },
+    {
+      "id": 2450,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Adrian Bloom'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Adrian Bloom",
+      "variety": null,
+      "species_epithet": "'Adrian",
+      "genus": "Dicentra",
+      "default_image": null
+    },
+    {
+      "id": 2451,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Bacchanal'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bacchanal",
+      "variety": null,
+      "species_epithet": "'Bacchanal'",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2451_dicentra_bacchanal/og/Dicentra_formosa_27Bacchanal27_Serduszka_piC499kne_2006-05-03_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5c12f4c5918ac2cccc50cb69e98b98a2dd5d2b2f8b73aa9855b5852f9fd2fd0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2451_dicentra_bacchanal/regular/Dicentra_formosa_27Bacchanal27_Serduszka_piC499kne_2006-05-03_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d26c21c4914d712d3376b7fbd1827f92843b131a9fbffb06fdf7c81bc8ca0dbd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2451_dicentra_bacchanal/medium/Dicentra_formosa_27Bacchanal27_Serduszka_piC499kne_2006-05-03_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11abe00b8a62ee21c927a695c1238edb7c96b462dce51943d130449568d11db1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2451_dicentra_bacchanal/small/Dicentra_formosa_27Bacchanal27_Serduszka_piC499kne_2006-05-03_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ecef1c127959a928cf0a0f3824c1775dfcd0375ddf64c69e157a7eb7829584d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2451_dicentra_bacchanal/thumbnail/Dicentra_formosa_27Bacchanal27_Serduszka_piC499kne_2006-05-03_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d942f037c2e3967ca01e4e5d4b84c3d34f38a2acfa28bff2077688a3c2f45d6"
+      }
+    },
+    {
+      "id": 2452,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Burning Hearts'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Burning Hearts",
+      "variety": null,
+      "species_epithet": "'Burning",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2452_dicentra_burning_hearts/og/52150194974_4f2f732555_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b2c9260d4c247407e5116cb8e1c2cb2f3f87f218b30331fcc51151b23f53a9b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2452_dicentra_burning_hearts/regular/52150194974_4f2f732555_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02399606401f2dbefe2f535c6fcdd7b86ed2b2867bf919fec5ff5c47fb0f7aaa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2452_dicentra_burning_hearts/medium/52150194974_4f2f732555_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6a3a56af6fe8ff2ad22d2367a6bef434ee2640da2e3a804dc4d276f7614478d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2452_dicentra_burning_hearts/small/52150194974_4f2f732555_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6047bd37e3be3e379af7cdffaa28548f166a4bf3b0ca662c9abadc7575a68144",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2452_dicentra_burning_hearts/thumbnail/52150194974_4f2f732555_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d3c980d02e72cb1ac39f2b17ce3b9108dfe2b67dc2bbee13a01e33fe875150e"
+      }
+    },
+    {
+      "id": 2453,
+      "common_name": "Dutchman's breeches",
+      "scientific_name": [
+        "Dicentra cucullaria"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cucullaria",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2453_dicentra_cucullaria/og/52349751877_7b68ca04db_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61271caf8b12d4cc146e922dbf94d8ebf2198f6815edef3daab3edea0570f752",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2453_dicentra_cucullaria/regular/52349751877_7b68ca04db_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a41800f7d129a707777f44dad8ae6dc5d1f7f7d88cd567c6a38faed517f9f3a6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2453_dicentra_cucullaria/medium/52349751877_7b68ca04db_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2eaa2cd4898e90cea910fd5b2fa1e544ab64f1f94ca6e74926d8d18d527047c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2453_dicentra_cucullaria/small/52349751877_7b68ca04db_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a959d8fef47865d6ea0f42024d1b5162c8cc485c67299257e09850fbedd2ac9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2453_dicentra_cucullaria/thumbnail/52349751877_7b68ca04db_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdb6300a24fa84f84da5dd279761e65d481fb8e269a20c996f3880d1ce0560b4"
+      }
+    },
+    {
+      "id": 2454,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra eximia"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "eximia",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2454_dicentra_eximia/og/20094211512_98a4a47723_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8616181e5b25f3326d1d6cf0757c9457f8331d95613d2e39b38bb368ae776bec",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2454_dicentra_eximia/regular/20094211512_98a4a47723_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7136bf70d1722c229995b29493d522728b32b143063e3fe805810487eae74e5c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2454_dicentra_eximia/medium/20094211512_98a4a47723_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f49bfcf50851dc0a6445563e71fe8f5f4adb867fc7b3f6b5762ef38b733487af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2454_dicentra_eximia/small/20094211512_98a4a47723_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e86036f871ab7d9e9f66aad0f6b47a73082ff62d87f3b84f447f91410b8cabad",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2454_dicentra_eximia/thumbnail/20094211512_98a4a47723_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02c4a7795ba4b6ee8dd077976adb8d7f60b3ef6007ced50840f779af76d8cc7d"
+      }
+    },
+    {
+      "id": 2455,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Ivory Hearts'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ivory Hearts",
+      "variety": null,
+      "species_epithet": "'Ivory",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2455_dicentra_ivory_hearts/og/3050058676_fbd1ddea57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e6b957e721358af7e7aab6aed3c6c4bb2a6911db0e4210926ed6cd060559b53",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2455_dicentra_ivory_hearts/regular/3050058676_fbd1ddea57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00df4b23e6489b0e1f642f1fe68eb6055c23ac9c06b2ff2e2789089abfd1cf8a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2455_dicentra_ivory_hearts/medium/3050058676_fbd1ddea57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a63ecb7dfca9e715d12f8d3bd7649b45e8a286b6b46f2a33ac8e547762dc0e65",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2455_dicentra_ivory_hearts/small/3050058676_fbd1ddea57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9869f28d290ca45e796f5b695ab57ad0b1d5c0e38f86dbb2e7e8a9a6ecb33012",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2455_dicentra_ivory_hearts/thumbnail/3050058676_fbd1ddea57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df50934e73d97cb0e27abe5870b0627e02969ad66527b0724c996b758c8cb399"
+      }
+    },
+    {
+      "id": 2456,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'King of Hearts'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "King of Hearts",
+      "variety": null,
+      "species_epithet": "'King",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2456_dicentra_king_of_hearts/og/Dicentra_formosa_King_of_Hearts_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb548be28f0d72e67b9e067b1e92bb948aba8ecfdbaa68ceb7774ec4e0d8b7d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2456_dicentra_king_of_hearts/regular/Dicentra_formosa_King_of_Hearts_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8d549a4c28591900fcf04b6cdc5948945f5bbbc70b11c8d3bc6e147043f58a2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2456_dicentra_king_of_hearts/medium/Dicentra_formosa_King_of_Hearts_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9eaec4bd30ad5c4eecafc064389f2cf922cebc0170c6bed1f6bd206c6aef547c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2456_dicentra_king_of_hearts/small/Dicentra_formosa_King_of_Hearts_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00e33f6900e2f65d71f4e373157e6d8bc7d9a196b9ac4f758833686543d830a6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2456_dicentra_king_of_hearts/thumbnail/Dicentra_formosa_King_of_Hearts_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=150b64fbf91ec5739b2c7721afc983b2d2750a1bc9371deda17087a4eb3eea3d"
+      }
+    },
+    {
+      "id": 2457,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Love Hearts'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Love Hearts",
+      "variety": null,
+      "species_epithet": "'Love",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2457_dicentra_love_hearts/og/4572873995_91087fe051_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=459a9922d1382ce095f3b56b63517aa4375ac5a3f6ef96ae475860f251863cf0"
+      }
+    },
+    {
+      "id": 2458,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Luxuriant'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Luxuriant",
+      "variety": null,
+      "species_epithet": "'Luxuriant'",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2458_dicentra_luxuriant/og/28647358728_c235c4af99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=043a1fa4ce635fa3e2d7fec698ea28316d49b2c524a58a2065c4480b1bfa5d22",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2458_dicentra_luxuriant/regular/28647358728_c235c4af99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=931a338f12bf8a5769de97e5b99fec5472cc48a9758bafd7fd3378321ded4be2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2458_dicentra_luxuriant/medium/28647358728_c235c4af99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4953148e568ca5b8dad830434d068bac173815dac4841c9d028906372695ff35",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2458_dicentra_luxuriant/small/28647358728_c235c4af99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f0ed5ebcf411e6b510bc3c6640366adc65934c27934904564bf8fbf942ac135",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2458_dicentra_luxuriant/thumbnail/28647358728_c235c4af99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a208b10f7f1d6821634ce19143ea394f6f6b9dd04022b82123b8d9563ace939"
+      }
+    },
+    {
+      "id": 2459,
+      "common_name": "bleeding heart",
+      "scientific_name": [
+        "Dicentra 'Red Fountain'"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Fountain",
+      "variety": null,
+      "species_epithet": "'Red",
+      "genus": "Dicentra",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2459_dicentra_red_fountain/og/26879760832_4b67d77508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d675f01eab00c792352ec7c4d998ab443c542995f2b200af9cf1094a18ed0aa3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2459_dicentra_red_fountain/regular/26879760832_4b67d77508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81e2c553cf3a2813621755c9a9846d393ad07790e3fcba80eb73f72878689818",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2459_dicentra_red_fountain/medium/26879760832_4b67d77508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=497a4fd0ff8fab0da587ef0e2e9635fe3b322f00c0d137121ff1acfdf6ee40c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2459_dicentra_red_fountain/small/26879760832_4b67d77508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e3ce5a05924c065620616758f619958102de4cc350a7d6b260c2cc989e047f8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2459_dicentra_red_fountain/thumbnail/26879760832_4b67d77508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45eeaa33f67d25bc5b1914a6ab9679a787298c72c1608954a0e1d1fc8e05fc42"
+      }
+    },
+    {
+      "id": 2460,
+      "common_name": "dichondra",
+      "scientific_name": [
+        "Dichondra argentea 'Silver Falls'"
+      ],
+      "other_name": [],
+      "family": "Convolvulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver Falls",
+      "variety": null,
+      "species_epithet": "argentea",
+      "genus": "Dichondra",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2460_dichondra_argentea_silver_falls/og/40202837181_86ba066273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0be9a3bc27f97bf405b5b5c149a1fbec3fd224d2ba777831813808ff4c54a2c6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2460_dichondra_argentea_silver_falls/regular/40202837181_86ba066273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de079f498d35a2ea1612a1fc79288c61619a18f0dbbbb5c40c7fdbab7407ee44",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2460_dichondra_argentea_silver_falls/medium/40202837181_86ba066273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd706c5babfd48aaa7c6f697bd7030fe8738d252f902840bed637fe6dc4a786f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2460_dichondra_argentea_silver_falls/small/40202837181_86ba066273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0124cd24ade7cba2c92b47bda1630f07d99f31ac48a5bc59b1f15316c1137e62",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2460_dichondra_argentea_silver_falls/thumbnail/40202837181_86ba066273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2eb0cfdf548ed70850efb54d2a737bdf753a4287bc5ff9ce4041a7b6ef9b1b78"
+      }
+    }
+  ],
+  "to": 2460,
+  "per_page": 30,
+  "current_page": 82,
+  "from": 2431,
+  "last_page": 337,
+  "total": 10102
+}

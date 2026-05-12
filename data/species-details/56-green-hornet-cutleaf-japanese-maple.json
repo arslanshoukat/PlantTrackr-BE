@@ -1,0 +1,107 @@
+{
+  "id": 56,
+  "common_name": "Green Hornet Cutleaf Japanese Maple*",
+  "scientific_name": [
+    "Acer palmatum 'Green Hornet'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Green Hornet",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 8,
+      "max_value": 8,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=56&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=56&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "May",
+    "June",
+    "July"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=56&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Moderate",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": null,
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Green Hornet Cutleaf Japanese Maple (Acer palmatum 'Green Hornet') is an eye-catching accent tree for your garden. With its vibrant green and yellow-orange leaves, it provides spectacular colour all year round. Its deeply cut, delicate lobed leaves provide an interesting texture, while its cascading growth pattern creates a stunning visual effect. This small tree is perfect in rock gardens, adding a burst of colour and life to any space. Its hardy nature and resistance to disease makes it an excellent addition to any landscape. Green Hornet Cutleaf Japanese Maple is easy to maintain, requiring minimal pruning and upkeep. With its amazing foliage and low maintenance needs, it's an ideal choice for any garden.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/56_acer_palmatum_green_hornet/og/Acer_palmatum_var._dissectum_Viridis_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144226Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af691d3fdd851ff9f7337a7040b4e0b8ebc7e3d15629233ee2e2903c59398632",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/56_acer_palmatum_green_hornet/regular/Acer_palmatum_var._dissectum_Viridis_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144226Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac46abd1c14443ce50f5edb15be66d4b6a726322151ab1412f87cf42161a2d65",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/56_acer_palmatum_green_hornet/medium/Acer_palmatum_var._dissectum_Viridis_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144226Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=287ca98aa56c399b3bc3d57330f5fb0ee13c6a5642ae5e0a9442a4339b0bc011",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/56_acer_palmatum_green_hornet/small/Acer_palmatum_var._dissectum_Viridis_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144226Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d11c44e4fd65dd944788d226e42d0930f1e9bef575cedf859153ac6a3d835d8f",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/56_acer_palmatum_green_hornet/thumbnail/Acer_palmatum_var._dissectum_Viridis_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144226Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=257b634b4dc390c8634948d8270eb63cf070e881a6e2a2fa1e034bf23f88ec9e"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

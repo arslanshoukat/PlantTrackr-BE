@@ -1,0 +1,741 @@
+{
+  "data": [
+    {
+      "id": 2851,
+      "common_name": "euonymus",
+      "scientific_name": [
+        "Euonymus japonicus"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonicus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2851_euonymus_japonicus/og/51566429035_41a33ca94a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1dc4ccf3eeba3d9481043b7d3ef7c2dd8e9e3806b3492c9089dab00778f3fc9c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2851_euonymus_japonicus/regular/51566429035_41a33ca94a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7cbb4033c453a5a2cf2fb732ae07316e11629b3d7ba88ded5c961dff6a0d6fa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2851_euonymus_japonicus/medium/51566429035_41a33ca94a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c9c3cbf0785b829b84c70a915b8af67a1c2f7af80b4404e7520f29ffb32caa9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2851_euonymus_japonicus/small/51566429035_41a33ca94a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33e5457e71a3a314f7ebf9c7d752ed667c9d5c4a71d06edc2b94539c7332329c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2851_euonymus_japonicus/thumbnail/51566429035_41a33ca94a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a79ad1576eab860fcfd4db59deeb5fb5bedf808435d86246f1bdf80aa9647af"
+      }
+    },
+    {
+      "id": 2852,
+      "common_name": "euonymus",
+      "scientific_name": [
+        "Euonymus japonicus 'Green Spire'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Spire",
+      "variety": null,
+      "species_epithet": "japonicus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2852_euonymus_japonicus_green_spire/og/7161607935_296f9a7fc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=092621fb2b85451cece43824366d569c6058738f95278b1bc870a6224fab191a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2852_euonymus_japonicus_green_spire/regular/7161607935_296f9a7fc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21412faa7f6bc9d93437334fcf82a4361a2d5af4d8a16c99ba54676dfff48591",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2852_euonymus_japonicus_green_spire/medium/7161607935_296f9a7fc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=152f00cebbe2a994184a8cc32cb900838d7f7a198a4a70ba80e2681bc26abd19",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2852_euonymus_japonicus_green_spire/small/7161607935_296f9a7fc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66350d2d7bfec00c120371d416a36b11c61711ccc9a21c9ac6936adbd3da67a0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2852_euonymus_japonicus_green_spire/thumbnail/7161607935_296f9a7fc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9117236ca0d4731c472ac7fb9e6ac2c0fc7b5201d7ef425b7b825dddaaa30692"
+      }
+    },
+    {
+      "id": 2853,
+      "common_name": "euonymus",
+      "scientific_name": [
+        "Euonymus japonicus 'Rykujo'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rykujo",
+      "variety": null,
+      "species_epithet": "japonicus",
+      "genus": "Euonymus",
+      "default_image": null
+    },
+    {
+      "id": 2854,
+      "common_name": "euonymus",
+      "scientific_name": [
+        "Euonymus kiautschovicus 'Manhattan'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Manhattan",
+      "variety": null,
+      "species_epithet": "kiautschovicus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2854_euonymus_kiautschovicus_manhattan/og/2560px-Euonymus_kiautschovicus_Manhattan_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd1c7cdbda0bf8d1331ba5b6e0ee05a79c3c6878d34f9a0a02b512069940ff37",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2854_euonymus_kiautschovicus_manhattan/regular/2560px-Euonymus_kiautschovicus_Manhattan_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffaba72bcf56229a3f2272829ce728bca81fe76c92ddc41148c12a069f6e58dc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2854_euonymus_kiautschovicus_manhattan/medium/2560px-Euonymus_kiautschovicus_Manhattan_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6a231f4f9426726bf36d66efc3cf02d6d95328770128b4e3dc06728a9341435",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2854_euonymus_kiautschovicus_manhattan/small/2560px-Euonymus_kiautschovicus_Manhattan_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e163b4b11689bd9bf63fb7fa5a54dbacf782a71a2985b499e15142244481918c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2854_euonymus_kiautschovicus_manhattan/thumbnail/2560px-Euonymus_kiautschovicus_Manhattan_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50932a5724b522f053840534525822ea10e48bf977a478504481c584fab86e12"
+      }
+    },
+    {
+      "id": 2855,
+      "common_name": "tall thoroughwort",
+      "scientific_name": [
+        "Eupatorium altissimum"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "altissimum",
+      "genus": "Eupatorium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2855_eupatorium_altissimum/og/3293238908_5c6107429d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29e1395b5f17be980da9b85973cb3f4949b08c79151a975adffd55733dcf51d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2855_eupatorium_altissimum/regular/3293238908_5c6107429d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=500ef433288e854134fceb6495ee8deabd0ebe9c51c9ed32e8c5bf25690bc0be",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2855_eupatorium_altissimum/medium/3293238908_5c6107429d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=194782570bc562a958ad0888f94af55ef6b622073c4827750ffa9b648911db98",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2855_eupatorium_altissimum/small/3293238908_5c6107429d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9447b625afd63d861086256103317e4efbea0a28587646e56ab8da7f537678a0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2855_eupatorium_altissimum/thumbnail/3293238908_5c6107429d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bef4ebc320a976512665ae1693c81afba6c0640936d6b64de2b178b49831ce09"
+      }
+    },
+    {
+      "id": 2856,
+      "common_name": "dogfennel",
+      "scientific_name": [
+        "Eupatorium capillifolium"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "capillifolium",
+      "genus": "Eupatorium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2856_eupatorium_capillifolium/og/8291910742_9dc76b9963_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab0b02c59968b99d85694da8d911f7820dbf627ac1737babf00312b35ac095f5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2856_eupatorium_capillifolium/regular/8291910742_9dc76b9963_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2389853f5e4dad3d6806e4a389a9eac9b3bce26ed8cba6d67731f699e78b385a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2856_eupatorium_capillifolium/medium/8291910742_9dc76b9963_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7c554846bff9bcbcb85ecc71ab2bbd4eb1e0f2cc6d5fe47852111f5aa529d84",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2856_eupatorium_capillifolium/small/8291910742_9dc76b9963_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=310ceaa25c478d0a55865306d9e5d74238e3fd3161194f8faacb1fcc68f1d88c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2856_eupatorium_capillifolium/thumbnail/8291910742_9dc76b9963_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5892198dcbf852061ac4fc531b9230d9211c802e92e4b11dbd793adb4178f5d8"
+      }
+    },
+    {
+      "id": 2857,
+      "common_name": "sneeze weed",
+      "scientific_name": [
+        "Eupatorium capillifolium 'Elegant Feather'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Elegant Feather",
+      "variety": null,
+      "species_epithet": "capillifolium",
+      "genus": "Eupatorium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2857_eupatorium_capillifolium_elegant_feather/og/401px-Eupatorium_capillifolium_27Elegant_Feather27_IMG_2660.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f5337b9c830ce8781385ae2871baccadeb26206e2b98efffc331f69bbc1f272",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2857_eupatorium_capillifolium_elegant_feather/regular/401px-Eupatorium_capillifolium_27Elegant_Feather27_IMG_2660.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccd99c12cb6b77f2b1046521dd1102823f9af8f67085b1ef49865902ec8b7da5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2857_eupatorium_capillifolium_elegant_feather/medium/401px-Eupatorium_capillifolium_27Elegant_Feather27_IMG_2660.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb9127cdf04ef08edc87e082b1efde828cfa5bd2764249fb10163e7e1d70eb5a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2857_eupatorium_capillifolium_elegant_feather/small/401px-Eupatorium_capillifolium_27Elegant_Feather27_IMG_2660.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee3e17f19793270e965ad9b01eba479f3b5869d580cb9d0bc07b39f991614da8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2857_eupatorium_capillifolium_elegant_feather/thumbnail/401px-Eupatorium_capillifolium_27Elegant_Feather27_IMG_2660.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb929b1320442cf05c42885ebb661ebb2b19712a6f02fb712af1ccbd97edc998"
+      }
+    },
+    {
+      "id": 2858,
+      "common_name": "hemp agrimony",
+      "scientific_name": [
+        "Eupatorium chinense"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "chinense",
+      "genus": "Eupatorium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2858_eupatorium_chinense/og/9240253574_eccc26667d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9763bf40a278c0511bb39b449568e2335dbedc8c6da888f68092a6c6f184cea",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2858_eupatorium_chinense/regular/9240253574_eccc26667d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0891b4a27fb93e154ab746a2aa6025de46ec5539326afe06a0c0409bd561a9ef",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2858_eupatorium_chinense/medium/9240253574_eccc26667d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6dbd01abe2b3a6136d490395c6475f5aa0a8de7a876284d2032a99977e6fa429",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2858_eupatorium_chinense/small/9240253574_eccc26667d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e55e5a1da1d81e1aec5a45a99fc8a407525a1f0bfbc9698298253883605f8383",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2858_eupatorium_chinense/thumbnail/9240253574_eccc26667d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7833d91acac94bc80821a08701484fe8fd34b2adbdaf5e37ae838f13f2a3b44f"
+      }
+    },
+    {
+      "id": 2859,
+      "common_name": "American boneset",
+      "scientific_name": [
+        "Eupatorium perfoliatum 'Milk and Cookies'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Milk and Cookies",
+      "variety": null,
+      "species_epithet": "perfoliatum",
+      "genus": "Eupatorium",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2859_eupatorium_perfoliatum_milk_and_cookies/og/plant-honey-bee-bee-insect.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=521c167044fef307ad15bada513bd70bad0b2dd7eaa0032945f2520aa0c395cb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2859_eupatorium_perfoliatum_milk_and_cookies/regular/plant-honey-bee-bee-insect.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=820f4ef4aeafce9ec3dd16c03af70e38ed9b6afd173db2a374d3c1612a3b4a45",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2859_eupatorium_perfoliatum_milk_and_cookies/medium/plant-honey-bee-bee-insect.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c60e0b1de72a7d5d3af567f7626dd6fe1e54512c38bb0d74c47b12ac04095cb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2859_eupatorium_perfoliatum_milk_and_cookies/small/plant-honey-bee-bee-insect.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00bfb98428fd7630a7e955043376db18c5cb5224a2cbb0dfe44425f1b240578d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2859_eupatorium_perfoliatum_milk_and_cookies/thumbnail/plant-honey-bee-bee-insect.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1cc8d7f195f4bfb398f0fd06fb3d789ff683b6d69a55eef4ff7d2d579a3f7b3c"
+      }
+    },
+    {
+      "id": 2860,
+      "common_name": "Joe Pye weed",
+      "scientific_name": [
+        "Eupatorium 'Phantom'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Phantom",
+      "variety": null,
+      "species_epithet": "'Phantom'",
+      "genus": "Eupatorium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2860_eupatorium_phantom/og/2560px-Eupatorium_maculatum_Phantom_2021-09-10_3604.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1438335ebb63a49da90dbb26c76b38e8232a6e3190b21f415101641f444fb537",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2860_eupatorium_phantom/regular/2560px-Eupatorium_maculatum_Phantom_2021-09-10_3604.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5122865597b2681f92a11e2288d69fe04c64733d450f2c68249ba63008b6d79a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2860_eupatorium_phantom/medium/2560px-Eupatorium_maculatum_Phantom_2021-09-10_3604.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c8659d38a4612e3332433b0449bca67dba701da21f6862cc02add6877007966",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2860_eupatorium_phantom/small/2560px-Eupatorium_maculatum_Phantom_2021-09-10_3604.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75674d06dcccc743aa4caf0be3f61d0df4bb904569bd3a5c2398cf2b16b5c477",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2860_eupatorium_phantom/thumbnail/2560px-Eupatorium_maculatum_Phantom_2021-09-10_3604.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67fb5c7ae2afa350b66148a9c66f89736e2bb26e4772e1bc32506996eb279c29"
+      }
+    },
+    {
+      "id": 2861,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia amygdaloides"
+      ],
+      "other_name": [
+        "Mrs. Robb's bonnet",
+        "purple wood spurge"
+      ],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "amygdaloides",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2861_euphorbia_amygdaloides/og/51183886789_b9745e93c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4189f163bff10218ded9dc1ccc1f5cf7ed11a717560ebca0c18b7d15464ba0cc"
+      }
+    },
+    {
+      "id": 2862,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia amygdaloides subsp. robbiae"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "amygdaloides",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2862_euphorbia_amygdaloides_subsp_robbiae/og/2048px-Bloeiende_Euphorbia_amygdaloides_var._Robbiae._31-03-2021._28d.j.b29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd6efda78a998940f9ca2b084cb4be48817b24890239639475b3ff12d780520d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2862_euphorbia_amygdaloides_subsp_robbiae/regular/2048px-Bloeiende_Euphorbia_amygdaloides_var._Robbiae._31-03-2021._28d.j.b29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76f13b5084c05299329c1f99cb237681659bba3452eeb3f4dcce58d75e5bc415",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2862_euphorbia_amygdaloides_subsp_robbiae/medium/2048px-Bloeiende_Euphorbia_amygdaloides_var._Robbiae._31-03-2021._28d.j.b29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e154038022eae46e4dd3677e908e595e95f9cfeb43bc0daace085ff0997d6cf0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2862_euphorbia_amygdaloides_subsp_robbiae/small/2048px-Bloeiende_Euphorbia_amygdaloides_var._Robbiae._31-03-2021._28d.j.b29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86cb4fe38cba6d58dbe176b7e7452773e19474c3b770c9b89e37ea5431ae4899",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2862_euphorbia_amygdaloides_subsp_robbiae/thumbnail/2048px-Bloeiende_Euphorbia_amygdaloides_var._Robbiae._31-03-2021._28d.j.b29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb5f7b618bae175e70acee5a6ee033cc78c422042746d2e819e457934394b5d2"
+      }
+    },
+    {
+      "id": 2863,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia amygdaloides 'Waleuphglo' RUBY GLOW"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Waleuphglo",
+      "variety": null,
+      "species_epithet": "amygdaloides",
+      "genus": "Euphorbia",
+      "default_image": null
+    },
+    {
+      "id": 2864,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Autumn Sunset'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Autumn Sunset",
+      "variety": null,
+      "species_epithet": "'Autumn",
+      "genus": "Euphorbia",
+      "default_image": null
+    },
+    {
+      "id": 2865,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Blue Haze'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Haze",
+      "variety": null,
+      "species_epithet": "'Blue",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2865_euphorbia_blue_haze/og/19440487571_9f25d53e11_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b93349c52eb0c939405e3212627878c32cbf1055921bef9842570e9565f28293",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2865_euphorbia_blue_haze/regular/19440487571_9f25d53e11_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b840dcecacb18815a51577d4e1e0944b3bd2562b42ea18e843eba5208ba21c10",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2865_euphorbia_blue_haze/medium/19440487571_9f25d53e11_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93de5bbf18406307424eed53a27ce087bd3919b7ec64350c0867a0fb642024b2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2865_euphorbia_blue_haze/small/19440487571_9f25d53e11_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7f9e349aa5035a28413a49cb418cbe40f5fc15e672639b7f8d9ee6ad9296595",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2865_euphorbia_blue_haze/thumbnail/19440487571_9f25d53e11_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9aa3961a13e4d3858f1fad5e65a348ac2ebc562304b54a1da28ce1c7957020c2"
+      }
+    },
+    {
+      "id": 2866,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia characias subsp. wulfenii"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "characias",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2866_euphorbia_characias_subsp_wulfenii/og/2560px-Euphorbia_characias_JdP_2013-04-28.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8632c84703961123d670765006ac38eac15b24e11e4ba123b1242b2dfe74e62",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2866_euphorbia_characias_subsp_wulfenii/regular/2560px-Euphorbia_characias_JdP_2013-04-28.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb37387c221c8871847d503359270fcc27ce3cf77db014fb712d495619200f99",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2866_euphorbia_characias_subsp_wulfenii/medium/2560px-Euphorbia_characias_JdP_2013-04-28.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fbacbf2005c17b035b2fe23e52c1ee8f096299d103e3c8fdd6fb342b2903a6d7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2866_euphorbia_characias_subsp_wulfenii/small/2560px-Euphorbia_characias_JdP_2013-04-28.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb54a56b8c0822fa7059e5a3fa5776d43df741281cd7b85050bcb4d38c63d22e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2866_euphorbia_characias_subsp_wulfenii/thumbnail/2560px-Euphorbia_characias_JdP_2013-04-28.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d680f32557e1ff90b85c00176b176e7dd78d5dac28dbbbfddaec1337395a4929"
+      }
+    },
+    {
+      "id": 2867,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia characias 'Tasmanian Tiger'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Tasmanian Tiger",
+      "variety": null,
+      "species_epithet": "characias",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2867_euphorbia_characias_tasmanian_tiger/og/25977518077_dabbb0a978_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3daf8c548fe8fe5df9e6bac9673f06c1581df3518eee022b34a094e6e9b931e0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2867_euphorbia_characias_tasmanian_tiger/regular/25977518077_dabbb0a978_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c452189553c16a90fe69fa987135445c918f85f816fe2533eecb2cf6796096e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2867_euphorbia_characias_tasmanian_tiger/medium/25977518077_dabbb0a978_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8219dde10b1a03e81a65008e3a1fe68edaaf2232ed81dfef2554e97cff9fb351",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2867_euphorbia_characias_tasmanian_tiger/small/25977518077_dabbb0a978_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f96d86f6abb93ba6d65f42f53b096e68f43df2e571afce4aeead3993acbed2e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2867_euphorbia_characias_tasmanian_tiger/thumbnail/25977518077_dabbb0a978_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a026c99c500e356dcc1f438d197d550e221424ec183d0a772587459c5764cfa"
+      }
+    },
+    {
+      "id": 2868,
+      "common_name": "Mexican shrubby spurge",
+      "scientific_name": [
+        "Euphorbia cotinifolia"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cotinifolia",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2868_euphorbia_cotinifolia/og/51952243235_061102bd05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e4928b6be189cd2e13dc3d9e11257d6b89b0dc937f4cf5f55de46b403207c79",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2868_euphorbia_cotinifolia/regular/51952243235_061102bd05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d551d2a4521e0e5987c9d28b1c409de075c4674db8eb581b59fd9ee347d237cf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2868_euphorbia_cotinifolia/medium/51952243235_061102bd05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7bf4dcc96a2228886b6347cf146c6a565fe64148caa9eb9ce37404743a64d6d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2868_euphorbia_cotinifolia/small/51952243235_061102bd05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13510feb13d4b76505f69900c0763c6a60024ab37d6e8ab1506d22900788b15d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2868_euphorbia_cotinifolia/thumbnail/51952243235_061102bd05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4ee828007e2d1826b380b1c8c7c76c581551209a899f0f4f79720d17ad74b77"
+      }
+    },
+    {
+      "id": 2869,
+      "common_name": "sweet spurge",
+      "scientific_name": [
+        "Euphorbia dulcis"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dulcis",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2869_euphorbia_dulcis/og/2319px-Euphorbia_dulcis_in_Aveyron_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c0306cd520430581493c8385f66cebb78a04996d11aae19607c7862d66412a2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2869_euphorbia_dulcis/regular/2319px-Euphorbia_dulcis_in_Aveyron_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02a28f128798b9a61d949371a7cfd50b8b4a4a40c0549b98eadba384932a6179",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2869_euphorbia_dulcis/medium/2319px-Euphorbia_dulcis_in_Aveyron_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c2bd889f33d13d2d5939c80cec7492fc2bd12902a8b3d3d1f3e215093102504",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2869_euphorbia_dulcis/small/2319px-Euphorbia_dulcis_in_Aveyron_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbc455ca5af52fa0492cc8a18b1f964b569fd557d30ae5696368a05c90220a41",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2869_euphorbia_dulcis/thumbnail/2319px-Euphorbia_dulcis_in_Aveyron_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d8052bc5b880303816190b2b97806129f59f24a75354a68c3236c6a6bd3ff54"
+      }
+    },
+    {
+      "id": 2870,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia dulcis 'Chameleon'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chameleon",
+      "variety": null,
+      "species_epithet": "dulcis",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2870_euphorbia_dulcis_chameleon/og/3434453984_de79c2bc01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13fc5c1d6deecf672f76a258024c3565b6285aaee47d6c31f651951dc06da972",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2870_euphorbia_dulcis_chameleon/regular/3434453984_de79c2bc01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9f51de45e8c3b885abbf4bc78f2f54e2fa15f6e619d6e62e01d3fc7d631dc5a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2870_euphorbia_dulcis_chameleon/medium/3434453984_de79c2bc01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=349f8e6d6ba9af801dfcbc260b4b23dc4dd851cf48d83d2ff663a75f21ae0465",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2870_euphorbia_dulcis_chameleon/small/3434453984_de79c2bc01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc7b91d43797a37bf1fafca2bd63e74e30bbbc82d6c2e880cbe4fa2c0da43179",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2870_euphorbia_dulcis_chameleon/thumbnail/3434453984_de79c2bc01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0464a696876c9476ab65471dad5515883ab7ba23f0eeb16c47b8121eb386618a"
+      }
+    },
+    {
+      "id": 2871,
+      "common_name": "cushion spurge",
+      "scientific_name": [
+        "Euphorbia epithymoides 'Bonfire'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bonfire",
+      "variety": null,
+      "species_epithet": "epithymoides",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2871_euphorbia_epithymoides_bonfire/og/52040581606_c5e7f6ccbb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0e058d5fd4667220ad76d4096740638e561283b0b17b28fba9f09c18c063370",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2871_euphorbia_epithymoides_bonfire/regular/52040581606_c5e7f6ccbb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e28e555349a0f1cd285fa6c1bbd008f66e283b68f0a56fc4af391acee9b862fc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2871_euphorbia_epithymoides_bonfire/medium/52040581606_c5e7f6ccbb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2794b128fe557051df68cf51ce24b470b92020d5b90f60ad1c97da1b2dc921ba",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2871_euphorbia_epithymoides_bonfire/small/52040581606_c5e7f6ccbb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30151cafd65f1de99116d32442f1e7effb0bd5768202af6e5377d1289d88e12d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2871_euphorbia_epithymoides_bonfire/thumbnail/52040581606_c5e7f6ccbb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e7aa8cd1ca34dc999814dba3cae5abf331472e04700a6e5a9b74e95667981ba"
+      }
+    },
+    {
+      "id": 2872,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Froeup' EXCALIBUR"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Froeup",
+      "variety": null,
+      "species_epithet": "'Froeup'",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2872_euphorbia_froeup_excalibur/og/2560px-Leafy_Spurge_28Euphorbia_virgata29_-_Guelph2C_Ontario_2020-06-01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=026d3e43c2c74d00873aa4f0aeae22adeb9227dd81f903935b436936c6f67018",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2872_euphorbia_froeup_excalibur/regular/2560px-Leafy_Spurge_28Euphorbia_virgata29_-_Guelph2C_Ontario_2020-06-01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba8b58b357aaf0beba5916c48349f0723095c8a42193ac4f150d9bf715e5078e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2872_euphorbia_froeup_excalibur/medium/2560px-Leafy_Spurge_28Euphorbia_virgata29_-_Guelph2C_Ontario_2020-06-01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1933798ab2a5f2bb868099e926168b1e11c3e52f63ae1fff2e48cefb51d1f59c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2872_euphorbia_froeup_excalibur/small/2560px-Leafy_Spurge_28Euphorbia_virgata29_-_Guelph2C_Ontario_2020-06-01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9a782560fdb401554132b43fae580382d4662274fed54b52b6e87b716e60eb4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2872_euphorbia_froeup_excalibur/thumbnail/2560px-Leafy_Spurge_28Euphorbia_virgata29_-_Guelph2C_Ontario_2020-06-01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41561aed4f272503814e86f6724d18fb22fcc2c8fc99d2afcfdde1e74c6a0df4"
+      }
+    },
+    {
+      "id": 2873,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Helena'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Helena",
+      "variety": null,
+      "species_epithet": "'Helena'",
+      "genus": "Euphorbia",
+      "default_image": null
+    },
+    {
+      "id": 2874,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia hypericifolia 'Inneuphe' DIAMOND FROST"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Inneuphe",
+      "variety": null,
+      "species_epithet": "hypericifolia",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2874_euphorbia_hypericifolia_inneuphe_diamond_frost/og/10459209395_031bb3481d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82d4f2a05a14b1ec45e1921de80284aee55373f44b6cb0e0a33da6ea79303617",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2874_euphorbia_hypericifolia_inneuphe_diamond_frost/regular/10459209395_031bb3481d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8daba532119cb577613d8c385c82e9d44557584e70c7b4375cce373997ebb44",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2874_euphorbia_hypericifolia_inneuphe_diamond_frost/medium/10459209395_031bb3481d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55e15d3f99a46bc0d128a882704a47875e49cb2dc6145cbb00f10341838fce2f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2874_euphorbia_hypericifolia_inneuphe_diamond_frost/small/10459209395_031bb3481d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54071450e34ad91b26936c0cce040f7683752f5eded0870c5a0c4384972a051c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2874_euphorbia_hypericifolia_inneuphe_diamond_frost/thumbnail/10459209395_031bb3481d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=544d4a4c263318e3e1828e0421e588765e5b91c4726b08183e0219bad2220090"
+      }
+    },
+    {
+      "id": 2875,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Imprefant' EFANTHIA"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Imprefant",
+      "variety": null,
+      "species_epithet": "'Imprefant'",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2875_euphorbia_imprefant_efanthia/og/52457215491_c3efc21575_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3e4f14c3aca65491a9165462b0d20a5089e6ef901e3fc10c206146a0b60075b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2875_euphorbia_imprefant_efanthia/regular/52457215491_c3efc21575_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97121b61309870348c82bd38791c26e2c275975b084edcfc993ed2a47bfa5640",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2875_euphorbia_imprefant_efanthia/medium/52457215491_c3efc21575_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7731c799e0118bf6491485611c5d0baf83601999928508db9fd4088529830d1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2875_euphorbia_imprefant_efanthia/small/52457215491_c3efc21575_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73e8ad270e122b349edf89e223df822c67610a5e6c2dce671cb127ad6d41c949",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2875_euphorbia_imprefant_efanthia/thumbnail/52457215491_c3efc21575_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ab0bdf23a1d78317210cb6aee64116a3a8b267c06491d1cdf66324ea69f7997"
+      }
+    },
+    {
+      "id": 2876,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Imprkalip' KALIPSO"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Imprkalip",
+      "variety": null,
+      "species_epithet": "'Imprkalip'",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2876_euphorbia_imprkalip_kalipso/og/spurge-euphorbia-euphorbiaceae-spurge-family.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a720de0143bf57e97b159ae2768288bc8c390641a31b06200f45cf6bb187b7a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2876_euphorbia_imprkalip_kalipso/regular/spurge-euphorbia-euphorbiaceae-spurge-family.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51bda5af5785ccdf8634efce042d171df7a237c87accc9024fb4342847695397",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2876_euphorbia_imprkalip_kalipso/medium/spurge-euphorbia-euphorbiaceae-spurge-family.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e58df1a890622e2fb1c51070f685a37413c20065077b374be3c47a6b175122c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2876_euphorbia_imprkalip_kalipso/small/spurge-euphorbia-euphorbiaceae-spurge-family.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3ce830bc6c4de7d1f79bd27e3dd39d72635bec71aae290e9e64b7dc1a14567c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2876_euphorbia_imprkalip_kalipso/thumbnail/spurge-euphorbia-euphorbiaceae-spurge-family.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=626710b69bd148c36d8d125efa8c8c51af2fddbc0e26c74da14369143b006516"
+      }
+    },
+    {
+      "id": 2877,
+      "common_name": "spurge",
+      "scientific_name": [
+        "Euphorbia 'Jessie'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jessie",
+      "variety": null,
+      "species_epithet": "'Jessie'",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2877_euphorbia_jessie/og/52175184179_89a4b8dfc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c851009ceb9462aa7bd9d1d7730e9888020c17692d0e5c438a848e331ca89e67",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2877_euphorbia_jessie/regular/52175184179_89a4b8dfc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc9835312652ad19e6f0e7ea06adff01fe36cbdce5caf22f44a321217c4b0c8d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2877_euphorbia_jessie/medium/52175184179_89a4b8dfc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3df394f2ad67398b5cfe09005f43eba576f1a83584bb7b73f61ff3f50ab5a465",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2877_euphorbia_jessie/small/52175184179_89a4b8dfc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ad37a1f06b9108a40976b480ef1171fa1a8142ed02f96230e7bdd877ad518f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2877_euphorbia_jessie/thumbnail/52175184179_89a4b8dfc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd7447e6656a3a9892a587508c8daf58723495dec484a0d8a7f7311bb95a854f"
+      }
+    },
+    {
+      "id": 2878,
+      "common_name": "mottled spurge",
+      "scientific_name": [
+        "Euphorbia lactea"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lactea",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2878_euphorbia_lactea/og/394490729_49bd5bf3be_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=355ce91549305305e606b4020d3eda76be3e2fa12fd3b10852ae050880cd0a68"
+      }
+    },
+    {
+      "id": 2879,
+      "common_name": "mottled spurge",
+      "scientific_name": [
+        "Euphorbia lactea 'White Ghost'"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "White Ghost",
+      "variety": null,
+      "species_epithet": "lactea",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2879_euphorbia_lactea_white_ghost/og/428626874_e844eed715_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc12ef4c4b0015cc38136734618f56e9172ab0ba33bd153b659e8fedf219bca4"
+      }
+    },
+    {
+      "id": 2880,
+      "common_name": "snow on the mountain",
+      "scientific_name": [
+        "Euphorbia marginata"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "marginata",
+      "genus": "Euphorbia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2880_euphorbia_marginata/og/50259867587_6bfd69638e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27385f1f42de7d92bc9c817cc9da0fd5ed1f08bc05e7625c2960bdc02d2f2a15"
+      }
+    }
+  ],
+  "to": 2880,
+  "per_page": 30,
+  "current_page": 96,
+  "from": 2851,
+  "last_page": 337,
+  "total": 10102
+}

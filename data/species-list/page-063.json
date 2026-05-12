@@ -1,0 +1,743 @@
+{
+  "data": [
+    {
+      "id": 1861,
+      "common_name": "garden mum",
+      "scientific_name": [
+        "Chrysanthemum morifolium 'Bedazzled Bronze'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bedazzled Bronze",
+      "variety": null,
+      "species_epithet": "morifolium",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1861_chrysanthemum_morifolium_bedazzled_bronze/og/Chrysanthemum_morifolium_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4cc33a7a82a4d99da0ec8d776b446ec2ae8ce2f6fc9299c55ef667c4e8d351e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1861_chrysanthemum_morifolium_bedazzled_bronze/regular/Chrysanthemum_morifolium_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e4105efb104a348aa0fac19ccaba53b7331ba0491bc60fc1294e37954eb6811",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1861_chrysanthemum_morifolium_bedazzled_bronze/medium/Chrysanthemum_morifolium_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c65a7c0fcfcfb8c7661556d0f9539690a6f3aecf2539ffa918cff80c032743a0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1861_chrysanthemum_morifolium_bedazzled_bronze/small/Chrysanthemum_morifolium_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e33fe33f5ac44a2617d6f39f82a356a9d907d67e6d8deee7bf8a1aac78544bcb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1861_chrysanthemum_morifolium_bedazzled_bronze/thumbnail/Chrysanthemum_morifolium_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=522e4b0d5eedb18a4db213403cba62c518fca17d7e1d20783ec9aeec46b09bbe"
+      }
+    },
+    {
+      "id": 1862,
+      "common_name": "daisy garden mum",
+      "scientific_name": [
+        "Chrysanthemum 'Niche's October Glow'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Niche",
+      "variety": null,
+      "species_epithet": "'Niche's",
+      "genus": "Chrysanthemum",
+      "default_image": null
+    },
+    {
+      "id": 1863,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Pumpkin Igloo'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pumpkin Igloo",
+      "variety": null,
+      "species_epithet": "'Pumpkin",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1863_chrysanthemum_pumpkin_igloo/og/52498292477_bc5732c995_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fe2afa9c0da1de71e78a851f23f40c5660ad6211fc0c02bdd29457f20b21c92",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1863_chrysanthemum_pumpkin_igloo/regular/52498292477_bc5732c995_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84690d71a39e071e949e2b744cbf50c97dbeb4d713ebb9d92d8476bfeee88756",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1863_chrysanthemum_pumpkin_igloo/medium/52498292477_bc5732c995_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53194677c7f5a42d310535a9458c0cb15805473ce9623854f5679ced84b62f7a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1863_chrysanthemum_pumpkin_igloo/small/52498292477_bc5732c995_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c53f05896094a0bad9c3e8b5f64a2e45222f120f083fb99972ad5d89a0aa6da",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1863_chrysanthemum_pumpkin_igloo/thumbnail/52498292477_bc5732c995_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5e0e01b1221b20ce54e72ff8678d78ea3b5e5de5840a874138d9b21ca6c1cbc"
+      }
+    },
+    {
+      "id": 1864,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Radiant Igloo'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Radiant Igloo",
+      "variety": null,
+      "species_epithet": "'Radiant",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1864_chrysanthemum_radiant_igloo/og/pexels-photo-13223158.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb6f95a412f245ab827befab38e166e389bb4bc7a61c5f4cdca5b71cfb01667a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1864_chrysanthemum_radiant_igloo/regular/pexels-photo-13223158.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d43490b3524047f44a0510accfc27a526d79bcceabdcdd6fb0acf6dc29e3ca8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1864_chrysanthemum_radiant_igloo/medium/pexels-photo-13223158.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0dee0658c5df103db969570b69d87a10d59ee685581296a682af8da276b6802d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1864_chrysanthemum_radiant_igloo/small/pexels-photo-13223158.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f65a46cc33c3e7a772fff50b1e0f9fc03bae6c264ebaa638755ba4c60bfe4dcf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1864_chrysanthemum_radiant_igloo/thumbnail/pexels-photo-13223158.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83b037d5879b39a37b14e828fc9a2656b160f0da9841a0b625663cf671adb8d2"
+      }
+    },
+    {
+      "id": 1865,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Roadrunner Bronze'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Roadrunner Bronze",
+      "variety": null,
+      "species_epithet": "'Roadrunner",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1865_chrysanthemum_roadrunner_bronze/og/flower-chrysanthemums-flora-orange-late-summer-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79183ab2de49f6f4d66dc3734e3061a75a36a93c1f7a6824823755afba13d1b2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1865_chrysanthemum_roadrunner_bronze/regular/flower-chrysanthemums-flora-orange-late-summer-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aec424dec6954cd158f6bc5e2d7d04f0f87fb11d1e722533c3e41a063d04f122",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1865_chrysanthemum_roadrunner_bronze/medium/flower-chrysanthemums-flora-orange-late-summer-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f0105a1737d6fad5e76fbf9fe9fd1bdff97f97f3e219d80ee85ae55cfdc9bb5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1865_chrysanthemum_roadrunner_bronze/small/flower-chrysanthemums-flora-orange-late-summer-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce4817a149e62df265ea818abc2109f8d6aca675a63816f6c0b00fbb2104a9bf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1865_chrysanthemum_roadrunner_bronze/thumbnail/flower-chrysanthemums-flora-orange-late-summer-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99d172e3fb3eb9c97696f084d0f25e04fb237e5a906a8a354b388caf7bbbaa62"
+      }
+    },
+    {
+      "id": 1866,
+      "common_name": "mum",
+      "scientific_name": [
+        "Chrysanthemum 'Saxapahaw'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Saxapahaw",
+      "variety": null,
+      "species_epithet": "'Saxapahaw'",
+      "genus": "Chrysanthemum",
+      "default_image": null
+    },
+    {
+      "id": 1867,
+      "common_name": "mum",
+      "scientific_name": [
+        "Chrysanthemum 'Virginia's Sunshine'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Virginia",
+      "variety": null,
+      "species_epithet": "'Virginia's",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1867_chrysanthemum_virginias_sunshine/og/52082469690_2a1ab4987e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d57c2b2ff2501db464be292b881efabdb47ef98f3cf269f0d29004d900ece85"
+      }
+    },
+    {
+      "id": 1868,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Yobra' BRAVO"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yobra",
+      "variety": null,
+      "species_epithet": "'Yobra'",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1868_chrysanthemum_yobra_bravo/og/52490115127_4f2864351f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5558efc7838c2ffe67e6055f3e8fd09e794f75c60a71acf0bd6e1eca1cced9ed",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1868_chrysanthemum_yobra_bravo/regular/52490115127_4f2864351f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83a0b87f2a1b2ee5eff49f75d17514d99317222335ee261dcac42c8a440f6458",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1868_chrysanthemum_yobra_bravo/medium/52490115127_4f2864351f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=560fddbe53a9ef4781336eebecc2ba160b7f0bf06771a3cba24b8b6fdfbe1ed8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1868_chrysanthemum_yobra_bravo/small/52490115127_4f2864351f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0db9dbdc88488341fd2c4b50d82e3b4da7367774f7d8fee699f8c4c29ec0349f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1868_chrysanthemum_yobra_bravo/thumbnail/52490115127_4f2864351f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17f778082d8a6a69d594e19d454a7c61a609e8360812b89d2b89051550e53487"
+      }
+    },
+    {
+      "id": 1869,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Yobrandi' BRANDI"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yobrandi",
+      "variety": null,
+      "species_epithet": "'Yobrandi'",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1869_chrysanthemum_yobrandi_brandi/og/52490883914_96f0252e60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb11373f45fd194fd31a6bbc7020bb1eb34eaba3e8ff7f3acbdc83ced0509143",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1869_chrysanthemum_yobrandi_brandi/regular/52490883914_96f0252e60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bcad3c7468520d9c86d125e93e2350698dce39a88034bbe6a95a1efe7c2ed78",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1869_chrysanthemum_yobrandi_brandi/medium/52490883914_96f0252e60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=936bd0367e735d293f6f28d92e2c5535ef46e50d68b11269a1f58a70ff1f4463",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1869_chrysanthemum_yobrandi_brandi/small/52490883914_96f0252e60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04a4e928d48c4514811088f93359ed71e328fbd5a2c660aef7b823242bd472a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1869_chrysanthemum_yobrandi_brandi/thumbnail/52490883914_96f0252e60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a78b891d8de6bceea419282cae5c856f362ee338b34d91e21378927e01552797"
+      }
+    },
+    {
+      "id": 1870,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Yogin' GINGER"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yogin",
+      "variety": null,
+      "species_epithet": "'Yogin'",
+      "genus": "Chrysanthemum",
+      "default_image": null
+    },
+    {
+      "id": 1871,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Yogrena' GRENADINE"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yogrena",
+      "variety": null,
+      "species_epithet": "'Yogrena'",
+      "genus": "Chrysanthemum",
+      "default_image": null
+    },
+    {
+      "id": 1872,
+      "common_name": "decorative garden mum",
+      "scientific_name": [
+        "Chrysanthemum 'Yohannah' HANNAH"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yohannah",
+      "variety": null,
+      "species_epithet": "'Yohannah'",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1872_chrysanthemum_yohannah_hannah/og/50533014633_2341b7bb8e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ed7545fd5a89c93cfbe6e546e761c31f57b12db77231012c7b9599525eee39e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1872_chrysanthemum_yohannah_hannah/regular/50533014633_2341b7bb8e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7769e50b4f15c9b7dcdb774105f10be0b93d9d3f561cc81f73175871d29a0de",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1872_chrysanthemum_yohannah_hannah/medium/50533014633_2341b7bb8e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e5358e03e104097b4ecc0d843be422c29464439ae1236752857ae98462d18cb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1872_chrysanthemum_yohannah_hannah/small/50533014633_2341b7bb8e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a478213eca1bd00fe576d2e764a95380623c0054d7ff9767700fa10d4fb758e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1872_chrysanthemum_yohannah_hannah/thumbnail/50533014633_2341b7bb8e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a5e05964048bfa2f28c043f59937ecfb7de505ffb2aac07e056ec6e0f5306ba"
+      }
+    },
+    {
+      "id": 1873,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Yoraquel' RAQUEL"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yoraquel",
+      "variety": null,
+      "species_epithet": "'Yoraquel'",
+      "genus": "Chrysanthemum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1873_chrysanthemum_yoraquel_raquel/og/52490883594_700e4a4d22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=541a7e8ffb4dbe403bfad2f52a00ec9a04a696e054e787845047f4bd6407d4a8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1873_chrysanthemum_yoraquel_raquel/regular/52490883594_700e4a4d22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3935c8e1aa18b236cfbb8c36df39d561e7e2680d3fddb817ef80f684901082ef",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1873_chrysanthemum_yoraquel_raquel/medium/52490883594_700e4a4d22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5923ee89828555595db0c7050548b656b7dda54a8e726e1c2b9092429724184",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1873_chrysanthemum_yoraquel_raquel/small/52490883594_700e4a4d22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c077bec3d2081d41b6bc2aa813983ed76d93a7d3688c4389f1386ea42478131f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1873_chrysanthemum_yoraquel_raquel/thumbnail/52490883594_700e4a4d22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fca4ab7924c7c52c3301c70143035a4dc1f47814e0af2e652263e1465ecea85e"
+      }
+    },
+    {
+      "id": 1874,
+      "common_name": "chrysanthemum",
+      "scientific_name": [
+        "Chrysanthemum 'Yosun' SUNDORO"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yosun",
+      "variety": null,
+      "species_epithet": "'Yosun'",
+      "genus": "Chrysanthemum",
+      "default_image": null
+    },
+    {
+      "id": 1875,
+      "common_name": "golden knee",
+      "scientific_name": [
+        "Chrysogonum virginianum"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "virginianum",
+      "genus": "Chrysogonum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1875_chrysogonum_virginianum/og/52060286368_b4f0e6abc2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7806bdcd9c37f46f8cf802462430cd8dd17d061e25112a3a269113dafadea63c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1875_chrysogonum_virginianum/regular/52060286368_b4f0e6abc2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09f25bd90ef492d0d6c3d8ef8d78dc316c50ba2d370b948e9304d29e68b12067",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1875_chrysogonum_virginianum/medium/52060286368_b4f0e6abc2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f4c7e491483c7cc30372fab9610a8b8b8d87e2b2115c28f68b00f11027818b2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1875_chrysogonum_virginianum/small/52060286368_b4f0e6abc2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b59583f423f39baa4a0db7f9a80f381fbec06ce2e3ac27260f6107cba9bbaea",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1875_chrysogonum_virginianum/thumbnail/52060286368_b4f0e6abc2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7f93d5641d3b57610a5a51f8d66cf09c47513cf1d18bf83cd6f6bb3d9907084"
+      }
+    },
+    {
+      "id": 1876,
+      "common_name": "goldenstar",
+      "scientific_name": [
+        "Chrysogonum virginianum 'Allen Bush'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Allen Bush",
+      "variety": null,
+      "species_epithet": "virginianum",
+      "genus": "Chrysogonum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1876_chrysogonum_virginianum_allen_bush/og/Chrysogonum_virginianum_Allen_Bush_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f55815dc2c7855ca2282e38d2e6e9c9172c603d68f2099b17a24070afc2d5efb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1876_chrysogonum_virginianum_allen_bush/regular/Chrysogonum_virginianum_Allen_Bush_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0b6edd740aa1bf44bbc484e642d21d101f84c72c01e523335f78cbb32efde8a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1876_chrysogonum_virginianum_allen_bush/medium/Chrysogonum_virginianum_Allen_Bush_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0c925c286fed896ecdb580341ef79465163a9b8230671180f78728ed3b5b0c3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1876_chrysogonum_virginianum_allen_bush/small/Chrysogonum_virginianum_Allen_Bush_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6cefb960209d564490e065aa4feb454151c1a726ba2d6b4aa06301bd3e05d379",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1876_chrysogonum_virginianum_allen_bush/thumbnail/Chrysogonum_virginianum_Allen_Bush_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f24e7afec7a96e19021d739c76cbe6d025c44802cb4105a8f6028eb5d2e3fe81"
+      }
+    },
+    {
+      "id": 1877,
+      "common_name": "star apple",
+      "scientific_name": [
+        "Chrysophyllum cainito"
+      ],
+      "other_name": [],
+      "family": "Sapotaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cainito",
+      "genus": "Chrysophyllum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1877_chrysophyllum_cainito/og/24516065483_28701b38e1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ada2f6076ce4a20d4f5e036cca59aa67146dc80d8f29ec88d05ce386020891c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1877_chrysophyllum_cainito/regular/24516065483_28701b38e1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be4151d91383423342565f3b2cc0b74fcc50cc9123c98b4a1f3c43fe97626b58",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1877_chrysophyllum_cainito/medium/24516065483_28701b38e1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c43ad74f106850978398c1fbf7ed611b0d1130bd5640cf7ec89a5f2e0c05371f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1877_chrysophyllum_cainito/small/24516065483_28701b38e1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=997d5c3aa5c3aef077ac89e75d6176013f8caa8a4aca0b6f386aca299c355b21",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1877_chrysophyllum_cainito/thumbnail/24516065483_28701b38e1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe38c6562d8dc96cc94eb4a5f96a4ba0b4437a536558c2cfa95b86ee27466ab7"
+      }
+    },
+    {
+      "id": 1878,
+      "common_name": "golden aster",
+      "scientific_name": [
+        "Chrysopsis mariana"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "mariana",
+      "genus": "Chrysopsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1878_chrysopsis_mariana/og/Chrysopsis_mariana_-_Maryland_Golden_Aster.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d05e4a152b494d611b8af465020d8ec1d1352b8cbc340c4e723813b4243986c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1878_chrysopsis_mariana/regular/Chrysopsis_mariana_-_Maryland_Golden_Aster.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91da61ddfded9fe50887b1f462d816f49a2ea9672a9e9d3c241b54c62b0fe943",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1878_chrysopsis_mariana/medium/Chrysopsis_mariana_-_Maryland_Golden_Aster.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54cd588b29c7fef7be0a78c92d0f7d1af8fd826f44f2d23410f20c3ddce2583e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1878_chrysopsis_mariana/small/Chrysopsis_mariana_-_Maryland_Golden_Aster.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60c791943d33881e3e8da882a1b0dd921abd81e7a0006bfc5b9a8c020dda0af4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1878_chrysopsis_mariana/thumbnail/Chrysopsis_mariana_-_Maryland_Golden_Aster.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e7b16a8b2490ccc7a9e4320d36a4ab60c5beb702f5eebce4cc62c96a4ae18e8"
+      }
+    },
+    {
+      "id": 1879,
+      "common_name": "chicory",
+      "scientific_name": [
+        "Cichorium intybus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "intybus",
+      "genus": "Cichorium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1879_cichorium_intybus/og/52347380770_908f5f52e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7c74087f33fc47e4d2acd9edfb65658914337a9a0552235a32cf1516b86c0b7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1879_cichorium_intybus/regular/52347380770_908f5f52e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=738b6fcc77086fd4d03bb798160b717128d3d44ba1fb0b762511c008ced0a499",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1879_cichorium_intybus/medium/52347380770_908f5f52e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a62d39bf94fa7e0290f680a2ee9d98b8cd1a774dce1ac6e2350782f062ad6e71",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1879_cichorium_intybus/small/52347380770_908f5f52e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffa595a2c40f0110c5cdd568631047ca3ea70986080e8f39478faa495ab3c464",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1879_cichorium_intybus/thumbnail/52347380770_908f5f52e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56a4bc8156e8769b2cfaddf0cf22ed9c162fc6aa7426910bf3201b7ebcf60f2c"
+      }
+    },
+    {
+      "id": 1880,
+      "common_name": "wood reed grass",
+      "scientific_name": [
+        "Cinna arundinacea"
+      ],
+      "other_name": [
+        "Sweet Woodreed"
+      ],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arundinacea",
+      "genus": "Cinna",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1880_cinna_arundinacea/og/wind-blowing-gray-plants.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=779b611feed710f06ca4c25d5c8f1df169ba9de9ff4997103141ea1a3ea1c280",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1880_cinna_arundinacea/regular/wind-blowing-gray-plants.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=306bae6050ee23a80619531f7641075c354cd527c7d20e035be9ccd878aeb06b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1880_cinna_arundinacea/medium/wind-blowing-gray-plants.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ca0538583f777af08294daa59f94784a03af22010f0c7bafa04f0894d22082a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1880_cinna_arundinacea/small/wind-blowing-gray-plants.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e0bc2efcb87227ef4e1d711b645e844dacb45b8fa5ea6ac03a783c7ac0baa61",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1880_cinna_arundinacea/thumbnail/wind-blowing-gray-plants.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55fdf0a67cb1e49ff6061c182a70f8f5ad1295deb6cda191c7954d2b88de15dd"
+      }
+    },
+    {
+      "id": 1881,
+      "common_name": "Chinese cinnamon tree",
+      "scientific_name": [
+        "Cinnamomum cassia"
+      ],
+      "other_name": [],
+      "family": "Lauraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cassia",
+      "genus": "Cinnamomum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1881_cinnamomum_cassia/og/24863710281_f765890747_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4700cc028c7e977fa005d882abc9b565d99b886b4637dfd3f9fb6db7fae8868",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1881_cinnamomum_cassia/regular/24863710281_f765890747_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=083354997a0b2884587e46c263f8498851f9de6ccf13bccaf26fed11fd65b333",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1881_cinnamomum_cassia/medium/24863710281_f765890747_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c112219f65a6c98e18334bd66024083e8ba44743d095242b300b1c52818a164",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1881_cinnamomum_cassia/small/24863710281_f765890747_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b8ee1bdbdcaebdb0dd03e144f04c13e103840625e8d27afd0f5c1be043666d9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1881_cinnamomum_cassia/thumbnail/24863710281_f765890747_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ee210deb46d10ad206f741c48d59f35bf86ccc6cd77cc7c4282de9acfc6848f"
+      }
+    },
+    {
+      "id": 1882,
+      "common_name": "cinnamon",
+      "scientific_name": [
+        "Cinnamomum verum"
+      ],
+      "other_name": [],
+      "family": "Lauraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "verum",
+      "genus": "Cinnamomum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1882_cinnamomum_verum/og/6674347847_0921897054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce9183ec4da80d59ff293924f7ee3432f4a93db0068bd18533b7a8fa6bcf64ba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1882_cinnamomum_verum/regular/6674347847_0921897054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de33d2f61aebbc1e85a7c0f195f14fee7ded7457f2e227f25def9c6761de04b3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1882_cinnamomum_verum/medium/6674347847_0921897054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5adfb9db8315ed60bf63cbc15e19cdd966145179e9754db0abad930cec614fc1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1882_cinnamomum_verum/small/6674347847_0921897054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81000e17c5e270005376dab6c76d21be1cd82428a8fdaf218a40cabbfe918319",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1882_cinnamomum_verum/thumbnail/6674347847_0921897054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51a8b85f988cefbaa443eb7b8b443983ce3b9585de29266dc9a46b1520a2939b"
+      }
+    },
+    {
+      "id": 1883,
+      "common_name": "grape ivy",
+      "scientific_name": [
+        "Cissus alata"
+      ],
+      "other_name": [],
+      "family": "Vitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alata",
+      "genus": "Cissus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1883_cissus_alata/og/2560px-Cissus_rhombifolia_Mandaiana_2017-10-02_6618.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=651fc2ce5083b90b3bd801ab317136f0e30be9a139d86a1975e6544dcd1e5a9d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1883_cissus_alata/regular/2560px-Cissus_rhombifolia_Mandaiana_2017-10-02_6618.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14ca52a3eaa75a34ae19cb8a259e6e7b04dc8afa9294af7cd2c821b0776da0b1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1883_cissus_alata/medium/2560px-Cissus_rhombifolia_Mandaiana_2017-10-02_6618.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcdde5653aa82e42747c4b598ee5e6e29522d577de065348443c2688801e61f2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1883_cissus_alata/small/2560px-Cissus_rhombifolia_Mandaiana_2017-10-02_6618.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63b1fa68f8a0f4b6c8c269e36bce6371b523ed6b9072c50598fcd538f510306f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1883_cissus_alata/thumbnail/2560px-Cissus_rhombifolia_Mandaiana_2017-10-02_6618.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d70d546393b322ec2ac56647cf57663dc13fd0b636fe0b25aae68001c3e3af44"
+      }
+    },
+    {
+      "id": 1884,
+      "common_name": "marine ivy",
+      "scientific_name": [
+        "Cissus trifoliata"
+      ],
+      "other_name": [],
+      "family": "Vitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "trifoliata",
+      "genus": "Cissus",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1884_cissus_trifoliata/og/35751301814_135ac65204_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0273de4cc232055ffca2f63c2c508a51773c31ed7b260b0e4b2cc78c0333fa0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1884_cissus_trifoliata/regular/35751301814_135ac65204_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e266cb92e10288ff04b746a3df15809d3dceca2fd7189f217c547ee7183d3d4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1884_cissus_trifoliata/medium/35751301814_135ac65204_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b0fe71b833f96af89e4f8fcfe7708b722349ed0e53434d11d2a8c7c1cf89005",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1884_cissus_trifoliata/small/35751301814_135ac65204_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47e54ac8ca0dabdfa13862cfa20d14b2b27cd2045d1c76537ce43e48e8d5d32f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1884_cissus_trifoliata/thumbnail/35751301814_135ac65204_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7bd3d117f3ef1f6a33df1de15093aa0cbee2478d374febf4924acda9f950ac71"
+      }
+    },
+    {
+      "id": 1885,
+      "common_name": "watermelon",
+      "scientific_name": [
+        "Citrullus lanatus"
+      ],
+      "other_name": [],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lanatus",
+      "genus": "Citrullus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1885_citrullus_lanatus/og/24563439383_073cc7d9dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e929f484038202b85b54c0d89b075e4e52c6dff23755396d3b505769c5d459cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1885_citrullus_lanatus/regular/24563439383_073cc7d9dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea8710eda7c87b0657afa747297c1e9a0ca7d9a5631073733d5fe434039ba9e9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1885_citrullus_lanatus/medium/24563439383_073cc7d9dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f794fe8e68c3884fd79cc1281de88a92f221655531cdaa0e32a5a9a1af77e5d2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1885_citrullus_lanatus/small/24563439383_073cc7d9dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9bf44e9791762cf852d06efd850f6f1bb57b4b07fe198061cead1327a8123597",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1885_citrullus_lanatus/thumbnail/24563439383_073cc7d9dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f92559a4a88455183f9b01deabbce17c9b246ed4f5a4d05f5780961ebf374454"
+      }
+    },
+    {
+      "id": 1886,
+      "common_name": "Thai lime",
+      "scientific_name": [
+        "Citrus hystrix"
+      ],
+      "other_name": [],
+      "family": "Rutaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hystrix",
+      "genus": "Citrus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1886_citrus_hystrix/og/52497420446_f1e97c4900_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3db763a4aa677a4184a8cbdc0a5ae8ee4dbf6e9caf5c961fa6154fbd07ba7755",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1886_citrus_hystrix/regular/52497420446_f1e97c4900_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04cfd1fc9f829a8c6cab4e6d658f370aabc60263038b7746108a33c31342da5e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1886_citrus_hystrix/medium/52497420446_f1e97c4900_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b40b21230576e45746efc8b203ee7a089f9dd2263d5df2610356f4a8645be501",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1886_citrus_hystrix/small/52497420446_f1e97c4900_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=136824c7787f169bff00812399efb72305010df00a4f80f5fdc2bccd59b9b2c5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1886_citrus_hystrix/thumbnail/52497420446_f1e97c4900_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2191914d74f99154271ebd0a44f01dc2b14c4f37f3b47aab026fc335ba24d5ee"
+      }
+    },
+    {
+      "id": 1887,
+      "common_name": "kumquat",
+      "scientific_name": [
+        "Citrus japonica 'Centennial Variegated'"
+      ],
+      "other_name": [],
+      "family": "Rutaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Centennial Variegated",
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Citrus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1887_citrus_japonica_centennial_variegated/og/52388128456_cfb6e458f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ade00fb48d99a82199c81d0f27f03803630c8ad60b3f8d056b016281f42ce497",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1887_citrus_japonica_centennial_variegated/regular/52388128456_cfb6e458f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d99f5fec126c082658846d14bb182497234497692258de54a348599c56aef2ea",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1887_citrus_japonica_centennial_variegated/medium/52388128456_cfb6e458f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f239ebf272a797cb557224b8900806a73af82f8e2d6ed57e6583f7f7ce63616a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1887_citrus_japonica_centennial_variegated/small/52388128456_cfb6e458f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1afdcb8a92e79b3ec58bed125385aad5cdde0d7d42964fbbca73d3fb6467e61d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1887_citrus_japonica_centennial_variegated/thumbnail/52388128456_cfb6e458f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07d183933f5538f13fad4d0f677b3d3c64e7ec532ba46abb225d65a9ff441211"
+      }
+    },
+    {
+      "id": 1888,
+      "common_name": "lemon",
+      "scientific_name": [
+        "Citrus limon"
+      ],
+      "other_name": [],
+      "family": "Rutaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "limon",
+      "genus": "Citrus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1888_citrus_limon/og/52457383899_cd1df60899_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43e31700857f4268c13d332e90098925431a1729a5f0400608268f3992f72751",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1888_citrus_limon/regular/52457383899_cd1df60899_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24d06a1cceb432169c5e3a5ec96b5340a3286df1ce553551ba097929aa8501f1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1888_citrus_limon/medium/52457383899_cd1df60899_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=49fd76fb57453427004de9bff15076f2fe798495f36acbae155b0708b4cecffb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1888_citrus_limon/small/52457383899_cd1df60899_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b1e9f856182995260e6d1c4e8a708aadebb4af84265d57b779b76b3cc864679",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1888_citrus_limon/thumbnail/52457383899_cd1df60899_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b7cc2fad0128dad343c2711268885d907c6006987a0e3b6a85615e1211f327c"
+      }
+    },
+    {
+      "id": 1889,
+      "common_name": "pummelo",
+      "scientific_name": [
+        "Citrus maxima"
+      ],
+      "other_name": [],
+      "family": "Rutaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maxima",
+      "genus": "Citrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1889_citrus_maxima/og/51008956827_5733a1c387_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac69d8358acbe519a2d1559235c94cd4ca3fdfc8c917a3944457af7130429040",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1889_citrus_maxima/regular/51008956827_5733a1c387_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9c53c8530402be2bb75ff98b733f39346eed46792abb0b54bf292396ced7e50",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1889_citrus_maxima/medium/51008956827_5733a1c387_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=645fd0f2cd8a3adb429de781d46f21c51e11c93c14f233857590389b69800f7f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1889_citrus_maxima/small/51008956827_5733a1c387_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f81c6fc56af772855096688b0c56838e1daaa00b1e5bafb2ea34e0b18646999",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1889_citrus_maxima/thumbnail/51008956827_5733a1c387_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5b2bdddde2721501d7784ffe863deedfe96a5d29768bce26bbadc83ec97b8a4"
+      }
+    },
+    {
+      "id": 1890,
+      "common_name": "Buddha's hand",
+      "scientific_name": [
+        "Citrus medica var. sarcodactylis"
+      ],
+      "other_name": [],
+      "family": "Rutaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. sarcodactylis",
+      "species_epithet": "medica",
+      "genus": "Citrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1890_citrus_medica_var_sarcodactylis/og/2560px-Buddhas-Hand-Zitrone_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afaabd2089d7f7560f96f3746eb5e0f1eb2e34d646edf0baf8b4f349b8896642",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1890_citrus_medica_var_sarcodactylis/regular/2560px-Buddhas-Hand-Zitrone_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e7fe854c2855f9987f41526ea8915e7eacbc6f3f6165f4dcf9da9f268a9c65b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1890_citrus_medica_var_sarcodactylis/medium/2560px-Buddhas-Hand-Zitrone_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2f301b94bd51cc406d0e61ddb7cdadcb4eade299bad7646e3c205c5099d59c7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1890_citrus_medica_var_sarcodactylis/small/2560px-Buddhas-Hand-Zitrone_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5be4b3c6417c233c9e7d9e1f6cda2e5e1ce470dc1f4f2b153c6cc25bfae31a1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1890_citrus_medica_var_sarcodactylis/thumbnail/2560px-Buddhas-Hand-Zitrone_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133450Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51c539a01285fd611816ca7d5ed8e9ef058b59a1f3c2a0faad868ad36ed8c9b3"
+      }
+    }
+  ],
+  "to": 1890,
+  "per_page": 30,
+  "current_page": 63,
+  "from": 1861,
+  "last_page": 337,
+  "total": 10102
+}

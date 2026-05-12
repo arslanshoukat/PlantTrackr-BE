@@ -1,0 +1,739 @@
+{
+  "data": [
+    {
+      "id": 1441,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Paramus'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Paramus",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1442,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Pullman'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pullman",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1442_buxus_sempervirens_pullman/og/27182607624_0242ffb1dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a4d9298ec298e1088fe8df8625f026dea014ae23e5407d43d82c1bd14529479",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1442_buxus_sempervirens_pullman/regular/27182607624_0242ffb1dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0087c6a3b5d219a21c6e574437fca7d328d3dd30e731362aafe875c5173a9e77",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1442_buxus_sempervirens_pullman/medium/27182607624_0242ffb1dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0b5dfeec9e9ed3ac21610115207652e05bff083a2b4fc74a34498915369b631",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1442_buxus_sempervirens_pullman/small/27182607624_0242ffb1dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4350feaedaa7b72f0cf85c2490703e355d9fdaac2525057f547580459ac97069",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1442_buxus_sempervirens_pullman/thumbnail/27182607624_0242ffb1dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60102cb34143769dd10f36b9ae807e214731ae29258328ceed8662dec6581656"
+      }
+    },
+    {
+      "id": 1443,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Rochester'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rochester",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1443_buxus_sempervirens_rochester/og/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b910dbd1d9ab56321883e86ccf0e838ca38100d76125b8ac4fc1dd4f9bae5dee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1443_buxus_sempervirens_rochester/regular/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca711ab242b16b3ebf83427549f902b2debc31dbb6d82b73437574aa6d882b7f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1443_buxus_sempervirens_rochester/medium/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47df3628cc01a016fc3756671197cc7023b34b4d8176c3a628c17d0fc5188382",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1443_buxus_sempervirens_rochester/small/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3864881cd77b9834b83de2c7b5101bfc93196e15a67a71fdab7e525875f2134b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1443_buxus_sempervirens_rochester/thumbnail/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42ef8da504573099ed0656779502fb47342dec7d733ebf18bdd13980e0a62f28"
+      }
+    },
+    {
+      "id": 1444,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Saint Genevieve'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Saint Genevieve",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1445,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Salicifolia'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Salicifolia",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1446,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Silver Beauty'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver Beauty",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1446_buxus_sempervirens_silver_beauty/og/1536px-Buxus_sempervirens_27Silver_Beauty27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9b976c9b90c0487e4a2b1b824ceb34cb4c44dc8d73a5e45ca88ea39e2167faf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1446_buxus_sempervirens_silver_beauty/regular/1536px-Buxus_sempervirens_27Silver_Beauty27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b85d9ae26630eb18bd89c31e155cc2ca0b68e2e51144277416cdf6a8bb727cb0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1446_buxus_sempervirens_silver_beauty/medium/1536px-Buxus_sempervirens_27Silver_Beauty27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6626308c11d46c35eac8056673fa721b4a15a1f0f1254bfd4c76c7edb2ccc7f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1446_buxus_sempervirens_silver_beauty/small/1536px-Buxus_sempervirens_27Silver_Beauty27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e98fb829ea1f5268a665f37b03603b295cb85e6cf847c448d281fc7e2cb7b0d8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1446_buxus_sempervirens_silver_beauty/thumbnail/1536px-Buxus_sempervirens_27Silver_Beauty27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=71980d1f8d0ddf53208b5f5e0f6d54afe34297dadd95ba0a57baf68eae010fc4"
+      }
+    },
+    {
+      "id": 1447,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Treska Gorge'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Treska Gorge",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1448,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Vardar Valley'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Vardar Valley",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1448_buxus_sempervirens_vardar_valley/og/1280px-Common_Boxwood_Buxus_sempervirens_27Vardar_Valley27_Leaves_Closeup_3008px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4bb342a54cfec116851a37b24cfcf5bbf58384ea7ab4cecb3847328f05cadafb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1448_buxus_sempervirens_vardar_valley/regular/1280px-Common_Boxwood_Buxus_sempervirens_27Vardar_Valley27_Leaves_Closeup_3008px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab3b991734514032cd6e3389b877954907b9dbe15df77382d7b1c94526dcd095",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1448_buxus_sempervirens_vardar_valley/medium/1280px-Common_Boxwood_Buxus_sempervirens_27Vardar_Valley27_Leaves_Closeup_3008px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f1fb34068e32efa85f159e4bf98d8328e469926a4a51145912b810e0f5885b9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1448_buxus_sempervirens_vardar_valley/small/1280px-Common_Boxwood_Buxus_sempervirens_27Vardar_Valley27_Leaves_Closeup_3008px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0886c4bc27abd318961df9f46cde02fd08da6cb21f41d37ae88cc7d167cfbaf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1448_buxus_sempervirens_vardar_valley/thumbnail/1280px-Common_Boxwood_Buxus_sempervirens_27Vardar_Valley27_Leaves_Closeup_3008px.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c4cbec00708a31c01d62f269bd4a18285acb337b8fc748baf013c35982a90fc"
+      }
+    },
+    {
+      "id": 1449,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Variegata'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegata",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1449_buxus_sempervirens_variegata/og/Buxus_sempervirens_Elegantissima_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75fc8c7ddea094139ef8c52cfd3917ac221e776e7ecdf4d2a6357e2c789d6666",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1449_buxus_sempervirens_variegata/regular/Buxus_sempervirens_Elegantissima_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4909555f89625d7246d36219e4c3c70ccd2fa8a8b945e4638b57929c8eb3093",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1449_buxus_sempervirens_variegata/medium/Buxus_sempervirens_Elegantissima_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51e7507ef7d903e51f41ca1bfaf378a28d197045715b36d5f8f7d94a5ad7371c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1449_buxus_sempervirens_variegata/small/Buxus_sempervirens_Elegantissima_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6113bfe1dedccd05ae5ebdf57c60917b552d70692bb0895cd80d343d751b7317",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1449_buxus_sempervirens_variegata/thumbnail/Buxus_sempervirens_Elegantissima_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce037977af453ac732a745e63a1dabf944bc8fe1e84610f477e206d2bab0ac40"
+      }
+    },
+    {
+      "id": 1450,
+      "common_name": "Korean boxwood",
+      "scientific_name": [
+        "Buxus sinica var. insularis"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. insularis",
+      "species_epithet": "sinica",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1450_buxus_sinica_var_insularis/og/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd87095c86efe01980a5b861a003d3e8721baf8bb08c118e5949db35a2b4fe94",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1450_buxus_sinica_var_insularis/regular/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20854cf31082de539f8c98875b877662e740d8d64509f305534dad56d6c4848f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1450_buxus_sinica_var_insularis/medium/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=066c5fa2819f6bfbd1e5bc1ed29b9b0bc948c04e1fa0faa69f1e25bf6cc21252",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1450_buxus_sinica_var_insularis/small/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7dec4f6f05255ccdd1d1fed077dad6096d5fbe102a35f078470252dd0cf0c9f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1450_buxus_sinica_var_insularis/thumbnail/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e739a305cc91bdf9cd1ab4ebc58eb4d560381929192adddfdead53f3364a2782"
+      }
+    },
+    {
+      "id": 1451,
+      "common_name": "Korean boxwood",
+      "scientific_name": [
+        "Buxus sinica var. insularis 'Tide Hill'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Tide Hill",
+      "variety": "var. insularis ",
+      "species_epithet": "sinica",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1451_buxus_sinica_var_insularis_tide_hill/og/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63a8e58711c4f7f062884f16e06af61d75aac5f4b8a6991aa05605a97ac10db7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1451_buxus_sinica_var_insularis_tide_hill/regular/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a333c9b2393881ab67b57452ca9787d5faf73fa8267c0c01082ab48d4756dee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1451_buxus_sinica_var_insularis_tide_hill/medium/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=101cd3f5003dbad1319db97bb514e90509bf19a1c7efcdcfc2b65aed0a9a41f5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1451_buxus_sinica_var_insularis_tide_hill/small/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c0f8dd78e36a1ea5c0caaa6f39a834fa0eaf53e39b564efb1a5bbc61e818348",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1451_buxus_sinica_var_insularis_tide_hill/thumbnail/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03293eb8107ae2382ae2d2bd20ebfab994b0838cdab10e59eff60eb6414365e2"
+      }
+    },
+    {
+      "id": 1452,
+      "common_name": "Korean boxwood",
+      "scientific_name": [
+        "Buxus sinica var. insularis 'Wintergreen'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wintergreen",
+      "variety": "var. insularis ",
+      "species_epithet": "sinica",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1452_buxus_sinica_var_insularis_wintergreen/og/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25f649ec6df49bfb912765376b6a9a4fa74801b7e7195c418db796d0e4f11a6d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1452_buxus_sinica_var_insularis_wintergreen/regular/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3eb337a25f850278d7658e783b482d8e875afdc3b4edbd2f1e998a80becbc790",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1452_buxus_sinica_var_insularis_wintergreen/medium/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1868cd68b21c157a2d19a8eb1a4bc390f2554ff14fd8a0c5b9b1dc2fe134fb35",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1452_buxus_sinica_var_insularis_wintergreen/small/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5a0474b86d48e6542ddb38c09f53cf9fb4c20735d6f99907b7322bacb0708cf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1452_buxus_sinica_var_insularis_wintergreen/thumbnail/28154974653_c7ea41a730_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4583b72bac5e1e8bcd0ef9b54c55c2d4b8951b5ce1182286ec20d64c594e3b48"
+      }
+    },
+    {
+      "id": 1453,
+      "common_name": "Carolina fanwort",
+      "scientific_name": [
+        "Cabomba caroliniana"
+      ],
+      "other_name": [],
+      "family": "Cabombaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "caroliniana",
+      "genus": "Cabomba",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1453_cabomba_caroliniana/og/8373721958_f89f623cb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bd23ec4ecca22af2fb7e98e716c9fe0b4c6780eb9125521592434a01f76593d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1453_cabomba_caroliniana/regular/8373721958_f89f623cb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7f85e9e18cea0712a1f8e780b217ab64654ddd6a631a81689bdfc7e6875e2f5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1453_cabomba_caroliniana/medium/8373721958_f89f623cb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a13751cda018e5d9627ab7126d5df98bb74fea6c2a1f5938290ac400f1266fc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1453_cabomba_caroliniana/small/8373721958_f89f623cb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=216b4c40f2e3fa57d0e75ea9cda50e2c71030f7a859516de754b2b641b2c8d2f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1453_cabomba_caroliniana/thumbnail/8373721958_f89f623cb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5b06337545e372119810c391375e4159676ab6ea4adab6957442ada32353c6a"
+      }
+    },
+    {
+      "id": 1454,
+      "common_name": "divi-divi",
+      "scientific_name": [
+        "Caesalpinia coriaria"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "coriaria",
+      "genus": "Caesalpinia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1454_caesalpinia_coriaria/og/49163015211_7d786aed50_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ea047359a8a634676a03f08cbbca2de7a5dd39fd3b4fae25787aeef5fce6270",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1454_caesalpinia_coriaria/regular/49163015211_7d786aed50_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83743dd2685c2db716d9280c76d2a86523e7d46b09905c7c9ed980507fafed16",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1454_caesalpinia_coriaria/medium/49163015211_7d786aed50_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=edeed2618543ac0dbe60d9923d8db84c65b88aaf5738784469681430b1de3635",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1454_caesalpinia_coriaria/small/49163015211_7d786aed50_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c36290984e619c1103703371fd7b6c78f59d0d089e449f438e3b4d40d123612",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1454_caesalpinia_coriaria/thumbnail/49163015211_7d786aed50_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e67cbc4dd277febcd60e70d73ebcec5e8c4ad4081011065feae301510bc7390"
+      }
+    },
+    {
+      "id": 1455,
+      "common_name": "poinciana",
+      "scientific_name": [
+        "Caesalpinia gilliesii"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gilliesii",
+      "genus": "Caesalpinia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1455_caesalpinia_gilliesii/og/27634406318_afd760c9ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af681a430665580cb12f947aa007754d1b50f70c2f994f84791f2b46d6df903f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1455_caesalpinia_gilliesii/regular/27634406318_afd760c9ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f01fbaa4c76efbdae2b6246a02494c4d8b74251a3daf6776752709146df32221",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1455_caesalpinia_gilliesii/medium/27634406318_afd760c9ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d901dca4dbbb50f53d6a608d1dfababbc210a4f05eaf1cdd4dbcd12608c1196d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1455_caesalpinia_gilliesii/small/27634406318_afd760c9ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78d7badfae649ca89f407c27f32ac2bd678cc2b486e5bda1b19b80b8a1107350",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1455_caesalpinia_gilliesii/thumbnail/27634406318_afd760c9ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=551bdcf246a4b6ec32d3ddc5975dcb8661d09296bc7a006dea2e7dfcb8f1e161"
+      }
+    },
+    {
+      "id": 1456,
+      "common_name": "pride of barbados",
+      "scientific_name": [
+        "Caesalpinia pulcherrima"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pulcherrima",
+      "genus": "Caesalpinia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1456_caesalpinia_pulcherrima/og/50103863477_43c1efeed3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec203aa908a9bf37b41a9e8de9cd9b6c467de3c3863a4ff708b7093c1ce90eee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1456_caesalpinia_pulcherrima/regular/50103863477_43c1efeed3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c65017a2b176345bd034267a25e7f5b5cf82580cca052565b4f48d4734d87ec",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1456_caesalpinia_pulcherrima/medium/50103863477_43c1efeed3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e06a1cb43b1ddc0c9a5e5893a635acb5c6598c5c752ffabc17766e9e178c723b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1456_caesalpinia_pulcherrima/small/50103863477_43c1efeed3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fea50a807a9cfe1160e7c69cda16d31efdee4e5e8711f76ee8308bb33d885c28",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1456_caesalpinia_pulcherrima/thumbnail/50103863477_43c1efeed3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f27cca1e434735bcc8542a6e9754fa4a6548a30e56ac551d08954d1b8e386da7"
+      }
+    },
+    {
+      "id": 1457,
+      "common_name": "angel wings",
+      "scientific_name": [
+        "Caladium bicolor"
+      ],
+      "other_name": [
+        "angel wings"
+      ],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bicolor",
+      "genus": "Caladium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1457_caladium_bicolor/og/25575875658_d782fb76f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fd65827a018a43bcd4c68d5946112860a3fd8075290152450bea4b09abba1f9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1457_caladium_bicolor/regular/25575875658_d782fb76f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afefe412a2e4b73bba7698bf7bbf5463b36cc95507cd73705fa98aac2ab2ac0a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1457_caladium_bicolor/medium/25575875658_d782fb76f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4639b2b3ef62cf59c854d20cd605e8b530d40b3937258c666dfa98e2d4b31a43",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1457_caladium_bicolor/small/25575875658_d782fb76f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32a4bebce0ef093821617894fae5d4a0543b608e4c97604485484e118d946063",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1457_caladium_bicolor/thumbnail/25575875658_d782fb76f1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=caaa62999decdb4e62998e4e1f099c8fbf9c62f041f389b20952596f82f6f0cf"
+      }
+    },
+    {
+      "id": 1458,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Caladium 'Burning Heart'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Burning Heart",
+      "variety": null,
+      "species_epithet": "'Burning",
+      "genus": "Caladium",
+      "default_image": null
+    },
+    {
+      "id": 1459,
+      "common_name": "feather reed grass",
+      "scientific_name": [
+        "Calamagrostis acutiflora"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "acutiflora",
+      "genus": "Calamagrostis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1459_calamagrostis_acutiflora/og/52274884374_bcae256ffb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c38364910c8a22738b720d87f2198913decd4743ff978b86a9225897bfbc3067",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1459_calamagrostis_acutiflora/regular/52274884374_bcae256ffb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a5cda5ea05a1d11fc6e12d87a8ac1c30c8ba4c6d8e45ae6f78a7dfeba9e1d9c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1459_calamagrostis_acutiflora/medium/52274884374_bcae256ffb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59827017c4c89ff3edbbd31474840ea2bd1307a5c9a8346645655f7e946fc3b9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1459_calamagrostis_acutiflora/small/52274884374_bcae256ffb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa2e5344dcf424cd393666a6b22cc4473a45acdbb62f361e3723d2660ceb1a73",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1459_calamagrostis_acutiflora/thumbnail/52274884374_bcae256ffb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0267dfb71279e64679e030c04e5297a82faa89736c93d517ea61e2e40d99e66"
+      }
+    },
+    {
+      "id": 1460,
+      "common_name": "feather reed grass",
+      "scientific_name": [
+        "Calamagrostis acutiflora 'Avalanche'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Avalanche",
+      "variety": null,
+      "species_epithet": "acutiflora",
+      "genus": "Calamagrostis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1460_calamagrostis_acutiflora_avalanche/og/52274621111_492bb59236_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61342bd407a1ee838fcce71edc3cf80d6a5cf91a3e68b8c7c7ca9e7cd9db7523",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1460_calamagrostis_acutiflora_avalanche/regular/52274621111_492bb59236_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=527ce0b2bbb76e49c6374b9d3e41836b75bd7a82cbf02169ca7ce3ec08576380",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1460_calamagrostis_acutiflora_avalanche/medium/52274621111_492bb59236_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=269a9550e457f27f829d921581b8cbaa9761fa18abbcdf89380215c55958802e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1460_calamagrostis_acutiflora_avalanche/small/52274621111_492bb59236_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63058b0cada6d70a7563dac9f83840bc5c50a061497edd73a9d36f5eb406539d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1460_calamagrostis_acutiflora_avalanche/thumbnail/52274621111_492bb59236_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d394e5af4eb5e29ebf8204f002b6db61dffecd425a00adbc19d1d4611a117933"
+      }
+    },
+    {
+      "id": 1461,
+      "common_name": "feather reed grass",
+      "scientific_name": [
+        "Calamagrostis acutiflora 'Karl Foerster'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Karl Foerster",
+      "variety": null,
+      "species_epithet": "acutiflora",
+      "genus": "Calamagrostis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1461_calamagrostis_acutiflora_karl_foerster/og/50480455463_202c4f63c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73438b4e96a9cdbb647c60b994a3d95fcff91d82f1f0d8875d965d03c04497bb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1461_calamagrostis_acutiflora_karl_foerster/regular/50480455463_202c4f63c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df990f2cd5f84bea05e8b7c4fc044233de77dc7491dc5ca58b2b7c159d0c9878",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1461_calamagrostis_acutiflora_karl_foerster/medium/50480455463_202c4f63c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79dccf785a20f4e077dfe4c7bceead5fc6d9940e1a6c9b539d1ba3f578dc590a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1461_calamagrostis_acutiflora_karl_foerster/small/50480455463_202c4f63c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01cc2d2e82fb8086eca5f5012a0bfa77c13fb1ce544d52c645f56462cd7ebac6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1461_calamagrostis_acutiflora_karl_foerster/thumbnail/50480455463_202c4f63c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecf32920100004466cd479c42328c6d325fd1aa2a802fb6f185844cde21c7a96"
+      }
+    },
+    {
+      "id": 1462,
+      "common_name": "feather reed grass",
+      "scientific_name": [
+        "Calamagrostis acutiflora 'Overdam'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Overdam",
+      "variety": null,
+      "species_epithet": "acutiflora",
+      "genus": "Calamagrostis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1462_calamagrostis_acutiflora_overdam/og/20610232731_65014bcb22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60a77ea55d3382325fdb03cde868f55a72b080ef0ef651aee1d9e2a59a1270d3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1462_calamagrostis_acutiflora_overdam/regular/20610232731_65014bcb22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae109cdb7b2b8a7f6a409802e7598e8681a90fb3f4f1bec4808ecf6a98e3ede1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1462_calamagrostis_acutiflora_overdam/medium/20610232731_65014bcb22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4308ae47cf5d1f1c32d3fcdbd161beafe68ce6d926c74003c4d2444e9e993348",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1462_calamagrostis_acutiflora_overdam/small/20610232731_65014bcb22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d3b30fd8ec3d9c7c1a55b5448ff40d9bb76172628395ba7cefb0728390475fb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1462_calamagrostis_acutiflora_overdam/thumbnail/20610232731_65014bcb22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3bd80a8dc5679eae207226846c96f52c831a740b56ecde91463370abf5c434c4"
+      }
+    },
+    {
+      "id": 1463,
+      "common_name": "reed grass",
+      "scientific_name": [
+        "Calamagrostis brachytricha"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "brachytricha",
+      "genus": "Calamagrostis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1463_calamagrostis_brachytricha/og/52387252870_3b93bf7c6a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d8d1291e6cad74b866554b786d2a8c0083e30ad654d73fccfed6ba04eb4ef5c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1463_calamagrostis_brachytricha/regular/52387252870_3b93bf7c6a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cfbe559278cea073b3bc3157bce6bd213600e5f7fd872e62fa3d8e063b5b3aa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1463_calamagrostis_brachytricha/medium/52387252870_3b93bf7c6a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d73a0776bb698b4b62e6efa1996ea6a64d9e5c8dce2152f8d86f296e84ec9438",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1463_calamagrostis_brachytricha/small/52387252870_3b93bf7c6a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20aa9cd44725840a148202bbbb52f242171c86272afe5b15b75eeb4399dcd73c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1463_calamagrostis_brachytricha/thumbnail/52387252870_3b93bf7c6a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4852b0a948249eca3d1d40a2515cb69fc0df6d5fbde7cb28fa7af3c960d249c7"
+      }
+    },
+    {
+      "id": 1464,
+      "common_name": "calamint",
+      "scientific_name": [
+        "Calamintha nepeta"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nepeta",
+      "genus": "Calamintha",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1464_calamintha_nepeta/og/35792660106_8364190ec3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d75edaff90db18a9e7719da59a87750eba1a39b90ce5042ed0405cb377df4f3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1464_calamintha_nepeta/regular/35792660106_8364190ec3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f7e671ed0c1796fc8235fba74dac4ec9dae7e6ecd00f90e287f53822e6c0641",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1464_calamintha_nepeta/medium/35792660106_8364190ec3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc0fec98fe594a0aa3ddb41e73a8d956f37846edd5a96227b5fe551eb32b0558",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1464_calamintha_nepeta/small/35792660106_8364190ec3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b64eda37149c924cfde3aa2fed1c4d08d9649131a67116e9ad25bdde0c78cf52",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1464_calamintha_nepeta/thumbnail/35792660106_8364190ec3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ad4d53a03d926d0dbff965af16608df1b1d6836d4d656038c3132462ef144af"
+      }
+    },
+    {
+      "id": 1465,
+      "common_name": "calamint",
+      "scientific_name": [
+        "Calamintha nepeta 'Montrose White'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Montrose White",
+      "variety": null,
+      "species_epithet": "nepeta",
+      "genus": "Calamintha",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1465_calamintha_nepeta_montrose_white/og/1456px-Calamintha_nepeta_kz4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4f5dae22672f0feb789d93a38293198815b759a789df266019495cf68c32430",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1465_calamintha_nepeta_montrose_white/regular/1456px-Calamintha_nepeta_kz4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec9802270cbab5f276005cedba8b4fa85afae691a2bf375123c76f5885238554",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1465_calamintha_nepeta_montrose_white/medium/1456px-Calamintha_nepeta_kz4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a197d4b97ee3d77db62038cada3d0cf61c5647992a313685708fbe783834d89a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1465_calamintha_nepeta_montrose_white/small/1456px-Calamintha_nepeta_kz4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b32ebe7c622f26d5f8fd3a76153a759a0c2345b2cd07c0e2d7724bf25b351ab2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1465_calamintha_nepeta_montrose_white/thumbnail/1456px-Calamintha_nepeta_kz4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a78adcc32474f18878c90e4d4e9cbe89055539b38b04cb15f4fdd9de607f6659"
+      }
+    },
+    {
+      "id": 1466,
+      "common_name": "calamint",
+      "scientific_name": [
+        "Calamintha nepeta subsp. nepeta"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nepeta",
+      "genus": "Calamintha",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1466_calamintha_nepeta_subsp_nepeta/og/28644415586_bb82e0eeda_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b44ff71607530534a2fb620ab5cd3278fff17bae87d2071146bcf96e56ee7bb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1466_calamintha_nepeta_subsp_nepeta/regular/28644415586_bb82e0eeda_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e154cab7201dc84072b78d93bd8d30824bf7e8c755feb6bc2ce177e29ade463d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1466_calamintha_nepeta_subsp_nepeta/medium/28644415586_bb82e0eeda_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09e4d1fdbd6ad6bf7de7ab67c00e4be56a160a97ba3771f34b8b55239ccc33a3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1466_calamintha_nepeta_subsp_nepeta/small/28644415586_bb82e0eeda_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=73cf2eafd3f6aae6023c5728068146db1f060d6f13d8284c2d206552b544bc0f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1466_calamintha_nepeta_subsp_nepeta/thumbnail/28644415586_bb82e0eeda_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=7184ebdd8358a5c0ccf5167f9ed3b1a0168122f08b919872715a8f4ce7763a6e"
+      }
+    },
+    {
+      "id": 1467,
+      "common_name": "Cumberland reed grass",
+      "scientific_name": [
+        "Calamovilfa arcuata"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arcuata",
+      "genus": "Calamovilfa",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1467_calamovilfa_arcuata/og/Calamovilfa_arcuata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9acb13d358c2dd1378aa3239565eea10384a6c2bc045c4a9ecf316aa9a99326",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1467_calamovilfa_arcuata/regular/Calamovilfa_arcuata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e55e85a8fb14c315a53f3ac32e7dfc292de7706f559344316283d1c2ede1772",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1467_calamovilfa_arcuata/medium/Calamovilfa_arcuata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0724562c0416b424cbe00d8a36d5b8ec55e8336a241ea9bef2099e1dd74e2f79",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1467_calamovilfa_arcuata/small/Calamovilfa_arcuata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da4d356d670a5db11ecbeea8921ff33d3c16754d5265ec85b72ff37e50b527a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1467_calamovilfa_arcuata/thumbnail/Calamovilfa_arcuata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0adcc582663eb1d8936c19b19bcf5f879d5e0f512bc0b20bcfa85383c072fca8"
+      }
+    },
+    {
+      "id": 1468,
+      "common_name": "orchid",
+      "scientific_name": [
+        "Calanthe 'Kozu Spice'"
+      ],
+      "other_name": [],
+      "family": "Orchidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kozu Spice",
+      "variety": null,
+      "species_epithet": "'Kozu",
+      "genus": "Calanthe",
+      "default_image": null
+    },
+    {
+      "id": 1469,
+      "common_name": "rattlesnake plant",
+      "scientific_name": [
+        "Calathea lancifolia",
+        "Goeppertia insignis"
+      ],
+      "other_name": [],
+      "family": "Marantaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lancifolia",
+      "genus": "Calathea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1469_calathea_lancifolia/og/3676781257_2e8730f471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b81c14ab4cff21e98f190e3ca25475c2bdd001fef52e57bda998b6ee14037f5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1469_calathea_lancifolia/regular/3676781257_2e8730f471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31acd21940fc283e41e1becf80befa6db0fde7e02c0c8be0fd94be77d60658dd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1469_calathea_lancifolia/medium/3676781257_2e8730f471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=747ca45c60010c1dd5ba54ea1f3609c5f7ade7bbd3ad3c60b020513d72bedfb0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1469_calathea_lancifolia/small/3676781257_2e8730f471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9956b8d609f2750d2079a24e2a4a1e97ac640275ac41282a165747170a3e58bc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1469_calathea_lancifolia/thumbnail/3676781257_2e8730f471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df145ef6595a31f6e7be698f073671f2ebd39dfe332f1fa3d992a0117bdd4dc9"
+      }
+    },
+    {
+      "id": 1470,
+      "common_name": "peacock plant",
+      "scientific_name": [
+        "Calathea makoyana"
+      ],
+      "other_name": [],
+      "family": "Marantaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "makoyana",
+      "genus": "Calathea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1470_calathea_makoyana/og/5455983461_9d5ac395aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0bf63cd5805336b49d88b2743ea749c4531be78dc83e128244b6d741aeb36e8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1470_calathea_makoyana/regular/5455983461_9d5ac395aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e162d315357160855d32a1d6551f975a7158540a4201f73987138bd00972784a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1470_calathea_makoyana/medium/5455983461_9d5ac395aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0dcc43d2bb63eddc116bc7f545bfa74d419758f64526a5b4cf9d72a224cfeb6e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1470_calathea_makoyana/small/5455983461_9d5ac395aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e016ecf753db500937956411f028cdcaa8b12834bdcf6c3761ab5393f98742f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1470_calathea_makoyana/thumbnail/5455983461_9d5ac395aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef344ffc9f9432fc12c330f9c9706155c127c4baaf6c380795f33ac7cfbf96cf"
+      }
+    }
+  ],
+  "to": 1470,
+  "per_page": 30,
+  "current_page": 49,
+  "from": 1441,
+  "last_page": 337,
+  "total": 10102
+}

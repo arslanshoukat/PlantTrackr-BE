@@ -1,0 +1,735 @@
+{
+  "data": [
+    {
+      "id": 1201,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Dangling Pearls'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dangling Pearls",
+      "variety": null,
+      "species_epithet": "'Dangling",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1202,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Emerald Glow'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Emerald Glow",
+      "variety": null,
+      "species_epithet": "'Emerald",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1203,
+      "common_name": "hybrid tuberous begonia",
+      "scientific_name": [
+        "Begonia FUNKY PINK"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "FUNKY",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1203_begonia_funky_pink/og/Begonia_CorallinaHybrids_PresidentCarnotInflorescenceA.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b952e46e0c22eaefdf112789f74963a3d1a7b1704ed86083d8a21c908842b8e6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1203_begonia_funky_pink/regular/Begonia_CorallinaHybrids_PresidentCarnotInflorescenceA.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fca12a70f1ba143aded4190c3e99c5dda2f50bb03e2c77564f6a17cc1a9f7683",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1203_begonia_funky_pink/medium/Begonia_CorallinaHybrids_PresidentCarnotInflorescenceA.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34305c6d965c77a0989d437d9caff19af019b6d0517d092111d31bb4dd70523d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1203_begonia_funky_pink/small/Begonia_CorallinaHybrids_PresidentCarnotInflorescenceA.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97d5d936dd486c47f49bb6caddc3272fa7465d0768dccaa0e35ad7cf0f90cd58",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1203_begonia_funky_pink/thumbnail/Begonia_CorallinaHybrids_PresidentCarnotInflorescenceA.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75666dd641e0800ae168bee2994d77e068f58250bdd8da93ab40868b3406b26c"
+      }
+    },
+    {
+      "id": 1204,
+      "common_name": "hardy begonia",
+      "scientific_name": [
+        "Begonia grandis"
+      ],
+      "other_name": [
+        "giant begonia"
+      ],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandis",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1204_begonia_grandis/og/50351525871_8929004bae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adc0f089a6089eb05113e82cab32b60799bcae054bbd8c97ba1780f0f67ed08c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1204_begonia_grandis/regular/50351525871_8929004bae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4129bee3db801b63a0306fec3e8a253a3d9b6d8f24e139f4f9bdf9f84b734e12",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1204_begonia_grandis/medium/50351525871_8929004bae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99fce9d51b6e2ab55bf3d4d81209b05ca723054b564f6539075f50c2b10c9002",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1204_begonia_grandis/small/50351525871_8929004bae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c2b0ef162673a04b52748ec158690aee2836d1cc94f67c3fb363dde480781e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1204_begonia_grandis/thumbnail/50351525871_8929004bae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5266c0d218b1ca4b533cccaf97ea0593dba346460133b601f137b2df49fd2b37"
+      }
+    },
+    {
+      "id": 1205,
+      "common_name": "hardy begonia",
+      "scientific_name": [
+        "Begonia grandis subsp. evansiana"
+      ],
+      "other_name": [
+        "giant begonia"
+      ],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandis",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1205_begonia_grandis_subsp_evansiana/og/3970623217_612770362c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ba398c77933a39ab525b75035d35dd47da626d5ee9d087cddb02a5ba5d99eed",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1205_begonia_grandis_subsp_evansiana/regular/3970623217_612770362c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faf047042f510d83b92f88e7b2f8ba34963e5eeec3a9d08818413cdefe247ee2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1205_begonia_grandis_subsp_evansiana/medium/3970623217_612770362c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba7617b65c592f964324da8c7c7e4a02e9186a2c26ada4a8524380790560bdeb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1205_begonia_grandis_subsp_evansiana/small/3970623217_612770362c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3bf3df8c9aca86f1bf552ec9851a885248fe7a4c7dec53634eb35a9cb6872df",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1205_begonia_grandis_subsp_evansiana/thumbnail/3970623217_612770362c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7dfa83fa930f89dfcdbfcda928a438511690fe63ced2528d6a00880cb9dea22"
+      }
+    },
+    {
+      "id": 1206,
+      "common_name": "hardy begonia",
+      "scientific_name": [
+        "Begonia grandis subsp. evansiana 'Alba'"
+      ],
+      "other_name": [
+        "giant begonia"
+      ],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Alba",
+      "variety": null,
+      "species_epithet": "grandis",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1207,
+      "common_name": "hardy begonia",
+      "scientific_name": [
+        "Begonia grandis 'Wildwood Premier'"
+      ],
+      "other_name": [
+        "giant begonia"
+      ],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wildwood Premier",
+      "variety": null,
+      "species_epithet": "grandis",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1208,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Green Gold'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Gold",
+      "variety": null,
+      "species_epithet": "'Green",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1208_begonia_green_gold/og/Begonia_28Rex-hybrid29_27Merry_Christmas27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31f3ec9801c21f83f0c39c82fb3e45d4fb88fcbe269283725469d8c0d8349874",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1208_begonia_green_gold/regular/Begonia_28Rex-hybrid29_27Merry_Christmas27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aed4555394af267c0fccd345789e2655c06ed0550c6e14af76f23c34cad0292d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1208_begonia_green_gold/medium/Begonia_28Rex-hybrid29_27Merry_Christmas27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da39cd9e652245ad4611c40b3cc2377a4404a1ab4b80d92c754f1a5ef512e704",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1208_begonia_green_gold/small/Begonia_28Rex-hybrid29_27Merry_Christmas27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c02dc4b5f02eda22335501cc8c23ca49a69ac86f732231b075e83772ff5aed5a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1208_begonia_green_gold/thumbnail/Begonia_28Rex-hybrid29_27Merry_Christmas27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5db9fe3ad3dbec06873d55e709b880da380adbc9094d207fef2f73555e6e112"
+      }
+    },
+    {
+      "id": 1209,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Gryphon'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gryphon",
+      "variety": null,
+      "species_epithet": "'Gryphon'",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1209_begonia_gryphon/og/9656051530_21f82c3dc7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19593bda4385447865241e552b1526881f92f4f58cc85a5d448d1ebcd6bd2024",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1209_begonia_gryphon/regular/9656051530_21f82c3dc7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8db1ffa2fb2a87c213ae3263e10bcdc9706327c6a5ad4308f13e3e4c8bba361",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1209_begonia_gryphon/medium/9656051530_21f82c3dc7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09d2831a900171942545cd0fdbb28922df8d55fef3c749f5408e7d7fd7a25403",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1209_begonia_gryphon/small/9656051530_21f82c3dc7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88fbeb7ceb1ee12e95238a3736c866b7270b6a14c3f8a28f44eaec9536ae6b37",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1209_begonia_gryphon/thumbnail/9656051530_21f82c3dc7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08443cd4403fbafb4f6a823249cdfcf232d253f926f3778659e86dbe3758694c"
+      }
+    },
+    {
+      "id": 1210,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Lime Royale'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lime Royale",
+      "variety": null,
+      "species_epithet": "'Lime",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1211,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Martha Stewart'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Martha Stewart",
+      "variety": null,
+      "species_epithet": "'Martha",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1211_begonia_martha_stewart/og/52599838828_d48aa4283c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ff879cef542cc75a0d3360440450980c2ad50000de87c5df15de35779efe564",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1211_begonia_martha_stewart/regular/52599838828_d48aa4283c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90835457adc69ce47e51ca382e6f97dae66f48303373a6bfd518343f889695d2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1211_begonia_martha_stewart/medium/52599838828_d48aa4283c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92d3c9a05c04698eec9e0a477672af3c1d264bfce4f0f7022a3a8246c1d1c3d4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1211_begonia_martha_stewart/small/52599838828_d48aa4283c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d08511f3507352a47113935942fb3e4f3a787950402ce49d595227b8b24bdbd7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1211_begonia_martha_stewart/thumbnail/52599838828_d48aa4283c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b82968bb748ed970ef94ae46d610d518e9695a0263297f2e689f8337ff4fc622"
+      }
+    },
+    {
+      "id": 1212,
+      "common_name": "iron cross begonia",
+      "scientific_name": [
+        "Begonia masoniana"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "masoniana",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1212_begonia_masoniana/og/29865980861_27d35f6447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3971a08f9c7207daea9afa45b61130dc0db64806503e73e9e51d34c0191a26c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1212_begonia_masoniana/regular/29865980861_27d35f6447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b820013599b71e2fd7873963fbf624e0f7d8a4e551429d832927db67eaec884",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1212_begonia_masoniana/medium/29865980861_27d35f6447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec004a0ca81463013ecfce1d00d7c8b8e4c4a05360baf7a568c68f476a0571e8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1212_begonia_masoniana/small/29865980861_27d35f6447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7745735d73c7dbf399a8a5b7c4b8dd8381fac34e99206b274521372512e187f3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1212_begonia_masoniana/thumbnail/29865980861_27d35f6447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f39eff74c831a61bd9fe5bd8da57b7841644294773039df07b860fc6f4d4f64"
+      }
+    },
+    {
+      "id": 1213,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Penny Lahn'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Penny Lahn",
+      "variety": null,
+      "species_epithet": "'Penny",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1213_begonia_penny_lahn/og/52496552436_073086053b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b5b5dc18bdc9d86a1aa70f12c0dae10017d3a0f4e1cadbd73565f51cd88f1f9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1213_begonia_penny_lahn/regular/52496552436_073086053b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b18938e801515700b62b8b1cf362c1b1cd419d99df143b016834f13d76d1a656",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1213_begonia_penny_lahn/medium/52496552436_073086053b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f84fc7cff5dba85f85ff9637b8f832f91752878250d3db8d4eaa6dbb282e6a4a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1213_begonia_penny_lahn/small/52496552436_073086053b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc4351e178f7199c3d174df3949dad719d85c6c087c63115dff6985ba04f64f1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1213_begonia_penny_lahn/thumbnail/52496552436_073086053b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d686ff768ba0a479d3016518949cee65cdb49de81bdd7f4d257027d9127238e9"
+      }
+    },
+    {
+      "id": 1214,
+      "common_name": "rex begonia",
+      "scientific_name": [
+        "Begonia rex-cultorum"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rex-cultorum",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1214_begonia_rex-cultorum/og/28485232700_2b71265572_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e0c350a72b9b9a260afaacb5764c6bb53e52acecb6b7fce184d5a02922a6c34",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1214_begonia_rex-cultorum/regular/28485232700_2b71265572_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=059969f1016ca89d0f6644d2d0897573f0218cdff21447b6731f9eedd82619f1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1214_begonia_rex-cultorum/medium/28485232700_2b71265572_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4decfe1046b08aeeeeca10eacd0500a50ce64d83b76dceaa2331423f6552f1c1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1214_begonia_rex-cultorum/small/28485232700_2b71265572_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f92a33cbac2217dea48da42659aeb94652808f585306edd966245976f4937c1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1214_begonia_rex-cultorum/thumbnail/28485232700_2b71265572_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27a7fd2849544fcf46b49b43af7d57799296c13bb4ffa842789cfc6526efad66"
+      }
+    },
+    {
+      "id": 1215,
+      "common_name": "rex begonia",
+      "scientific_name": [
+        "Begonia rex-cultorum 'Super Curl'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Super Curl",
+      "variety": null,
+      "species_epithet": "rex-cultorum",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1215_begonia_rex-cultorum_super_curl/og/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=758835862e0382fa5b09c35c52b3875859d16a1fb2e05725a4524cf81a459a1f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1215_begonia_rex-cultorum_super_curl/regular/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4bb7a248c7dc590780aab86642e66dfa3fc68f704aaac448c711e215f4bb73c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1215_begonia_rex-cultorum_super_curl/medium/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f827117cac0aa5cbd2d89c6b84791c6a34fe0b19b788a1891015e866fab2d59e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1215_begonia_rex-cultorum_super_curl/small/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5f3a44d69d361509cb3c5f28ead2063b6357ba09d30b41b7f84ce9167fbe0cc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1215_begonia_rex-cultorum_super_curl/thumbnail/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faaf17c64453eb549cbc5f00f8036eb65a8faa9b1deba2193e9babac37b6dfaa"
+      }
+    },
+    {
+      "id": 1216,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'River Nile'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "River Nile",
+      "variety": null,
+      "species_epithet": "'River",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1216_begonia_river_nile/og/48273820461_444a667bea_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11ac1732e76c74bcb5f3ab7d56db4f4350d27781d7f2a3e0d7213a57ca43e500",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1216_begonia_river_nile/regular/48273820461_444a667bea_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3416813ba9b56695ff65eb837b6294c91f42b18b557198ea2b6b3981e7e3c645",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1216_begonia_river_nile/medium/48273820461_444a667bea_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70d6cff503adb32e52bdc9dacc1d922d8af8e433d05aedac25c6e87999efb929",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1216_begonia_river_nile/small/48273820461_444a667bea_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad2e8f86e6b01924ec68358efeab16898ed1a3f05c0eb23207e4ecea850946e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1216_begonia_river_nile/thumbnail/48273820461_444a667bea_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d898ec7b573c5b6fba8cea8599d9f6736400c18ada3266fd5fdb83d5ebf0df1"
+      }
+    },
+    {
+      "id": 1217,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia (Semperflorens Cultorum Group)"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(Semperflorens",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1217_begonia_semperflorens_cultorum_group/og/28769541485_d149269ecc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04cedce5a2c77e9c7ef77c3123045d8a0425965eeb562f55bed63a3180c792b1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1217_begonia_semperflorens_cultorum_group/regular/28769541485_d149269ecc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=add7d1af1683f6ff01db45accd03855dcaccb0a9261e7801278f66920d103456",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1217_begonia_semperflorens_cultorum_group/medium/28769541485_d149269ecc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8858d3f657b5e8451c71405170916184e0af8f71531ce48399c5f1569f4b3d54",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1217_begonia_semperflorens_cultorum_group/small/28769541485_d149269ecc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4019ed2a7199916e0a57bf8f2325fe1b61ac0d49e89375c5c5647b4232751556",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1217_begonia_semperflorens_cultorum_group/thumbnail/28769541485_d149269ecc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eeb9f574706da3deddce4e1b8373c976169185acafb711edac8fd38043ee2e43"
+      }
+    },
+    {
+      "id": 1218,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia semperflorens 'Senator Deep Rose'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Senator Deep Rose",
+      "variety": null,
+      "species_epithet": "semperflorens",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1218_begonia_semperflorens_senator_deep_rose/og/8884235929_8f2eaa2082_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d5921ba9e11564984859d996b9d6f37471e4e529042a19f12b9ea14d48166d1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1218_begonia_semperflorens_senator_deep_rose/regular/8884235929_8f2eaa2082_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed01946e5dfcc430952fdb1d470a58959cd069c1ea513a787d94158f1f0e8019",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1218_begonia_semperflorens_senator_deep_rose/medium/8884235929_8f2eaa2082_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc8e81ae33937b6f347d422108d89055fc53a82a228f47d0134f825c40e18a03",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1218_begonia_semperflorens_senator_deep_rose/small/8884235929_8f2eaa2082_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32b977b5571bdcdd88bb710db1365b75dea26db59f0bbaf9a66809901615230a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1218_begonia_semperflorens_senator_deep_rose/thumbnail/8884235929_8f2eaa2082_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7511114da4b8a631240571426b87ec763b19b02d5b801b291fdca18742ae23b6"
+      }
+    },
+    {
+      "id": 1219,
+      "common_name": "wax begonia",
+      "scientific_name": [
+        "Begonia semperflorens-cultorum 'Harmony Scarlet'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Harmony Scarlet",
+      "variety": null,
+      "species_epithet": "semperflorens-cultorum",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1219_begonia_semperflorens-cultorum_harmony_scarlet/og/51577380672_f496c3f7c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13dc8afc887479438b942be87cf600d486cfda359e82271f7e673a1672fd79a9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1219_begonia_semperflorens-cultorum_harmony_scarlet/regular/51577380672_f496c3f7c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=794a082750ea7facd11b3cef7348e8f649f30c1f14651cd35c617cd77de1c8b1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1219_begonia_semperflorens-cultorum_harmony_scarlet/medium/51577380672_f496c3f7c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37cf9a398e142e550ed166e932913e39d2be2a759e5cb2a462aae6354b959f38",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1219_begonia_semperflorens-cultorum_harmony_scarlet/small/51577380672_f496c3f7c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6abb512a99759f1117b39314b5611a3a07e733f05441f6082b391991effcc42",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1219_begonia_semperflorens-cultorum_harmony_scarlet/thumbnail/51577380672_f496c3f7c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bba5eb6752b19684e01763f8bb47800149425b076cd2db253eb4d22825848459"
+      }
+    },
+    {
+      "id": 1220,
+      "common_name": "angelwing begonia",
+      "scientific_name": [
+        "Begonia 'Sinbad'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sinbad",
+      "variety": null,
+      "species_epithet": "'Sinbad'",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1220_begonia_sinbad/og/3789073932_9453547ff0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f75dd3131b1d20fdcf42eee563f4834056c57c3fa9400ac4130744504cd8e7a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1220_begonia_sinbad/regular/3789073932_9453547ff0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4da48c222356d2823b8834e8f49eb9ffad1f17e4bca1d1c60f688c24a2a1c4e5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1220_begonia_sinbad/medium/3789073932_9453547ff0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32840b00f7ab9dc7a676b726595aaac446071114e6b128fa2a248b8a3895f01c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1220_begonia_sinbad/small/3789073932_9453547ff0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=924dc8341291748afb840e7fb3b5ecfa1e89701d3f0f31981084965e14ff4d30",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1220_begonia_sinbad/thumbnail/3789073932_9453547ff0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91e5de1c2c2b5bb1fb789c6685feee4610e797490436dad7eca047393f5c2715"
+      }
+    },
+    {
+      "id": 1221,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia 'Solar Flare'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Solar Flare",
+      "variety": null,
+      "species_epithet": "'Solar",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1222,
+      "common_name": "angelwing begonia",
+      "scientific_name": [
+        "Begonia 'Sophia'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sophia",
+      "variety": null,
+      "species_epithet": "'Sophia'",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1222_begonia_sophia/og/Begonia_27Sophie_CC3A9cile27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c413d560a039c0ca516af30316bda09164b80697fe4b16f11aba8f6e30087b55",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1222_begonia_sophia/regular/Begonia_27Sophie_CC3A9cile27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83e1c2fdecddbdac47fae7d895bf36034a2fe1b4496b42455482b5fc6dc430a6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1222_begonia_sophia/medium/Begonia_27Sophie_CC3A9cile27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f452a96fa3141327ea0a253f88a3cf5e886f319f1a0ae0ae307fd80b58e9839",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1222_begonia_sophia/small/Begonia_27Sophie_CC3A9cile27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c86a30a08d828555a1079a235a24e10ff13627e279888c7ba9edaec219f9d7ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1222_begonia_sophia/thumbnail/Begonia_27Sophie_CC3A9cile27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6de96547f4777ad719012d92fe810862a8970207da98a5bd9b2c37fb57df07e1"
+      }
+    },
+    {
+      "id": 1223,
+      "common_name": "hybrid tuberous begonia",
+      "scientific_name": [
+        "Begonia tuberhybrida 'Jurassic Pink Splash'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jurassic Pink Splash",
+      "variety": null,
+      "species_epithet": "tuberhybrida",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1223_begonia_tuberhybrida_jurassic_pink_splash/og/22656824786_be81bc2887_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad185c3503a44235242f981987b18103126723e245cd30f329e7b14fb87a4825",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1223_begonia_tuberhybrida_jurassic_pink_splash/regular/22656824786_be81bc2887_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee5992ec86e054089d4acc6aca8797dc762e4f934571b0dc4496bcbfd849ad2e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1223_begonia_tuberhybrida_jurassic_pink_splash/medium/22656824786_be81bc2887_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f5abcf4a7387d7d53b6ccbf09e0d32b853847a850e889c6ab06143980d4cf66",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1223_begonia_tuberhybrida_jurassic_pink_splash/small/22656824786_be81bc2887_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb64688fcef7617403f4ddc49daaf48bd0a9213e78dcfa4d893fac165e7e2a96",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1223_begonia_tuberhybrida_jurassic_pink_splash/thumbnail/22656824786_be81bc2887_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a60db1d9085ed3317556e576b69ee8e23a9d210807c364d0f9612aa1852a1b6"
+      }
+    },
+    {
+      "id": 1224,
+      "common_name": "hybrid tuberous begonia",
+      "scientific_name": [
+        "Begonia tuberhybrida 'Jurassic Silver Swirl'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jurassic Silver Swirl",
+      "variety": null,
+      "species_epithet": "tuberhybrida",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1224_begonia_tuberhybrida_jurassic_silver_swirl/og/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43118c34406a6534754dd901b4641ec34fbebad7bd1db8268f3fc852beb5894c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1224_begonia_tuberhybrida_jurassic_silver_swirl/regular/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=191d15eeabf4e284d7aeda2194bd5db7ea599587203351f1fe5524b4131d0566",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1224_begonia_tuberhybrida_jurassic_silver_swirl/medium/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e022cf5bbc0505345a949c867008c51db8b26ddd9d1ce91eeed96e40737ba7b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1224_begonia_tuberhybrida_jurassic_silver_swirl/small/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0e75e50d7738bc97934a23b2b0cd792430b3851375950cf697646709bc6f258",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1224_begonia_tuberhybrida_jurassic_silver_swirl/thumbnail/28152488224_06e2aca626_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9236cea1dd0650e111d5c6390479137df70ab0f3e66dc1326c4f99289fc693f"
+      }
+    },
+    {
+      "id": 1225,
+      "common_name": "begonia",
+      "scientific_name": [
+        "Begonia tuberosa 'Fortune Peach Shades'"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fortune Peach Shades",
+      "variety": null,
+      "species_epithet": "tuberosa",
+      "genus": "Begonia",
+      "default_image": null
+    },
+    {
+      "id": 1226,
+      "common_name": "hybrid tuberous begonia",
+      "scientific_name": [
+        "Begonia (Tuberosa Group)"
+      ],
+      "other_name": [],
+      "family": "Begoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(Tuberosa",
+      "genus": "Begonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1226_begonia_tuberosa_group/og/Begonia_x_tuberhybrida_1005Pink1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5dddf8ab6e5c8d1cc2e64cd6ddda08c22d1628032d9019f8dee3e66cf0cf87a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1226_begonia_tuberosa_group/regular/Begonia_x_tuberhybrida_1005Pink1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74219dc6433989c42003d1df4908ad8169b8c134a00a39d6f900ac90e9acc06c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1226_begonia_tuberosa_group/medium/Begonia_x_tuberhybrida_1005Pink1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88d59c26330809269294737a9d04d92f69bc1c2ae95870bcb6718f8792220bc5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1226_begonia_tuberosa_group/small/Begonia_x_tuberhybrida_1005Pink1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97453c3ba7c388c715871dde1741743cf2121a22073922c9ee3d725aa6ed2cc2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1226_begonia_tuberosa_group/thumbnail/Begonia_x_tuberhybrida_1005Pink1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c68e48e8e16931ab7e807249a1f17a082263bcc1ba8bad072f963d915a4a1c4"
+      }
+    },
+    {
+      "id": 1227,
+      "common_name": "English daisy",
+      "scientific_name": [
+        "Bellis perennis"
+      ],
+      "other_name": [
+        "English Daisy"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "perennis",
+      "genus": "Bellis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1227_bellis_perennis/og/52596198660_443c34ed63_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b949d11a08bddbf55b7c44cd26c66ebd3e223d6cf0c94a8243525757b542837a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1227_bellis_perennis/regular/52596198660_443c34ed63_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf33799b948a2ee89f9bce0d982983433b3123838ca29d5e39eb6d2d7445ec7b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1227_bellis_perennis/medium/52596198660_443c34ed63_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a0cc59596ad0ae1495d7b9196532490158de44166695645daf298bf5bf8fdcf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1227_bellis_perennis/small/52596198660_443c34ed63_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bda3a715f310f529e63818a64bacc18cb15c2dbccdf1cbc0045b4087a31908ed",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1227_bellis_perennis/thumbnail/52596198660_443c34ed63_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37d56db11e7dddc2a1cef8ed512950a510e914f25b221c8c3801778296d96dd3"
+      }
+    },
+    {
+      "id": 1228,
+      "common_name": "English daisy",
+      "scientific_name": [
+        "Bellis perennis BELLISSIMA RED"
+      ],
+      "other_name": [
+        "English Daisy"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "perennis",
+      "genus": "Bellis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1228_bellis_perennis_bellissima_red/og/daisies-red-flowers-spring-garden-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb9da8f3b38679fc53be59fdac8026dd44eb518222a9f7c0d0ab375e6cf5d681",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1228_bellis_perennis_bellissima_red/regular/daisies-red-flowers-spring-garden-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07fe35720dcf832595fb56e2b986b532816a41315ff096a459bf78af68f15089",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1228_bellis_perennis_bellissima_red/medium/daisies-red-flowers-spring-garden-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64f48834c1b746b4d30016ace5a2bd8bfedcb9e237372b4d1e9be9340bc6f441",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1228_bellis_perennis_bellissima_red/small/daisies-red-flowers-spring-garden-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1b31f6402f999aedb4b99beecd043690f94d7ed9f71561f93dbe7cade235f3f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1228_bellis_perennis_bellissima_red/thumbnail/daisies-red-flowers-spring-garden-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d1b7fb675eb741d6e933f77703e9a24b62c18232b213bf0c9f80777fb950b03"
+      }
+    },
+    {
+      "id": 1229,
+      "common_name": "wax gourd",
+      "scientific_name": [
+        "Benincasa hispida"
+      ],
+      "other_name": [],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hispida",
+      "genus": "Benincasa",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1229_benincasa_hispida/og/14397805714_f84f9abde5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8c7b1346d2f0c9d2b41332ca286fdb7fd29719c8e1f63486ea39002f7f8b008"
+      }
+    },
+    {
+      "id": 1230,
+      "common_name": "holly-leaved barberry",
+      "scientific_name": [
+        "Berberis aquifolium"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "aquifolium",
+      "genus": "Berberis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1230_berberis_aquifolium/og/51093554136_76d8dd16c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=26c51a64ec3dbe626628407fc9d1c5db3cd93fa7341dd7cd9e94b71498c8cd63",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1230_berberis_aquifolium/regular/51093554136_76d8dd16c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcb19ecc2afd1eb43e35384cbdf6818dbe0e1400b118b6c2169e721a24cb82af",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1230_berberis_aquifolium/medium/51093554136_76d8dd16c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02f3e8330dae3a6ad5e2455eb625f9f8dc78c60567e397247cf27cda0a385a59",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1230_berberis_aquifolium/small/51093554136_76d8dd16c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2d550626fb14f8251cc6fc65a915bbfd3de94bff2bf13e65d5989a6ecf3e86b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1230_berberis_aquifolium/thumbnail/51093554136_76d8dd16c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b90d24a4f449969210486df3795a101c0fa9200a35682fd7c9b8d541715f80ea"
+      }
+    }
+  ],
+  "to": 1230,
+  "per_page": 30,
+  "current_page": 41,
+  "from": 1201,
+  "last_page": 337,
+  "total": 10102
+}

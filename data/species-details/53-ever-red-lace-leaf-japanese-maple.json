@@ -1,0 +1,119 @@
+{
+  "id": 53,
+  "common_name": "Ever Red Lace-Leaf Japanese Maple*",
+  "scientific_name": [
+    "Acer palmatum 'Ever Red'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Ever Red",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 15,
+      "max_value": 15,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=53&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=53&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"2-3\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "leaves",
+      "color": [
+        "red-white"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "red"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=53&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "High",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "TheEver Red Lace-Leaf Japanese Maple (Acer palmatum 'Ever Red') offers a stunning array of colour, from fiery oranges and reds in the summer through to brilliant scarlets and russets in the fall. Its vibrant foliage is sure to catch the eye of any passer-by, and its delicate 'lace-like' leaves add an extra dimension of beauty to any garden. When grown in a sheltered location, theEver Red Lace-Leaf Japanese Maple is incredibly low maintenance and requires minimal pruning to thrive. Enjoy this species as a bright and bold statement piece in any garden space.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/53_acer_palmatum_ever_red/og/9651313679_caf5a0d447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f024ee133f65006af310fef037ac93be011875b1755e57ef525f4d6a77ea0d00",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/53_acer_palmatum_ever_red/regular/9651313679_caf5a0d447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02bbfaa6b3fe735324f545efb2a136a568359e2c6dcb820242e05c9f03e1edbc",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/53_acer_palmatum_ever_red/medium/9651313679_caf5a0d447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac6789702050970fff5ece13dd6c5fb17289238015d5ee00d4c9830652dc8d96",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/53_acer_palmatum_ever_red/small/9651313679_caf5a0d447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ceae8b7249d2c0cba1b2cc7ebca5e5c2978b0d7103b831ad7c1df0e10c48970",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/53_acer_palmatum_ever_red/thumbnail/9651313679_caf5a0d447_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff97aa07751d67bf3664173cb0c097c68032562d22e82076dab88d1aa830f25b"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

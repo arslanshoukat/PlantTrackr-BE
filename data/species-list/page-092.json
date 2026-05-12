@@ -1,0 +1,759 @@
+{
+  "data": [
+    {
+      "id": 2731,
+      "common_name": "eastern Cape blue cycad",
+      "scientific_name": [
+        "Encephalartos horridus"
+      ],
+      "other_name": [],
+      "family": "Zamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "horridus",
+      "genus": "Encephalartos",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2731_encephalartos_horridus/og/24414094554_41ff99f331_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b161131d389e089fedf84d70b4fcf7c0c95a0c4c839c4904853c00cf9bc6ab1f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2731_encephalartos_horridus/regular/24414094554_41ff99f331_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca9135dafc4dc067b66d08d963ff0d87070c5022bfe566537dffba259b555dc7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2731_encephalartos_horridus/medium/24414094554_41ff99f331_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=134c8c30c0ae7c7eaf98a5d6c8de92598c5249a9d446c9b753387d7ab18fb72c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2731_encephalartos_horridus/small/24414094554_41ff99f331_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=009705c19136ce04eced5c24099858e9987808869ac903b784b2fa072143215c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2731_encephalartos_horridus/thumbnail/24414094554_41ff99f331_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=260f18809398c953471140fd597d16539bb4e4f8e3327fdb1720d1864d52ffb9"
+      }
+    },
+    {
+      "id": 2732,
+      "common_name": "false rue anemone",
+      "scientific_name": [
+        "Enemion biternatum"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "biternatum",
+      "genus": "Enemion",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2732_enemion_biternatum/og/52350986618_b1e726123d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94e4e2a86b19a11a166b5dfc0a70d2a382da41f380f0d2ba46ce0c0855467e04",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2732_enemion_biternatum/regular/52350986618_b1e726123d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=836117d5385a8d40ef99ec601a8b439a0007d5a9c6994f7df0ddcbd490edb2a9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2732_enemion_biternatum/medium/52350986618_b1e726123d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8821e06dc37065863248d857dfa9cfd5056147ef9e63856e9aa9b4747cc2b938",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2732_enemion_biternatum/small/52350986618_b1e726123d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a7b50d8d6846810f5b9760ca9442f814f8d4865aea24f19ed7ba33c030d60e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2732_enemion_biternatum/thumbnail/52350986618_b1e726123d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be681f6b27e5bea7b3e22b1d7fd1f95bb03532ce639c3447da58af7bf8ed9011"
+      }
+    },
+    {
+      "id": 2733,
+      "common_name": "furin-tsutsuji",
+      "scientific_name": [
+        "Enkianthus campanulatus"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "campanulatus",
+      "genus": "Enkianthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2733_enkianthus_campanulatus/og/16765477093_b5690ae69d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=122aa4a472b3e3b6a844713e2db0b4dfdf4e8e39494cf5dd10293ff34c377398",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2733_enkianthus_campanulatus/regular/16765477093_b5690ae69d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=563e98fb3683a0586aa35e9baf07c1ec53862093bf400c63d6a31bb815eff976",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2733_enkianthus_campanulatus/medium/16765477093_b5690ae69d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d44d570b10618dd661976f9c12dfed2b023f79d3ceb5d5c5513112c04a0d5937",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2733_enkianthus_campanulatus/small/16765477093_b5690ae69d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b192dc664a4961ae854a39fec01cab4fb34d41fe9ba141736e00cf9ccd7d15e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2733_enkianthus_campanulatus/thumbnail/16765477093_b5690ae69d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=477dcc378abc98ff8152255c245db73ddce17e22db31788f67dd2ae7a707af29"
+      }
+    },
+    {
+      "id": 2734,
+      "common_name": "furin-tsutsuji",
+      "scientific_name": [
+        "Enkianthus campanulatus 'Showy Lantern'"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Showy Lantern",
+      "variety": null,
+      "species_epithet": "campanulatus",
+      "genus": "Enkianthus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2734_enkianthus_campanulatus_showy_lantern/og/Enkianthus_campanulatus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cfc2b6c893eee9b5ae1dfc7298c3314db8d9d51a7493e510e44b34d1fd0be37f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2734_enkianthus_campanulatus_showy_lantern/regular/Enkianthus_campanulatus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05e27ba337a0ff016cf35cf55f211ab50ee4f475c47bf901bf5b0bca3f2671c2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2734_enkianthus_campanulatus_showy_lantern/medium/Enkianthus_campanulatus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52a2c99ae49ebfb97d4c6a95fc465851e0b62f1febc0f802b7e695b1a5a0fd6f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2734_enkianthus_campanulatus_showy_lantern/small/Enkianthus_campanulatus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22fa8efb6ee85c717977aac9a8c97ca0781480a23750271d192ea5ca2cd94901",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2734_enkianthus_campanulatus_showy_lantern/thumbnail/Enkianthus_campanulatus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f943ec094abc37296e676302ce3048fcf2033899cb18a50784aa1c353656bd4"
+      }
+    },
+    {
+      "id": 2735,
+      "common_name": "redvein enkianthus",
+      "scientific_name": [
+        "Enkianthus campanulatus var. sikokianus"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. sikokianus",
+      "species_epithet": "campanulatus",
+      "genus": "Enkianthus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2735_enkianthus_campanulatus_var_sikokianus/og/2560px-Enkianthus_sikokianus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c89374d916fd16ab36fe1ef62d8e1c626339da2119be3c13b6987815adf7e06d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2735_enkianthus_campanulatus_var_sikokianus/regular/2560px-Enkianthus_sikokianus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faff6cdd128347c08471d973348165472b3ce0d523b5e5fa471c3a865acef307",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2735_enkianthus_campanulatus_var_sikokianus/medium/2560px-Enkianthus_sikokianus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d5a357d595afd3c95924894b06f48ad2488bffbb575b08a8b8e87c504b80cde",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2735_enkianthus_campanulatus_var_sikokianus/small/2560px-Enkianthus_sikokianus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb44077cbc6fe585e9ccd3853c4ef2711fd78c1890682d869721d1860cb8564c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2735_enkianthus_campanulatus_var_sikokianus/thumbnail/2560px-Enkianthus_sikokianus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a72df4ac1886a76812c45db33133facfaf57eca8aaff76015cd61812481877c7"
+      }
+    },
+    {
+      "id": 2736,
+      "common_name": "white enkianthus",
+      "scientific_name": [
+        "Enkianthus perulatus"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "perulatus",
+      "genus": "Enkianthus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2736_enkianthus_perulatus/og/2455655653_b45b33d5fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=998a3ef7b2040ffcdd88262324aa4bd7ea56e3f2d3793d65d764c1315d02e2a6"
+      }
+    },
+    {
+      "id": 2737,
+      "common_name": "Abyssinian banana",
+      "scientific_name": [
+        "Ensete ventricosum"
+      ],
+      "other_name": [],
+      "family": "Musaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ventricosum",
+      "genus": "Ensete",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2737_ensete_ventricosum/og/24805853642_c4ab751d3c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=089905c79197cffbed38c5aa9966de7cc0f1bf4b37141da9808f161c4b16692c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2737_ensete_ventricosum/regular/24805853642_c4ab751d3c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b38a845709a39df6b12037761737baf5caefaea153a882587854c98a879d8363",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2737_ensete_ventricosum/medium/24805853642_c4ab751d3c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3720da83f28fc24f073c016303ac43323ae847a7f804fe05decd5ba2e9f06507",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2737_ensete_ventricosum/small/24805853642_c4ab751d3c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4ddb5e3d4653b876e6bdc3b8d1e49c3d0bbb5dc1350c90e92e19f0f8bd277d4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2737_ensete_ventricosum/thumbnail/24805853642_c4ab751d3c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9db2f264fadd3bc43dd24e4d686672e3a698828ae47e5a267d1bfe9337fc04d0"
+      }
+    },
+    {
+      "id": 2738,
+      "common_name": "red banana",
+      "scientific_name": [
+        "Ensete ventricosum 'Maurelii'"
+      ],
+      "other_name": [],
+      "family": "Musaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Maurelii",
+      "variety": null,
+      "species_epithet": "ventricosum",
+      "genus": "Ensete",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2738_ensete_ventricosum_maurelii/og/30521107165_6c5cc7a5c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65396e7c41cfd19e85296cdf35ecceaeedfe217412af33276ddefd45309ce884",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2738_ensete_ventricosum_maurelii/regular/30521107165_6c5cc7a5c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f438abc5b8faf0247256a52aee9af088d7ec480148befd5fb5f2cd0cf1c1e76",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2738_ensete_ventricosum_maurelii/medium/30521107165_6c5cc7a5c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=626bfe9abe912c597b274d969efb75a886d729844ad19f56402c28826949760a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2738_ensete_ventricosum_maurelii/small/30521107165_6c5cc7a5c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54c95cf984fc19c062e1a3a8f8d2669ba6ace027e30e180dd749226c0652e931",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2738_ensete_ventricosum_maurelii/thumbnail/30521107165_6c5cc7a5c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5482b05a9d402a418ea2d0ad27c7ef53e01dd2cd16c28bb5c3fdb8fe25d6dfb2"
+      }
+    },
+    {
+      "id": 2739,
+      "common_name": "snow poppy",
+      "scientific_name": [
+        "Eomecon chionantha"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "chionantha",
+      "genus": "Eomecon",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2739_eomecon_chionantha/og/32623058390_e2ff9327dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1fb2f8ead3c3178d3bf0869cf5b4ba0c9f8ca52722556250f4c7c9739099ccf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2739_eomecon_chionantha/regular/32623058390_e2ff9327dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=395ed58805c4d2f128288ae2bbc1d29009e841e5ee877a5590caac8f195fbfd5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2739_eomecon_chionantha/medium/32623058390_e2ff9327dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2af5559de386350265f50a9a19f9e7f0c4dee1598f49a63af017f078b07d0de",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2739_eomecon_chionantha/small/32623058390_e2ff9327dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fc3c535ba52b2b9b707a19a98ad86334d63b28746b58ba49efffec6cbcf3123",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2739_eomecon_chionantha/thumbnail/32623058390_e2ff9327dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78711daf282c15a9cd65ebae960a9e8e3149f278f3086ae8faba4d9fb7f569b4"
+      }
+    },
+    {
+      "id": 2740,
+      "common_name": "hummingbird's trumpet",
+      "scientific_name": [
+        "Epilobium californica 'Bowman'"
+      ],
+      "other_name": [],
+      "family": "Onagraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bowman",
+      "variety": null,
+      "species_epithet": "californica",
+      "genus": "Epilobium",
+      "default_image": null
+    },
+    {
+      "id": 2741,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium (#530)"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(#530)",
+      "genus": "Epimedium",
+      "default_image": null
+    },
+    {
+      "id": 2742,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium acuminatum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "acuminatum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2742_epimedium_acuminatum/og/9190632721_e91b76b3bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2719c4de05988a8810a5ae7d3d94d7ace028a44593ccade4112b5630085dcf43",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2742_epimedium_acuminatum/regular/9190632721_e91b76b3bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6f9b7bd2f643935e611cece87f806bb97e353045afa0827ee2b1bd92258e3ee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2742_epimedium_acuminatum/medium/9190632721_e91b76b3bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adaa63f46e498a50e2c1f54efacf7e515dc3fb9ec01476eede3c9a9ecc2be7ae",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2742_epimedium_acuminatum/small/9190632721_e91b76b3bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f64dcf9842a368aa3ea31afcb0401eed5ead9ea24fa25c1c90f0eaa50862b6c9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2742_epimedium_acuminatum/thumbnail/9190632721_e91b76b3bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38dff679e31363d89ace6dce15bdd2e28740f1fa837af94677f5529ec8edebe5"
+      }
+    },
+    {
+      "id": 2743,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium alpinum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alpinum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2743_epimedium_alpinum/og/4555081204_a942935a76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=939bcd06395e8db839b11ae90e98b7208fd744d64d66d0debbd249edd26f80df",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2743_epimedium_alpinum/regular/4555081204_a942935a76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2038e37ca9452bcce4bb67824d1fc653c14d0de3e0fab299dbe52a62480cbc18",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2743_epimedium_alpinum/medium/4555081204_a942935a76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c342ee9b7c58f7152464d758a165de167daf8b0d23994a5744388baa5d6a84b2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2743_epimedium_alpinum/small/4555081204_a942935a76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7f85f8364f9bf2837ee13f4d48592f7d01cab58852d3a43f8aeb9098477833c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2743_epimedium_alpinum/thumbnail/4555081204_a942935a76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4797352b92c7a45cafbfefe3ea465c690810d3dcea16e772cee031abb46b342"
+      }
+    },
+    {
+      "id": 2744,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium brachyrrhizum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "brachyrrhizum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2744_epimedium_brachyrrhizum/og/2560px-Flickr_-_brewbooks_-_Epimedium_flowers_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1e81a4a1a4b6b3ca9bdb4fefab9291af7feb2ddffdb06818b3f979e21dd5db3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2744_epimedium_brachyrrhizum/regular/2560px-Flickr_-_brewbooks_-_Epimedium_flowers_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=378f576933cc19c194b126481a5712e0b50b06ceffe8b48e0d251ba768544809",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2744_epimedium_brachyrrhizum/medium/2560px-Flickr_-_brewbooks_-_Epimedium_flowers_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc92c70874fc666d911d6a171036dbf3ca66b88b5daadd0d0f92aae69e0e8199",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2744_epimedium_brachyrrhizum/small/2560px-Flickr_-_brewbooks_-_Epimedium_flowers_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29433a4644aed5f5ad0c7c101ec3b7d762168f3f9d23ebc1fa0995e25c8e11dd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2744_epimedium_brachyrrhizum/thumbnail/2560px-Flickr_-_brewbooks_-_Epimedium_flowers_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81bfc858d8f975927740087b045b19f03158984578c4f2ee42276d8b00fb4c8c"
+      }
+    },
+    {
+      "id": 2745,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium brevicornu"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "brevicornu",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2745_epimedium_brevicornu/og/9227116763_e8c3728d3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3c072b1b2078f3ce3076ed36cb07318a1ae570d99a7e86cb71b296c21f96500",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2745_epimedium_brevicornu/regular/9227116763_e8c3728d3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8521a52e48ed2ea27416f15bedbda9dbb4a2c902e9620e7409921b747a8221f1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2745_epimedium_brevicornu/medium/9227116763_e8c3728d3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6ab0762c19cde3051e22fe9a39cdee87691b89ca18db968b8dad4ef22e115d6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2745_epimedium_brevicornu/small/9227116763_e8c3728d3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8dd641e130657cc001e36db2a38f5f9a1360df78ef10e0f24168fcb1516893da",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2745_epimedium_brevicornu/thumbnail/9227116763_e8c3728d3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11eecb33f17afe0f61ec1319e15189dba1b732dadb326ee1655e4c1074a9f7a7"
+      }
+    },
+    {
+      "id": 2746,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium cantabrigiense"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cantabrigiense",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2746_epimedium_cantabrigiense/og/10720745143_04eb2a8be7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=369db982d249eaa161c6938adf0d95e4e1d72abcf66b167cb2c926755c2fee50",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2746_epimedium_cantabrigiense/regular/10720745143_04eb2a8be7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=727b34218dc0ae00f98ca189b82f6d505e418b0f9161e16e822118718fc0829a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2746_epimedium_cantabrigiense/medium/10720745143_04eb2a8be7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68309b97c91bf11ef323d30d731f66233510eecb63121add7c632119c75d524a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2746_epimedium_cantabrigiense/small/10720745143_04eb2a8be7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56870cb954dc3830ff0ec88934c7d9b7e0619afafb05516957dbd769f6d3132d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2746_epimedium_cantabrigiense/thumbnail/10720745143_04eb2a8be7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a222a3dadc243854c1ba44d80f51ff802508ce85be2cb379657939d1c18b554f"
+      }
+    },
+    {
+      "id": 2747,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium diphyllum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "diphyllum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2747_epimedium_diphyllum/og/2560px-Epimedium_x_youngianum_27Niveum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28e64071caae315c94c40db6a70e5186bf7340646c20750efd996b6a947762d8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2747_epimedium_diphyllum/regular/2560px-Epimedium_x_youngianum_27Niveum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=636ac86bcb6132d28d99aa3b931c2be4564e9e61b2fd3cf0fc7c4fa48084fa46",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2747_epimedium_diphyllum/medium/2560px-Epimedium_x_youngianum_27Niveum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9e3f62cc6c47ffec3a9e77d13fc4fa9779b3791592b120670293892d7f9d036",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2747_epimedium_diphyllum/small/2560px-Epimedium_x_youngianum_27Niveum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3c77efaadaf9af87c9f01d9af0b5907bea6e1f3d109c9639daa58bbf20bf04b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2747_epimedium_diphyllum/thumbnail/2560px-Epimedium_x_youngianum_27Niveum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a87b9554249e5b7b0f2b259a44cfcdc00794acae177fd9845a9610349fcc60c"
+      }
+    },
+    {
+      "id": 2748,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium fargesii"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fargesii",
+      "genus": "Epimedium",
+      "default_image": null
+    },
+    {
+      "id": 2749,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium franchetii"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "franchetii",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2749_epimedium_franchetii/og/2560px-Epimedium_franchetii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54aabf84c2dbfb9cb6f4a86984ce340e025b505c9b5b65939a0ae0c482dfb830",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2749_epimedium_franchetii/regular/2560px-Epimedium_franchetii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1cdd3263cf8dc2c887352a28f8cd52ca4305ca77a9b877c131c30514b000dcdf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2749_epimedium_franchetii/medium/2560px-Epimedium_franchetii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5190623156cef4c3c15f49f422d913e5daf139747d50cd132a9dc43623e981c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2749_epimedium_franchetii/small/2560px-Epimedium_franchetii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=942515ea485f0d54da35e285a71090b943ef0cef35218522dd32aeae9af0da39",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2749_epimedium_franchetii/thumbnail/2560px-Epimedium_franchetii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2e012e80ce03d6d1a3858d9f6f7f80c86058a4d62c7d415f77e32ac0ab032ba"
+      }
+    },
+    {
+      "id": 2750,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium grandiflorum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandiflorum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2750_epimedium_grandiflorum/og/26716283162_a5f70cd814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=220e10523a6bff693bf3b0d2216b462bd05a7526ab3afe987bb81c32007d0c7c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2750_epimedium_grandiflorum/regular/26716283162_a5f70cd814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=385c82be207f29badae09ba59067e810f6a0b9cf773b6110881e0960b1719086",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2750_epimedium_grandiflorum/medium/26716283162_a5f70cd814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70b991cfe60639a1538182f7590d6a48323e2fb20dd52ecb5bda23783a85b5e9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2750_epimedium_grandiflorum/small/26716283162_a5f70cd814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87f2fe2a188b595d02d0637345b22fee8e6b59bc70eabc5a99ba29b067ce2bb2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2750_epimedium_grandiflorum/thumbnail/26716283162_a5f70cd814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b65f304b6dbfade2999502c157b0306f013d52fdf3200b6d89c665afe71e4e4e"
+      }
+    },
+    {
+      "id": 2751,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium grandiflorum 'Lilafee'"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lilafee",
+      "variety": null,
+      "species_epithet": "grandiflorum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2751_epimedium_grandiflorum_lilafee/og/Epimedium_grandiflorum_Lilafee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae2843f56c768c897e8a4cad9563280cfa364aec640218995580fba3834440ec",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2751_epimedium_grandiflorum_lilafee/regular/Epimedium_grandiflorum_Lilafee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4b109b02544bc77a970d5a72ab9b299c81bc136cb5ccaedfa615d2706f3628e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2751_epimedium_grandiflorum_lilafee/medium/Epimedium_grandiflorum_Lilafee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f343413381fec67fd40ab671aa29cbe59ce6a7e6ae4b87cc3e19d693ff9a3df",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2751_epimedium_grandiflorum_lilafee/small/Epimedium_grandiflorum_Lilafee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d8410b3012c3fbe2141704068cd19d66ce13b0de4f498cdb7bf70cfbc3a16ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2751_epimedium_grandiflorum_lilafee/thumbnail/Epimedium_grandiflorum_Lilafee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3aa8d3207f3a2f7104fbf5d19ac167affeb590dc38173011a1bfa7ec419785c"
+      }
+    },
+    {
+      "id": 2752,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium grandiflorum 'Pierre's Purple'"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pierre",
+      "variety": null,
+      "species_epithet": "grandiflorum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2752_epimedium_grandiflorum_pierres_purple/og/Epimedium_grandiflorum_Lilafee_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=affa8d6f2d676e7a5a98000cbdecc7fafa212492da36ef0d2322906a14c5e357",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2752_epimedium_grandiflorum_pierres_purple/regular/Epimedium_grandiflorum_Lilafee_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f602379805e4ed695a9df3cd38c67ee81a359630c6393396578930f44e3ada00",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2752_epimedium_grandiflorum_pierres_purple/medium/Epimedium_grandiflorum_Lilafee_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=161ac73b23bdf3c533b91a1736753fa577b14a848aaba0dfb569142d60fdd0f3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2752_epimedium_grandiflorum_pierres_purple/small/Epimedium_grandiflorum_Lilafee_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa9e03f75ca02b49db38b4fa4e45336becbb4019580af971f23015f972c4532d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2752_epimedium_grandiflorum_pierres_purple/thumbnail/Epimedium_grandiflorum_Lilafee_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ceab7add5269c74cc72bfd4beaddc05cb08feba34f0cc4ed0e2b72d122dccad"
+      }
+    },
+    {
+      "id": 2753,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium ilicifolium"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ilicifolium",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2753_epimedium_ilicifolium/og/9216131016_94cf83fa4a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=090d6aae81dd581859e3527a961c367e72cc93368097e9f24d9d7d107bf7da26",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2753_epimedium_ilicifolium/regular/9216131016_94cf83fa4a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0985a6c97361f2cd7e205f13ec2a28c91df0508c6dcc0b3ca083a51b22e9de0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2753_epimedium_ilicifolium/medium/9216131016_94cf83fa4a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fac537e16ec5ad65c07e7068256bd17e435ab3d1ca758cadc607c922fa09ad1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2753_epimedium_ilicifolium/small/9216131016_94cf83fa4a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e495ded11a206803c2ee6da69f707f1e2eac173ece68f074ff5b46b59e1469a5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2753_epimedium_ilicifolium/thumbnail/9216131016_94cf83fa4a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7d0a50cb08d42ffe2a1f98abb1a212682c3e3096b2348d82bae8422f85cfc2c"
+      }
+    },
+    {
+      "id": 2754,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium latisepalum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "latisepalum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2754_epimedium_latisepalum/og/4670006914_bb014826ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=660fce1b2eaee5b8cf70fab695c90a7aa6dea1a455a02ba0dc5c53094852c792",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2754_epimedium_latisepalum/regular/4670006914_bb014826ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0aa2fadfee8c1a6d25a870d12a51a918f70decee657a6a9ba59db87dc8ff0754",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2754_epimedium_latisepalum/medium/4670006914_bb014826ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a95da8d7565cc87eee94969d59fc138d03a758a3d1a54b5b0a7f7476248c76da",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2754_epimedium_latisepalum/small/4670006914_bb014826ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4163a64a76c6653c154558614f8b43afa48e2e13382679499c2e17e1f9093f9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2754_epimedium_latisepalum/thumbnail/4670006914_bb014826ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95370e4e72366087d66b9883255abcfd782da2b2981249efbcb3ffa1aa0844f2"
+      }
+    },
+    {
+      "id": 2755,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium leptorrhizum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "leptorrhizum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2755_epimedium_leptorrhizum/og/4554452459_607a96d2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76366852ea1008a187eae35589b14232e91be3f19fa00c41425ec049990b9f6d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2755_epimedium_leptorrhizum/regular/4554452459_607a96d2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=618a529ea199c5d572e44f9492fab525e9135d604dea688cd3b63dbe0f196a6b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2755_epimedium_leptorrhizum/medium/4554452459_607a96d2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6d90f0faa56e2ae5973523133cf552e1bf815256e5c4ffc49bc9d7828f7f39d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2755_epimedium_leptorrhizum/small/4554452459_607a96d2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=801f6e09bcced24da1c2482b1b857295bae926e5450c13fe129274e2ef888c39",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2755_epimedium_leptorrhizum/thumbnail/4554452459_607a96d2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca8c23ccded68b0b13c4ec2afee62dbc5998d76cac1ce55dfb6e190d546df11e"
+      }
+    },
+    {
+      "id": 2756,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium lishihchenii"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lishihchenii",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2756_epimedium_lishihchenii/og/2560px-Epimedium_lishihchenii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a57ae555f1042e4a8b39570f649234eed3d798eb639b47d613165c25c5a5cd2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2756_epimedium_lishihchenii/regular/2560px-Epimedium_lishihchenii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa39e06ea42d4dd8eba96d83c0e8f99db8d5dd3de3d4801e8475f52e539f8972",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2756_epimedium_lishihchenii/medium/2560px-Epimedium_lishihchenii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53dcde87ea8170637a55ecd252dd8941b344163cc54281e7129fcffec9e59157",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2756_epimedium_lishihchenii/small/2560px-Epimedium_lishihchenii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0c9aa917e0a3faa2155466b2e76f90f88a34256a6e24b7b602f1cf8ebcc9e9d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2756_epimedium_lishihchenii/thumbnail/2560px-Epimedium_lishihchenii_0804a.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cad9dff6053e5a1acc093052ef11839f3780fe8f6b97722dabfa177369ffdb8"
+      }
+    },
+    {
+      "id": 2757,
+      "common_name": "barrenwort",
+      "scientific_name": [
+        "Epimedium perralchicum 'Frohnleiten'"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Frohnleiten",
+      "variety": null,
+      "species_epithet": "perralchicum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2757_epimedium_perralchicum_frohnleiten/og/16751397843_5899f89e7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d3412f55944e2c9dcd1a02734c497e93dd2cff3d9e0199cfff520c54915bfa6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2757_epimedium_perralchicum_frohnleiten/regular/16751397843_5899f89e7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6f9e146565f69b9f1fad4441fd6581a1e146102bba01ff185df7bd946c194df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2757_epimedium_perralchicum_frohnleiten/medium/16751397843_5899f89e7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2986f3c4dbdac50be2a68eeae586e1f5d3cf4d674992453d832a201017c895e6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2757_epimedium_perralchicum_frohnleiten/small/16751397843_5899f89e7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24cd847a75ce065aaced47d999fb8b226aa5a9ed14f9789579f7114e16c82806",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2757_epimedium_perralchicum_frohnleiten/thumbnail/16751397843_5899f89e7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98da26138872743dad22e7a829e3db8b8ddc79f6f07acdef68d5956c325d45b8"
+      }
+    },
+    {
+      "id": 2758,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium perralderianum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "perralderianum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2758_epimedium_perralderianum/og/52107206371_1f5aa3b975_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=049c2fe94904f49a8a727824b673dd2932d4b90bdabae35107dc8a29573f166e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2758_epimedium_perralderianum/regular/52107206371_1f5aa3b975_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=488860971e9072add6f03a0e863c0fd9d83f8fda7c37daa0d43730f1c49c93d2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2758_epimedium_perralderianum/medium/52107206371_1f5aa3b975_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f675721eaa6b42ae386343b4aa174955f220d0432f4945ca9e9e36751057c3b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2758_epimedium_perralderianum/small/52107206371_1f5aa3b975_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c21b74081fea4d391dfedc6a51778e5b99963d3e46bb38983ea610e0d9708ec7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2758_epimedium_perralderianum/thumbnail/52107206371_1f5aa3b975_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01a2c2277b733fd54e91cbec6c3cb76242f7dc211ffde51614195d7579337df2"
+      }
+    },
+    {
+      "id": 2759,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium pinnatum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pinnatum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2759_epimedium_pinnatum/og/10743437475_f24fb12361_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f407ada7b95d5d5c11692a04a0e82566239fd55083a1ef6fdbe2eaf4e8b39d3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2759_epimedium_pinnatum/regular/10743437475_f24fb12361_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41c12fd98dff122ea54c698a29eebfce1404ac8a07b5dda5998f27a7bd4e9d8e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2759_epimedium_pinnatum/medium/10743437475_f24fb12361_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87ac0be9babff35170047ccc7bd78be6741181d7183e96f25404f48b90487eff",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2759_epimedium_pinnatum/small/10743437475_f24fb12361_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=341b74aa977df3d48481e999718ac6e342679a79d6135543883f5152b8b4971f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2759_epimedium_pinnatum/thumbnail/10743437475_f24fb12361_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19d969b4d9686721afa4b372c25161aae9086910dcd75f6ca540cd8bde795440"
+      }
+    },
+    {
+      "id": 2760,
+      "common_name": "bishop's hat",
+      "scientific_name": [
+        "Epimedium pinnatum subsp. colchicum"
+      ],
+      "other_name": [],
+      "family": "Berberidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pinnatum",
+      "genus": "Epimedium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2760_epimedium_pinnatum_subsp_colchicum/og/1536px-Epimedium_pinnatum_subsp._colchicum_2019-04-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fe6d1cd6527fd43c0b437ec6462ce1eb8cb4b555e67ffb7a194d904cabfea8b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2760_epimedium_pinnatum_subsp_colchicum/regular/1536px-Epimedium_pinnatum_subsp._colchicum_2019-04-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4f3c75ff4fb9a55d273e20ab08da279af000c6c6c6e894b1897aae9c13ea29f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2760_epimedium_pinnatum_subsp_colchicum/medium/1536px-Epimedium_pinnatum_subsp._colchicum_2019-04-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6107c08542fda1d145e89264dbfc5c54eeafaf881cd8a67c55c82a2f952fb9d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2760_epimedium_pinnatum_subsp_colchicum/small/1536px-Epimedium_pinnatum_subsp._colchicum_2019-04-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3fbe5865b5588cbdbef83342ed0e7f6494e4a2ec62375f6b35edec19e6cb6de",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2760_epimedium_pinnatum_subsp_colchicum/thumbnail/1536px-Epimedium_pinnatum_subsp._colchicum_2019-04-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133745Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56ee211bb5879e59486be3a53a82e263ef1f311a0b8c3cf5482db66c1dc3df99"
+      }
+    }
+  ],
+  "to": 2760,
+  "per_page": 30,
+  "current_page": 92,
+  "from": 2731,
+  "last_page": 337,
+  "total": 10102
+}

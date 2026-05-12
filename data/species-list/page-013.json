@@ -1,0 +1,809 @@
+{
+  "data": [
+    {
+      "id": 361,
+      "common_name": "Elstar Apple",
+      "scientific_name": [
+        "Malus 'Elstar'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Elstar",
+      "variety": null,
+      "species_epithet": "'Elstar'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/361_malus_elstar/og/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c400fc8defd44518c91e8ee71a355afd96ba33da856ac8fc6e0b8f69098d281b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/361_malus_elstar/regular/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67972b2ba0608a3e8f8c3fc4ff44f90f014363470eb4c9951b56211cb7672570",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/361_malus_elstar/medium/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a2456e345f4ab794aa9c395669765980d9a68ddd3e66c6fad999c49be7434e5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/361_malus_elstar/small/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53a20559d1b97b255f0d927ab8c5b94cc7565500f751bdb7204ab6dcb2ef31d4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/361_malus_elstar/thumbnail/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e66faacd5ccd1207795a7fc4dee9192810c9c0079b803b8c7527e09ccdd3dace"
+      }
+    },
+    {
+      "id": 362,
+      "common_name": "Gala Apple",
+      "scientific_name": [
+        "Malus 'Gala'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gala",
+      "variety": null,
+      "species_epithet": "'Gala'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/362_malus_gala/og/50860295937_612a404fc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d9099d0f55b10e39abf5ba13dcd52e04272a0e25440dc5013e87edd28fba40d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/362_malus_gala/regular/50860295937_612a404fc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2cbf477e5f23543f2a8c7acdec45147a5767859b22f1022d00866e30f8722d4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/362_malus_gala/medium/50860295937_612a404fc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fed5561d1e8a1e020053e82fce4a4c014940ab94ac7540f6be129812c89e788",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/362_malus_gala/small/50860295937_612a404fc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54bc94502f3f1f32f1b939446d5ad45b0e27f79d4edb070e631af2f4c24a7ef5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/362_malus_gala/thumbnail/50860295937_612a404fc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=509e30f0ed991e270433691263a127a6faea5c11afb4b94c1e6950a7bacdccd0"
+      }
+    },
+    {
+      "id": 363,
+      "common_name": "Golden Delicious Apple",
+      "scientific_name": [
+        "Malus 'Golden Delicious'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Delicious",
+      "variety": null,
+      "species_epithet": "'Golden",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/363_malus_golden_delicious/og/49974806732_27600746d1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f3fddba122ebf2217067402449e876555357924f48446bf2e2935035fdc8849",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/363_malus_golden_delicious/regular/49974806732_27600746d1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fa84e2d5ff664854b87fac5061af0efe53d61668a567d6c50a65de22a35b6ff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/363_malus_golden_delicious/medium/49974806732_27600746d1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=246ddbe027034bb02aa4e645267500e357b3c394995b27446524c37eb0fb9771",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/363_malus_golden_delicious/small/49974806732_27600746d1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=604eee3bc1c58688f873d89c6e48082e58e0675291196d2fb59af1637aa11d53",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/363_malus_golden_delicious/thumbnail/49974806732_27600746d1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3044374e90d8e51b9d8d5ed92faf260082e9f502b8e965af20ebc1952e9c7e4f"
+      }
+    },
+    {
+      "id": 364,
+      "common_name": "Golden Russet Apple",
+      "scientific_name": [
+        "Malus 'Golden Russet'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Russet",
+      "variety": null,
+      "species_epithet": "'Golden",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/364_malus_golden_russet/og/Malus_sylvestris_005.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6e168387bce5faa131b0f3c407db7ae5782955ad3234e573e3692849dc9c6a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/364_malus_golden_russet/regular/Malus_sylvestris_005.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eecd4a28a72c9017d4afdf58f3d20380351a0062557153b9fbe278fcd56983fd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/364_malus_golden_russet/medium/Malus_sylvestris_005.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb26451af6bd732db471cadccf370d2112e4ada46356b867ad3df21007cc69af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/364_malus_golden_russet/small/Malus_sylvestris_005.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fc48d2ff4ac271c44377b847a082284834454780c0491b1b8a42d84872e9a28",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/364_malus_golden_russet/thumbnail/Malus_sylvestris_005.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0eabaf9efa042966d42e12c7c5e872f5038913d80a4bde85fac848d46a2dcdb"
+      }
+    },
+    {
+      "id": 365,
+      "common_name": "Granny Smith Apple",
+      "scientific_name": [
+        "Malus 'Granny Smith'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Granny Smith",
+      "variety": null,
+      "species_epithet": "'Granny",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/365_malus_granny_smith/og/52433732205_15e7af9d98_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82eeceab4bc795d1ba488b14b59af3b29dfd35b24771919ef5463fd00d654b96",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/365_malus_granny_smith/regular/52433732205_15e7af9d98_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a20df5e37b7844817a732f5e9739bb71fc976bf940d96f2c7a9fe96cb9091891",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/365_malus_granny_smith/medium/52433732205_15e7af9d98_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29c0d0f94d728ff4fc97954b9d741607692f151ef2fff2ae739283b4d9d06a7c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/365_malus_granny_smith/small/52433732205_15e7af9d98_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5f096454c5bfe0476fb0aa2f3990f307090f5e25f72b4d83a4a9cc85342afa6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/365_malus_granny_smith/thumbnail/52433732205_15e7af9d98_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b84719e9901ff8d1e31f587dba0f76887b24d983840258421df5827ca47875bc"
+      }
+    },
+    {
+      "id": 366,
+      "common_name": "Gravenstein Apple",
+      "scientific_name": [
+        "Malus 'Gravenstein'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gravenstein",
+      "variety": null,
+      "species_epithet": "'Gravenstein'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/366_malus_gravenstein/og/Malus-Shampion.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=973431bffc72e7fd04378403fe5ceb1c4a27251c856f399630616bf861526987",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/366_malus_gravenstein/regular/Malus-Shampion.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9517f997e9140fc003ecac9b0076f7ae166fccc2b4198a37109b4c660be06d5f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/366_malus_gravenstein/medium/Malus-Shampion.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e03e6309ac34bdbebc03deadf98744ae896aeddc53df1bda06f3cb9e184d8ac5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/366_malus_gravenstein/small/Malus-Shampion.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=340ac893f89bc282a12def950d5b65a99b389d645ced92ea94d681300ad9c410",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/366_malus_gravenstein/thumbnail/Malus-Shampion.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d45075ca69afd885d5bc7448ebb4c937431fd832f1a6fd09348241c4f282de28"
+      }
+    },
+    {
+      "id": 367,
+      "common_name": "Honeycrisp Apple",
+      "scientific_name": [
+        "Malus 'Honeycrisp'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Honeycrisp",
+      "variety": null,
+      "species_epithet": "'Honeycrisp'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/367_malus_honeycrisp/og/SweeTango_apple_harvest_2010.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52c035634bb6caecdf74d194edc6ab9d9ac9eee63726bf275f917cf10bf0922e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/367_malus_honeycrisp/regular/SweeTango_apple_harvest_2010.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45f0b142c2917039a3e187d5653e2459cb26b37c4c806fbe528f7b73f5e54dfb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/367_malus_honeycrisp/medium/SweeTango_apple_harvest_2010.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1950d47170667b8c222540b7748940806051f07e48630576e24e89adf4fae420",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/367_malus_honeycrisp/small/SweeTango_apple_harvest_2010.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63310f0372ae8a727a081acef39a0008ffa96c3b167abfd08274d6cbc8cc787e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/367_malus_honeycrisp/thumbnail/SweeTango_apple_harvest_2010.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f2268defd32d0b9ac0711d97b5a065fb88cf1ca34127bf0ee1216a7c4e1ea28"
+      }
+    },
+    {
+      "id": 368,
+      "common_name": "Jonagold Apple",
+      "scientific_name": [
+        "Malus 'Jonagold'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jonagold",
+      "variety": null,
+      "species_epithet": "'Jonagold'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/368_malus_jonagold/og/3968289043_ec00297a19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=156d4652b84588f5d3a9566cd4c57f0947dd63cacc0b7d677ebd9110168e2615",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/368_malus_jonagold/regular/3968289043_ec00297a19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f4b916af03f491db4b0ea81e6cb94afd5ddede298c1c49cc2e307941a17e2cb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/368_malus_jonagold/medium/3968289043_ec00297a19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8cd62f8bf1564c24cae006371f0e07f540939192d038649c8c2b2c5ef9f1b90f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/368_malus_jonagold/small/3968289043_ec00297a19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43f4dae9696ebe90a3c0377ec45bb98cb66518bcacbc1d454c70b59890392cec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/368_malus_jonagold/thumbnail/3968289043_ec00297a19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac98b58fd16808cb4f1313705296eda7c978d30128590ae886de09e3b2942757"
+      }
+    },
+    {
+      "id": 369,
+      "common_name": "Jonathan Apple",
+      "scientific_name": [
+        "Malus 'Jonathan'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jonathan",
+      "variety": null,
+      "species_epithet": "'Jonathan'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/369_malus_jonathan/og/3896656299_a4328986e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a289f1d0ed5c81380fa07ec2449fa698132350ea64aeca39429a28e555e38a2f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/369_malus_jonathan/regular/3896656299_a4328986e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aab45a5092dcbc88aadcd009bf26044419f50513540788bb698538e13f98e936",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/369_malus_jonathan/medium/3896656299_a4328986e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e5d82a310daa1b5c4a6fdb8734cb792cc452bde3f3d42014c655bca796e5080",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/369_malus_jonathan/small/3896656299_a4328986e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b24d13f4e86b8689aa14b4a987d83b6ae45f0fd22b058227c3094a7cde4f4b0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/369_malus_jonathan/thumbnail/3896656299_a4328986e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da858243b77d6cf1a8274a23d28bbc5d7219ae2901c4dce95d8c21199b189a91"
+      }
+    },
+    {
+      "id": 370,
+      "common_name": "Liberty Apple",
+      "scientific_name": [
+        "Malus 'Liberty'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Liberty",
+      "variety": null,
+      "species_epithet": "'Liberty'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/370_malus_liberty/og/Malus-Berner-Rosenapfel_27.08.2012.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64bff1fd222b3d3b2bdd0e933765cb0010c68b7d4449050f50381ab1f16402a5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/370_malus_liberty/regular/Malus-Berner-Rosenapfel_27.08.2012.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6014c1f85a7aaefbb3f7776a71ed2cfaf960efb7608110be3eb4b7af76b79025",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/370_malus_liberty/medium/Malus-Berner-Rosenapfel_27.08.2012.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a615b794ccf4adf02d61adf326fdc5068debd0160ef6349dc079bd083460b169",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/370_malus_liberty/small/Malus-Berner-Rosenapfel_27.08.2012.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03fe82e01565973afe9e226daa026a613548dea58c118d1dac189d9656790339",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/370_malus_liberty/thumbnail/Malus-Berner-Rosenapfel_27.08.2012.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82cfb86f32f05496309aa0f404a7d0d5616eed00fe426a11d5a489256efc7b6f"
+      }
+    },
+    {
+      "id": 371,
+      "common_name": "Lodi Apple",
+      "scientific_name": [
+        "Malus 'Lodi'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lodi",
+      "variety": null,
+      "species_epithet": "'Lodi'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/371_malus_lodi/og/2560px-PapierC3B3wka_owoce_na_gaC582C499ziach.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cccd8c7587b4edc1bbe5a365d1986756446e467a83d143c0e4cb87505bb67b7e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/371_malus_lodi/regular/2560px-PapierC3B3wka_owoce_na_gaC582C499ziach.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=468f2151fc8ae7526bacb963edc68e48139e8d6f96b7bc5fb36851a25bcca32b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/371_malus_lodi/medium/2560px-PapierC3B3wka_owoce_na_gaC582C499ziach.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c2307b15e00a58d33816923ef74a60cf12766fa432e25b0c300b76cdced93995",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/371_malus_lodi/small/2560px-PapierC3B3wka_owoce_na_gaC582C499ziach.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0c7d751c66515281fd0d7339c46f4fd656ab9cd7e9fed5437a4b3f31b09d64d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/371_malus_lodi/thumbnail/2560px-PapierC3B3wka_owoce_na_gaC582C499ziach.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a95a4fe081cffd3d73c990b654fae5220075f87bc3721022f985adad53110f1"
+      }
+    },
+    {
+      "id": 372,
+      "common_name": "Louisa Flowering Crab",
+      "scientific_name": [
+        "Malus 'Louisa'"
+      ],
+      "other_name": [
+        "Roseybloom",
+        "Crabapple"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Louisa",
+      "variety": null,
+      "species_epithet": "'Louisa'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/372_malus_louisa/og/10362143644_d44b00de9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=995f3beceb03f6c3e0cc44e95a5ffd6591364bf74712f3db9e777edcd4d704b8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/372_malus_louisa/regular/10362143644_d44b00de9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65ed2853356d716394e361e288855f8349ef227071dd0d936384636f595ade0a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/372_malus_louisa/medium/10362143644_d44b00de9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1d47ba633fe34f0f7f3e8dbe15b4a27da80e2d59a2a46a8ba614ac1a3f63376",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/372_malus_louisa/small/10362143644_d44b00de9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09377a9e707cad47b4f61760323ab258c823bfdf7fd504833cf336584e4fdfb5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/372_malus_louisa/thumbnail/10362143644_d44b00de9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=832f71dce5b799a131b5217eb650663a33a24b87b00baa31be3d21dac50391e0"
+      }
+    },
+    {
+      "id": 373,
+      "common_name": "Macintosh Apple",
+      "scientific_name": [
+        "Malus 'Macintosh'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Macintosh",
+      "variety": null,
+      "species_epithet": "'Macintosh'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/373_malus_macintosh/og/515px-Malus_Nela.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe0fc9dda184e679ec2d88bc96c9994f5af27cd8351f8496790bad4dd4946687",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/373_malus_macintosh/regular/515px-Malus_Nela.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0387f0ad3ef1b624151796ac0784e8a169d70189a5e230051d3b0c5f8be33601",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/373_malus_macintosh/medium/515px-Malus_Nela.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bf84266f6f932b0d893a53c37d169e40da9cc2366c2196f304b2a8a97713d2a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/373_malus_macintosh/small/515px-Malus_Nela.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5f501fc14026d350736b38eada1bc20c1889732d4068fc97d03c71a36693466",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/373_malus_macintosh/thumbnail/515px-Malus_Nela.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97bcbd5c96271a70b4017fc85bae76fcf4540fa9647e95c5018e525e621d24d1"
+      }
+    },
+    {
+      "id": 374,
+      "common_name": "Melrose Apple",
+      "scientific_name": [
+        "Malus 'Melrose'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Melrose",
+      "variety": null,
+      "species_epithet": "'Melrose'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/374_malus_melrose/og/50860213661_1b84b33396_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6ad0a0017cab73ca881d816bd79bc6b15da808918f6e8955978e4d3a91720e5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/374_malus_melrose/regular/50860213661_1b84b33396_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd6f53dda968fafe26bbf741e1c622ac438da88f0cd8d84deb23db1cf783d8b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/374_malus_melrose/medium/50860213661_1b84b33396_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a2c853797ed06395d55c7edb688d81a0ce6a36fb5401a50ceb195a2459c701a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/374_malus_melrose/small/50860213661_1b84b33396_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6230995d9f921b776497c0a41a00f060711c0da2a9e8ef566e73e0970d20e1aa",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/374_malus_melrose/thumbnail/50860213661_1b84b33396_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5ebb71a484084d47218a0371fc983bdada0045a11cb58dca76d669e9d0ebd62"
+      }
+    },
+    {
+      "id": 375,
+      "common_name": "Norland Apple",
+      "scientific_name": [
+        "Malus 'Norland'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Norland",
+      "variety": null,
+      "species_epithet": "'Norland'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/375_malus_norland/og/frapple_apple_tree_fruit_17-image-kycidzch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19e327668695b595f082ec7aeb15358544ac7a74ba78b370570bd133551600e7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/375_malus_norland/regular/frapple_apple_tree_fruit_17-image-kycidzch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67830abcedf66ed570091848e3f1527ef493421b89870a674898054fb726b265",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/375_malus_norland/medium/frapple_apple_tree_fruit_17-image-kycidzch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f1177a1dd587f30fa717acefe31099c7716194229150a08491cfda5684a345f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/375_malus_norland/small/frapple_apple_tree_fruit_17-image-kycidzch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8c5de70af5ac0da97b011f6200e9dd78762192fe00bdda2b0e7dce6efcc2d60",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/375_malus_norland/thumbnail/frapple_apple_tree_fruit_17-image-kycidzch.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b66c91edd9375c6f1d2513d65c38eac7c149745839acc0bf0ce470006596a43b"
+      }
+    },
+    {
+      "id": 376,
+      "common_name": "Pink Lady Apple",
+      "scientific_name": [
+        "Malus 'Pink Lady'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Lady",
+      "variety": null,
+      "species_epithet": "'Pink",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/376_malus_pink_lady/og/25239912735_4801f32049_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7860962892e1b8169c73caa61f481182e415fe398c5ab655d1ca990ac3c13848",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/376_malus_pink_lady/regular/25239912735_4801f32049_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99712b8248ad4441974c8c713e60387646adcd654a8734f1c8d1eddb2a1af26f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/376_malus_pink_lady/medium/25239912735_4801f32049_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5901cd492c968a56a076cf4b9ff83c8ea15f59252f1808a294ed62f0403f8bdb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/376_malus_pink_lady/small/25239912735_4801f32049_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e046e6d9fe34a816f637b4a1203a941acf2650fef4169fe146aae70e8a63508",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/376_malus_pink_lady/thumbnail/25239912735_4801f32049_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b63042b8211def3120e2d601c578409ea1e65d00cc4d1452a553dc6b55c1f660"
+      }
+    },
+    {
+      "id": 377,
+      "common_name": "Prairifire Flowering Crab",
+      "scientific_name": [
+        "Malus 'Prairifire'"
+      ],
+      "other_name": [
+        "Prairiefire",
+        "Prairie Fire",
+        "Prairefire"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Prairifire",
+      "variety": null,
+      "species_epithet": "'Prairifire'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/377_malus_prairifire/og/10106223855_71b40e6586_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d92e287a9862679dbee4cdc51c4dca5c9a73fc7e146aae2726e971de87b03d8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/377_malus_prairifire/regular/10106223855_71b40e6586_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fe5a71472e8b497c50755aa6a5ea174c05c400167512f85b43f82f237489f98",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/377_malus_prairifire/medium/10106223855_71b40e6586_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb9610b6349e40bb383c110ab7ffa5abd26397915ba50599b2dcd0e18b2b016c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/377_malus_prairifire/small/10106223855_71b40e6586_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dad9dab5c1d444b3b06cd62ba7358f18bee12eba10f9c243a6bbc5f4767b3978",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/377_malus_prairifire/thumbnail/10106223855_71b40e6586_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f031b36da9b77338745eb8fa1cf391de4a12ab3dcdd2a23195ff32c638edbcf"
+      }
+    },
+    {
+      "id": 378,
+      "common_name": "Red Delicious Apple",
+      "scientific_name": [
+        "Malus 'Red Delicious'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Delicious",
+      "variety": null,
+      "species_epithet": "'Red",
+      "genus": "Malus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/378_malus_red_delicious/og/culture_of_apple_apple_malus_domestica_autumn_ripe_harvest_fruit_nutrients-936179.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e174410968f143ed95e176974cd1370ecf5c127f0530a4a71c8496ec76ab7052",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/378_malus_red_delicious/regular/culture_of_apple_apple_malus_domestica_autumn_ripe_harvest_fruit_nutrients-936179.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5027afd9811471228f931779fd7e5f61422e69bb631d676ebf1497f65b730e08",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/378_malus_red_delicious/medium/culture_of_apple_apple_malus_domestica_autumn_ripe_harvest_fruit_nutrients-936179.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45750ae340f9c371933b2db61fb0747a7fc0720995508520dc6d2c9f5edd2de4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/378_malus_red_delicious/small/culture_of_apple_apple_malus_domestica_autumn_ripe_harvest_fruit_nutrients-936179.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56977c1c8a389ef1c035bff0e5f1a2eb9827098c0af3b3a9623fa709e51a50ef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/378_malus_red_delicious/thumbnail/culture_of_apple_apple_malus_domestica_autumn_ripe_harvest_fruit_nutrients-936179.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d4979d3e362712c2c13adfe7ef61f6ef0d6f1dbc236dd0386ff22800da44e18"
+      }
+    },
+    {
+      "id": 379,
+      "common_name": "Red Jewel Flowering Crab",
+      "scientific_name": [
+        "Malus 'Red Jewel'"
+      ],
+      "other_name": [
+        "Roseybloom",
+        "Crabapple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Jewel",
+      "variety": null,
+      "species_epithet": "'Red",
+      "genus": "Malus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/379_malus_red_jewel/og/embellishment_apple_small_ornamental_tree_ornamental_fruit_malus_rose_greenhouse_fruits-745555.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=678cf28cda04d8535d07b731662639fc0ff431c4af86d37540cda9488d23dc19",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/379_malus_red_jewel/regular/embellishment_apple_small_ornamental_tree_ornamental_fruit_malus_rose_greenhouse_fruits-745555.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=013a4f24c800c3f2d61efe362f1468c624547be830f09fd79ff339cad6bc6290",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/379_malus_red_jewel/medium/embellishment_apple_small_ornamental_tree_ornamental_fruit_malus_rose_greenhouse_fruits-745555.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3749d13e52e420f36a1054a3d859999a063593bd55e907fb99582414e23d1066",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/379_malus_red_jewel/small/embellishment_apple_small_ornamental_tree_ornamental_fruit_malus_rose_greenhouse_fruits-745555.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=720e54287505a088ee06ee91bf789e3266f513b2940e4380dc752b0152167a5f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/379_malus_red_jewel/thumbnail/embellishment_apple_small_ornamental_tree_ornamental_fruit_malus_rose_greenhouse_fruits-745555.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2da4dcaeb9773e19a984c67078918a7fde2a055494f19fea163684f3ce7af0a"
+      }
+    },
+    {
+      "id": 380,
+      "common_name": "Scarlet Pippin Apple",
+      "scientific_name": [
+        "Malus 'Scarlet Pippin'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Scarlet Pippin",
+      "variety": null,
+      "species_epithet": "'Scarlet",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/380_malus_scarlet_pippin/og/Cox_orange_renette2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d77a2dee9f0261694a0251ff05bbd21aead69ffd2aadd0942468e50234aaf04",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/380_malus_scarlet_pippin/regular/Cox_orange_renette2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6c5c73d86a4408e80fe09277d5059308a211e8def4659cc0d9ab3864b76b66d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/380_malus_scarlet_pippin/medium/Cox_orange_renette2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d893c556b704df41ec3638809f306ab84e63338cc233ca5e53e96daba544770b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/380_malus_scarlet_pippin/small/Cox_orange_renette2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f5a4dd1180726172ce8e054e3ecec56c5da02b31a79cf10fb9fa7bb8bcb5c20",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/380_malus_scarlet_pippin/thumbnail/Cox_orange_renette2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d32bf6ba0b47b3412f2c82f1d55471531867125afc55da91bbce97780d72b9f"
+      }
+    },
+    {
+      "id": 381,
+      "common_name": "Sentinel Flowering Crab",
+      "scientific_name": [
+        "Malus 'Sentinel'"
+      ],
+      "other_name": [
+        "Roseybloom",
+        "Crabapple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sentinel",
+      "variety": null,
+      "species_epithet": "'Sentinel'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/381_malus_sentinel/og/49409253573_b0a8bd2496_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36137120ddf1b58908d7ae95f69411c7476af9b4620ebbc0b2596df174d26943",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/381_malus_sentinel/regular/49409253573_b0a8bd2496_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e75471abd2f668156e368230edb72331a08d84ab2ac74e04d8e295b136e9df00",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/381_malus_sentinel/medium/49409253573_b0a8bd2496_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0964543e05e191bb88a057a1f1664fd09b284127607a725ad531b8f9c6ff09ac",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/381_malus_sentinel/small/49409253573_b0a8bd2496_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02e23644c66058cba9c807bfd74807114fce18048d8c60396decb63404b231ad",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/381_malus_sentinel/thumbnail/49409253573_b0a8bd2496_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4b4995cd36de9863cc0dce35a27d029164c8758f8358449f3459be999e4006f"
+      }
+    },
+    {
+      "id": 382,
+      "common_name": "Snowdrift Flowering Crab",
+      "scientific_name": [
+        "Malus 'Snowdrift'"
+      ],
+      "other_name": [
+        "Roseybloom",
+        "Crabapple"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Snowdrift",
+      "variety": null,
+      "species_epithet": "'Snowdrift'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/382_malus_snowdrift/og/47982893248_8ef3d25b9a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ce25afeed4128c4f0823074af1a5280a67d10fa83200a853db382272c587be9"
+      }
+    },
+    {
+      "id": 383,
+      "common_name": "Spartan Apple",
+      "scientific_name": [
+        "Malus 'Spartan'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Spartan",
+      "variety": null,
+      "species_epithet": "'Spartan'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/383_malus_spartan/og/7960750712_309acfda70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4723f7709b35ed221e0651ea8130254a9ec6deb83e0280e58ab615f6d7972be0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/383_malus_spartan/regular/7960750712_309acfda70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07d54387768d243043fe4a5416917a8647ae5fe40c6d4123365e348a248f3ece",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/383_malus_spartan/medium/7960750712_309acfda70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe0c643fcb37969f4453dc4212767b0bbaa7991e65c8c9c2405850e441acc7ae",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/383_malus_spartan/small/7960750712_309acfda70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fc4165e55e5ed0e34c6ed43f5f53d28547c3722de8c2a5cfea7ed81e48cbc03",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/383_malus_spartan/thumbnail/7960750712_309acfda70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=49f9e0c9b5ba97388b1af7ecbb31d2b0a8f6e5d9a2010ea44a7a625b3326e358"
+      }
+    },
+    {
+      "id": 384,
+      "common_name": "Summerland Apple",
+      "scientific_name": [
+        "Malus 'Summerland'"
+      ],
+      "other_name": [
+        "Summerland MacIntosh Apple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summerland",
+      "variety": null,
+      "species_epithet": "'Summerland'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/384_malus_summerland/og/1280px-Malus_Galmac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f15b99df1dc00771984850242e2a28b62f15c58b28ec56dfe71a49bdee1b084f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/384_malus_summerland/regular/1280px-Malus_Galmac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f4e017b1f10bd96c61dba0a2bb0959582569b04bf3061c8b8b5e07c5be90ab5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/384_malus_summerland/medium/1280px-Malus_Galmac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c068448b8c5a5e40f0ae64f1a74cd68639d7631b19019a58a5d5d331bbd3aad1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/384_malus_summerland/small/1280px-Malus_Galmac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d3802bf89a173c31c0a90d8298e73da9716cb6918e6a2b8ce5cd828a1105d02",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/384_malus_summerland/thumbnail/1280px-Malus_Galmac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04b8830381d4aa97fb39f1cbd569465b6f61401a13e9a0e8c71538a0317be148"
+      }
+    },
+    {
+      "id": 385,
+      "common_name": "Wealthy Apple",
+      "scientific_name": [
+        "Malus 'Wealthy'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wealthy",
+      "variety": null,
+      "species_epithet": "'Wealthy'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/385_malus_wealthy/og/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=016118ac6d2e38281c03fd3594364cf196d5da380595d808960ff062a711ebd1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/385_malus_wealthy/regular/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93498a68260b8b31304bcff1ec429f671a6c56af2ae2c696398902eec9b500d9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/385_malus_wealthy/medium/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=070a742434e924a6257844212438393a37f638755a69d4b3684a00b2477828d1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/385_malus_wealthy/small/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c325aad54fd871f47922e81cece8440ec8b8c02ee0bd499756f5369d46a441c5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/385_malus_wealthy/thumbnail/garden-apple-tree-fruit-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4611f554aad9f98b8222941da2b266f8502e7490c11b1ff439724dd6bda40555"
+      }
+    },
+    {
+      "id": 386,
+      "common_name": "Yellow Transparent Apple",
+      "scientific_name": [
+        "Malus 'Yellow Transparent'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yellow Transparent",
+      "variety": null,
+      "species_epithet": "'Yellow",
+      "genus": "Malus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/386_malus_yellow_transparent/og/799px-Weisser_Klarapfel_Freilichtmuseum_Roscheider_Hof_Frucht_H17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4ef67b182e2af295bb7e7431d44fa3c12e95897931809daad6b2b28c4b0179f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/386_malus_yellow_transparent/regular/799px-Weisser_Klarapfel_Freilichtmuseum_Roscheider_Hof_Frucht_H17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8428edc86a1aa0d924a03ed81e64f163c1547d5c4d8c077abed7e1baad79a6ff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/386_malus_yellow_transparent/medium/799px-Weisser_Klarapfel_Freilichtmuseum_Roscheider_Hof_Frucht_H17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a99d61518b99f53f3bc37571442ebab91757eeb4b9d3ee016511235d2f3b024",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/386_malus_yellow_transparent/small/799px-Weisser_Klarapfel_Freilichtmuseum_Roscheider_Hof_Frucht_H17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70b81c5e69602abc8077e07dae0bdb8965ff37aaa8118f75947927499e400ecb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/386_malus_yellow_transparent/thumbnail/799px-Weisser_Klarapfel_Freilichtmuseum_Roscheider_Hof_Frucht_H17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9899afaef054a77e193f422ae790d0f2ae6c5012236b78df7d07a2a9c44917d1"
+      }
+    },
+    {
+      "id": 387,
+      "common_name": "Zestar Apple",
+      "scientific_name": [
+        "Malus 'Zestar'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Zestar",
+      "variety": null,
+      "species_epithet": "'Zestar'",
+      "genus": "Malus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/387_malus_zestar/og/6123001930_f9b7729ef4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f158e4863f3435cdfed6db5d2750efecfeb751128c891296da8483c0a2ffa58",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/387_malus_zestar/regular/6123001930_f9b7729ef4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90542f65a7b2748ea3cad95bc1094f39cbee9b051dad1ca0ceb628cec96ca262",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/387_malus_zestar/medium/6123001930_f9b7729ef4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b62cc0fb7fbb37e9cbdc4c43c4f3ec27cfd61e22954c5be5c46a704f85f68bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/387_malus_zestar/small/6123001930_f9b7729ef4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07bdced4f25d14dd4d87d09cc8319b17504a11c350a3e3f5194b4f5379fd2f3b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/387_malus_zestar/thumbnail/6123001930_f9b7729ef4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0074208c8d0a05cbc2314e0f2a1f6ee60b0d416c62a0adb85a5fb7a0202d1e42"
+      }
+    },
+    {
+      "id": 388,
+      "common_name": "Dawn Redwood",
+      "scientific_name": [
+        "Metasequoia glyptostroboides"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glyptostroboides",
+      "genus": "Metasequoia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/388_metasequoia_glyptostroboides/og/52302475270_e70a77b14e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04af2c4e74c299f716b5b84cbe648af4b72e3dc27349ba5a59f8e5b50d828f3f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/388_metasequoia_glyptostroboides/regular/52302475270_e70a77b14e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7ccbf794b2824b3a317296acc434323f26747b0699dcdff3f774c34e7b569df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/388_metasequoia_glyptostroboides/medium/52302475270_e70a77b14e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66dbf602645f6069b42536f444090f5572a6e530e5eee07c8bd09766399952e4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/388_metasequoia_glyptostroboides/small/52302475270_e70a77b14e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48fcbf69d8980dd94f1b6bcedfbbdebbfaa073a378641d6659f2d28068ee0146",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/388_metasequoia_glyptostroboides/thumbnail/52302475270_e70a77b14e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=342c27d430e7cbbf70080531c6dd0432334281a4ece06af07630b92d8a992da9"
+      }
+    },
+    {
+      "id": 389,
+      "common_name": "Gold Rush Dawn Redwood",
+      "scientific_name": [
+        "Metasequoia glyptostroboides 'Gold Rush'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Rush",
+      "variety": null,
+      "species_epithet": "glyptostroboides",
+      "genus": "Metasequoia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/389_metasequoia_glyptostroboides_gold_rush/og/50020197378_1f05400c2d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=883165bb5c57426351d618f526137917f0c0ecb4917dcd0b558a1861845061eb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/389_metasequoia_glyptostroboides_gold_rush/regular/50020197378_1f05400c2d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f7b5a75a2587add2b0e8f11f7a5026513b2eaca82e75f5f7504086e99373849",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/389_metasequoia_glyptostroboides_gold_rush/medium/50020197378_1f05400c2d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=965f14be04034e7d19c1a2454839a6e2003d0a839415ff1d22afff8ee2695f9f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/389_metasequoia_glyptostroboides_gold_rush/small/50020197378_1f05400c2d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d28fe76fe1b9a1c27a174241d279f9e3bef37a9179e25bb66ac97f6a9df3d66b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/389_metasequoia_glyptostroboides_gold_rush/thumbnail/50020197378_1f05400c2d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0352cb845863783a13d072169af02f56cf263c15288c49c3ccfa94fc8fb792bf"
+      }
+    },
+    {
+      "id": 390,
+      "common_name": "Black Gum",
+      "scientific_name": [
+        "Nyssa sylvatica"
+      ],
+      "other_name": [
+        "Tupelo",
+        "Black Tupelo",
+        "Sour Gum",
+        "Pepperidge"
+      ],
+      "family": "Nyssaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Nyssa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/390_nyssa_sylvatica/og/52036943537_be41b3d4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a59872a414dc14304cdf181d4fba326c06acd022543e1ee238cdff36274132b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/390_nyssa_sylvatica/regular/52036943537_be41b3d4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b90102dcddbb47ffa212ffbb80004b443628899d4f6d477e34e372de768e9d7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/390_nyssa_sylvatica/medium/52036943537_be41b3d4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dc332833f321ce64171c9b2dc60cde32a2ead83a44ccd8c8883ea52697652c3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/390_nyssa_sylvatica/small/52036943537_be41b3d4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62882218878e7895a13034cc4d5149d28bc91365b8ddb4fdc3f429930df31aee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/390_nyssa_sylvatica/thumbnail/52036943537_be41b3d4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f608b8a1eb50c38ba7e39737835989bf1857fa0c5931934e5d6db8562e253031"
+      }
+    }
+  ],
+  "to": 390,
+  "per_page": 30,
+  "current_page": 13,
+  "from": 361,
+  "last_page": 337,
+  "total": 10102
+}

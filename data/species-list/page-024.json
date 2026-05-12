@@ -1,0 +1,813 @@
+{
+  "data": [
+    {
+      "id": 691,
+      "common_name": "German garlic",
+      "scientific_name": [
+        "Allium senescens subsp. glaucum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "senescens",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/691_allium_senescens_subsp_glaucum/og/2560px-Allium_senescens_subsp._glaucum_Czosnek_sinawy_2018-10-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9563069ee8593d0ad624988ca62c692efdb424fa0b8f61fd59fbe1709c54e1e0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/691_allium_senescens_subsp_glaucum/regular/2560px-Allium_senescens_subsp._glaucum_Czosnek_sinawy_2018-10-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6116f0a0d16891bfe5a5a3345142ab0d703c490814da79cb39e3445f918d8aa9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/691_allium_senescens_subsp_glaucum/medium/2560px-Allium_senescens_subsp._glaucum_Czosnek_sinawy_2018-10-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=648e9a0d014fd86bd4f7f9a4768fe461f069b8b829751d01f1f2a57714150711",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/691_allium_senescens_subsp_glaucum/small/2560px-Allium_senescens_subsp._glaucum_Czosnek_sinawy_2018-10-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c972c62732b877be8165fea95665199183c49211cae2fbb3953b2c9deece263",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/691_allium_senescens_subsp_glaucum/thumbnail/2560px-Allium_senescens_subsp._glaucum_Czosnek_sinawy_2018-10-06_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a9398e4d7713d618756af6e38f3290661e5b083db84eff795ef76ad48587ed5"
+      }
+    },
+    {
+      "id": 692,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Serendipity'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Serendipity",
+      "variety": null,
+      "species_epithet": "'Serendipity'",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/692_allium_serendipity/og/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c12fe15828e9d12840c4a6ddea0504f39f8ec8ad6475986d5cf64003af0d406d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/692_allium_serendipity/regular/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1350f058c31650df482f54cbeb8196c21240db22a9bbc3bbcbde0780d3efec5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/692_allium_serendipity/medium/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d928873c4d9147e149b2f8034c539352eb5fc8d04e4d068cc57f75c9b297781",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/692_allium_serendipity/small/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=feac9a2fa3c22c4120f0b959193104252a68cd1fe508dbfc58c0a63fae2be02f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/692_allium_serendipity/thumbnail/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29b3a46228cb28976eb57e1f0e922e0fbcffaa56dbee9540c119b5da81e3ec51"
+      }
+    },
+    {
+      "id": 693,
+      "common_name": "round-headed leek",
+      "scientific_name": [
+        "Allium sphaerocephalon"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sphaerocephalon",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/693_allium_sphaerocephalon/og/51375216744_632d68de0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cedc57d980a672d977932eaa2341f8716b66efc519a723021393b31e5a672da",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/693_allium_sphaerocephalon/regular/51375216744_632d68de0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea638037b719feb972d471d95d8e393a71a32e7be48225ecea525deced96af7c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/693_allium_sphaerocephalon/medium/51375216744_632d68de0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74eaa23575c98f82918842595a9d97ab25354689d9a7359165db2c951e2a2209",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/693_allium_sphaerocephalon/small/51375216744_632d68de0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4d7591a1d459cef34451f9303c43737b56949625c3b77a11e57491c035d91af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/693_allium_sphaerocephalon/thumbnail/51375216744_632d68de0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30c022a6907ffab7187bdf2e28f8f32b7198cba178edbc67abd573dd4cb28864"
+      }
+    },
+    {
+      "id": 694,
+      "common_name": "prairie onion",
+      "scientific_name": [
+        "Allium stellatum"
+      ],
+      "other_name": [
+        "Prairie Onion",
+        "Glade Onion",
+        "Glade Onion"
+      ],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "stellatum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/694_allium_stellatum/og/Allium_lusitanicum_003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e414df8e91f79a91ca791a37d38819d065a140d464c517c78bcd1c0f0c0439f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/694_allium_stellatum/regular/Allium_lusitanicum_003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11294f514ab11ab7bc6d95a74ac940087b17cddc28f192cc0b494e21018c7bcf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/694_allium_stellatum/medium/Allium_lusitanicum_003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f8344857be83723960610e5a18393eb67607cf185d7e13e58da7eba637784e9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/694_allium_stellatum/small/Allium_lusitanicum_003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93b819469695552002eb1fb59f3d3285ac77f6aebd252227824ccbfb54fd1ca8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/694_allium_stellatum/thumbnail/Allium_lusitanicum_003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1776070bc426fa0cb01dcdfd6a39275e555fcf21811f0b59cc193aed29d3c8f"
+      }
+    },
+    {
+      "id": 695,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Sugar Melt'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sugar Melt",
+      "variety": null,
+      "species_epithet": "'Sugar",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/695_allium_sugar_melt/og/Zygaena_trifolii_-_Mt_Ventoux_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56ba3b1f88f005063100373f60a7bb7d0d0f47157d567166d322c90dd0a30576",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/695_allium_sugar_melt/regular/Zygaena_trifolii_-_Mt_Ventoux_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d56de237ce8915648b0ae1118522ecaa039f30b5f0552d25ce8918c4b9101bb4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/695_allium_sugar_melt/medium/Zygaena_trifolii_-_Mt_Ventoux_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a7a809aa9f24bda968473a5f6fd28a0f23310b6190fb6b64087050e5ef63593",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/695_allium_sugar_melt/small/Zygaena_trifolii_-_Mt_Ventoux_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c1c696de1e4b62955dfd1cd0f08a18ac05cfd8deec5dbd6a8e48ea819cee4ea",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/695_allium_sugar_melt/thumbnail/Zygaena_trifolii_-_Mt_Ventoux_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e27cfd2872d93db5f7f3a0c01f6517428e8ba59ed3c42b004a251cccf6a3cd66"
+      }
+    },
+    {
+      "id": 696,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium thunbergii 'Ozawa'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ozawa",
+      "variety": null,
+      "species_epithet": "thunbergii",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/696_allium_thunbergii_ozawa/og/52262233497_d45f5eaca1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b5d0889107108e2ad711658dc89f43fdf43900a581ea7ddb1bea6e4c327044c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/696_allium_thunbergii_ozawa/regular/52262233497_d45f5eaca1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78460e3df3e3a3175cd4a5425ccac08f99fa1839a867a5fa7ac826d917186edd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/696_allium_thunbergii_ozawa/medium/52262233497_d45f5eaca1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2d9fb4500e515f8f7c54e59f358d28a8c79a7636cc7b4deb355c80ae03bf844",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/696_allium_thunbergii_ozawa/small/52262233497_d45f5eaca1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe28328ea225cb205e00e86f7e74c6f004b0062fc9835bf011f16d4a2cb0ed9e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/696_allium_thunbergii_ozawa/thumbnail/52262233497_d45f5eaca1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c78333c1f81d3dcd703cd9179087b4317f8049e2afa9b69566446e1404607a0d"
+      }
+    },
+    {
+      "id": 697,
+      "common_name": "garlic chives",
+      "scientific_name": [
+        "Allium tuberosum"
+      ],
+      "other_name": [
+        "Chinese chives"
+      ],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tuberosum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/697_allium_tuberosum/og/51949630538_39d542591d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5778f0d6445c1c7688c93f92d64f57c62e31161300cae2c91c6c5db3176390f8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/697_allium_tuberosum/regular/51949630538_39d542591d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b801d59c321bfd6210a3c56daf0b0b6b1f16f9281643ccccfd70aa1ecf3edc41",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/697_allium_tuberosum/medium/51949630538_39d542591d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa6e940a5c651afaa7d1090cf45ea036ed32b97cfbea1d62e667bf46b16e2567",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/697_allium_tuberosum/small/51949630538_39d542591d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c45a1c03bff60942c5c40f569876b197299cbf0d3fc53fe6f5ba4961e336b382",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/697_allium_tuberosum/thumbnail/51949630538_39d542591d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b01a006736ae64333f3e3f1c6162d3cbdf523e6cf658e8316e8e02d983a377ce"
+      }
+    },
+    {
+      "id": 698,
+      "common_name": "wild garlic",
+      "scientific_name": [
+        "Allium ursinum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ursinum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/698_allium_ursinum/og/52156804216_7dd5683e59_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97c3ef2ef0beff211c4d5e9d07dafd8ad0b30aff0fd4b81b0fe7a9cd223d32bf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/698_allium_ursinum/regular/52156804216_7dd5683e59_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9248ecce3e0a44471c889ba72661994af6d1226d22758a25615e2c762b37f955",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/698_allium_ursinum/medium/52156804216_7dd5683e59_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d7f80cb57a29ceb3ddf5fae65ab959fa8753da9807f2b77d8fcb7a8233f9099",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/698_allium_ursinum/small/52156804216_7dd5683e59_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c08978e1848487312f159783373328135839f84b4b61e557d788a7b69752f5ef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/698_allium_ursinum/thumbnail/52156804216_7dd5683e59_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ef21ad3abe3fbbdbf7098d27b580f0daa60e360ffb9bc457f23cf56cd64ae94"
+      }
+    },
+    {
+      "id": 699,
+      "common_name": "alluaudia",
+      "scientific_name": [
+        "Alluaudia dumosa"
+      ],
+      "other_name": [],
+      "family": "Didiereaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dumosa",
+      "genus": "Alluaudia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/699_alluaudia_dumosa/og/23916848941_6fb91e7c28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf4fb84273d758f51defd1a602c260070a6c7a0acc293876cd3c2cb1cd48f677",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/699_alluaudia_dumosa/regular/23916848941_6fb91e7c28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a38aac785ab25769009efc08963d55638fdfc7f8ba4c4c231be8250fedd8b72",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/699_alluaudia_dumosa/medium/23916848941_6fb91e7c28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10e4d58a42ce3f02d74a57310cdd8c88705a302f609776ab15448180bd625f02",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/699_alluaudia_dumosa/small/23916848941_6fb91e7c28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0dedde93154e3b2b6f65b4e348ea510b3c7986f84c00c1e1ee8ce3fb02839d8e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/699_alluaudia_dumosa/thumbnail/23916848941_6fb91e7c28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=363ff7363bd3e042cf8d0ffe354c7bc47fb311f80f014ff7af974b6f066c63b2"
+      }
+    },
+    {
+      "id": 700,
+      "common_name": "alluaudia",
+      "scientific_name": [
+        "Alluaudia humbertii"
+      ],
+      "other_name": [],
+      "family": "Didiereaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "humbertii",
+      "genus": "Alluaudia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/700_alluaudia_humbertii/og/25143368735_88b820549a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05615b5798cca2ddc4e3e33e301fa5741d14a6fa095abf21abbdf390d3f1e191",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/700_alluaudia_humbertii/regular/25143368735_88b820549a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=199b585acdadedddaeb978e98899fada9052604dd4ba47c6fa7d6adf19abce32",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/700_alluaudia_humbertii/medium/25143368735_88b820549a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=745cfa16ffd98d94d43b3d213b060a08cce65c284f1d39c20b9ad567cf0b56b0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/700_alluaudia_humbertii/small/25143368735_88b820549a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4176462a60b05e8c3d3ab6add7ba952b9427237545057791eba5e95d909fdc42",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/700_alluaudia_humbertii/thumbnail/25143368735_88b820549a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d4db5a4513e05646330720181df3b823eca30f6c8244b76e3cf382926f52b73"
+      }
+    },
+    {
+      "id": 701,
+      "common_name": "Italian alder",
+      "scientific_name": [
+        "Alnus cordata"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cordata",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/701_alnus_cordata/og/51881225889_7856d72c70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9878d6579b8144389c3a3e681efa7afd132494eed4ff09b26610a761c42facf0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/701_alnus_cordata/regular/51881225889_7856d72c70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a51743a447f704ebcf8524ad16d93f478eafffd26c384586e1882a8208f2b689",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/701_alnus_cordata/medium/51881225889_7856d72c70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=574232cdfca19fca6e77255c5573db58acd8d2b1980d9627a3d006dd32031190",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/701_alnus_cordata/small/51881225889_7856d72c70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a68184422fce969c680e615a95c3a249067fa84d9d36f45c370a2463a83cc63",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/701_alnus_cordata/thumbnail/51881225889_7856d72c70_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35fb4f1bcdd6e43f411d41afd6e10c75767fb807a6ee80e5079fe379c12cb18d"
+      }
+    },
+    {
+      "id": 702,
+      "common_name": "European alder",
+      "scientific_name": [
+        "Alnus glutinosa"
+      ],
+      "other_name": [
+        "Black Alder"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glutinosa",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/702_alnus_glutinosa/og/51873517982_20fa4c6c22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b9462325db504e728006dc4b22f3a2399cc10c5f1fd3cf2032b6b70c5eea9fd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/702_alnus_glutinosa/regular/51873517982_20fa4c6c22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f640ff514492266d4027759415bfb91341a4e12b8d2e143e4e03e3d0e02206e9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/702_alnus_glutinosa/medium/51873517982_20fa4c6c22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67d6b2288e329e97ff3dc417d31e21689e08f58218fd09accc7b675fe656b01e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/702_alnus_glutinosa/small/51873517982_20fa4c6c22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c013212cf1f3cd2aad39876322417f3b0ac1e65247500749f8233be691792aac",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/702_alnus_glutinosa/thumbnail/51873517982_20fa4c6c22_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8e0501baeb2a21dffd20537e53d43c3e3688d11c2a81506c5923aa91bdba5e7"
+      }
+    },
+    {
+      "id": 703,
+      "common_name": "grey alder",
+      "scientific_name": [
+        "Alnus incana"
+      ],
+      "other_name": [
+        "Tag Alder",
+        "Grey Alder",
+        "Hoary Alder",
+        "Mountain Alder",
+        "White Alder",
+        "Grey Alder",
+        "Hoary Alder",
+        "Mountain Alder",
+        "White Alder"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "incana",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/703_alnus_incana/og/52399973491_ccfed31074_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c956ed15f6addbc822459c43a3e2a8ba14da3c5bbb0aca238bdb73a933d80232",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/703_alnus_incana/regular/52399973491_ccfed31074_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95589f41f28c14273f218a93056e9eac16b53380008ba461762d27a3b96c2d10",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/703_alnus_incana/medium/52399973491_ccfed31074_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e43d16be33b5f40821a882f23beea690e2b1e0e4981effe3770f69aff38dddde",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/703_alnus_incana/small/52399973491_ccfed31074_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8d6c0fee5cd082282ab6f51858c3b7a3374c49d905f186839bfee914b14fedd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/703_alnus_incana/thumbnail/52399973491_ccfed31074_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d4cb2360a20cae06ceccb12ab600f8f777f52c9992bf4554f39ef98208f98dd"
+      }
+    },
+    {
+      "id": 704,
+      "common_name": "hazel alder",
+      "scientific_name": [
+        "Alnus incana subsp. rugosa"
+      ],
+      "other_name": [
+        "Tag Alder",
+        "Grey Alder",
+        "Hoary Alder",
+        "Mountain Alder",
+        "White Alder",
+        "Grey Alder",
+        "Hoary Alder",
+        "Mountain Alder",
+        "White Alder",
+        "Grey Alder",
+        "Hoary Alder"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "incana",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/704_alnus_incana_subsp_rugosa/og/Alnus_incana_subsp._rugosa_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6aadd64b991ea5c24ccf6b5298190a9340385de9ed8a640e534ef16375e01d3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/704_alnus_incana_subsp_rugosa/regular/Alnus_incana_subsp._rugosa_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ea1f36253b747b4a2c183192b8867f8df0fa0e55409c5802bb082453a24cc59",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/704_alnus_incana_subsp_rugosa/medium/Alnus_incana_subsp._rugosa_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=011a9af2618ba498da7f74b37fbf4b8060fc697011e7b403630c637e93467144",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/704_alnus_incana_subsp_rugosa/small/Alnus_incana_subsp._rugosa_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1af9b36ccd4ffb273e58855e98b8ee69581e27975d902b3c6b36756f1b96634",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/704_alnus_incana_subsp_rugosa/thumbnail/Alnus_incana_subsp._rugosa_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d2b77079749f6c5f008799439a398e07255d0960898242a0b34083386781e89"
+      }
+    },
+    {
+      "id": 705,
+      "common_name": "Japanese alder",
+      "scientific_name": [
+        "Alnus japonica"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/705_alnus_japonica/og/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c40473d7108ca9b0236d5f5398a7d469ac793dd4fe5367ddbef579781c80d84",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/705_alnus_japonica/regular/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9e3b8982359526392660eea7463cf6e7511613bbc846c3dfae99c2236d1fa9d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/705_alnus_japonica/medium/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee27c885b290d5da5350b120610625487fc042ba067bbe22d2239ea203333871",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/705_alnus_japonica/small/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9f5d59c692741d88433cfff58ae7abc45757942fd0015e2bcd8ccb9e672babc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/705_alnus_japonica/thumbnail/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81222ce1bb6c584a897e8f8f4320d1874a546f3268bfcece0a1e30d7a7b02161"
+      }
+    },
+    {
+      "id": 706,
+      "common_name": "seaside alder",
+      "scientific_name": [
+        "Alnus maritima"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/706_alnus_maritima/og/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b42a28076c0ee667e130241521d2e0db502608459e50e5a07cfa63c9e190a715",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/706_alnus_maritima/regular/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6cec333c13bf885c262c5e6e11ae2621460ab33619dd6a11d2276ecfcec35134",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/706_alnus_maritima/medium/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cc950578aedb806a91e7d9f91f1c313f036dd39cb85753a8a65086deb4632cc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/706_alnus_maritima/small/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d788fd28c99a5e788b3deedf95b1e53f221b8b7cb1d3d0333d3a3518195bd761",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/706_alnus_maritima/thumbnail/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c49300743b20ac338fdebffa6c74de18b2bf425bdeb388fe80994a43319f6f5d"
+      }
+    },
+    {
+      "id": 707,
+      "common_name": "seaside alder",
+      "scientific_name": [
+        "Alnus maritima subsp. oklahomensis 'September Sun'"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "September Sun",
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/707_alnus_maritima_subsp_oklahomensis_september_sun/og/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=331ee3d1388bb9d520748ad19a593c8adae678f8c70faccdf90904771151e197",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/707_alnus_maritima_subsp_oklahomensis_september_sun/regular/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=178c7a731ec98b5419c90390939218287945225b7ad22c8d12524e0c8fb778e6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/707_alnus_maritima_subsp_oklahomensis_september_sun/medium/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ae5009580f9e046447b7330c5469f0c3d0779111aec8c5c22ca29e4e17aeab5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/707_alnus_maritima_subsp_oklahomensis_september_sun/small/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41e61e208f93fed9d84988dc75ec96760f587bd0969bfef7ba6fd71e3e198c5c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/707_alnus_maritima_subsp_oklahomensis_september_sun/thumbnail/Alnus_japonica2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fc29722ee170982d07a92e32a16cfe501f58df1e297255a59901dfda0d9eb68"
+      }
+    },
+    {
+      "id": 708,
+      "common_name": "alder",
+      "scientific_name": [
+        "Alnus mayrii"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "mayrii",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/708_alnus_mayrii/og/alnus_glutinosa_alder_common_alder_black_alder_tree_flora_branch_plant-710760.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19a452e57cc2924789eb32b8ccbbf4631fcfd91622209d86b8eaed6d4c266e5b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/708_alnus_mayrii/regular/alnus_glutinosa_alder_common_alder_black_alder_tree_flora_branch_plant-710760.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75941d67d9bdfeeda30ecc910ca9c42c0207f10409e80feacdfb642bb0fc6191",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/708_alnus_mayrii/medium/alnus_glutinosa_alder_common_alder_black_alder_tree_flora_branch_plant-710760.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2961d66798e7797481a218c7799265909d85d17cf3a00d1e74e14622caaaec36",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/708_alnus_mayrii/small/alnus_glutinosa_alder_common_alder_black_alder_tree_flora_branch_plant-710760.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33fa68f74d54f0b7fc7e799e6a8b5d3a4f89d649f1d69860fc677f50513cdee0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/708_alnus_mayrii/thumbnail/alnus_glutinosa_alder_common_alder_black_alder_tree_flora_branch_plant-710760.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99216a28479cc98ff4d319897bdd51d27c6a63fcfcbc547efafcb1262c0eac5d"
+      }
+    },
+    {
+      "id": 709,
+      "common_name": "hazel alder",
+      "scientific_name": [
+        "Alnus serrulata"
+      ],
+      "other_name": [
+        "Hazel Alder",
+        "Smooth Alder",
+        "Common Alder",
+        "Smooth Alder",
+        "Common Alder"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "serrulata",
+      "genus": "Alnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/709_alnus_serrulata/og/51309897085_3be26925a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=462d83553598296b6024814f8fe2ccfdb6350f6a1b06c0874a1679a54c14328c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/709_alnus_serrulata/regular/51309897085_3be26925a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13cc7947f534b9ca716badf44c05578708b91cac1d45253dc141b5418a9f9d90",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/709_alnus_serrulata/medium/51309897085_3be26925a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fde99fd8abe66512bb82c21b522fb199f44a5bd9f2bee302fc5400fcec13fd2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/709_alnus_serrulata/small/51309897085_3be26925a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c59e064fdc82bfa5b83363c096ccab51fa75f8898ca233ab7f4161444837b96a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/709_alnus_serrulata/thumbnail/51309897085_3be26925a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16cbe564a5f612cfca5d0d3ca97a3c6ac37b8d5e8f78b1c35a3acefc9c3380b7"
+      }
+    },
+    {
+      "id": 710,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia amazonica"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "amazonica",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/710_alocasia_amazonica/og/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9809a580a85a98dc1eb88000dc4b8f3280b99cfc6c1ed1fb87f7bdfba6473ecc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/710_alocasia_amazonica/regular/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce940955f1b07eea042646e8161246445cd78d1fe2c344731a9b131f44852432",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/710_alocasia_amazonica/medium/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=667c98f273e8701ae7bb543c51e6d814f42204bb344e795922720a26ca3e630c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/710_alocasia_amazonica/small/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=197b7df67ea76a161f45ef5bcdf23bcbbc76968c7cae6f469777b47fda5ca425",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/710_alocasia_amazonica/thumbnail/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=556d79c210992d9f1adc42382181438f46342a77e95c47bd5626f632d5f92bf8"
+      }
+    },
+    {
+      "id": 711,
+      "common_name": "Amazonian elephant's ear",
+      "scientific_name": [
+        "Alocasia amazonica 'Polly'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Polly",
+      "variety": null,
+      "species_epithet": "amazonica",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/711_alocasia_amazonica_polly/og/pexels-photo-12419491.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c87f97acae4f0ac3de4b67ca54b4fafc64e83a29442e2b9201adac244d0a40d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/711_alocasia_amazonica_polly/regular/pexels-photo-12419491.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ea138cea7a0911afabe20cc3ba283ee06077960238d9740dc559bf6eebec164",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/711_alocasia_amazonica_polly/medium/pexels-photo-12419491.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d763804eb76ea90004393045b47e6bb233874dc340278e97b5081199ad909125",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/711_alocasia_amazonica_polly/small/pexels-photo-12419491.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cbc0f2396f1842cedfa586011c03541a7ce70663f9c07c280cdcd0383eb02d0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/711_alocasia_amazonica_polly/thumbnail/pexels-photo-12419491.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6991f512a34a482184970f4b5d8a74e00fa1d8ab8f52c7598c03e7bc14606823"
+      }
+    },
+    {
+      "id": 712,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia 'Frydek'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Frydek",
+      "variety": null,
+      "species_epithet": "'Frydek'",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/712_alocasia_frydek/og/Alocasia_micholitziana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02096325abf8234e68dba59bb2582623c23eaba7504ed74e98e5eaf37f716f0d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/712_alocasia_frydek/regular/Alocasia_micholitziana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ddbff01161905828f4c160da3c6f38bf5df80d66c2eb065ca18cb0cbf93db67c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/712_alocasia_frydek/medium/Alocasia_micholitziana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65c16ff649189d27491bd682ec74dc98f9a342b4825c40d773e2a4996861abca",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/712_alocasia_frydek/small/Alocasia_micholitziana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7e9b84e50052f0881c92958edabf0eacd61b77a7c5b874e79b893a4a6fff722e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/712_alocasia_frydek/thumbnail/Alocasia_micholitziana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=111cda12442e20de83169bad109523cc9969df071ba3140bb5528db716d450e6"
+      }
+    },
+    {
+      "id": 713,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia (group)"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/713_alocasia_group/og/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fd246922d56db62481088c8a62823e2535fc7865a5d3ef1ca2816e31c177a75",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/713_alocasia_group/regular/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e8fede9888f2019538f5c0b043cfd4bb7f16992396469c1df8767bc763550a0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/713_alocasia_group/medium/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dee8609dce0187d32a57fe5a049d816958f5fc6a2c20bc45cf61208669a57266",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/713_alocasia_group/small/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69a8c8a28278fc2d8cd64638ec685aa6bd17481cf10dd71167614992bd81140b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/713_alocasia_group/thumbnail/24444063964_a3054131aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21aab9da7e393b8ff7b9af806efd31d0525c11f9ce13f2dd957f28c7cb992a65"
+      }
+    },
+    {
+      "id": 714,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia LOW RIDER"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "LOW",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/714_alocasia_low_rider/og/8415446715_799e70b503_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30a3f97b42c30fa96e096f7f22c05a949fcb8c79d3b1b1579c0378f5b7c2abf8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/714_alocasia_low_rider/regular/8415446715_799e70b503_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36d3f0030adf240c96cf9134d8518c4131c01402a958c3c14d9fff7c4de01a42",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/714_alocasia_low_rider/medium/8415446715_799e70b503_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2259d1a0fa02f8d8e1ca9324691954b46145a8e2570a0d9a48d5fa1264cd50c7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/714_alocasia_low_rider/small/8415446715_799e70b503_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abea9f80eada9c74bf5d60aef0dbbe037be6e692ad6d7854f6f3da950e402ddd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/714_alocasia_low_rider/thumbnail/8415446715_799e70b503_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ecc3c344ddc26d09d8c783025ece6d91489c01ad763308bc0712cdbfc43fe4d"
+      }
+    },
+    {
+      "id": 715,
+      "common_name": "giant elephant's ear",
+      "scientific_name": [
+        "Alocasia macrorrhizos"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macrorrhizos",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/715_alocasia_macrorrhizos/og/33234440338_8b31463973_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b6f2315785701ef4a24f6a0b7df96422e173b5ead0d8f81a1558e476152800b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/715_alocasia_macrorrhizos/regular/33234440338_8b31463973_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dde5a94c5f4469a77d188ff717d050528a4a34114764bbeb3c6f8758046f1890",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/715_alocasia_macrorrhizos/medium/33234440338_8b31463973_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fbbeb492ab02b752ceba9a1fb329b6a3fa33f175fd0461b391df2243065a557c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/715_alocasia_macrorrhizos/small/33234440338_8b31463973_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f90a49c82ba25baa2cea999e412d6fe1108442a1701786af3eaf780a0ce297b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/715_alocasia_macrorrhizos/thumbnail/33234440338_8b31463973_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52174faf6ceccedd6b2bb0ec6ca12ea9f88b477a99bb29a09ab340d9a967fba9"
+      }
+    },
+    {
+      "id": 716,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia 'Metalhead'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Metalhead",
+      "variety": null,
+      "species_epithet": "'Metalhead'",
+      "genus": "Alocasia",
+      "default_image": null
+    },
+    {
+      "id": 717,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia 'Portora'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Portora",
+      "variety": null,
+      "species_epithet": "'Portora'",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/717_alocasia_portora/og/50513640218_140cd83c95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f98d3a01374f90563260d08c381f43612377c9d74cda6604593facd58aed553f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/717_alocasia_portora/regular/50513640218_140cd83c95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7cd3f2e4230a39bddb63b9edf8c3d3f80c79346d2e4b31d18c7c8be83722109",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/717_alocasia_portora/medium/50513640218_140cd83c95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1ee05b29972babdcc715802380d433833c119af4dca2a96a944829e838aa26e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/717_alocasia_portora/small/50513640218_140cd83c95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04de05e11f0854776c6af36bf24ce40102f8ad63512889e0f00c27fab1c22198",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/717_alocasia_portora/thumbnail/50513640218_140cd83c95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ea310a38ce675991f60b7c59c4c82e794513613c800c6e5fec3aa9d5040d5de"
+      }
+    },
+    {
+      "id": 718,
+      "common_name": "elephant's ear",
+      "scientific_name": [
+        "Alocasia 'Sarian'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sarian",
+      "variety": null,
+      "species_epithet": "'Sarian'",
+      "genus": "Alocasia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/718_alocasia_sarian/og/466458488_b9358efed2_z.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9713b37ab1b7c41f52acb5d4491c476b2a0ebd7af4032bc86c0170d470fe5f65"
+      }
+    },
+    {
+      "id": 719,
+      "common_name": "torch plant",
+      "scientific_name": [
+        "Aloe aristata"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "aristata",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/719_aloe_aristata/og/23962599232_fdc4070814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35011393313aff0dec7278d6fe078edba5edc1eec0c5dced023507d34142f0c1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/719_aloe_aristata/regular/23962599232_fdc4070814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b9be626063718348fb53c66db32febbaa2707721a3f9afdb30d8919eb985a386",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/719_aloe_aristata/medium/23962599232_fdc4070814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44a22c9986d6ea51da5a21b1650610e1360a146a21a7fda38dca6a94f05c0756",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/719_aloe_aristata/small/23962599232_fdc4070814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15d7794fc3315e0662844a028349e8235956869380ce1d6b770153696c562c02",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/719_aloe_aristata/thumbnail/23962599232_fdc4070814_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acf52f3b252d0e079789929a58f58e212d5f48909e19806e78887b1440fd6f6b"
+      }
+    },
+    {
+      "id": 720,
+      "common_name": "Cape aloe",
+      "scientific_name": [
+        "Aloe ferox"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ferox",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/720_aloe_ferox/og/52617385752_7902a3eda2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e014753ff88de1e218d921e743085e4c32cd111c07917cd7995e8b98946729ad",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/720_aloe_ferox/regular/52617385752_7902a3eda2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=755af2051e885c4a2eba3fef7fbeb13b700e1be9fb2e6c2697bf2671d5612728",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/720_aloe_ferox/medium/52617385752_7902a3eda2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82ebce23bbb203012f70a4cecb4423d27e48f356fa6d31957596f7da2e14e26b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/720_aloe_ferox/small/52617385752_7902a3eda2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=816355901a9d2d4821e3ef3dec7dd30b660a703b41a22cb7d0672049080ca0f8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/720_aloe_ferox/thumbnail/52617385752_7902a3eda2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133302Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8c40820aa9bda912525ddb2462459007d6db89fca0225043d0d4c2a509a3123"
+      }
+    }
+  ],
+  "to": 720,
+  "per_page": 30,
+  "current_page": 24,
+  "from": 691,
+  "last_page": 337,
+  "total": 10102
+}

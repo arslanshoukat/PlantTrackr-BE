@@ -1,0 +1,121 @@
+{
+  "id": 85,
+  "common_name": "Okushimo Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Okushimo'"
+  ],
+  "other_name": [
+    "Okushimu",
+    "Pepper and Salt Japanese Maple"
+  ],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Okushimo",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=85&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=85&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "branches",
+      "color": [
+        "dark-brown"
+      ]
+    },
+    {
+      "part": "leaves",
+      "color": [
+        "light-green"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=85&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": null,
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Okushimo Japanese Maple is an amazing tree that is sure to add beauty and interest to any garden. Its unique leaves are deep green with yellow tips, giving it a pop of color in any landscape. This deciduous tree is highly adaptable and can tolerate harsh weather conditions, making it easy to care for and a great addition to any outdoor area. Its showy red-purple flowers in the spring make it a truly remarkable sight. In the fall, its leaves turn a brilliant orange, bringing a splash of warmth to the season. Overall, the Okushimo Japanese Maple is an amazing tree that will add interest and beauty to any garden.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/og/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b2c6b783246b804fc0835ebbf08124bef5d227baf3e707234fa61e1b8e8a8f6",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/regular/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eaefa35e1b3d16bcc0bf47310b16153bf64ebd8754be7c81ad36e1a83dac490a",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/medium/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16505782d99f598349dfa9747496b806772dd10cb85908ffb273faae231e9eff",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/small/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13b82d8f216abc633af2cee835cb3f10cd635c39c0577954f9f783adae5ef84b",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/85_acer_palmatum_okushimo/thumbnail/27477811140_2298882b2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd0cadc3cdb4a5155bc0b51477c00e3d2088385931d7a5eb990dd56abad51b26"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

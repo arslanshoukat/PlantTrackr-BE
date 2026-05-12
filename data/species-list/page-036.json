@@ -1,0 +1,757 @@
+{
+  "data": [
+    {
+      "id": 1051,
+      "common_name": "tartarian aster",
+      "scientific_name": [
+        "Aster tataricus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tataricus",
+      "genus": "Aster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1051_aster_tataricus/og/51577222466_39fd091818_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=355bfcc75f38aafd79b5e267aa3340b3b45a71bac696ad07f19d6eb979471ed1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1051_aster_tataricus/regular/51577222466_39fd091818_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13bdf265118b56d5c5ed61ce0685f7c20fd2d7b0615d2b3c0b496a6b31af9979",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1051_aster_tataricus/medium/51577222466_39fd091818_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f17657d079fa65e72df5124a081177c81a54cb0466ad2ed9a23b262ae626ace2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1051_aster_tataricus/small/51577222466_39fd091818_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31806ef85c065e5a9adfe6e711d5c799c55ab7edd92b9a4ce05a71d24ef8489f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1051_aster_tataricus/thumbnail/51577222466_39fd091818_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45ef62bf5b16b5c90dc45b7881a0abf6a7b031a9285fe8ba7488efdf92ae4bdd"
+      }
+    },
+    {
+      "id": 1052,
+      "common_name": "tatarian aster",
+      "scientific_name": [
+        "Aster tataricus 'Jindai'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jindai",
+      "variety": null,
+      "species_epithet": "tataricus",
+      "genus": "Aster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1052_aster_tataricus_jindai/og/51577221556_55434310fe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=741136c0f40f4c71b3da8fad1fde18a498deebe1bfc9327414e7eb90bb2367ff",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1052_aster_tataricus_jindai/regular/51577221556_55434310fe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c95228849004aef073f85d17f1f448a7225d418481b60f577d230de137af8274",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1052_aster_tataricus_jindai/medium/51577221556_55434310fe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6eb3ada79e0ca356bb313892c522fcf8f143778cfd044f220858ed4efc806291",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1052_aster_tataricus_jindai/small/51577221556_55434310fe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fedd2f074e5866f571781394836f91a3051dc30ab0d15f29a3d722f565af1b3c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1052_aster_tataricus_jindai/thumbnail/51577221556_55434310fe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2aeffa432bce68ea537007ed0fff1cb09c0f31e8afa89261a58ecffa1db49c8e"
+      }
+    },
+    {
+      "id": 1053,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster 'Wood's Pink'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wood",
+      "variety": null,
+      "species_epithet": "'Wood's",
+      "genus": "Aster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1053_aster_woods_pink/og/51173221868_d7cef2e31e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab14e4b65b587ea51ec44de48a0aa011b523532948cea40fe6e2ca947fac440f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1053_aster_woods_pink/regular/51173221868_d7cef2e31e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de5b4d91702d10c939450a1a045e36b5e6ed0bdc0f4760ab8db28f10affa180d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1053_aster_woods_pink/medium/51173221868_d7cef2e31e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4393020fe8f4fe9dc09cb11ee777ef8074360fba104a589724b1dec791f6970",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1053_aster_woods_pink/small/51173221868_d7cef2e31e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=333195192f8840ecffffaee548ff059f52afd2311ce13272faa3dca1118b2be2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1053_aster_woods_pink/thumbnail/51173221868_d7cef2e31e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6b9d31e36aade36593045bec58f7ad67e9b1c4a8525f6ea972f23af6e42cdc2"
+      }
+    },
+    {
+      "id": 1054,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster 'Wood's Purple'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wood",
+      "variety": null,
+      "species_epithet": "'Wood's",
+      "genus": "Aster",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1054_aster_woods_purple/og/9762158284_5fae38a7b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a77ac70d2723d8addb73f72451f32d0deb924c8674b7a6183cd07ad17ca7d9f"
+      }
+    },
+    {
+      "id": 1055,
+      "common_name": "astericus",
+      "scientific_name": [
+        "Asteriscus maritimus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maritimus",
+      "genus": "Asteriscus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1055_asteriscus_maritimus/og/23735474193_ca3e4f8713_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2bed464c302137008482fab56227d5d862511615e47108a97fe04abacbc035a6"
+      }
+    },
+    {
+      "id": 1056,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Alive and Kicking'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Alive and Kicking",
+      "variety": null,
+      "species_epithet": "'Alive",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1056_astilbe_alive_and_kicking/og/Astilbe_27Alive_26_Kicking27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d5c19a4f1ac8a59ce31c373efe111286f5fcf1126e8c0b8b9cca387fae32bc9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1056_astilbe_alive_and_kicking/regular/Astilbe_27Alive_26_Kicking27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a80d1b4b787f5740e2d6a8f1e4d652987a98ed80497ed1abd3de35e5299e34ce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1056_astilbe_alive_and_kicking/medium/Astilbe_27Alive_26_Kicking27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7654fca16aad6061f0a79e099fe528049351f356b656f5dba7532132d3a2993f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1056_astilbe_alive_and_kicking/small/Astilbe_27Alive_26_Kicking27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40d93b1014702e1993a9689c13c84cddb4d8553cd6770ab61256d20641071b8f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1056_astilbe_alive_and_kicking/thumbnail/Astilbe_27Alive_26_Kicking27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=476fe6ced7ab7263f875ee50f893b864e461982e3e30e680518b962f54d659c7"
+      }
+    },
+    {
+      "id": 1057,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Amethyst'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Amethyst",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1057_astilbe_arendsii_amethyst/og/19103372526_2583c0e579_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e76d7b3dd313bc4ac870e3e7c2f704b6623d89667df515bcb6d55c28436e8b33",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1057_astilbe_arendsii_amethyst/regular/19103372526_2583c0e579_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce72b607b94eb43177d8631f6e55eb3e4c067adc4e44aa9192477ec75cbaddb4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1057_astilbe_arendsii_amethyst/medium/19103372526_2583c0e579_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a8f181f91981582f08dbe6c548a3e1e4e3f3eee4fd40a628379bfd03c5c87ae",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1057_astilbe_arendsii_amethyst/small/19103372526_2583c0e579_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc5eb3ebdabb9c14e0992546317a16dd58ddae9df87f99d5441ca151b6414695",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1057_astilbe_arendsii_amethyst/thumbnail/19103372526_2583c0e579_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e497d0a82d8a7345a3544e025b7163340ec6d8886a4da85a7701923222fc265e"
+      }
+    },
+    {
+      "id": 1058,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii ASTARY PINK"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1058_astilbe_arendsii_astary_pink/og/52275313348_ba0b4b8f3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce0784704acf5997584d19850d7548d3af004f9114f7bfd63bea561d981504c5"
+      }
+    },
+    {
+      "id": 1059,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Augustleuchten' AUGUST LIGHT"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Augustleuchten",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1059_astilbe_arendsii_augustleuchten_august_light/og/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aee872f3c61bb0608f2fa427c4629db3a53b5fcb978ffd101c159cb332ea0fe9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1059_astilbe_arendsii_augustleuchten_august_light/regular/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79ebd37f8120c6959d11827464ebff319761fce511c0c902a589e24e53fb7da8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1059_astilbe_arendsii_augustleuchten_august_light/medium/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d26c3e5c22a3d465c7728f335c15b16f0d4d049039af4d1648cc72af9c62a29",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1059_astilbe_arendsii_augustleuchten_august_light/small/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9759a0ea3e7d3dc573f7d3a8eb1d69f1239142bcdc800450f6bae26e1c35307e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1059_astilbe_arendsii_augustleuchten_august_light/thumbnail/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3041c760575860d058ccb826088013791ff94e4fba0fbca201ec38f113433870"
+      }
+    },
+    {
+      "id": 1060,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Beauty of Ernst' COLOR FLASH"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Beauty of Ernst",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": null
+    },
+    {
+      "id": 1061,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Fanal'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fanal",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1061_astilbe_arendsii_fanal/og/2560px-TawuC582ka_~21nfwvsh~_Astilbe_Arendsa_27Granat27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25a26dd39e04fe6d64eb15a73bfbbbbb68dd79004f4056b6612263ad7520f607",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1061_astilbe_arendsii_fanal/regular/2560px-TawuC582ka_~21nfwvsh~_Astilbe_Arendsa_27Granat27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c603dd2e980a39371d28b112c8a1b6a3d62de53f62954107c77baf2a6e7ba6b1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1061_astilbe_arendsii_fanal/medium/2560px-TawuC582ka_~21nfwvsh~_Astilbe_Arendsa_27Granat27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f0d3be0f96329e552e6e535ab2ddbd0003ff1bc57826ddeda469d1daf97c7b9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1061_astilbe_arendsii_fanal/small/2560px-TawuC582ka_~21nfwvsh~_Astilbe_Arendsa_27Granat27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e733be812696c195620cd12cbff8e58e65fcf4dcbc14c68a12258cf4d3fe282",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1061_astilbe_arendsii_fanal/thumbnail/2560px-TawuC582ka_~21nfwvsh~_Astilbe_Arendsa_27Granat27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81a763b5d42a3feb49c0a5105977ee56413bc783c7435daee6cb800b15aa39f8"
+      }
+    },
+    {
+      "id": 1062,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Irrlicht'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Irrlicht",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1062_astilbe_arendsii_irrlicht/og/Astilbe_x_arendsii_Irrlicht_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21bcdbbc875a4540f133db7f52dd8d1ee724d101724213d64896488e7020f5f6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1062_astilbe_arendsii_irrlicht/regular/Astilbe_x_arendsii_Irrlicht_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3092521054f1f55ab7a7c7c77ccd23f900623958c802520fd3059bad107a2b1e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1062_astilbe_arendsii_irrlicht/medium/Astilbe_x_arendsii_Irrlicht_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1af8aaf6c25272e0f1c4aa8ce6bdeb5ebe35f3964219651f1537f6b3f395fc2a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1062_astilbe_arendsii_irrlicht/small/Astilbe_x_arendsii_Irrlicht_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=681d155bd5530ae9d971c1d94ae293953e07b3b81a0f5182e0d0a31f7b77ba26",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1062_astilbe_arendsii_irrlicht/thumbnail/Astilbe_x_arendsii_Irrlicht_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98898059f60bd3b15550a1e54bfc685d983635e22fcc8e9fb5eab8775c4c43fb"
+      }
+    },
+    {
+      "id": 1063,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Rote Cattleya' RED CATTLEYA"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rote Cattleya",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1063_astilbe_arendsii_rote_cattleya_red_cattleya/og/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8227c73cb39f40e4df5202e2b42f27d177edc3605673b4193d24290bd48318d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1063_astilbe_arendsii_rote_cattleya_red_cattleya/regular/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57cb641a21f39ba53acf8aa24c16798c4ea780a7cb17eab210eefecb6b9d718c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1063_astilbe_arendsii_rote_cattleya_red_cattleya/medium/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e406ac38d9f8243e252f575da45598aaeebc9adc4d91d6840db25aec1fdca4a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1063_astilbe_arendsii_rote_cattleya_red_cattleya/small/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f8249a64855e0530c4d585e1ce67a55709ad4912c49381c8e8c34d2c2464401",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1063_astilbe_arendsii_rote_cattleya_red_cattleya/thumbnail/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6671bbec32a7b409a8449b2e8b886e3a3d519032a976a0aba903fd7b13b5500"
+      }
+    },
+    {
+      "id": 1064,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe arendsii 'Rotlicht' RED LIGHT"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rotlicht",
+      "variety": null,
+      "species_epithet": "arendsii",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1064_astilbe_arendsii_rotlicht_red_light/og/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17ab4ae67dbf447a4c10f2534b5c36bb74426014af0128689d52174032c2162b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1064_astilbe_arendsii_rotlicht_red_light/regular/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d15c5a56c42448c548730167ea7295e1c6145fd4f5e7939b2e2d19262d560c30",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1064_astilbe_arendsii_rotlicht_red_light/medium/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f944fbc1ab6346006c5eacbfe425bf43562fcacec85256d2a4910d4222eb3e6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1064_astilbe_arendsii_rotlicht_red_light/small/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5e21bcb99384b714e2e79dfc6cc7f5f053c430918836981edf63053ec94c37a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1064_astilbe_arendsii_rotlicht_red_light/thumbnail/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75d8e0e1837c300bfe1df18dbacc629b3a78ddc16603b99100a2bc5609510ed0"
+      }
+    },
+    {
+      "id": 1065,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Burgunderrot' BURGUNDY RED"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Burgunderrot",
+      "variety": null,
+      "species_epithet": "'Burgunderrot'",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1065_astilbe_burgunderrot_burgundy_red/og/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e654c9f4a59f2fd6076f9bbfeadf946f2513c197b7d6cc55dfae53b4ff725483",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1065_astilbe_burgunderrot_burgundy_red/regular/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e552fa6581434cec280103d468981877871c67100d50041f751007b1dc380e80",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1065_astilbe_burgunderrot_burgundy_red/medium/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=843dd5b7e281a560b84bdfafd23b4083279a881bc033831302951fb61d71533e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1065_astilbe_burgunderrot_burgundy_red/small/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fe42279ff9fb3da8032f67417d3f929cb81ca0080b6fc3bbe8b67cd12780400",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1065_astilbe_burgunderrot_burgundy_red/thumbnail/52448177310_6a7615a7fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43c3a12ac0c455280656f5749bfc7145ba59aec79a2abc425286e8ee3513ca1b"
+      }
+    },
+    {
+      "id": 1066,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Darwin's Surprise'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Darwin",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1066_astilbe_chinensis_darwins_surprise/og/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3266b34917b52d22db7258a3ace74483d086e1fbf6236bfc197dfaddced94c2d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1066_astilbe_chinensis_darwins_surprise/regular/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=894b39e7e5e474d3db6835532b72152479c44eeb5452512298bce8f9908c7120",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1066_astilbe_chinensis_darwins_surprise/medium/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b66c8e5e3e0d079e5d3c52f6b5251a16298c949240357bd07c454e0f75c538a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1066_astilbe_chinensis_darwins_surprise/small/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41642bc2136559f96bee40cee5a630bc3e379b817f7d9e2e5aa56b7368fc189b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1066_astilbe_chinensis_darwins_surprise/thumbnail/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c5ade3701adeaa8baba8628900928d959be7b287d8c9d0db9919370e58729ed"
+      }
+    },
+    {
+      "id": 1067,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Diamonds and Pearls'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Diamonds and Pearls",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1067_astilbe_chinensis_diamonds_and_pearls/og/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00b423d02f8487cf7f28c7320e10c27cb59d6a267b280f816912b62b4fe2e54d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1067_astilbe_chinensis_diamonds_and_pearls/regular/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=71474c34da530bc2bf740d25e58e4ea6c918906ede016de92775066d21ba0406",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1067_astilbe_chinensis_diamonds_and_pearls/medium/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3df263e883f15249f9f3f275a1c358ade0bddc84c94ede45c3e5e89a9c792d41",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1067_astilbe_chinensis_diamonds_and_pearls/small/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1cbd7b7b4f19a9a3c9a0a96753c72ba6d0144d3961f24c85358b890261b1086",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1067_astilbe_chinensis_diamonds_and_pearls/thumbnail/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c975f2da26d07470216f6b7363add5b72301b52e855f5dd792e79521a4fe62fc"
+      }
+    },
+    {
+      "id": 1068,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Finale'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Finale",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1068_astilbe_chinensis_finale/og/knotweed-flower-plant-purple.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=644ecf18bc78c6055d2b53e9070568123284b0abe16b082ddd84de3aa6b1f086",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1068_astilbe_chinensis_finale/regular/knotweed-flower-plant-purple.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa907bee122728f84a64e9a9e74f06bd6e5651c144887502f44a26a462eae153",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1068_astilbe_chinensis_finale/medium/knotweed-flower-plant-purple.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84733d8b90c558310dab52c6e55b8c0aee50528421cad656093f0c022be7343d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1068_astilbe_chinensis_finale/small/knotweed-flower-plant-purple.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f16940b4239de6ea2dd219dee7d32efc92df6e396bbd14ce41f5e432548ceaa",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1068_astilbe_chinensis_finale/thumbnail/knotweed-flower-plant-purple.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3482145ed741449dfe4cff29554fd33b1f7b7134b904edbf4ea4187a28b4b976"
+      }
+    },
+    {
+      "id": 1069,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Love and Pride'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Love and Pride",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1069_astilbe_chinensis_love_and_pride/og/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dba84a8cc243517eee1d44cae8ead0576a74e9fab4ef42d467421eda17b76a2a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1069_astilbe_chinensis_love_and_pride/regular/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf06de3dca38d0f9dfd6e84f05a9b6c3649690521ab239ef720113fd96e320a2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1069_astilbe_chinensis_love_and_pride/medium/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6f49b1ebdd7df36dbc6c41b4f0003c98f4cadc3db296fc6e6e4a00c1d08d0bf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1069_astilbe_chinensis_love_and_pride/small/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7e0e67d1b270837a783a4099bff49036f9d61a4fdb506b01c91f6a00712837e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1069_astilbe_chinensis_love_and_pride/thumbnail/49081062131_6f47f8b994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75c01c2cf59bf9ac7fd1aee6b2dd17da0e1a3e60901e495235f5dd1356083a8e"
+      }
+    },
+    {
+      "id": 1070,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Purpurkerze' PURPLE CANDLE"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purpurkerze",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1070_astilbe_chinensis_purpurkerze_purple_candle/og/39386513705_e9def738c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e80f578567ff3b44e0a5fc353b0630abbaef0cbc09072c108585d2d450b0df6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1070_astilbe_chinensis_purpurkerze_purple_candle/regular/39386513705_e9def738c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6c11cca4e11881284e897cc293ddfb4490c8a59b217a6807ab83f7e9b60602b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1070_astilbe_chinensis_purpurkerze_purple_candle/medium/39386513705_e9def738c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2558c231eec5f50f2c73328fb0735e76f8bc7123a62522b0da769b8b0d89926c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1070_astilbe_chinensis_purpurkerze_purple_candle/small/39386513705_e9def738c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fdf414b4a570be29617fd54674ff1eb47ab0080effab3cc1a3244736405bfaa",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1070_astilbe_chinensis_purpurkerze_purple_candle/thumbnail/39386513705_e9def738c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4dc296a39bd2323eaf1598c485a1d2516c0c6363935d08bbe94d72351035ac8b"
+      }
+    },
+    {
+      "id": 1071,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis var. davidii"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. davidii",
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1071_astilbe_chinensis_var_davidii/og/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bff2f7196c0a47d1b1e3d95c36fc014fc1a77309111615eb2e8688e6a77e5554",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1071_astilbe_chinensis_var_davidii/regular/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb3cc2e7dbec85991c43ece5205de512a77ff1b52c4f82c4a248af2def56a1b2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1071_astilbe_chinensis_var_davidii/medium/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45487c572225cd03abcb6d4a551023f6eb544e13890f1273b0a378886ebf77d3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1071_astilbe_chinensis_var_davidii/small/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1179a556134ef76d809f93b8a6c9ff7ab7fb49a5c8121b853984a78687d5a1db",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1071_astilbe_chinensis_var_davidii/thumbnail/49081256312_50ab6617f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af83760b3ea3946579a0bc39d9edbf80696cad6351be134ccd7df1379181fcee"
+      }
+    },
+    {
+      "id": 1072,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis var. pumila"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. pumila",
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1072_astilbe_chinensis_var_pumila/og/27622619213_e772f08412_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4cf22f790e36bf015750e4bf07ed5ed1798ddf4adadab13ed853af29f96a8391",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1072_astilbe_chinensis_var_pumila/regular/27622619213_e772f08412_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74921e674f3d029895cb219686dc3cd9845e2c5f865463f263e73514e07554f6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1072_astilbe_chinensis_var_pumila/medium/27622619213_e772f08412_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=227c9fb76f99926825bf9051d4bf6005283e44e9d84069db2c1b11c63f35c20a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1072_astilbe_chinensis_var_pumila/small/27622619213_e772f08412_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4623972509e097784c94fc8d457c0f40aad1912d779fe6cb66242a5140cc0f07",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1072_astilbe_chinensis_var_pumila/thumbnail/27622619213_e772f08412_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3099637258768985f7d187a57613c76dcc09b92cc8b1fab74b70173d2621dc6d"
+      }
+    },
+    {
+      "id": 1073,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis var. taquetii 'Superba'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Superba",
+      "variety": "var. taquetii ",
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1073_astilbe_chinensis_var_taquetii_superba/og/43359629975_a325c83c26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8caf02623609f69a474fdc87875e04f3d49c1754c1957b613d2341164fa2d1cb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1073_astilbe_chinensis_var_taquetii_superba/regular/43359629975_a325c83c26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7285f32b6aa84207035604b52152e52a1e02907216c2c4b1ce2836d85ed85f2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1073_astilbe_chinensis_var_taquetii_superba/medium/43359629975_a325c83c26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=050f0245bb717875beb9ed673cf279fd5eb2d212cb384a2cce7eaa4ef1433b6b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1073_astilbe_chinensis_var_taquetii_superba/small/43359629975_a325c83c26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08f9e8ae3e7c4fddd4690e80312909d42b5d91bcaddbe963ee13f8f106f53674",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1073_astilbe_chinensis_var_taquetii_superba/thumbnail/43359629975_a325c83c26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f6e2833e048a59c67f8bca9a7e51539c1e4f77db1eef802078c4ca8c627ed9c"
+      }
+    },
+    {
+      "id": 1074,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Vision in Red'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Vision in Red",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1074_astilbe_chinensis_vision_in_red/og/astilbe-red-flower-prachtspiere-schattenpflanze.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08ad02544a133cd5b102ada59de44d83e67f699c36541746b63180ccbdb6f3a1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1074_astilbe_chinensis_vision_in_red/regular/astilbe-red-flower-prachtspiere-schattenpflanze.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=070c2421c83967a17ee63e3c793aeff481a5ea916518dbf6bd89e31c4318dd2e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1074_astilbe_chinensis_vision_in_red/medium/astilbe-red-flower-prachtspiere-schattenpflanze.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccca56396f17e9b4f0a1bd3fdf07a45593aec7a58ea7fb7ccade919dd5e33b2f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1074_astilbe_chinensis_vision_in_red/small/astilbe-red-flower-prachtspiere-schattenpflanze.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f3fd9dec742763f4181c30042e12c0749cfbd651997c0c1049805315d3a0016",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1074_astilbe_chinensis_vision_in_red/thumbnail/astilbe-red-flower-prachtspiere-schattenpflanze.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8c55552dea836f77505c9a992bf5e455dc6b857288dddfd693de3f9cf62a811"
+      }
+    },
+    {
+      "id": 1075,
+      "common_name": "Chinese astilbe",
+      "scientific_name": [
+        "Astilbe chinensis 'Visions'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Visions",
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1075_astilbe_chinensis_visions/og/27941793432_c5c390dbc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa28997ec40e9287c2fb62c2ebdaa9e900b5b1667c3afd542d3bab498e382355",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1075_astilbe_chinensis_visions/regular/27941793432_c5c390dbc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04a3e320637653b8b96fe80656b7b4e05425b5c29c956128a7f9c0f69bf29e32",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1075_astilbe_chinensis_visions/medium/27941793432_c5c390dbc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1f880f1cd795585d28cad3b152bb40ddb057fddbd707f6a60ae8235b8a6d7d0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1075_astilbe_chinensis_visions/small/27941793432_c5c390dbc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe704f7ea092bf761f4937830f645212e84e1c93dd684fa2816e98808c488ac4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1075_astilbe_chinensis_visions/thumbnail/27941793432_c5c390dbc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe1719d6cbe36743eb9c7c25d8dfd5af479d713828e96560e07d71a9bb575cd4"
+      }
+    },
+    {
+      "id": 1076,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Darwin's Dream'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Darwin",
+      "variety": null,
+      "species_epithet": "'Darwin's",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1076_astilbe_darwins_dream/og/52275778975_608b8fe6c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1b92a3cedf086db1ed6f5886338d7b7e453f37ba4d06357f0482bb56d58b11b"
+      }
+    },
+    {
+      "id": 1077,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Delft Lace'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Delft Lace",
+      "variety": null,
+      "species_epithet": "'Delft",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1077_astilbe_delft_lace/og/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14f5cf2749ad02e45725de4ead0463026c5e6296ba3d493079e59febeb62effc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1077_astilbe_delft_lace/regular/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02288fa3010a66c0a938517c42560dfa6e6cce648c61552c162d81902b27b65a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1077_astilbe_delft_lace/medium/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e21c7f6d9720264fab0c7c1de46b8747059c88abdf9216b435c1a5124573d02a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1077_astilbe_delft_lace/small/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54a211ab34a5806ff3fbd3c87185f488c6d9d9e89557723cac42d35457f161ed",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1077_astilbe_delft_lace/thumbnail/52182349570_1e2bff09bb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba6b613a431e23699d240a9b17b8d72bfb61e08558dc7b6f759339b043a74943"
+      }
+    },
+    {
+      "id": 1078,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Deutschland'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Deutschland",
+      "variety": null,
+      "species_epithet": "'Deutschland'",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1078_astilbe_deutschland/og/Astilbe_japonica_Deutschland_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6e83bcd1e4abc1781db031acb6f94a36180a67ea456ae4fba4672ba5157c442",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1078_astilbe_deutschland/regular/Astilbe_japonica_Deutschland_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0105046de41a9c852d9dc01f2b4192182d3dce99fed335449cf319693672dff6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1078_astilbe_deutschland/medium/Astilbe_japonica_Deutschland_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45e597b53339a48600e79f3dfd476671a35b26d8c2478e4ca8ef0bad9ee9632c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1078_astilbe_deutschland/small/Astilbe_japonica_Deutschland_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0aae3032b2189b9104e30b34b92c0bf1f8e55b0d9d185821bbe597b1812e07fb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1078_astilbe_deutschland/thumbnail/Astilbe_japonica_Deutschland_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=635bc4c046a8d8ca5f632c4e46a9eabc2b2b32f9bb7df3e92de6952e1346544a"
+      }
+    },
+    {
+      "id": 1079,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Erica'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Erica",
+      "variety": null,
+      "species_epithet": "'Erica'",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1079_astilbe_erica/og/52275313348_ba0b4b8f3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd0ad1ea676b69a958a33b687afb5cdfe92321a96b7a02a23f8e24567073f4aa"
+      }
+    },
+    {
+      "id": 1080,
+      "common_name": "astilbe",
+      "scientific_name": [
+        "Astilbe 'Federsee'"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Federsee",
+      "variety": null,
+      "species_epithet": "'Federsee'",
+      "genus": "Astilbe",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1080_astilbe_federsee/og/52275778975_608b8fe6c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f565e9e5f256400ccc8beb9dc61871c07b6648fc65cbe11506142b5cdc3eb23"
+      }
+    }
+  ],
+  "to": 1080,
+  "per_page": 30,
+  "current_page": 36,
+  "from": 1051,
+  "last_page": 337,
+  "total": 10102
+}

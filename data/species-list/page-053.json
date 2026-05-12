@@ -1,0 +1,794 @@
+{
+  "data": [
+    {
+      "id": 1561,
+      "common_name": "willow bell",
+      "scientific_name": [
+        "Campanula persicifolia 'Kelly's Gold'"
+      ],
+      "other_name": [
+        "peach-leaved bellflower"
+      ],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kelly",
+      "variety": null,
+      "species_epithet": "persicifolia",
+      "genus": "Campanula",
+      "default_image": null
+    },
+    {
+      "id": 1562,
+      "common_name": "willow bell",
+      "scientific_name": [
+        "Campanula persicifolia 'Telham Beauty'"
+      ],
+      "other_name": [
+        "peach-leaved bellflower"
+      ],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Telham Beauty",
+      "variety": null,
+      "species_epithet": "persicifolia",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1562_campanula_persicifolia_telham_beauty/og/32892665073_38f29b391e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d579ef41297670575913e289bd74e74778c31165a9e9feb44990df8df9c3f90",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1562_campanula_persicifolia_telham_beauty/regular/32892665073_38f29b391e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42b877b10726101783e00229f5f9b2aab3510ef69f5081a909733e8a82b6f8ef",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1562_campanula_persicifolia_telham_beauty/medium/32892665073_38f29b391e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=defc0f7b2f512a0e6fde23a836c3da004433a39ed1374e71e51971bc1d574292",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1562_campanula_persicifolia_telham_beauty/small/32892665073_38f29b391e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb7e00fbb85ae51aab903cb2b30e3684bf3f397ade2d9326211a793ea0408771",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1562_campanula_persicifolia_telham_beauty/thumbnail/32892665073_38f29b391e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0881afb1a07d91fab95173af493d83ff726dd08f490ec4b2b12166b79e08e021"
+      }
+    },
+    {
+      "id": 1563,
+      "common_name": "Dalmation bellflower",
+      "scientific_name": [
+        "Campanula portenschlagiana 'Aurea'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "portenschlagiana",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1563_campanula_portenschlagiana_aurea/og/2560px-Campanula_portenschlagiana_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16d7a95c36968a5853dc7d168300d62b7444dd2f8ea43a0c6090fc0b23d55192",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1563_campanula_portenschlagiana_aurea/regular/2560px-Campanula_portenschlagiana_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e8d8749ec3c4b68a6fca43c898e912d57a3def190f0f7a408c8258b61b2a7e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1563_campanula_portenschlagiana_aurea/medium/2560px-Campanula_portenschlagiana_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=67530249d4947681bc877c0025021bf17481c91150accec9b59426724ac50863",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1563_campanula_portenschlagiana_aurea/small/2560px-Campanula_portenschlagiana_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=5269b6f6985b90610ee74c8b511ef027d55550477d3ae689a4aeeda606d3c0e8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1563_campanula_portenschlagiana_aurea/thumbnail/2560px-Campanula_portenschlagiana_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=5336fa7e9848bc944b6b3c1b353688d2536a2fb86587ba1841431f5742d328d4"
+      }
+    },
+    {
+      "id": 1564,
+      "common_name": "Serbian bellflower",
+      "scientific_name": [
+        "Campanula poscharskyana"
+      ],
+      "other_name": [
+        "Serbian bellflower"
+      ],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "poscharskyana",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1564_campanula_poscharskyana/og/9200950810_01009796cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6dd2b08732ae961d8479b38e59a6f536b1e73f2eaae639334844393577928ab2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1564_campanula_poscharskyana/regular/9200950810_01009796cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1df1739b60ed3e359783155584994a2e8a696deb6cae7920e078a396c1fdfd90",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1564_campanula_poscharskyana/medium/9200950810_01009796cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5bc7ebac29306b3fb84a9e33632dbc379647c4ca548829ec0dd87fdee22f8fa7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1564_campanula_poscharskyana/small/9200950810_01009796cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f49b172ce5776b1c046ac8fe850eb8f7cf4eec107b6052adf0b5c06eeb83dc67",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1564_campanula_poscharskyana/thumbnail/9200950810_01009796cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da607ad0ab2407d4b9437606b72f0bd09d58dbb6d66a12d61491d2dfc04d82a4"
+      }
+    },
+    {
+      "id": 1565,
+      "common_name": "Serbian bellflower",
+      "scientific_name": [
+        "Campanula poscharskyana 'Stella'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Stella",
+      "variety": null,
+      "species_epithet": "poscharskyana",
+      "genus": "Campanula",
+      "default_image": null
+    },
+    {
+      "id": 1566,
+      "common_name": "spotted bellflower",
+      "scientific_name": [
+        "Campanula punctata"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "punctata",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1566_campanula_punctata/og/33665288036_15c10f4b8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b310d69e849ae325032d7e22631433bb5d855aecfc2430d7361e5e877965359f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1566_campanula_punctata/regular/33665288036_15c10f4b8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=413fbc7f5b1e6f080a7d552012f7eb4e77422b248bde6da5ab2b7fc81601d653",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1566_campanula_punctata/medium/33665288036_15c10f4b8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f936509b890b4727251c7bc841294690ed43214f386f99380e5b6a364afbbe8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1566_campanula_punctata/small/33665288036_15c10f4b8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f163247952a767fb90fae063b5b79087a6c2f887a8e38f5bca0bf73059c482d7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1566_campanula_punctata/thumbnail/33665288036_15c10f4b8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=907ea5137c12393b4b0a2c3692cb544cc7a39dc70e9bc475b1cff0bc3d6be668"
+      }
+    },
+    {
+      "id": 1567,
+      "common_name": "spotted bellflower",
+      "scientific_name": [
+        "Campanula punctata 'Cherry Bells'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cherry Bells",
+      "variety": null,
+      "species_epithet": "punctata",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1567_campanula_punctata_cherry_bells/og/715831755_d697271063_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a09bf9082f601140108b25143ae5e14bc2029043a681bc60ae8056f8135593d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1567_campanula_punctata_cherry_bells/regular/715831755_d697271063_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8521747ef3234ca0fc6131be53c86458b5506e1533c875ffa1b1bbfd1a3905a9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1567_campanula_punctata_cherry_bells/medium/715831755_d697271063_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=103e170b9c1ae4f2452a9fd8c63866ac97def0d7d1ad830af5ea0338a9d457d2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1567_campanula_punctata_cherry_bells/small/715831755_d697271063_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f71b3574446d10a4e3e339d26243964ae406b93370b830a22edfdcc4dc3fdcf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1567_campanula_punctata_cherry_bells/thumbnail/715831755_d697271063_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d436f4738c0fc2e6621fd00865b3bb12ea1c53bb00e481bb8c0b29b4825ed575"
+      }
+    },
+    {
+      "id": 1568,
+      "common_name": "spotted bellflower",
+      "scientific_name": [
+        "Campanula punctata 'Pink Chimes'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Chimes",
+      "variety": null,
+      "species_epithet": "punctata",
+      "genus": "Campanula",
+      "default_image": null
+    },
+    {
+      "id": 1569,
+      "common_name": "rampion bellflower",
+      "scientific_name": [
+        "Campanula rapunculoides"
+      ],
+      "other_name": [
+        "Rampion Bellflower"
+      ],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rapunculoides",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1569_campanula_rapunculoides/og/51423217822_3779a56dc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a72db4e40eaa38650e8e06018f32327c476cec9651579abfb7a5fca4755b485a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1569_campanula_rapunculoides/regular/51423217822_3779a56dc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2acd6ee641c40db7cbeee31dc73d2969e00a914dfa6ec747413c10a0c8ca6e15",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1569_campanula_rapunculoides/medium/51423217822_3779a56dc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22310f3c4bf857134a6fbacad9e474acb4966016ed1290b54cb6c26dc7c16b06",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1569_campanula_rapunculoides/small/51423217822_3779a56dc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54a1d89673130117f2f5c82f46835bb8100801c6f89c9ddfb5a614221a4dbe83",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1569_campanula_rapunculoides/thumbnail/51423217822_3779a56dc1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44f808f9cde37a08e4a6bd8384c9d5b761fc448113497842344755b1cbe70b26"
+      }
+    },
+    {
+      "id": 1570,
+      "common_name": "rampion",
+      "scientific_name": [
+        "Campanula rapunculus"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rapunculus",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1570_campanula_rapunculus/og/34343129703_3e180fc119_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2affa7d53e434e4c6ad4a451ab98d28bb75b3d9cc2e6a0e54fb62d3c29f231b8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1570_campanula_rapunculus/regular/34343129703_3e180fc119_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4481b8555494bec7bd335efc87ae7eda4ae8029b59dde0e55701d975bfa9717",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1570_campanula_rapunculus/medium/34343129703_3e180fc119_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b2d5de77938dbd65f9e7e58c19b82800618b87cd6911791c7f158ba329797f6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1570_campanula_rapunculus/small/34343129703_3e180fc119_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36ec945be2f66e02f91389178c9efd03705fb609619be5d9486acf17aedd158e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1570_campanula_rapunculus/thumbnail/34343129703_3e180fc119_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cf2ba11fa0b796671c09432260b13af065424a3ef4c5b806f62260177bc9513"
+      }
+    },
+    {
+      "id": 1571,
+      "common_name": "bluebell",
+      "scientific_name": [
+        "Campanula rotundifolia"
+      ],
+      "other_name": [
+        "Bluebell",
+        "Scotch Bellflower",
+        "Bluebell Of Scotland",
+        "Scotch Bellflower",
+        "Bluebell Of Scotland"
+      ],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rotundifolia",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1571_campanula_rotundifolia/og/52225170051_f3ac817741_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de241cfb9f3b2cad9a4a19edf0cdf3ad9f8a25bea3986a8857264540ca7fb8cc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1571_campanula_rotundifolia/regular/52225170051_f3ac817741_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d824d56ac039989eca78d1271a81cee7037b8aef4c858aa8ae41467a8060d62",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1571_campanula_rotundifolia/medium/52225170051_f3ac817741_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1aacd497ceb31ab8a1746db05f1ebc16e5bc8e251e1b2beb210ebfff7f3a9143",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1571_campanula_rotundifolia/small/52225170051_f3ac817741_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c506a317031ce43b781d0b9a8f9a5befc4c981f30a7594d0727355f92237c551",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1571_campanula_rotundifolia/thumbnail/52225170051_f3ac817741_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3ab93495fe78e0d5b7918d3ed2269ee942e212bedd6759d3c208077e90df7c0"
+      }
+    },
+    {
+      "id": 1572,
+      "common_name": "bluebell",
+      "scientific_name": [
+        "Campanula rotundifolia 'Olympica'"
+      ],
+      "other_name": [
+        "Bluebell",
+        "Scotch Bellflower",
+        "Bluebell Of Scotland",
+        "Scotch Bellflower",
+        "Bluebell Of Scotland"
+      ],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Olympica",
+      "variety": null,
+      "species_epithet": "rotundifolia",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1572_campanula_rotundifolia_olympica/og/Campanula_rotundifolia_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb3d08620e7eb9df46757b75ac3af989ffe6008a74995d3a6f8821eb1509ac0b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1572_campanula_rotundifolia_olympica/regular/Campanula_rotundifolia_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a49bd45681100f48930d01e7088395b44cc8f06396ca7fc252c3f0d28014f5f8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1572_campanula_rotundifolia_olympica/medium/Campanula_rotundifolia_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c363712dd99c0b33afc6877ec7b94668a31d703cb78a36d27ed2fcca5299d0c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1572_campanula_rotundifolia_olympica/small/Campanula_rotundifolia_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35092b20e61bb22b471a2811b3846f33d2a7abfded2872e229101b0cd80b4756",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1572_campanula_rotundifolia_olympica/thumbnail/Campanula_rotundifolia_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89c75995ae7c703e362dbb003e4c773b21afa41b5ea9cc51ca5da4119506c310"
+      }
+    },
+    {
+      "id": 1573,
+      "common_name": "bellflower",
+      "scientific_name": [
+        "Campanula 'Sarastro'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sarastro",
+      "variety": null,
+      "species_epithet": "'Sarastro'",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1573_campanula_sarastro/og/7448818318_3d876ec0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3bd6185518e20d9620163f8a7687afbbca6b872a05b851194f7cd415688ce20",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1573_campanula_sarastro/regular/7448818318_3d876ec0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa360de589b3acb609fa7b1b8928c12999c052081b8713e94ce1f9edf69896de",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1573_campanula_sarastro/medium/7448818318_3d876ec0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5c266eb6111921ef368048daca917de4aa7389afb232250bab8099b95c30a70",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1573_campanula_sarastro/small/7448818318_3d876ec0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dc8b60ff1a44307d648f87cd115aec92f4a3eccdeb045df8fbf8ad0c4d0a7a0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1573_campanula_sarastro/thumbnail/7448818318_3d876ec0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2301bdade9ae7302925a6578934b8feb286679c91557dd9d721d5f0e46898ebb"
+      }
+    },
+    {
+      "id": 1574,
+      "common_name": "bellflower",
+      "scientific_name": [
+        "Campanula sarmatica"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sarmatica",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1574_campanula_sarmatica/og/52241837273_6e125a2a7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6213380169317b2b4cf43b370df70d5aee79a3e21d5e70e3303a5c8d042d09ba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1574_campanula_sarmatica/regular/52241837273_6e125a2a7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c4986592a37644a6f04352dd4e58c173aadd2653afc40faa577e84b838e94dc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1574_campanula_sarmatica/medium/52241837273_6e125a2a7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91148eb66378870cd644fb3ebe4d4432986fc279ec8b62cd6959e5fd27425e1c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1574_campanula_sarmatica/small/52241837273_6e125a2a7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1cab2a78effbffff8f83c398a60e912fbbdda857b454c4e3160231f43fda571",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1574_campanula_sarmatica/thumbnail/52241837273_6e125a2a7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=875141bc6d741e6d5a9879042ecd35fde226a96c4124ff2490876e1b36d8e2d4"
+      }
+    },
+    {
+      "id": 1575,
+      "common_name": "bellflower",
+      "scientific_name": [
+        "Campanula 'Summertime Blues'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summertime Blues",
+      "variety": null,
+      "species_epithet": "'Summertime",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1575_campanula_summertime_blues/og/52524376869_6ed3cd8d33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55553e85388f3622fe17e9993ce747540ab51d5afdb42905c9bd9b4061a845bd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1575_campanula_summertime_blues/regular/52524376869_6ed3cd8d33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59283d2f2b2c20e2953130ea2c68aaaec0159e5eb2482823ef1d87055e431df8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1575_campanula_summertime_blues/medium/52524376869_6ed3cd8d33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0133b28cd6a54a75536f8aecdeb292f7450d07ab027a25ca5597aa2857dcc66",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1575_campanula_summertime_blues/small/52524376869_6ed3cd8d33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9ff974e73277b5c37e155b8ca5c25edb82745f2268a5b1ee0ca10548c3af954",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1575_campanula_summertime_blues/thumbnail/52524376869_6ed3cd8d33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb2f0599573c83acbf21605b5f5b606ea2b4795742530618f0bec051ea5eaa75"
+      }
+    },
+    {
+      "id": 1576,
+      "common_name": "bellflower",
+      "scientific_name": [
+        "Campanula takesimana 'Beautiful Trust'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Beautiful Trust",
+      "variety": null,
+      "species_epithet": "takesimana",
+      "genus": "Campanula",
+      "default_image": null
+    },
+    {
+      "id": 1577,
+      "common_name": "bellflower",
+      "scientific_name": [
+        "Campanula takesimana 'Elizabeth'"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Elizabeth",
+      "variety": null,
+      "species_epithet": "takesimana",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1577_campanula_takesimana_elizabeth/og/Campanula_punctata1_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c4d9bee4d998f32a455c8d197e6e2bc994a61935fe88e3cc407cb7e12b31c55",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1577_campanula_takesimana_elizabeth/regular/Campanula_punctata1_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b1695e4b7d0e93d43f2ce7db95fb6c200bc52ccefb0a75465dabcc307c6ceee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1577_campanula_takesimana_elizabeth/medium/Campanula_punctata1_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29436eb50eb8fc81a1748e407ec614dc84aa0e7eddb1789d6100c8d0265510f1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1577_campanula_takesimana_elizabeth/small/Campanula_punctata1_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e078e769abcc7f1f88580c09b41580fd13998a2d08fab2eb5ea37e38e12d8a2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1577_campanula_takesimana_elizabeth/thumbnail/Campanula_punctata1_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc5759ce18f84c403b35e43a03dd3c73290a2a4b6db789309d75eefe34a5b42a"
+      }
+    },
+    {
+      "id": 1578,
+      "common_name": "nettle-leaved bellflower",
+      "scientific_name": [
+        "Campanula trachelium"
+      ],
+      "other_name": [],
+      "family": "Campanulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "trachelium",
+      "genus": "Campanula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1578_campanula_trachelium/og/51866157544_557753af80_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f893cf6674dd7b45052f2ce62c95fd242d9c4e897c8be8d4c97751f8a2f2ba2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1578_campanula_trachelium/regular/51866157544_557753af80_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5bea4620911e8d2bd80e525dc29b6672acca961059e3c290123f1c6f413f17ce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1578_campanula_trachelium/medium/51866157544_557753af80_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98787f837650e6a0da10808a5ec3a1e1cbd019f0a350e0066b70ab610ad601d9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1578_campanula_trachelium/small/51866157544_557753af80_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8070a8b439e814a34377df35b600e08c3dd2488abc8608850019200c46036ccd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1578_campanula_trachelium/thumbnail/51866157544_557753af80_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d7fd0de15455a1d2ae82ad894edcc91878a26e2cc20ca7e52f13e011b655cae"
+      }
+    },
+    {
+      "id": 1579,
+      "common_name": "Chinese trumpet creeper",
+      "scientific_name": [
+        "Campsis grandiflora"
+      ],
+      "other_name": [],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1579_campsis_grandiflora/og/22502846170_841f07241b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=352dcbe4bbac1487e1f2f9791724a97900d3c8f379b0729535941ea7d3c8e6d6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1579_campsis_grandiflora/regular/22502846170_841f07241b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1591c8e8dd25425fea16b3fa31007b6702cf73c81564db19de071dc35ab8560",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1579_campsis_grandiflora/medium/22502846170_841f07241b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e878f7d6712af56a17a0194b025233715671c59187159553e8f3b12a1e296945",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1579_campsis_grandiflora/small/22502846170_841f07241b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a7fea4fa9171f1ee07eea4f6a963b40bc21deb69191f12fdb686eb61265a829",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1579_campsis_grandiflora/thumbnail/22502846170_841f07241b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f730392e60ce340d23856b3162c5efa1d4867d88801b90c9d8bd43b3c78a6216"
+      }
+    },
+    {
+      "id": 1580,
+      "common_name": "Chinese trumpet creeper",
+      "scientific_name": [
+        "Campsis grandiflora 'Morning Calm'"
+      ],
+      "other_name": [],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Morning Calm",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1580_campsis_grandiflora_morning_calm/og/2560px-Chinese_trumpet_vine_28Campsis_grandiflora29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=997715dafbf245d6697083b33b55c10a2a04e91d7f58c93c1780567fc3f49070",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1580_campsis_grandiflora_morning_calm/regular/2560px-Chinese_trumpet_vine_28Campsis_grandiflora29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1275577f8cd0ae40475993d22159217882993dcb090d53eaf69680c4b6ad0464",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1580_campsis_grandiflora_morning_calm/medium/2560px-Chinese_trumpet_vine_28Campsis_grandiflora29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=198c47afb7de26ffaa32d9006cfb36262d40ceb616477b55631138bc0598bf85",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1580_campsis_grandiflora_morning_calm/small/2560px-Chinese_trumpet_vine_28Campsis_grandiflora29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84b4882db9c2c3b7326a6aa8ab12b414bce465b212390e11a4e75cd052eb9896",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1580_campsis_grandiflora_morning_calm/thumbnail/2560px-Chinese_trumpet_vine_28Campsis_grandiflora29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2aca3d844e52b903c8dc09177d2bedc583b20b93c8b779456260c4071514b46"
+      }
+    },
+    {
+      "id": 1581,
+      "common_name": "trumpetcreeper",
+      "scientific_name": [
+        "Campsis radicans"
+      ],
+      "other_name": [
+        "common trumpet creeper",
+        "Trumpet Vine",
+        "Cow Vine",
+        "Cow Itch"
+      ],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "radicans",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 9,
+        "license_name": "Public Domain Dedication (CC0)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1581_campsis_radicans/og/52560738497_9b36917b13_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4573adc584c3f8ab8bc09ffcfb7ea6c004ad6ba200f64959d092646a4a61608b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1581_campsis_radicans/regular/52560738497_9b36917b13_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2d5608821336dfd06bc9c4a33b4210f6593df184d2bcfc82949d8b46ceb9faf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1581_campsis_radicans/medium/52560738497_9b36917b13_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5bab51a3c8f8a752c6f0bc169ebb83464dfc138d1990397c685591c2c1b41d5c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1581_campsis_radicans/small/52560738497_9b36917b13_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5b51628fdef4429ffaba2105a1f61bed2755f2ea9b20964bcc7c2cd58a3a9a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1581_campsis_radicans/thumbnail/52560738497_9b36917b13_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=169be666143da387561a933b0426bea22be5d48928ec4439f86d777192b8559e"
+      }
+    },
+    {
+      "id": 1582,
+      "common_name": "trumpetcreeper",
+      "scientific_name": [
+        "Campsis radicans 'Apricot'"
+      ],
+      "other_name": [
+        "common trumpet creeper",
+        "Trumpet Vine",
+        "Cow Vine",
+        "Cow Itch"
+      ],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Apricot",
+      "variety": null,
+      "species_epithet": "radicans",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1582_campsis_radicans_apricot/og/36279095901_81f9d22f19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cadb9d158e64fb33312eec45e97fc84a38ab5293d397648f3ac14b8e3d52f999",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1582_campsis_radicans_apricot/regular/36279095901_81f9d22f19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b57bd7d24c0d79c81f4b2b41a9b9beda6c412cd4f7915a195308779cc0ea89c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1582_campsis_radicans_apricot/medium/36279095901_81f9d22f19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=efb3868cb6a467339a6e079dc3aaee629fc57d8c6cd28b39ebeae0c42f904dbe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1582_campsis_radicans_apricot/small/36279095901_81f9d22f19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c208a7064f118159274be7e8d02187be0b9e023c873c35f1218dce47cfa2b985",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1582_campsis_radicans_apricot/thumbnail/36279095901_81f9d22f19_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22bd70b06c1a27d1b3b7948034194286aef330c5b6d8b313548e16e5b287223c"
+      }
+    },
+    {
+      "id": 1583,
+      "common_name": "trumpetcreeper",
+      "scientific_name": [
+        "Campsis radicans f. flava"
+      ],
+      "other_name": [
+        "common trumpet creeper",
+        "Trumpet Vine",
+        "Cow Vine",
+        "Cow Itch"
+      ],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "radicans",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1583_campsis_radicans_f_flava/og/2560px-Campsis_radicans_flava_Yellow_Trumpet_Creeper_E183A7E18395E18398E18397E18394E1839AE18398_E18395E18390E18396E18398E183A1E183A2E18390E1839CE18390.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c6daf2e0f00cdde1b1bd7d38036c3123fd73c003159898e00bbce44130f9fc5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1583_campsis_radicans_f_flava/regular/2560px-Campsis_radicans_flava_Yellow_Trumpet_Creeper_E183A7E18395E18398E18397E18394E1839AE18398_E18395E18390E18396E18398E183A1E183A2E18390E1839CE18390.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4894c9396f5fdbd0b74ab6e37497619649e837584af6f1118d437fc478690477",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1583_campsis_radicans_f_flava/medium/2560px-Campsis_radicans_flava_Yellow_Trumpet_Creeper_E183A7E18395E18398E18397E18394E1839AE18398_E18395E18390E18396E18398E183A1E183A2E18390E1839CE18390.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50fdfdf84c2cfc18979d7539e7012f1c3199a2431d046c1cbb88bbfa1afdad87",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1583_campsis_radicans_f_flava/small/2560px-Campsis_radicans_flava_Yellow_Trumpet_Creeper_E183A7E18395E18398E18397E18394E1839AE18398_E18395E18390E18396E18398E183A1E183A2E18390E1839CE18390.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80540a97bb2e91ffb2229c68fa68d41a721c646a2303bb61e59371efbb603e3b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1583_campsis_radicans_f_flava/thumbnail/2560px-Campsis_radicans_flava_Yellow_Trumpet_Creeper_E183A7E18395E18398E18397E18394E1839AE18398_E18395E18390E18396E18398E183A1E183A2E18390E1839CE18390.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9754ca08c0983463dd6bae4969d32ad60d5a82ff11f21435f57ea9270fb1bb60"
+      }
+    },
+    {
+      "id": 1584,
+      "common_name": "trumpetcreeper",
+      "scientific_name": [
+        "Campsis radicans 'Indian Summer'"
+      ],
+      "other_name": [
+        "common trumpet creeper",
+        "Trumpet Vine",
+        "Cow Vine",
+        "Cow Itch"
+      ],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Indian Summer",
+      "variety": null,
+      "species_epithet": "radicans",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1584_campsis_radicans_indian_summer/og/campsis-flowers-nature-plants-petal-stem.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c8f0d7a4e918a8614ef4bb9b8aff07354a5404d34ca65a6f506d55b4d3754b6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1584_campsis_radicans_indian_summer/regular/campsis-flowers-nature-plants-petal-stem.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9829f41431e9bec9623d7759f3a1f3c851ae65fb8a3beefaab07627c4d11dc22",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1584_campsis_radicans_indian_summer/medium/campsis-flowers-nature-plants-petal-stem.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4f5d4f4cce49174aec819d27d939a7a77afa00b42a1ae02ebe6a3cbbfd4ac95",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1584_campsis_radicans_indian_summer/small/campsis-flowers-nature-plants-petal-stem.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22aa17496985a8e90b3de77df74c7426081d65408dbb0cb59d8176d3a2178bb0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1584_campsis_radicans_indian_summer/thumbnail/campsis-flowers-nature-plants-petal-stem.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67cdda8d2b77dd01d0024f45dadd997da374f59e34e99532b88fd34c06adb1a1"
+      }
+    },
+    {
+      "id": 1585,
+      "common_name": "trumpet creeper",
+      "scientific_name": [
+        "Campsis tagliabuana"
+      ],
+      "other_name": [],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tagliabuana",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1585_campsis_tagliabuana/og/42294157255_2c3c771450_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ee236ab0072ef682e757d562889904ba797dec5dd1bd4870d1ef3612b47e869",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1585_campsis_tagliabuana/regular/42294157255_2c3c771450_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b0c4f7b24b49240dba29cebd3fc7bcf633319385942968d9b0d76f511d88fc1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1585_campsis_tagliabuana/medium/42294157255_2c3c771450_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e89199bb1918a09d7f3bc1aceb434ce004c7adbd8ad4bcff1e80659022d67d26",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1585_campsis_tagliabuana/small/42294157255_2c3c771450_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=666eaca560e0b888909c36515ebd6f93ec7718dfbd39b3052a5160e5d7c7a765",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1585_campsis_tagliabuana/thumbnail/42294157255_2c3c771450_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1afe4ae56ef3be9479f88bf9141febb632f1e468984159ef18ab97cf5092215c"
+      }
+    },
+    {
+      "id": 1586,
+      "common_name": "trumpet creeper",
+      "scientific_name": [
+        "Campsis tagliabuana 'Madame Galen'"
+      ],
+      "other_name": [],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Madame Galen",
+      "variety": null,
+      "species_epithet": "tagliabuana",
+      "genus": "Campsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1586_campsis_tagliabuana_madame_galen/og/35872419103_37f0a6585f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ff9db078cbebba1012b65abe29a71e26ce67a91d412ea8bf5c703981c058040",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1586_campsis_tagliabuana_madame_galen/regular/35872419103_37f0a6585f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=425128a11270d67ef20d4a6a73937e64e556abcbda5e5609e1129e93dc7bc159",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1586_campsis_tagliabuana_madame_galen/medium/35872419103_37f0a6585f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d907f80852e3d45ae5804157f764884812130f8a307f8b58e7a6f73157b7b730",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1586_campsis_tagliabuana_madame_galen/small/35872419103_37f0a6585f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd51a92ec42e373ada54646c2468834416e0ae1b6bb100d21ab136888d3be694",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1586_campsis_tagliabuana_madame_galen/thumbnail/35872419103_37f0a6585f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ad463b460c512090b99afcdaaced43a9d6b4ab10379e019cafe1a8dfbec4505"
+      }
+    },
+    {
+      "id": 1587,
+      "common_name": "camptosema",
+      "scientific_name": [
+        "Camptosema praeandinum"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "praeandinum",
+      "genus": "Camptosema",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1587_camptosema_praeandinum/og/Crista-de-galo_28Camptosema_grandiflora292C_brazilian_native._Sao_Paulo_Botanical_garden7.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75813bbf1fd36fe6a63467238feb8fc2dcca25303c408d98c95f01a711aa4eb5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1587_camptosema_praeandinum/regular/Crista-de-galo_28Camptosema_grandiflora292C_brazilian_native._Sao_Paulo_Botanical_garden7.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1aafb1979549efa0c9715e399af209a9b1f54a4d031041e827a354380310986c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1587_camptosema_praeandinum/medium/Crista-de-galo_28Camptosema_grandiflora292C_brazilian_native._Sao_Paulo_Botanical_garden7.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cec2094e2b67b6001e673e251f23fa541c46be65c02f74ecf36b2d2609784a59",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1587_camptosema_praeandinum/small/Crista-de-galo_28Camptosema_grandiflora292C_brazilian_native._Sao_Paulo_Botanical_garden7.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=147f88e2d13c7d1d965f31522091c9b9385d36621218f722effdcf27024ae83d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1587_camptosema_praeandinum/thumbnail/Crista-de-galo_28Camptosema_grandiflora292C_brazilian_native._Sao_Paulo_Botanical_garden7.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56cbfdf2f3988bd7a2bd7f4edc4fa60f5a82b6194547c6a3500f1e37092f4af3"
+      }
+    },
+    {
+      "id": 1588,
+      "common_name": "canna",
+      "scientific_name": [
+        "Canna (aquatic group)"
+      ],
+      "other_name": [],
+      "family": "Cannaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(aquatic",
+      "genus": "Canna",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1588_canna_aquatic_group/og/52329644502_d62a513ae5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=625968c9dd809e324ba10abb0ff276d3956d807f6d16c7244f28f1c890d685c3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1588_canna_aquatic_group/regular/52329644502_d62a513ae5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91dac69c8978e510249021552b940c02f52224903ae1e552c4fd4a8c37546fa6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1588_canna_aquatic_group/medium/52329644502_d62a513ae5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9a7b204fdd44c17438b94215e0889099607d17e802f690a96924ddfa84fc970",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1588_canna_aquatic_group/small/52329644502_d62a513ae5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05502efa3575bd78c35e81fcc5f22cbd94a48fae6f6f8cfd3cb7c664712866be",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1588_canna_aquatic_group/thumbnail/52329644502_d62a513ae5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c08c37f204d7767f91ff382537434bb8c6a781b55215cd7046bf0df95a403e39"
+      }
+    },
+    {
+      "id": 1589,
+      "common_name": "canna",
+      "scientific_name": [
+        "Canna 'Australia'"
+      ],
+      "other_name": [],
+      "family": "Cannaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Australia",
+      "variety": null,
+      "species_epithet": "'Australia'",
+      "genus": "Canna",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1589_canna_australia/og/2560px-Canna_Australia_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a52fcbac2532e8dbd337514a1964baf16f4976d639c84405c846994352e8ca86",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1589_canna_australia/regular/2560px-Canna_Australia_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ef15f6ba5a1acf684226f848908a42a48203307bc0d5f32aa0c4f57845c120f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1589_canna_australia/medium/2560px-Canna_Australia_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b342b09db3d0a370771b7e481aa92d8fe70c42b4c1e7837a5f70dcff48499874",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1589_canna_australia/small/2560px-Canna_Australia_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52fd1031c891ad7494ace176d0eabc29e705846c2733aa470154fb8a3ea9b3dc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1589_canna_australia/thumbnail/2560px-Canna_Australia_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=995c802129ac5953506cb794c5d7a207b6bef3afd91cf4c04cf9f157e10da780"
+      }
+    },
+    {
+      "id": 1590,
+      "common_name": "canna",
+      "scientific_name": [
+        "Canna (group)"
+      ],
+      "other_name": [],
+      "family": "Cannaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Canna",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1590_canna_group/og/4922031741_b0bf8b98ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57b3f8786d30960e57cd800c1e31ce34d1d9e6923fab91eb8120146f7a55d205",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1590_canna_group/regular/4922031741_b0bf8b98ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c994d64a6f681a91240e76914b83dc3de246f7ed398d0a420e8cb39c7811a308",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1590_canna_group/medium/4922031741_b0bf8b98ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98042f7cf07536e543e91a0454c7b9e72ad11719818058fc8bd7946df7042f08",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1590_canna_group/small/4922031741_b0bf8b98ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27954465bb43a12d6baa627a3c1f471c6afad74776650955e3c9d7503b10cbe5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1590_canna_group/thumbnail/4922031741_b0bf8b98ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133423Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab2932e2e6cfea99a70580c45f9900c64c84194a3a0bac1af81577578c5b34a3"
+      }
+    }
+  ],
+  "to": 1590,
+  "per_page": 30,
+  "current_page": 53,
+  "from": 1561,
+  "last_page": 337,
+  "total": 10102
+}

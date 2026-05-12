@@ -1,0 +1,849 @@
+{
+  "data": [
+    {
+      "id": 1801,
+      "common_name": "hinoki cypress",
+      "scientific_name": [
+        "Chamaecyparis obtusa 'Verdon'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Verdon",
+      "variety": null,
+      "species_epithet": "obtusa",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1801_chamaecyparis_obtusa_verdon/og/49367860147_6e5a9a5891_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=567dbc49cc7e598fc1f2531993db8d148f92506775787cf44b256656c6ca89a3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1801_chamaecyparis_obtusa_verdon/regular/49367860147_6e5a9a5891_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5bc0e673ddce9950c32c58386767b626d5d50e4f652c36309db731f7a4a188d3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1801_chamaecyparis_obtusa_verdon/medium/49367860147_6e5a9a5891_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b8349066b7c16c5791a2ee7453f8550e5fddff405a3f9c52dccc5999d8b53a8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1801_chamaecyparis_obtusa_verdon/small/49367860147_6e5a9a5891_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e0fdd1323ae169eaf9138036303c7d35a5e22d665f3ec96c0ccc6b0228fc560",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1801_chamaecyparis_obtusa_verdon/thumbnail/49367860147_6e5a9a5891_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e380c158f2a3d927858063c7ba25e55af96e17e2fa75e06b49ffeca26b81129c"
+      }
+    },
+    {
+      "id": 1802,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Aurea Pendula'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea Pendula",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1802_chamaecyparis_pisifera_aurea_pendula/og/49235828177_3dbe9eda0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9cad4abc315eb0fe100d1bbaa09d1f36c4eea5cff256b0148785a501b18ad25",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1802_chamaecyparis_pisifera_aurea_pendula/regular/49235828177_3dbe9eda0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccd32ed325d7939d9298d5aca64aea359492b67a053eba28e796a8b5b03d2699",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1802_chamaecyparis_pisifera_aurea_pendula/medium/49235828177_3dbe9eda0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41265466b9ef1f23aa418f09be599287aeb0826cc5389b61599ade705b6739bc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1802_chamaecyparis_pisifera_aurea_pendula/small/49235828177_3dbe9eda0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1977c66f9c7698bb8fa030f99ea985dfd77dd6c59a808652b03ab45e764718c0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1802_chamaecyparis_pisifera_aurea_pendula/thumbnail/49235828177_3dbe9eda0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb4edd4407bbeed594293716808332553b8fb93e53926f91ba6d9e0eb2328140"
+      }
+    },
+    {
+      "id": 1803,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Cream Ball'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cream Ball",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1803_chamaecyparis_pisifera_cream_ball/og/49585528521_daec898d9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=916df5b0ee57b348e4ead3bdb5cfa0b0fd260222fcfa0b17c689323304bb70a2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1803_chamaecyparis_pisifera_cream_ball/regular/49585528521_daec898d9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83ccb41b0a254ea449ebcf3a64e911b5f2eb4df3c138c5d0cc65215e1bd7656f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1803_chamaecyparis_pisifera_cream_ball/medium/49585528521_daec898d9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7e71d212ba33f4c0dcc8472efb8c626edeea52f349c2d36b6ddb560187598dc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1803_chamaecyparis_pisifera_cream_ball/small/49585528521_daec898d9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=934eeff17035ab058e9de643d95ebddefbaec323eee65e8f9b306e4ee12cd0b7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1803_chamaecyparis_pisifera_cream_ball/thumbnail/49585528521_daec898d9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ee936c268c34e1e5852f22dd1ee7ee305a87b8d6dcd2999eb36076ab69c4a6c"
+      }
+    },
+    {
+      "id": 1804,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Curly Tops'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Curly Tops",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1804_chamaecyparis_pisifera_curly_tops/og/needles-green-chestnuts-buckets-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fadc2a5721b25e9966070ac0206c71c0d47d8639dee679e5e451c4c27b907b9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1804_chamaecyparis_pisifera_curly_tops/regular/needles-green-chestnuts-buckets-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c6ad8b3ea8c13c8a0be9080ec2c88dad01458af84afc134d705c8a36ff10e1a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1804_chamaecyparis_pisifera_curly_tops/medium/needles-green-chestnuts-buckets-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b41079fd650b751380b19757059e18412f0eacf9d8faca303751201f85263d0f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1804_chamaecyparis_pisifera_curly_tops/small/needles-green-chestnuts-buckets-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2ca6e8d24783c2a11fd09fa8512047114857f2bc0fcf8e31d0af61a53f7361e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1804_chamaecyparis_pisifera_curly_tops/thumbnail/needles-green-chestnuts-buckets-autumn.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6c307aad1f64350e5bd70d6aa7715ef629c27aa08167537b4342118a389ff01"
+      }
+    },
+    {
+      "id": 1805,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Gold Spangle'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Spangle",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1805_chamaecyparis_pisifera_gold_spangle/og/33332327118_5a2ce479e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0e3f4d01ac4dce9b5be3c73a97ef268f453e8b61cd71d39eee8378ffeb4a9aa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1805_chamaecyparis_pisifera_gold_spangle/regular/33332327118_5a2ce479e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8c9e5f5f0e0bf9370ea91a4d7b9da682d60885de27504c337bc663ee17f2339",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1805_chamaecyparis_pisifera_gold_spangle/medium/33332327118_5a2ce479e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=297f5bee7bc8fc050acac4dd62eb00e2399d0a0fdbb2835edd98b8826470ce2a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1805_chamaecyparis_pisifera_gold_spangle/small/33332327118_5a2ce479e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96fed111105870c3d3924c783fc9078425f1431b61b1bb7eac1f46bb9d5db599",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1805_chamaecyparis_pisifera_gold_spangle/thumbnail/33332327118_5a2ce479e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2dd1f1e1e349559ca0769ab7cfe545602bc9b26c6328be6e9f144d9931d60abb"
+      }
+    },
+    {
+      "id": 1806,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Golden Charm'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Charm",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1806_chamaecyparis_pisifera_golden_charm/og/52567060442_40a165e375_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=248256867d0d8ba2cd814f93d30f6829fb4fa1f87c8197fdc84a5708b3ef5af0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1806_chamaecyparis_pisifera_golden_charm/regular/52567060442_40a165e375_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0139ac4c865eb9e90e4511a84aff45457866ef108df1bb8ffd395c7ba612da4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1806_chamaecyparis_pisifera_golden_charm/medium/52567060442_40a165e375_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d9145b550214b55daec028e5bc47b2ce017750b1d8d543c1ad2623c241bd8a6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1806_chamaecyparis_pisifera_golden_charm/small/52567060442_40a165e375_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b7595ec0e021b3f6a2ec62277b1b42a0a145559a02812a4e7849626c569f15f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1806_chamaecyparis_pisifera_golden_charm/thumbnail/52567060442_40a165e375_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb81364745a63865ab6fde02879213707c128d5eeb5714e5fc96b99b58e974bf"
+      }
+    },
+    {
+      "id": 1807,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Golden Mop'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Mop",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1807_chamaecyparis_pisifera_golden_mop/og/52568048963_c1b3b90869_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7d6953da544f80a6094c777a516d29295ed8cbd8715eae5ddf5db977f729938",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1807_chamaecyparis_pisifera_golden_mop/regular/52568048963_c1b3b90869_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=343ba6626fa7adf08594d8c9a5ad574c537c244659041b8760098ebbce48d6e4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1807_chamaecyparis_pisifera_golden_mop/medium/52568048963_c1b3b90869_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae5c9e62e9bd50e2fb1e82e228251c13682f4e24fc40bf8bd94e27f17963868b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1807_chamaecyparis_pisifera_golden_mop/small/52568048963_c1b3b90869_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0930997782b44832bcb73df33710e4913397ca32805e200891ceb3c1c55fb270",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1807_chamaecyparis_pisifera_golden_mop/thumbnail/52568048963_c1b3b90869_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36890724d5b1d67c3925ed6e498da7963cee6f99d235b3bc538430a34199b1d5"
+      }
+    },
+    {
+      "id": 1808,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Golden Pincushion'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Pincushion",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1808_chamaecyparis_pisifera_golden_pincushion/og/32237337107_ced1d0fe71_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b7e1a9ff71a37ce9349e9f9f459fa8e5effb143ff5fa9d1d19d0dcf87a35a52",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1808_chamaecyparis_pisifera_golden_pincushion/regular/32237337107_ced1d0fe71_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3dd2b4ca04989de0b40129ee97e854672a2fbd44f6f803dc23a362092922108",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1808_chamaecyparis_pisifera_golden_pincushion/medium/32237337107_ced1d0fe71_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=031ce4af36b4ee5be00e2d6b4d8194bc61f679565c93ff0ae46f792f362fddfd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1808_chamaecyparis_pisifera_golden_pincushion/small/32237337107_ced1d0fe71_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59836b837715cd3b3387302052c20d70b0cbc47beb1f90602667046f64ba402c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1808_chamaecyparis_pisifera_golden_pincushion/thumbnail/32237337107_ced1d0fe71_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e33c94ddd4b201df2ab0105ddc1f79021404bddb92554b4fda4dcec9781d7d6a"
+      }
+    },
+    {
+      "id": 1809,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Kost Yellow'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kost Yellow",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1809_chamaecyparis_pisifera_kost_yellow/og/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34b72796a09cc798886856ece20612c6944916a26ebd4e176258ffc570bfcc37",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1809_chamaecyparis_pisifera_kost_yellow/regular/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b5aec5e629e636c757a2fe85d217a35fee8a99554d4fc7b8f1d5cfe94f886a7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1809_chamaecyparis_pisifera_kost_yellow/medium/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec8450fd2569f0e15265b51e20b0ccbd9068fdce4490a64130fce86c9f2408ce",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1809_chamaecyparis_pisifera_kost_yellow/small/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=303c8dd344ccf55da2fa32afe7e9318bc729901201fd79c9dbac87a19a406216",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1809_chamaecyparis_pisifera_kost_yellow/thumbnail/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8827627d92ab30cd89b4ec74a6228aad4da304ab02bab8cc7daa07b3ff9bd491"
+      }
+    },
+    {
+      "id": 1810,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Lemon Thread'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lemon Thread",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1810_chamaecyparis_pisifera_lemon_thread/og/51929270252_b89dcf342e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c92fad9fd49aa47b54999c8017f74fbefdd9b28727a1926060834e7fa7585ed0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1810_chamaecyparis_pisifera_lemon_thread/regular/51929270252_b89dcf342e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=167709d0ffd2c5678e06c091848a40990d585b6c7629421a0889904b0189e852",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1810_chamaecyparis_pisifera_lemon_thread/medium/51929270252_b89dcf342e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2241f1c701195d87cd479492c48d5463a089d5df30d23ce3134597ca526d0e60",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1810_chamaecyparis_pisifera_lemon_thread/small/51929270252_b89dcf342e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=980cc45453313d408a205d3e9bde6c61e99550cff89cf2189ce6711f7c8c286a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1810_chamaecyparis_pisifera_lemon_thread/thumbnail/51929270252_b89dcf342e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bd5384a56deb3d37f8ea88984fe6e443d4c62085ca047680132514065a00086"
+      }
+    },
+    {
+      "id": 1811,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Plumosa Albopicta'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Plumosa Albopicta",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": null
+    },
+    {
+      "id": 1812,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Squarrosa Intermedia'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Squarrosa Intermedia",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1812_chamaecyparis_pisifera_squarrosa_intermedia/og/40559259043_cb7ae5a41c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b121ef3e020e27a6f88f4cc5ede16b912f90810f4d6748f88bed4f2a02f745d4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1812_chamaecyparis_pisifera_squarrosa_intermedia/regular/40559259043_cb7ae5a41c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3c3801e9823e950584964d784defbf43a993d8ee2e8691b4afbc67cbdf526c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1812_chamaecyparis_pisifera_squarrosa_intermedia/medium/40559259043_cb7ae5a41c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bb9e758f659120bc3e94f1f61a7a1d86d1dd60759c5f6f4bd6de70eaacf512a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1812_chamaecyparis_pisifera_squarrosa_intermedia/small/40559259043_cb7ae5a41c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7b2501dbd6a7cf1928e8276463acf5894fabf0d4dac8db82ecdf7253cd91f44",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1812_chamaecyparis_pisifera_squarrosa_intermedia/thumbnail/40559259043_cb7ae5a41c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9b1a04b12c51be290ec1195f2b7c38daa78a61fbb9215ae77903f360120d194"
+      }
+    },
+    {
+      "id": 1813,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Sungold'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sungold",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1813_chamaecyparis_pisifera_sungold/og/23865579078_c41627b223_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02f13d588389baa12fb4b09357861ddba090bda5d99680c3b588e451f5fc5844",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1813_chamaecyparis_pisifera_sungold/regular/23865579078_c41627b223_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5f12c997e325709c97a9705f33d0e63e70af10fdfd8e206d908df42c47d8a24",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1813_chamaecyparis_pisifera_sungold/medium/23865579078_c41627b223_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d56fc4444f19fb9b3a5b5c56481619a80a02b11a72c7191f8af29e6b4f3b2436",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1813_chamaecyparis_pisifera_sungold/small/23865579078_c41627b223_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9310e88349164a8117b5a110ab5cabd319741da742fa943d773d72c1a278fe2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1813_chamaecyparis_pisifera_sungold/thumbnail/23865579078_c41627b223_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e0b77c04963776dd8226cf74f17e9e8fce5cf5efd55de96a565156408b7afd6"
+      }
+    },
+    {
+      "id": 1814,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Tsukumo'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Tsukumo",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1814_chamaecyparis_pisifera_tsukumo/og/26298511622_005878629e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3df2c880a654c399ba772005741e870862f13865d987a3746102a923251c00d7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1814_chamaecyparis_pisifera_tsukumo/regular/26298511622_005878629e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9176c5ca0860185c7cf2fb1173b6ac7c8915740949fc91c201577f37192bef2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1814_chamaecyparis_pisifera_tsukumo/medium/26298511622_005878629e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ea733fe8a98101d5f66a3b019815ee53f39147c72e44856511e9f07a0934d16",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1814_chamaecyparis_pisifera_tsukumo/small/26298511622_005878629e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=344386808e278abc59741ef3f95c8a6994ef994454cb8f9bf38a99a691a47424",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1814_chamaecyparis_pisifera_tsukumo/thumbnail/26298511622_005878629e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a08f667714b004cd8c4bc32c1b7ca7b9ef24dad6688206fc60fbd025efe71e3"
+      }
+    },
+    {
+      "id": 1815,
+      "common_name": "Japanese falsecypress",
+      "scientific_name": [
+        "Chamaecyparis pisifera 'Vintage Gold'"
+      ],
+      "other_name": [
+        "Japanese Falsecypress",
+        "Sawara Falsecypress",
+        "sawara cypress"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Vintage Gold",
+      "variety": null,
+      "species_epithet": "pisifera",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1815_chamaecyparis_pisifera_vintage_gold/og/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=790edbda7f5ba303b45063f98d74ef99652e2323d7b4ec272ebc0fdeaa205e85",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1815_chamaecyparis_pisifera_vintage_gold/regular/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b1ed5a3c07ea4710e15733bc2d1e215a43167bd48f079d01be5c3b7f2dafae0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1815_chamaecyparis_pisifera_vintage_gold/medium/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6416c240a2f1f9f8328f6ea7979bcb64b688caed1da42f03f7c466ef4fa925de",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1815_chamaecyparis_pisifera_vintage_gold/small/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d152c800d0d209c0cda363328fde2a1598611e2dc95060ba9fac32754966662",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1815_chamaecyparis_pisifera_vintage_gold/thumbnail/15215770779_e4014f61e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2413f26e56d84c39859b088f5c035a964e927e17092723fef6baa7a7f60bd186"
+      }
+    },
+    {
+      "id": 1816,
+      "common_name": "white cypress",
+      "scientific_name": [
+        "Chamaecyparis thyoides 'Heatherbun'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Heatherbun",
+      "variety": null,
+      "species_epithet": "thyoides",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": null,
+        "license_url": null,
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1816_chamaecyparis_thyoides_heatherbun/og/4954322794_33f502f8c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=878b2810a0a6b19a245c26bd04d49eddd21617add1a537e5d0a86be1d9372477",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1816_chamaecyparis_thyoides_heatherbun/regular/4954322794_33f502f8c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73a1d74dceab1a0bc2748672e2df0840e968859b1144bc470bb99b7774ccbb93",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1816_chamaecyparis_thyoides_heatherbun/medium/4954322794_33f502f8c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ae7c04d9d183be4b7459c404e699d0e71868238b9f2b468b8703e9f04af7e24",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1816_chamaecyparis_thyoides_heatherbun/small/4954322794_33f502f8c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8cc8fa853fab251bca03083ce2452251e29dc5188961600db956a338286344ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1816_chamaecyparis_thyoides_heatherbun/thumbnail/4954322794_33f502f8c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd4ea56c32ecb3c7bd4d030fd273470ca3a31517a023eaee3eb2f4d5921f1f6f"
+      }
+    },
+    {
+      "id": 1817,
+      "common_name": "white cypress",
+      "scientific_name": [
+        "Chamaecyparis thyoides 'Shiva'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Shiva",
+      "variety": null,
+      "species_epithet": "thyoides",
+      "genus": "Chamaecyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1817_chamaecyparis_thyoides_shiva/og/51906121778_b63ff78f9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b86ec3030aee1a21bffcb32ca712f3aacfdf0ab28f59e3d5c50f91039e6b5ed5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1817_chamaecyparis_thyoides_shiva/regular/51906121778_b63ff78f9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d67ed55af5d47d6d90af53f790786a684b99e72f58dff9ac873bb6816d6c6f9a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1817_chamaecyparis_thyoides_shiva/medium/51906121778_b63ff78f9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac89e66be9dbfbbf3fa5671cd7fc728e8db41770e155c143ca2e41efcc86b094",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1817_chamaecyparis_thyoides_shiva/small/51906121778_b63ff78f9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c66efaa1437cf01225a8f64507b2f9bbec76e8b73c8eea926ab6ab6a9418ccb8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1817_chamaecyparis_thyoides_shiva/thumbnail/51906121778_b63ff78f9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec848787e420e28d2f50c28b0feb63316c9a81434c7b2649d6110b1d2e8d1d4c"
+      }
+    },
+    {
+      "id": 1818,
+      "common_name": "chamaecytisus",
+      "scientific_name": [
+        "Chamaecytisus hirsutus"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hirsutus",
+      "genus": "Chamaecytisus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1818_chamaecytisus_hirsutus/og/8304604088_3bb9762f55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc44a3927ba61aa927ff05a654f67c1e2c1f32e9274c42c7d7c0dac3a3351b8b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1818_chamaecytisus_hirsutus/regular/8304604088_3bb9762f55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4886b7fc808f1cbf5d3761ddb1565d8f2b110b596e244102891a6d8c58916fe4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1818_chamaecytisus_hirsutus/medium/8304604088_3bb9762f55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23f176a6e5a710375a917f7c23ec21e13ccc2f1578a852124fbc1d9ae1f4b100",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1818_chamaecytisus_hirsutus/small/8304604088_3bb9762f55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca6aebddd211cb022b27bfa17a388ccc01a304ebae8b984e0f52061eb56daf80",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1818_chamaecytisus_hirsutus/thumbnail/8304604088_3bb9762f55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42224a7bddc52653b740f005da5de9484a295aaa926de561277679c8d3e9e5de"
+      }
+    },
+    {
+      "id": 1819,
+      "common_name": "leatherleaf",
+      "scientific_name": [
+        "Chamaedaphne calyculata 'Verdant'"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Verdant",
+      "variety": null,
+      "species_epithet": "calyculata",
+      "genus": "Chamaedaphne",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1819_chamaedaphne_calyculata_verdant/og/52386178358_0b4baefd2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec25967130a384968348147654543e5a965ec2f22dc7f2f47854f1ab64263c92",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1819_chamaedaphne_calyculata_verdant/regular/52386178358_0b4baefd2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d459f5e25c1b847f523712fe7253d8e87cdad53cf631c7ad4731d06c35a075d5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1819_chamaedaphne_calyculata_verdant/medium/52386178358_0b4baefd2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e47558a42e781238f50aba869ce168dcd85e66cb6354888512a6ee7760ea28ba",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1819_chamaedaphne_calyculata_verdant/small/52386178358_0b4baefd2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44dd0eabf8143116ff8d2a4694a9af5970edc25027857d8eb75a986a70cfe1af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1819_chamaedaphne_calyculata_verdant/thumbnail/52386178358_0b4baefd2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6206b25c1530e91475c82ed5a7373fbcc99bb835888b879644329cd2962331fc"
+      }
+    },
+    {
+      "id": 1820,
+      "common_name": "parlor palm",
+      "scientific_name": [
+        "Chamaedorea elegans"
+      ],
+      "other_name": [
+        "neanthe bella palm"
+      ],
+      "family": "Arecaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "elegans",
+      "genus": "Chamaedorea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1820_chamaedorea_elegans/og/24981394791_176142abd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e021a979588bea01c9d803d2b09ecc29e1f3953a06a9ffcbd54dc4785a39a707",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1820_chamaedorea_elegans/regular/24981394791_176142abd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=605d9ab2721b2fbd9ffbd6369feec6bdcc56af2a93e14e4fdc54aadcd301003f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1820_chamaedorea_elegans/medium/24981394791_176142abd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cad9dc11aca83bd6fd3b852f71b8446a3b490cfaeedca01e158731c9761559ca",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1820_chamaedorea_elegans/small/24981394791_176142abd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f65565f75528440b86cd7128ad5c25a8ff39155a325dc4a436ec6e7dcf7a586d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1820_chamaedorea_elegans/thumbnail/24981394791_176142abd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=262f7e6c5cfa0644e6d196f13cb8a960ab56b570c57d623dc31a4aef9d333e2e"
+      }
+    },
+    {
+      "id": 1821,
+      "common_name": "chamaedorea",
+      "scientific_name": [
+        "Chamaedorea microspadix"
+      ],
+      "other_name": [],
+      "family": "Arecaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "microspadix",
+      "genus": "Chamaedorea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1821_chamaedorea_microspadix/og/26815590515_805ab5b081_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cccf58d03837b0e5f6dea2b0fdbbfd925f08640e76e5e43281998391568436b6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1821_chamaedorea_microspadix/regular/26815590515_805ab5b081_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0de938426788e3e565633167fb3f5b8f72d7a60e77ae5d0f172967222c383085",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1821_chamaedorea_microspadix/medium/26815590515_805ab5b081_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f361b205e4f523d6349e64ab921f83c0a854028cc3310d8a012fcf4ed359890",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1821_chamaedorea_microspadix/small/26815590515_805ab5b081_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b89469dc6a3856d6a05bc9fd7022bd81e5458e5348781ab14e1deedc04cd001c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1821_chamaedorea_microspadix/thumbnail/26815590515_805ab5b081_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c38c391c77a7379d3ac84438fdf8ea28694ba01984316bbea08fa469c905ae50"
+      }
+    },
+    {
+      "id": 1822,
+      "common_name": "bamboo palm",
+      "scientific_name": [
+        "Chamaedorea seifrizii"
+      ],
+      "other_name": [],
+      "family": "Arecaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "seifrizii",
+      "genus": "Chamaedorea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1822_chamaedorea_seifrizii/og/2560px-Chamaedorea_seifrizii-2-JNTBGRI-kerala-India.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98515138dd60f148511af7c3da48645ff680e0219bd37fcbe67cd52dc9deb7a7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1822_chamaedorea_seifrizii/regular/2560px-Chamaedorea_seifrizii-2-JNTBGRI-kerala-India.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36a496b2822ceb5a3addd26f1a43b4aac5cbc59e65d1d8f63af56a1cf23bddf2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1822_chamaedorea_seifrizii/medium/2560px-Chamaedorea_seifrizii-2-JNTBGRI-kerala-India.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=115a08b354b29da2f3d89c924a61b521c2b045a01278e2a50c09402f2e582482",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1822_chamaedorea_seifrizii/small/2560px-Chamaedorea_seifrizii-2-JNTBGRI-kerala-India.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4004cc4312ea6e6fe08da4725fd09f77dfb42b94b6229e2c86e57f43881b294",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1822_chamaedorea_seifrizii/thumbnail/2560px-Chamaedorea_seifrizii-2-JNTBGRI-kerala-India.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=022aa30feddb7b1a1fba0180574c12042cfcea77382945205fdac52f48535114"
+      }
+    },
+    {
+      "id": 1823,
+      "common_name": "fairy wand",
+      "scientific_name": [
+        "Chamaelirium luteum"
+      ],
+      "other_name": [
+        "Fairywand",
+        "Blazing Star",
+        "Blazing Star"
+      ],
+      "family": "Melanthiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "luteum",
+      "genus": "Chamaelirium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1823_chamaelirium_luteum/og/3918371474_36e925b08a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d48109d40cae8b38931a55595f21962e0b94615c00b3f4640af63504c340a01",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1823_chamaelirium_luteum/regular/3918371474_36e925b08a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f432ca8a0001d4a2bf26f65476c1b99751fb315e8bec7c4c96cddf0961c7e4dd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1823_chamaelirium_luteum/medium/3918371474_36e925b08a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d860600be895e1fa1852407bc9ecf8ed97e386d7be567c0479f12b650b68292",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1823_chamaelirium_luteum/small/3918371474_36e925b08a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea4c134126100084914331e6da2fee8fc1ae6b16b76421d7511c581e8657fcfe",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1823_chamaelirium_luteum/thumbnail/3918371474_36e925b08a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=133e49c0c054f5f1463178ea8e997f08d4e0cc6e416225f1781f8456b731f7cf"
+      }
+    },
+    {
+      "id": 1824,
+      "common_name": "chamomile",
+      "scientific_name": [
+        "Chamaemelum nobile"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nobile",
+      "genus": "Chamaemelum",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1824_chamaemelum_nobile/og/7783537550_a5e22bf05e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d737bca161c19d30dc219452be528c9dc81c2fb6db0d6ade12efddd1b79328e9"
+      }
+    },
+    {
+      "id": 1825,
+      "common_name": "European fan palm",
+      "scientific_name": [
+        "Chamaerops humilis"
+      ],
+      "other_name": [],
+      "family": "Arecaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "humilis",
+      "genus": "Chamaerops",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1825_chamaerops_humilis/og/51797302101_952d73390e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bde0b38266ccf9b0bec90b61c9c1557633807d3667c064cd93da308ea30f7e6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1825_chamaerops_humilis/regular/51797302101_952d73390e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=154471a17c9c5e795cc7c2e369b5af83fb387b13c178dbc0c3ec0bffccdef46d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1825_chamaerops_humilis/medium/51797302101_952d73390e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93a1dc2902d7d86876bc0afa6b02729b164dec86913b5d8f394eec29cbbf7fc1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1825_chamaerops_humilis/small/51797302101_952d73390e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f94f3bedbffc6ab453f1354dd37a84d1ea2539d876074a345c7e7acd2e2389ad",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1825_chamaerops_humilis/thumbnail/51797302101_952d73390e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d009e1f290af7660f9de6b98f768f429da60590209657ccb624be0d4ae6695d2"
+      }
+    },
+    {
+      "id": 1826,
+      "common_name": "European fan palm",
+      "scientific_name": [
+        "Chamaerops humilis var. humilis"
+      ],
+      "other_name": [],
+      "family": "Arecaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. humilis",
+      "species_epithet": "humilis",
+      "genus": "Chamaerops",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1826_chamaerops_humilis_var_humilis/og/49536882268_8c69feb7ec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a94829cd194c6884ed586a5b1fe6a9992854b028e4d6f1cea75d3bf985ed99b7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1826_chamaerops_humilis_var_humilis/regular/49536882268_8c69feb7ec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53d4f4a24a6ae1ae349863158c3ff82dedc8f20236c28d5eda977231a6fa430d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1826_chamaerops_humilis_var_humilis/medium/49536882268_8c69feb7ec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75b864bfe36e49edb81f601a06e5cc1b5d26fd6e0d4b468896ed1b94a628abd1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1826_chamaerops_humilis_var_humilis/small/49536882268_8c69feb7ec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4277c6d204d80b75e9798e0b127247704dcbf8fc1d71cc9c17099fc6c1262495",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1826_chamaerops_humilis_var_humilis/thumbnail/49536882268_8c69feb7ec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5523a09cca0adc050b6a148adfd50c5b661a54ee247553ff3dd19c1f615b53dc"
+      }
+    },
+    {
+      "id": 1827,
+      "common_name": "northern sea oats",
+      "scientific_name": [
+        "Chasmanthium latifolium"
+      ],
+      "other_name": [
+        "Indian Woodoats",
+        "River Oats",
+        "River Oats"
+      ],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "latifolium",
+      "genus": "Chasmanthium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1827_chasmanthium_latifolium/og/49052331178_9bbf4db8c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c302a48ddc6467a59b05a22b3021aac49728898bc02c661b5903093a5c1cd383",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1827_chasmanthium_latifolium/regular/49052331178_9bbf4db8c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cab74e1930437f092a3a8dd61be8d07bb8974a7080c6450da9ea259656fb2ce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1827_chasmanthium_latifolium/medium/49052331178_9bbf4db8c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88782839e4ac36273e61324d9210c9fdfcd78e32fbad74f2b25670f83c88069c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1827_chasmanthium_latifolium/small/49052331178_9bbf4db8c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c2a92bab301cf22a3401a6178228998078afe7d7384e8fcbd48706b01c493c0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1827_chasmanthium_latifolium/thumbnail/49052331178_9bbf4db8c2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b52d1e3d0f8afec534c903d9bc81bc5053572180241539600ba15c4970ea70b6"
+      }
+    },
+    {
+      "id": 1828,
+      "common_name": "greater celandine",
+      "scientific_name": [
+        "Chelidonium majus"
+      ],
+      "other_name": [
+        "Swallow Wort",
+        "Wartweed",
+        "Wartweed"
+      ],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "majus",
+      "genus": "Chelidonium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1828_chelidonium_majus/og/41229326874_9edd2a1ee1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ec613ed969f43c7f00fcbbd8a338410f2ad6ccef0670bf5428a5bfa799838a1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1828_chelidonium_majus/regular/41229326874_9edd2a1ee1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d73647df90d6141caba0f948c632d6887a561a49e44cfd3ff04938bae11d4479",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1828_chelidonium_majus/medium/41229326874_9edd2a1ee1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f65003b37ea23ecf99f164e32807b4abdc50790b78b49b2499bba24976e1c50c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1828_chelidonium_majus/small/41229326874_9edd2a1ee1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e21efbc76eb032a3e347aaf0a4ecebae2ca542bea834a45b3ba12346f204022e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1828_chelidonium_majus/thumbnail/41229326874_9edd2a1ee1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcbaac3e18da790dc30aab638ca85be17a34f81f12f2978315147b1dc11c616e"
+      }
+    },
+    {
+      "id": 1829,
+      "common_name": "white turtlehead",
+      "scientific_name": [
+        "Chelone glabra"
+      ],
+      "other_name": [
+        "White Turtlehead"
+      ],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glabra",
+      "genus": "Chelone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1829_chelone_glabra/og/48649062712_79b35154ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adab762555f7983ac341b27e4303bd82322b747f4ebdce2f998d1cfcb3f8736c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1829_chelone_glabra/regular/48649062712_79b35154ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c147c65dea858d573dbd828c9367a6b89f4213dcceade1123069fb13c9bd280",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1829_chelone_glabra/medium/48649062712_79b35154ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=002186cd7adfc83a6617bd9f20775d560c1a0f45b571f50de45cd6df2a435962",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1829_chelone_glabra/small/48649062712_79b35154ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c9b3da9add86488ab16530835fde48a03de180b989d5107cca3732e9cad5456",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1829_chelone_glabra/thumbnail/48649062712_79b35154ed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8928b93f09faa1ebb96b46964b2f60f538a75251082e0251d3e48133b0cd1030"
+      }
+    },
+    {
+      "id": 1830,
+      "common_name": "pink turtlehead",
+      "scientific_name": [
+        "Chelone lyonii"
+      ],
+      "other_name": [],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lyonii",
+      "genus": "Chelone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1830_chelone_lyonii/og/52391672688_b38cc3636a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb67d9c2bbc6ec6351837a3c5b486b5e8f350b5d173de33bec41e1936d57f158",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1830_chelone_lyonii/regular/52391672688_b38cc3636a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcfd570fd96f57f6d2a93b633ccd36c578a6403adaf49c36eab3fff9ee705973",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1830_chelone_lyonii/medium/52391672688_b38cc3636a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d2104640306a00bd9e68ed4fba5d2aa1332684f1b75dbf7e1ce558fabb6a78f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1830_chelone_lyonii/small/52391672688_b38cc3636a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=359b420cadac15c79001c46852bfefd3f9c70583f14119f80a53945dd6833f62",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1830_chelone_lyonii/thumbnail/52391672688_b38cc3636a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133445Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f892f5880ecc86aaac5180758bac38c6d2349943fcd0a200dd8c8a9907fe0885"
+      }
+    }
+  ],
+  "to": 1830,
+  "per_page": 30,
+  "current_page": 61,
+  "from": 1801,
+  "last_page": 337,
+  "total": 10102
+}

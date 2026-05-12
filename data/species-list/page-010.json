@@ -1,0 +1,867 @@
+{
+  "data": [
+    {
+      "id": 271,
+      "common_name": "Naylor's Blue Leyland Cypress",
+      "scientific_name": [
+        "Cupressocyparis x leylandii 'Naylor's Blue'"
+      ],
+      "other_name": [
+        "x Cupressocyparis leylandii"
+      ],
+      "family": null,
+      "hybrid": "leylandii",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Naylor",
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Cupressocyparis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/271_cupressocyparis_x_leylandii_naylors_blue/og/Cupressocyparis_leylandii_27Naylor27s_Blue27_OB_WrocC582aw.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a6663f31dc629ae93435bc9d6af1c6638135adb968317e975e9fe0e198e1735",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/271_cupressocyparis_x_leylandii_naylors_blue/regular/Cupressocyparis_leylandii_27Naylor27s_Blue27_OB_WrocC582aw.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=700a6bfb66d86d50faa2013eb6524a112730bacb3bfaf4e134e2ffa50dac16b2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/271_cupressocyparis_x_leylandii_naylors_blue/medium/Cupressocyparis_leylandii_27Naylor27s_Blue27_OB_WrocC582aw.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6fb6fba6714c855ae565672f724b4b6e6c5573287c661b89669369fa97c94fb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/271_cupressocyparis_x_leylandii_naylors_blue/small/Cupressocyparis_leylandii_27Naylor27s_Blue27_OB_WrocC582aw.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fa91373d24a3a5f348d52b4b6e55fd9616491b54814dfe0864a6549c6115eaa",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/271_cupressocyparis_x_leylandii_naylors_blue/thumbnail/Cupressocyparis_leylandii_27Naylor27s_Blue27_OB_WrocC582aw.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92eaf0acd36218172d7d441fbe3bebbc4ceed7068c2f73acc1429a192efc4f41"
+      }
+    },
+    {
+      "id": 272,
+      "common_name": "Dove Tree",
+      "scientific_name": [
+        "Davidia involucrata"
+      ],
+      "other_name": [
+        "Handkerchief Tree",
+        "Ghost Tree"
+      ],
+      "family": "Nyssaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "involucrata",
+      "genus": "Davidia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/272_davidia_involucrata/og/13974632906_00944d84ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ee72c57c85b968e2f88794c68369c1899a06219736c375e037fb75c2a51e394",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/272_davidia_involucrata/regular/13974632906_00944d84ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=71dae0ba50c0e0adc16c578927c037c2a04915ab6bc3cb7ccc88197883889bb7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/272_davidia_involucrata/medium/13974632906_00944d84ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b110d5094066ddd20badada8b5b41fd58143d536cb1302288c32e9c7632e53b9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/272_davidia_involucrata/small/13974632906_00944d84ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb1bf5e73522331a58f057cf0cb17f6e3a2706e39e7e2d8b1eb07a12ba2caa94",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/272_davidia_involucrata/thumbnail/13974632906_00944d84ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0dbe5b6895ea168ad856e6fe80230badf9449e83a865c3de7f601baee5ce03b9"
+      }
+    },
+    {
+      "id": 273,
+      "common_name": "Japanese Persimmon",
+      "scientific_name": [
+        "Diospyros kaki"
+      ],
+      "other_name": [
+        "syn. D. chinensis Blume",
+        "Asian Persimmon",
+        "Keg Fig"
+      ],
+      "family": "Ebenaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "kaki",
+      "genus": "Diospyros",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/273_diospyros_kaki/og/3076409231_18ecb6c96c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3b66dca0b36ed064207be2f5353ebe42a35f1b79a8b231596d7d17b31fc7538",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/273_diospyros_kaki/regular/3076409231_18ecb6c96c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97350641e119f7d293d93321efda771afd28003d3c7d044ca0a4cfc8b0f3c4a2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/273_diospyros_kaki/medium/3076409231_18ecb6c96c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f259a68d17da3457fb39d00363fafb6e0d991efbdd70d4f3d959d817f6a62aec",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/273_diospyros_kaki/small/3076409231_18ecb6c96c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e84d750709a6fbfc1b9226a7a4eb2d53eecc3b32a6325aea6327a4862d2de3e3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/273_diospyros_kaki/thumbnail/3076409231_18ecb6c96c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c38c3ab5ad8cc95ce3f95ebc3abb3ebaa64b2922f3ef8be6c443b20c2bf3337"
+      }
+    },
+    {
+      "id": 274,
+      "common_name": "Common Persimmon",
+      "scientific_name": [
+        "Diospyros virginiana"
+      ],
+      "other_name": [
+        "American Persimmon",
+        "Eastern Persimmon"
+      ],
+      "family": "Ebenaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "virginiana",
+      "genus": "Diospyros",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/274_diospyros_virginiana/og/49014714943_39e9d002d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27a20a9913f06a2713d3b17648c972a2dc7c22bb29d3d0591b3fabc2b0b0ba0f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/274_diospyros_virginiana/regular/49014714943_39e9d002d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9970e8bf48390d1194503f8eac5609007b162447978149aae5922b793baf762",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/274_diospyros_virginiana/medium/49014714943_39e9d002d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9dffd36d25e526add4d537c1f2996ed8a4b61ef8e47ed71660d99d6fafff4b1f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/274_diospyros_virginiana/small/49014714943_39e9d002d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37cddafe3c5b42a0d24ca2dc2775f3f124543da3e748682ab65792ce081ef5f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/274_diospyros_virginiana/thumbnail/49014714943_39e9d002d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46373d372a60b93cf5318c85d8860668182760f53b7a18cf2ffc87d249ff7121"
+      }
+    },
+    {
+      "id": 275,
+      "common_name": "Mountain Pepper",
+      "scientific_name": [
+        "Drimys lanceolata"
+      ],
+      "other_name": [
+        "Cornish Pepper Leaf",
+        "Tasmannia lanceolata"
+      ],
+      "family": "Winteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lanceolata",
+      "genus": "Drimys",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/275_drimys_lanceolata/og/7521641388_439c6a4249_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee2610bcaf1736359a72832eb515f5a6282fd9a8b447466f602667b09d28260e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/275_drimys_lanceolata/regular/7521641388_439c6a4249_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6782fda5dffa134cd854f791e714d0bde0b8a4a278e84796ada03e326402145",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/275_drimys_lanceolata/medium/7521641388_439c6a4249_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8782de76fae345611259145caeb9170f56a7d1d8f40feba65eea8aa6bb441161",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/275_drimys_lanceolata/small/7521641388_439c6a4249_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7474e3cef29848b0c0b4b6065b420e4be7c87f2e60c4293718fb5b6b5126a465",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/275_drimys_lanceolata/thumbnail/7521641388_439c6a4249_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7863c521d6b11748eb6e950cc80365b9b907f4e327b2de081aae35d6a0d5b857"
+      }
+    },
+    {
+      "id": 276,
+      "common_name": "Russian Olive",
+      "scientific_name": [
+        "Elaeagnus angustifolia"
+      ],
+      "other_name": [
+        "Oleaster"
+      ],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "angustifolia",
+      "genus": "Elaeagnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/276_elaeagnus_angustifolia/og/52137686162_6f2b4ee880_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=302421d69977607af1d058bf5d7fda6fd338b6e64e5a68b6a30cfa9b9c494cba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/276_elaeagnus_angustifolia/regular/52137686162_6f2b4ee880_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af5e659f425068ab37fb57c9ad9f430a8309827633faf965c6ef8be797ae9f6b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/276_elaeagnus_angustifolia/medium/52137686162_6f2b4ee880_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1a2fd15a4462c9fc941d869937a80e446a5a8615c9deded4e68acfe37efdb13",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/276_elaeagnus_angustifolia/small/52137686162_6f2b4ee880_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a19b980448a41a4c69e387e464d1c284b0a0acd93ccf9ecf99f933cc97e41ff7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/276_elaeagnus_angustifolia/thumbnail/52137686162_6f2b4ee880_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d168ba8f92e158c74bb9637a1ee62266ea81a053ec5ab5ec0e09c9de7ff38824"
+      }
+    },
+    {
+      "id": 277,
+      "common_name": "Japanese Blueberry Tree",
+      "scientific_name": [
+        "Elaeocarpus decipiens"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "decipiens",
+      "genus": "Elaeocarpus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/277_elaeocarpus_decipiens/og/2560px-Elaeocarpus_decipiens_at_Mounts_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11ae34c7dd8f1ea50345a1e093f95318d330e5dd635e7d063eb1ba8f857adf2e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/277_elaeocarpus_decipiens/regular/2560px-Elaeocarpus_decipiens_at_Mounts_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5a1ef908ab66298e74cb2acc3ec29bd616876657c6ee109bb87c394c7b74461",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/277_elaeocarpus_decipiens/medium/2560px-Elaeocarpus_decipiens_at_Mounts_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b478f961d60f7da9f4729b1bdfb075c9d86b9c78cb1db08681696f5c3794b55",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/277_elaeocarpus_decipiens/small/2560px-Elaeocarpus_decipiens_at_Mounts_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2592d58d70472e518cc39a133b68f3d863e94b0c12f72fc5882868b77ab0dd5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/277_elaeocarpus_decipiens/thumbnail/2560px-Elaeocarpus_decipiens_at_Mounts_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eac53e0c9ab88cda2134b78fcaea32e0218fdb613c82c7930c5c290b9e4c7ba7"
+      }
+    },
+    {
+      "id": 278,
+      "common_name": "Loquat",
+      "scientific_name": [
+        "Eriobotrya japonica"
+      ],
+      "other_name": [
+        "Japanese Plum"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Eriobotrya",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/278_eriobotrya_japonica/og/24454831223_358eb14c7c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c054e398ac0c81fcdc5021610003414064d474b30488800cba980f0fb4bb2fb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/278_eriobotrya_japonica/regular/24454831223_358eb14c7c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d90a971698b1e07b88058a27e3cadb39339701e2b9a3493b60fb6647391f3e3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/278_eriobotrya_japonica/medium/24454831223_358eb14c7c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=440ece52855a430a953ea359a2646e4a4e58987c2541e3e328c79a93d5f0b67f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/278_eriobotrya_japonica/small/24454831223_358eb14c7c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6de2980185fe98d52ac4af975f414f5a4ded73bf712045d3d9ce3d566e8f3096",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/278_eriobotrya_japonica/thumbnail/24454831223_358eb14c7c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09280b7f8f6389852b71c601429f95e8f961dd9e5a94e41ce0db4ec3ffc6cf6e"
+      }
+    },
+    {
+      "id": 279,
+      "common_name": "Spindle Tree",
+      "scientific_name": [
+        "Euonymus europaeus"
+      ],
+      "other_name": [
+        "European Euonymus",
+        "European euonymus"
+      ],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "europaeus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/279_euonymus_europaeus/og/51874550173_6464be3133_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fca1b761d44bd8ab9574b287ea254a965212bfda04b0ce3001273166555f0a57",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/279_euonymus_europaeus/regular/51874550173_6464be3133_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29e517ba4bd3593595fc8b9c6835244b3d7da7c73cd9808d171c619297c7a01d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/279_euonymus_europaeus/medium/51874550173_6464be3133_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9248b681575d1efec6fd434e2bcc6a09c734f56fb1ec95601be6c775d11f4073",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/279_euonymus_europaeus/small/51874550173_6464be3133_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=383227295152ff30f27b7110e0e0c47aa899da078e1ecd5efec176e1b8fbf273",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/279_euonymus_europaeus/thumbnail/51874550173_6464be3133_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13bc22da22a8dda5079614a816aed987b8ddf1d340e3ccf2053b1781acb03d7b"
+      }
+    },
+    {
+      "id": 280,
+      "common_name": "Dawyck Gold Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Dawyck Gold'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dawyck Gold",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/280_fagus_sylvatica_dawyck_gold/og/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d79d1383d21186cb9708974e9687ebc6b23d9415a42e280f5bcffea9e5c7b143",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/280_fagus_sylvatica_dawyck_gold/regular/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1cad0d27c796cd93174cfd8a112dd576f77f9a4d34bd09caa2245a4bfc407bf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/280_fagus_sylvatica_dawyck_gold/medium/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b9311e7ac70824222d2182082a0dfd04530852456906e51ff6ec4fbf558741e4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/280_fagus_sylvatica_dawyck_gold/small/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dabf9296e357e59681612d736c622754d0d01295e4a2e123693b35347763b327",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/280_fagus_sylvatica_dawyck_gold/thumbnail/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7529a0b4cedd69f4c8a34c0a903061127481d626984d7d5db88194801650b62b"
+      }
+    },
+    {
+      "id": 281,
+      "common_name": "Dawyck Purple Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Dawyck Purple'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dawyck Purple",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/281_fagus_sylvatica_dawyck_purple/og/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c47d820ac0124da4aafbf98772ae9436af8d48987748e6c962c2b60e9e0c868",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/281_fagus_sylvatica_dawyck_purple/regular/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0fccd6361e08f3299a64f3b769f1acba38abef750ebcc5a97e4f62fc08decd1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/281_fagus_sylvatica_dawyck_purple/medium/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81dcbf69d4c94000870e5e6d3f36dc0594cd96e890fe53a00d8479e7752833c0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/281_fagus_sylvatica_dawyck_purple/small/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2da318d204e558695a2b013c8d859fa54392633eed56551914cfac41b2fdfe9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/281_fagus_sylvatica_dawyck_purple/thumbnail/28664584202_1248ff5994_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95cab14c4dd0301d06d235e63492f408f7cae045437d840fdd5478d73a8cd191"
+      }
+    },
+    {
+      "id": 282,
+      "common_name": "Pyramidal Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Fastigiata'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fastigiata",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/282_fagus_sylvatica_fastigiata/og/10193804954_b05a2570a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19f6f289fc1b18a6d9fbb6ff27f9588a886e23a876c8a31c5ff105e3349a5426",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/282_fagus_sylvatica_fastigiata/regular/10193804954_b05a2570a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c474bab7ef3b0b7474540d2799d190a8ef3faf559286fd8974aeb4d2f04c41fe",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/282_fagus_sylvatica_fastigiata/medium/10193804954_b05a2570a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4c0c6e9472dbffbd75c2558f7e5d167abf5d8276193c99a80bdceb8e0aac2f9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/282_fagus_sylvatica_fastigiata/small/10193804954_b05a2570a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de6114d882725f2955dda016490823f014eabbe97d606ae86bc65c73005668cb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/282_fagus_sylvatica_fastigiata/thumbnail/10193804954_b05a2570a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f0bc2f240ca94ffe24e0927e1ba763c5fbb8a55f3c00abf8e528045a6762a6c"
+      }
+    },
+    {
+      "id": 283,
+      "common_name": "Weeping Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Pendula'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pendula",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/283_fagus_sylvatica_pendula/og/19587450910_1021b9631b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=502cb4e1a56bb690ab02127b1d7a2b7c7a2a259fc888e69ef2244c04e3a14be0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/283_fagus_sylvatica_pendula/regular/19587450910_1021b9631b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc777b615e5b2c83d20a00f48b55dc25fb4d773156cb567d54d434ea732ab1e8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/283_fagus_sylvatica_pendula/medium/19587450910_1021b9631b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1906bc25e76cf12d3654a4cb7cfe8c0c4a01108ee49b9dfbc43a62e6627de06f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/283_fagus_sylvatica_pendula/small/19587450910_1021b9631b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46116183cbfd562a809789399f1e3ca37e765bf04eb07363fac2e14932ab3aef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/283_fagus_sylvatica_pendula/thumbnail/19587450910_1021b9631b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=befe193019343bdb5497e835d6bed190a765008818673a4400be384ba66f9de6"
+      }
+    },
+    {
+      "id": 284,
+      "common_name": "Purple Fountain Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Purple Fountain'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Fountain",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/284_fagus_sylvatica_purple_fountain/og/29804200687_14171f7be1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba0191c6482b30ccc17bf29d4f0d104276ea91ed5bada97a89f3e683ab011aa0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/284_fagus_sylvatica_purple_fountain/regular/29804200687_14171f7be1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=011eebffcd8d3f28721366bd76be639b69e9347f6d772ec9b82047747ab5f139",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/284_fagus_sylvatica_purple_fountain/medium/29804200687_14171f7be1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54407e261a9c8be9200b0a91fb6a23d3e84406262fe42181b9fd230d9787b725",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/284_fagus_sylvatica_purple_fountain/small/29804200687_14171f7be1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bcc3f1c1da3c9142197a090c53a6dc3dd80b852121f010aee4d77018856d660",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/284_fagus_sylvatica_purple_fountain/thumbnail/29804200687_14171f7be1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5beccc4eba6d906fdc48e4bc5afe8db0fdce70238d34c95dbbf273475ac4f407"
+      }
+    },
+    {
+      "id": 285,
+      "common_name": "Purple Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Purpurea'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purpurea",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/285_fagus_sylvatica_purpurea/og/51873514672_fc33f7f178_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7081d49d7f01d10863e98df7683064106e4b9b1515c88479a81e3f74fb04dae6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/285_fagus_sylvatica_purpurea/regular/51873514672_fc33f7f178_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1927426cb1d28ef71bcd0228d302d630efdf3c8a6de5344abe2c5c837bb18591",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/285_fagus_sylvatica_purpurea/medium/51873514672_fc33f7f178_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5f7b042c7c3a07bb9b844151088293fd787c781a2523f6fa9e29a85375d6581",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/285_fagus_sylvatica_purpurea/small/51873514672_fc33f7f178_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b6e9c67b38cefb852dd22b8721b8f93132801d26e8515f39860c9c5756e2263",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/285_fagus_sylvatica_purpurea/thumbnail/51873514672_fc33f7f178_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0609a146784e1c2d59acd1b610d60f253e7762dd2427513756134a7ceca8146"
+      }
+    },
+    {
+      "id": 286,
+      "common_name": "Weeping Purple Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Purpurea Pendula'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purpurea Pendula",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/286_fagus_sylvatica_purpurea_pendula/og/51270296275_da835d770d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f94576e02cadd52c6c232c2177f0135a3b2d701479d9994c1b1c8045bce7dc5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/286_fagus_sylvatica_purpurea_pendula/regular/51270296275_da835d770d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b38903b272b6a9e5c26489338fefedaac78096767318a6de4cd449a83b393aa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/286_fagus_sylvatica_purpurea_pendula/medium/51270296275_da835d770d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9188f4df235b6a0a1521d30f2167929235d1ef5537c6f3c28fb5285c76aac3c3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/286_fagus_sylvatica_purpurea_pendula/small/51270296275_da835d770d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05c751c49df10e938b59a6a94c79d7434f33d82f65fef1e62c27b2cba92752d0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/286_fagus_sylvatica_purpurea_pendula/thumbnail/51270296275_da835d770d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8acf99f3f086c42508e1f995de577456fb16459c044239d60fde8b0002d159b"
+      }
+    },
+    {
+      "id": 287,
+      "common_name": "Red Obelisk Beech",
+      "scientific_name": [
+        "Fagus sylvatica 'Red Obelisk'"
+      ],
+      "other_name": [
+        "Golden Fastigiate Beech",
+        "European Beech"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Obelisk",
+      "variety": null,
+      "species_epithet": "sylvatica",
+      "genus": "Fagus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/287_fagus_sylvatica_red_obelisk/og/19356604042_6a3907bf8d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6dc32b8766fafa9b22baa020bba66afa9012e743f02b452cc0aaa3fc8bb9aee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/287_fagus_sylvatica_red_obelisk/regular/19356604042_6a3907bf8d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3aa210042b6bbc89a65c6b2c66074a5ef111b0e031f34bda90bd061fe0e6941b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/287_fagus_sylvatica_red_obelisk/medium/19356604042_6a3907bf8d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4dcbee610e6bcdc524c68deef0be5ae9a9569b369808d6c84a7e23248704b74b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/287_fagus_sylvatica_red_obelisk/small/19356604042_6a3907bf8d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1eaffd22fd9f445ebfede5ab973f4f66a8352a3cf1c5455c3ebe1464cac9e1bf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/287_fagus_sylvatica_red_obelisk/thumbnail/19356604042_6a3907bf8d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81588a131c2901714bfdfe0d4d738617d37b7b563bf3e1371fd52a575e41debb"
+      }
+    },
+    {
+      "id": 288,
+      "common_name": "Common Fig",
+      "scientific_name": [
+        "Ficus carica"
+      ],
+      "other_name": [
+        "garden fig"
+      ],
+      "family": "Moraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "carica",
+      "genus": "Ficus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/288_ficus_carica/og/52377169610_b7a247a378_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92b2164f4b16bfc8b33e908a134bdabec0d38c1283ed7701be94f9d0756936a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/288_ficus_carica/regular/52377169610_b7a247a378_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7cd1dee507e8433a7b407a6199885aa764f8f249cba390e4079136a9d1a4076b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/288_ficus_carica/medium/52377169610_b7a247a378_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d50c4c658ae17e791f749082fe9776165ae95b02cd7de086966142d3c50cefd8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/288_ficus_carica/small/52377169610_b7a247a378_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10341f5b536ec2d83c7d1e6a0c6ef8f1507bdd19d953d95bf71c74c3e4ec25bc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/288_ficus_carica/thumbnail/52377169610_b7a247a378_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbcc3edd619169fae6f643ad6615e4b5d8cffa18c795abae0f025b102f6aea04"
+      }
+    },
+    {
+      "id": 289,
+      "common_name": "Kadota Fig",
+      "scientific_name": [
+        "Ficus carica 'Kadota'"
+      ],
+      "other_name": [
+        "garden fig"
+      ],
+      "family": "Moraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kadota",
+      "variety": null,
+      "species_epithet": "carica",
+      "genus": "Ficus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/289_ficus_carica_kadota/og/48265972037_27e005c4ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9393760d426b8242f28d0e3b518e57b1f7f15ebe18a9ad9c01eea5ed1d0b24f3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/289_ficus_carica_kadota/regular/48265972037_27e005c4ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd033b67cd4c582fcecd280f129bdaf0b4026da19c87af31e38ccc1bfe3ccd30",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/289_ficus_carica_kadota/medium/48265972037_27e005c4ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44ed295621a2a921adbef9705223d2c45b9d9b8a126ad6dcc223a6559abe66a8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/289_ficus_carica_kadota/small/48265972037_27e005c4ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8f08eebe2604a7e00fe17db35d7585376eabd1def5bec09c16b3e4d9fb716cb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/289_ficus_carica_kadota/thumbnail/48265972037_27e005c4ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8063b4787ab749ea6e56ad7d2a5de23628d45b219e57b65761eea3a2499100a9"
+      }
+    },
+    {
+      "id": 290,
+      "common_name": "Mission Fig",
+      "scientific_name": [
+        "Ficus carica 'Mission'"
+      ],
+      "other_name": [
+        "garden fig"
+      ],
+      "family": "Moraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mission",
+      "variety": null,
+      "species_epithet": "carica",
+      "genus": "Ficus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/290_ficus_carica_mission/og/Fig.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ec6c1e0fa783d1c14c4d7bdff5691c99eb7eb1aacf73cda855d4d066634b42c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/290_ficus_carica_mission/regular/Fig.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=690b108e725a46bf1eabe06d9bb2dffd44813ba7e1a99be2fd2de4d9ea7ea257",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/290_ficus_carica_mission/medium/Fig.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb74ad1acd2618d6d6ee40feaea098f156dfbc8bf1fe8e4b717a8c8330e99192",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/290_ficus_carica_mission/small/Fig.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c38c7f0a3a449e46f6aa978dd6ca4cd3ba6c55f5e7b601b6951461ccca169cf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/290_ficus_carica_mission/thumbnail/Fig.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6978ac98faded08ad9de705dfa3ac3ce351f171c7b89359f7f4b48483d1b8ef7"
+      }
+    },
+    {
+      "id": 291,
+      "common_name": "Peter's Honey Fig",
+      "scientific_name": [
+        "Ficus carica 'Peter's Honey'"
+      ],
+      "other_name": [
+        "garden fig"
+      ],
+      "family": "Moraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Peter",
+      "variety": null,
+      "species_epithet": "carica",
+      "genus": "Ficus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/291_ficus_carica_peters_honey/og/Ficus_carica5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ceffca272d12335ba943006c2c3bc7e0b2100c2e36a58752cc9608f4b6e076ad",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/291_ficus_carica_peters_honey/regular/Ficus_carica5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fac81f7945a120b73f765bc87171785eaffa651c74d199fa8d667e8870376e3f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/291_ficus_carica_peters_honey/medium/Ficus_carica5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7d7c2ec350a85b48f2b7403b31d060e552b6ad8238be5860e7166a3d36eb5c9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/291_ficus_carica_peters_honey/small/Ficus_carica5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=232769368ae50fb976dd8b50988a891312ae9d007cdb74c5d65b8b144a290804",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/291_ficus_carica_peters_honey/thumbnail/Ficus_carica5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5fdbd5350182f600a7f7fe4e35618b871c0d587d73c48e0bddd02e34a847282"
+      }
+    },
+    {
+      "id": 292,
+      "common_name": "Franklin Tree",
+      "scientific_name": [
+        "Franklinia alatamaha"
+      ],
+      "other_name": [
+        "Franklinia Tree"
+      ],
+      "family": "Theaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alatamaha",
+      "genus": "Franklinia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/292_franklinia_alatamaha/og/36261306500_b5a32c9770_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a61334c750ec26b6cdc58940095beb21e70cfe4151c92586dc5acc6ed6cc61be",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/292_franklinia_alatamaha/regular/36261306500_b5a32c9770_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6377f7cdd2827e696254fbeca346db9564fb987b0d7ef6f3e47355adcebf554",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/292_franklinia_alatamaha/medium/36261306500_b5a32c9770_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65c61da5d271e75e85b5d1beaf5997474758b284425ce9e3119d15ed6f3d928c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/292_franklinia_alatamaha/small/36261306500_b5a32c9770_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=841f6a76e6eafc4f1d42e519e85f257e98020edab7281e82a8b5b6efd3991c35",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/292_franklinia_alatamaha/thumbnail/36261306500_b5a32c9770_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3df5d8a98daaa8ddd9cda5bc327928e9ff1f020f902527a3c6fa59dc93059371"
+      }
+    },
+    {
+      "id": 293,
+      "common_name": "Fallgold Black Ash",
+      "scientific_name": [
+        "Fraxinus nigra 'Fallgold'"
+      ],
+      "other_name": [
+        "swamp ash"
+      ],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fallgold",
+      "variety": null,
+      "species_epithet": "nigra",
+      "genus": "Fraxinus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/293_fraxinus_nigra_fallgold/og/8740535204_aa4b907d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c425c7ae88cc83b8721efed38813b12c18589d823a99d17f334d5da330763c82",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/293_fraxinus_nigra_fallgold/regular/8740535204_aa4b907d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dfad23508fa60c9eee31b1b1084a762d1a2118ccdb6f1ec65b785656c76ea8db",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/293_fraxinus_nigra_fallgold/medium/8740535204_aa4b907d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fb384fd4b495e93126add88042f7e0aeddd7b12c95ff13ae552d7e5774de33d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/293_fraxinus_nigra_fallgold/small/8740535204_aa4b907d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70c1e54decbebf85b5a1401a6d01efd06033517ed818acd2d622e59d4df62396",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/293_fraxinus_nigra_fallgold/thumbnail/8740535204_aa4b907d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a30a2f9d8e75b15e10e06122d2fc72c696b3627f1a0ce9f8ebc61e94d53bb79f"
+      }
+    },
+    {
+      "id": 294,
+      "common_name": "Leprechaun Green Ash",
+      "scientific_name": [
+        "Fraxinus pennsylvanica 'Leprechaun'"
+      ],
+      "other_name": [
+        "Red Ash"
+      ],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Leprechaun",
+      "variety": null,
+      "species_epithet": "pennsylvanica",
+      "genus": "Fraxinus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/294_fraxinus_pennsylvanica_leprechaun/og/5107486573_c4161ac946_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=324b1350947d566d227bb99035711bb0735993548422054c787800c490668422",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/294_fraxinus_pennsylvanica_leprechaun/regular/5107486573_c4161ac946_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e305387e2eaa9027a9dc88f7043079189216ad789dcaf6c20bdad1c537b8353a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/294_fraxinus_pennsylvanica_leprechaun/medium/5107486573_c4161ac946_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7262bd3322297100239b4a44baa828fc10050f8bb14eead4cc69a384fe18c158",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/294_fraxinus_pennsylvanica_leprechaun/small/5107486573_c4161ac946_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c8149b575397148cd53585db2ce608541b44b75ab7f494a726d633f88fe46af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/294_fraxinus_pennsylvanica_leprechaun/thumbnail/5107486573_c4161ac946_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15f988d88c06f58bf6b7932b97367dfa8ccac59592f9b858633c21ef329b882f"
+      }
+    },
+    {
+      "id": 295,
+      "common_name": "Patmore Green Ash",
+      "scientific_name": [
+        "Fraxinus pennsylvanica 'Patmore'"
+      ],
+      "other_name": [
+        "Red Ash"
+      ],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Patmore",
+      "variety": null,
+      "species_epithet": "pennsylvanica",
+      "genus": "Fraxinus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/295_fraxinus_pennsylvanica_patmore/og/Fraxinus_pennsylvanica_28510748614729.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1383b487fb7ce43e80eb9d01300ee8cbf4d5014b1df0ae65f75d0b6338e193d0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/295_fraxinus_pennsylvanica_patmore/regular/Fraxinus_pennsylvanica_28510748614729.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f62d4d8ebd77a344a83218c91a621b7eb636a8e05416a687484a8e7c9be89c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/295_fraxinus_pennsylvanica_patmore/medium/Fraxinus_pennsylvanica_28510748614729.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=119e23e3e1090bbe0eefe708020a70e99ba6c815f7b4629b733353740734b820",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/295_fraxinus_pennsylvanica_patmore/small/Fraxinus_pennsylvanica_28510748614729.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68fd77ff4bd4fc9a3c211c77c8a69db6ccde1da1dd5fc3b6f8e89df20259ddf0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/295_fraxinus_pennsylvanica_patmore/thumbnail/Fraxinus_pennsylvanica_28510748614729.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d0389b12aa7ab076b905e380acc4595b927fa8ac2f6433155626ece56db2052"
+      }
+    },
+    {
+      "id": 296,
+      "common_name": "Ginkgo",
+      "scientific_name": [
+        "Ginkgo biloba"
+      ],
+      "other_name": [
+        "Maidenhair Tree",
+        "ginkgo"
+      ],
+      "family": "Ginkgoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "biloba",
+      "genus": "Ginkgo",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/296_ginkgo_biloba/og/45919245951_080f8dcbb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=095f390f45097f3f1ba9d71577492888e27b35ebd80a0bf10fc7462962947a07",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/296_ginkgo_biloba/regular/45919245951_080f8dcbb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02df5fe861639e08e36310025557debbcfb8ad85c2f4a4a9dc35eff612aa700c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/296_ginkgo_biloba/medium/45919245951_080f8dcbb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=249f5db37fca90de531b0ce7f666f000358fa5a06d68785a2f772cbe93c5236c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/296_ginkgo_biloba/small/45919245951_080f8dcbb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=478101581a76e74a9479dd78e3325fc43b908288b628571b63147443d49968bf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/296_ginkgo_biloba/thumbnail/45919245951_080f8dcbb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b994963e1dc7e7f54d80f72555bec22b0217fd611b63755e8434cc1ffeeb159e"
+      }
+    },
+    {
+      "id": 297,
+      "common_name": "Autumn Gold Ginkgo",
+      "scientific_name": [
+        "Ginkgo biloba 'Autumn Gold'"
+      ],
+      "other_name": [
+        "Maidenhair Tree",
+        "ginkgo"
+      ],
+      "family": "Ginkgoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Autumn Gold",
+      "variety": null,
+      "species_epithet": "biloba",
+      "genus": "Ginkgo",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/297_ginkgo_biloba_autumn_gold/og/2560px-Ginkgo_biloba_27Autumn_Gold27_habitus_in_herfst.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b6b7fd54ad0fefc9f93036b709d81b08cd25aa9dc18de22327fb425402a74d0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/297_ginkgo_biloba_autumn_gold/regular/2560px-Ginkgo_biloba_27Autumn_Gold27_habitus_in_herfst.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0a5e8d298273e80ce2d06f46f44eda858f80935a1409e0057f485b6574c0255",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/297_ginkgo_biloba_autumn_gold/medium/2560px-Ginkgo_biloba_27Autumn_Gold27_habitus_in_herfst.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d51f320389a58179b8d33d05cf23f0af6f9ddaae67a0dd4bb634bf56d38d3b69",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/297_ginkgo_biloba_autumn_gold/small/2560px-Ginkgo_biloba_27Autumn_Gold27_habitus_in_herfst.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17d6c6ed0d67d2adbe16accbb9c4eb8c074f32fe370766e390db0c1a11912f78",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/297_ginkgo_biloba_autumn_gold/thumbnail/2560px-Ginkgo_biloba_27Autumn_Gold27_habitus_in_herfst.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6da7b992580f510e2a0534252ab830a1c4b46ca1a3a28ef5b169cadb513fe083"
+      }
+    },
+    {
+      "id": 298,
+      "common_name": "Magyar Ginkgo",
+      "scientific_name": [
+        "Ginkgo biloba 'Magyar'"
+      ],
+      "other_name": [
+        "Maidenhair Tree",
+        "ginkgo"
+      ],
+      "family": "Ginkgoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Magyar",
+      "variety": null,
+      "species_epithet": "biloba",
+      "genus": "Ginkgo",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/298_ginkgo_biloba_magyar/og/Feuilles_de_Ginkgo_biloba_en_automne.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3017f8d3a71533b72f5a6cfe5d2b0dad8847c1bf66bef7636ce5f066998734d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/298_ginkgo_biloba_magyar/regular/Feuilles_de_Ginkgo_biloba_en_automne.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9ebb8f30f7ef407344558cd9429a5c0ff2b5891edc2e58a6bbb1d062efe7500",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/298_ginkgo_biloba_magyar/medium/Feuilles_de_Ginkgo_biloba_en_automne.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2aaaa4fef81007a028ad784a4ac1ea61fe60180b794b7cf1fe56b8b3247c4632",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/298_ginkgo_biloba_magyar/small/Feuilles_de_Ginkgo_biloba_en_automne.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a30c7f2168a27fa812ae23213a0534d6dc9de9c64a8f06a2cc609339e630c4fd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/298_ginkgo_biloba_magyar/thumbnail/Feuilles_de_Ginkgo_biloba_en_automne.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcb2b17c17c8f26993cd2c16910ef600db1b9f4aadf71a8a3221aa002b7e2cb0"
+      }
+    },
+    {
+      "id": 299,
+      "common_name": "Princeton Sentry Ginkgo",
+      "scientific_name": [
+        "Ginkgo biloba 'Princeton Sentry'"
+      ],
+      "other_name": [
+        "Maidenhair Tree",
+        "ginkgo"
+      ],
+      "family": "Ginkgoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Princeton Sentry",
+      "variety": null,
+      "species_epithet": "biloba",
+      "genus": "Ginkgo",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/299_ginkgo_biloba_princeton_sentry/og/10447348824_071fbea762_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adf67cc04701856abb26299a48dc10b806056e362328b4bd0e123573560e2ed0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/299_ginkgo_biloba_princeton_sentry/regular/10447348824_071fbea762_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1d4b28c836606724c1ed419eeb088c4041f6ec618cc540bf05fd2f1ee0f0347",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/299_ginkgo_biloba_princeton_sentry/medium/10447348824_071fbea762_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c387ccabc747c1b2e1f76855e5abd1ab49f6a1a7f59288ac8ceb864299ef3caf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/299_ginkgo_biloba_princeton_sentry/small/10447348824_071fbea762_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e04614c0b21f6bde0b9fcea13c4d55929cb20cc5592209a9670d8a5002c6086b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/299_ginkgo_biloba_princeton_sentry/thumbnail/10447348824_071fbea762_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d868cd022ed4a82ca0c78cbceb3d076b916501b2bce7d85e40d0413fbeb610ff"
+      }
+    },
+    {
+      "id": 300,
+      "common_name": "Saratoga Ginkgo",
+      "scientific_name": [
+        "Ginkgo biloba 'Saratoga'"
+      ],
+      "other_name": [
+        "Maidenhair Tree",
+        "ginkgo"
+      ],
+      "family": "Ginkgoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Saratoga",
+      "variety": null,
+      "species_epithet": "biloba",
+      "genus": "Ginkgo",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/300_ginkgo_biloba_saratoga/og/28520280130_eefbda4bfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b626bc65903f6a5e6417746cd91d1e56f48c9321e1352d2efd294aeee51a2676",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/300_ginkgo_biloba_saratoga/regular/28520280130_eefbda4bfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f31b00a5b0de43290c6a8ce0767fb01a805d584e331b4bc919cbaeebf6ecae83",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/300_ginkgo_biloba_saratoga/medium/28520280130_eefbda4bfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f374d38199818b27c1650a43f777d9f602db32fff202851c489923dcb2d3c3ec",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/300_ginkgo_biloba_saratoga/small/28520280130_eefbda4bfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6bdf10bda776b25cb856c30b35583628201bfa76b9d33c54d5e018a05a5f5f0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/300_ginkgo_biloba_saratoga/thumbnail/28520280130_eefbda4bfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b665a66ddac1a644b70c754fc375d56ef1e44fe6a33a1d00fc9c0f42f68b0ab3"
+      }
+    }
+  ],
+  "to": 300,
+  "per_page": 30,
+  "current_page": 10,
+  "from": 271,
+  "last_page": 337,
+  "total": 10102
+}

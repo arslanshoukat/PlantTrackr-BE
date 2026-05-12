@@ -1,0 +1,832 @@
+{
+  "data": [
+    {
+      "id": 1741,
+      "common_name": "Mediterranean hackberry",
+      "scientific_name": [
+        "Celtis australis"
+      ],
+      "other_name": [],
+      "family": "Cannabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "australis",
+      "genus": "Celtis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1741_celtis_australis/og/51163956003_f40b23b248_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fde069c3936ab638538d2018ce4acb0ac5e953f453d40deb568a3ebc8edff225",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1741_celtis_australis/regular/51163956003_f40b23b248_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=321afe76c0c82730bac677c5bc3798f9271fef24b208a6fa0e914ff20cd322d5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1741_celtis_australis/medium/51163956003_f40b23b248_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=395ee63b3a62768c8e524631c9379ac7b8c9fbc6479dc1ae42d520b93be4aa95",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1741_celtis_australis/small/51163956003_f40b23b248_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b9f810e0e79d346b368891b0b868fecbfc7298d3d01d2990cb8aaf3d5cdf6ca2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1741_celtis_australis/thumbnail/51163956003_f40b23b248_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c42207277a1509397d738658a519b266a264d610733389849f701ff0e0165678"
+      }
+    },
+    {
+      "id": 1742,
+      "common_name": "sugarberry",
+      "scientific_name": [
+        "Celtis laevigata"
+      ],
+      "other_name": [],
+      "family": "Cannabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "laevigata",
+      "genus": "Celtis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1742_celtis_laevigata/og/brazil-universidade-estadual-paulista-julio-de-mesquita-filho-forest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04f6fe296d0b0eabd4f9284ea9a652c7254c656cd4007cccea45046a48ea0e25",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1742_celtis_laevigata/regular/brazil-universidade-estadual-paulista-julio-de-mesquita-filho-forest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=129709fb1cbfdf68cff9c1160389d39e75989d495c5ddb7fb373d86d1706f03d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1742_celtis_laevigata/medium/brazil-universidade-estadual-paulista-julio-de-mesquita-filho-forest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0269393a8cbcb85fa7508b4463ab3f31358afccaa43af38bfdb62b7772f6d9f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1742_celtis_laevigata/small/brazil-universidade-estadual-paulista-julio-de-mesquita-filho-forest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0532a3891984ec3a91521e53de5adcd2754c519fe0b454c58a4ca15d0c52f237",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1742_celtis_laevigata/thumbnail/brazil-universidade-estadual-paulista-julio-de-mesquita-filho-forest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7cadf5ecc2bc2953e349bb5d4e187d8b35b9f6c4b3b1fd7e48da7fcdb967e9aa"
+      }
+    },
+    {
+      "id": 1743,
+      "common_name": "hackberry",
+      "scientific_name": [
+        "Celtis occidentalis"
+      ],
+      "other_name": [
+        "Bastard Elm",
+        "Nettle Tree",
+        "Sugarberry",
+        "Northern Hackberry",
+        "Western Hackberry",
+        "Georgia Hackberry",
+        "Nettle Tree",
+        "Sugarberry",
+        "Northern Hackberry",
+        "Western Hackberry",
+        "Georgia Hackberry"
+      ],
+      "family": "Cannabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "occidentalis",
+      "genus": "Celtis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1743_celtis_occidentalis/og/43766978374_11f4749216_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16434d43f794ebc854efc85d6db648da2aab75562681e54b3607523f6627969b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1743_celtis_occidentalis/regular/43766978374_11f4749216_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02c1fe1981f2b40631dd62e5d6995fd32facb566bfa92eb6f29c9541ea6f299f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1743_celtis_occidentalis/medium/43766978374_11f4749216_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a864d11dc7fac55e9fe84b78450f02a34ac4f345d5a15027958c3b4cae856a4d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1743_celtis_occidentalis/small/43766978374_11f4749216_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86872557e560697a34e34ebaba20286de7e3afbfb77228e55fa5ce28c26e7b21",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1743_celtis_occidentalis/thumbnail/43766978374_11f4749216_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ab2e37dcc19577f910791227d3b28c6f3c93a8978610c59464af32a59b8ef95"
+      }
+    },
+    {
+      "id": 1744,
+      "common_name": "weeping Japanese hackberry",
+      "scientific_name": [
+        "Celtis sinensis 'Green Cascade'"
+      ],
+      "other_name": [],
+      "family": "Cannabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Cascade",
+      "variety": null,
+      "species_epithet": "sinensis",
+      "genus": "Celtis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1744_celtis_sinensis_green_cascade/og/800px-Celtis_sinensis_in_Hackfalls_Arboretum_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ed38e210bc62a312b46a2441ba5f458abac1442e7a0e61a7ed49adab30446cd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1744_celtis_sinensis_green_cascade/regular/800px-Celtis_sinensis_in_Hackfalls_Arboretum_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6a0c8a3c3830739aeba50ce4ec8c8c3dbb121f91c8659d08760d8c452915bef",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1744_celtis_sinensis_green_cascade/medium/800px-Celtis_sinensis_in_Hackfalls_Arboretum_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7d1c5cecb271c58b498f020e66c68ba1f095518f7156197d46f03b4c3b39ec0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1744_celtis_sinensis_green_cascade/small/800px-Celtis_sinensis_in_Hackfalls_Arboretum_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60e8cd4a9aa2d342d50e8cde96b3db6ea81fd80859e3927dcdc8bb3ada2a0a48",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1744_celtis_sinensis_green_cascade/thumbnail/800px-Celtis_sinensis_in_Hackfalls_Arboretum_28429.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc7b52bfdf9d212f17e40ace26b39354f46871acbfcde7bf88d85a71e797752f"
+      }
+    },
+    {
+      "id": 1745,
+      "common_name": "cornflower",
+      "scientific_name": [
+        "Centaurea cyanus"
+      ],
+      "other_name": [
+        "Bachelor's Button",
+        "Blue Bottle",
+        "Blue Bottle"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cyanus",
+      "genus": "Centaurea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1745_centaurea_cyanus/og/52294924979_1e0d2f49b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c507580cf5549e3dc2a2ab02dc4c362148baafcbc72c40778a56889c9e44e349",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1745_centaurea_cyanus/regular/52294924979_1e0d2f49b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8944222fe7ce21cf88479e364d11eb2a2f0b2bdfaa697c3104e5a6ae0fd9f87c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1745_centaurea_cyanus/medium/52294924979_1e0d2f49b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9192ccd64bd1583337359054d0db6cfd78c519901399065fe11f156e1852c2a2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1745_centaurea_cyanus/small/52294924979_1e0d2f49b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff32f6d32d6403b8646a0d22e0bd3b561c1121734acc179a467474ada3272358",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1745_centaurea_cyanus/thumbnail/52294924979_1e0d2f49b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc4117e496bad6f77435ae52fdae55375b162ec7bda7b6cedaefafae31b5a8b0"
+      }
+    },
+    {
+      "id": 1746,
+      "common_name": "knapweed",
+      "scientific_name": [
+        "Centaurea dealbata"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dealbata",
+      "genus": "Centaurea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1746_centaurea_dealbata/og/35066134070_1b408ace34_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5070d18670b04ea026d90436d172f218f00c846f43b09b99591c94739faed7c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1746_centaurea_dealbata/regular/35066134070_1b408ace34_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=171b5e8f772dc976708c9d61380361c6f61a4c01a3222b29bfe9e1e6e36c08ae",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1746_centaurea_dealbata/medium/35066134070_1b408ace34_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00d12c88a2e78ad23f3675596313540e3ccb5c49b8f2f64de60925eebcf6726a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1746_centaurea_dealbata/small/35066134070_1b408ace34_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff9700ba4448799ddd571919531a7bfa1da281eb2b03feeff4b822d8fcbe78d4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1746_centaurea_dealbata/thumbnail/35066134070_1b408ace34_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9143406d12a3d1c7675896f3e228070d6b4bd529ed0f60db2ecdf9cade00f584"
+      }
+    },
+    {
+      "id": 1747,
+      "common_name": "bighead knapweed",
+      "scientific_name": [
+        "Centaurea macrocephala"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macrocephala",
+      "genus": "Centaurea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1747_centaurea_macrocephala/og/4998442329_1762f5d79d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=423524a26e17c9961262e71692bd5b167879d81043f4702df70f37e470bcc2e5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1747_centaurea_macrocephala/regular/4998442329_1762f5d79d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=874052ad0cc3f882cdd92b1727e4eedbf8f14a5ff884393f6dc0c04b60753c13",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1747_centaurea_macrocephala/medium/4998442329_1762f5d79d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87a2af9fd31c80392867e1a530097a194012d432610c4d37fdea49f07df8aae7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1747_centaurea_macrocephala/small/4998442329_1762f5d79d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6dd82a750921731ab0dc4900c1db96c260b4e68571afee09779ae34c0e50dd4b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1747_centaurea_macrocephala/thumbnail/4998442329_1762f5d79d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eafbedf4f45b3190883866e51dc82cea50239dd845d0fccdf42cf456c5cb131a"
+      }
+    },
+    {
+      "id": 1748,
+      "common_name": "mountain bluet",
+      "scientific_name": [
+        "Centaurea montana"
+      ],
+      "other_name": [
+        "Perennial Cornflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "montana",
+      "genus": "Centaurea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1748_centaurea_montana/og/48039227426_766f4cba58_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c291d4aa43c9d3d9088a02fa9fbd082e5d7ecd25b59bea22c164a79d2d7c6083",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1748_centaurea_montana/regular/48039227426_766f4cba58_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b850306439f526d81da65652c29aa916cec228df3cc579876ea169c9bc30c5e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1748_centaurea_montana/medium/48039227426_766f4cba58_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a23222ebe55357bb725b2ec577e857388e9607e427a517a04e5b15aebb30ed02",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1748_centaurea_montana/small/48039227426_766f4cba58_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f77e16d69e5b25cfa3d33848060c3b7af75a9db7fe6ae03dd4266f90b397d0a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1748_centaurea_montana/thumbnail/48039227426_766f4cba58_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3d7600462e474301570b597ab039836545429a6f89a42b5aad4a134bd927234"
+      }
+    },
+    {
+      "id": 1749,
+      "common_name": "mountain bluet",
+      "scientific_name": [
+        "Centaurea montana 'Amethyst in Snow'"
+      ],
+      "other_name": [
+        "Perennial Cornflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Amethyst in Snow",
+      "variety": null,
+      "species_epithet": "montana",
+      "genus": "Centaurea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1749_centaurea_montana_amethyst_in_snow/og/2048px-Bloem_van_een_Centaurea_montana._15-06-2021_28actm.29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17e6a34332d1ce954f95585b622fa92a7f5101b0d524167a31d9ee78c19db689",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1749_centaurea_montana_amethyst_in_snow/regular/2048px-Bloem_van_een_Centaurea_montana._15-06-2021_28actm.29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a74a8d25d3b45fab4b098bc911ea4b45cf3900b5194b65445d309d1c9d7deff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1749_centaurea_montana_amethyst_in_snow/medium/2048px-Bloem_van_een_Centaurea_montana._15-06-2021_28actm.29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cfc455e3a34ff203255efba3fff560f97b814d1c226713e9c1b7c9b9d16757e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1749_centaurea_montana_amethyst_in_snow/small/2048px-Bloem_van_een_Centaurea_montana._15-06-2021_28actm.29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15f94904db73047e68f63d2d03ac92d7ae67da9f8745554af2b967b15c0ed387",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1749_centaurea_montana_amethyst_in_snow/thumbnail/2048px-Bloem_van_een_Centaurea_montana._15-06-2021_28actm.29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bd21503443136678df59685f55a4ca2952e92edcaebf38095c8b050aa3c2edc"
+      }
+    },
+    {
+      "id": 1750,
+      "common_name": "perennial cornflower",
+      "scientific_name": [
+        "Centaurea montana 'Gold Bullion'"
+      ],
+      "other_name": [
+        "Perennial Cornflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Bullion",
+      "variety": null,
+      "species_epithet": "montana",
+      "genus": "Centaurea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1750_centaurea_montana_gold_bullion/og/49433282823_4451f6d08d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a30772be4dceeb9937c162d1c1c9d825ef251f5e4217fd62f5160ecccca703e0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1750_centaurea_montana_gold_bullion/regular/49433282823_4451f6d08d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ddfe9fb3c72ad5e7afb5468613ea310c06e89030854f009179e7c77962ddabf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1750_centaurea_montana_gold_bullion/medium/49433282823_4451f6d08d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=509dfaa530bd1fa59ed1235d8553e62ab3866239c7fedbad77a45e2df3e9e52a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1750_centaurea_montana_gold_bullion/small/49433282823_4451f6d08d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0950339967e8c7b7a737a19b369fe9ac974869500aad36befc918f5a2d5ab8d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1750_centaurea_montana_gold_bullion/thumbnail/49433282823_4451f6d08d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76cbf136068dd1728e11460eba0c3fda183d37c5503e2932aa5ff080b7fcc2d7"
+      }
+    },
+    {
+      "id": 1751,
+      "common_name": "red valerian",
+      "scientific_name": [
+        "Centranthus ruber"
+      ],
+      "other_name": [
+        "Jupiter's beard"
+      ],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ruber",
+      "genus": "Centranthus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1751_centranthus_ruber/og/52014581985_e5208591b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e9476ae44cc757501afdba894ff808dd07c994400f56498eda76dcbeea38324",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1751_centranthus_ruber/regular/52014581985_e5208591b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=625276e2e84e332d8491402fd157b6d8247981e4df28e01421b37349efcfbf12",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1751_centranthus_ruber/medium/52014581985_e5208591b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5fa5ccd442eb4e0219e3a21c357797d531fdff053670aaa10bb4cacf7e3ae5e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1751_centranthus_ruber/small/52014581985_e5208591b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f31624046972852f8dc6ff48ef20666fa39eb6a39ef5ec43f13ce12727408a72",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1751_centranthus_ruber/thumbnail/52014581985_e5208591b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90c27f35debb762914f6870efea00f14be29e4a09a6e50f7c1ecb463c44711a9"
+      }
+    },
+    {
+      "id": 1752,
+      "common_name": "red valerian",
+      "scientific_name": [
+        "Centranthus ruber 'Albus'"
+      ],
+      "other_name": [
+        "Jupiter's beard"
+      ],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Albus",
+      "variety": null,
+      "species_epithet": "ruber",
+      "genus": "Centranthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1752_centranthus_ruber_albus/og/51873705008_1258b0e546_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50bd3eeb7b7e1d672ed85e1e1521fcc628d9b6410db61e0672d6904c7fd02ee1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1752_centranthus_ruber_albus/regular/51873705008_1258b0e546_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=006ee0b2dc12df91e3d9ba32faa019d093902fd4bdcd94887908e91c05e67790",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1752_centranthus_ruber_albus/medium/51873705008_1258b0e546_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=71a26f9d44a6e393ddf04bc2f8a26501ca7e89afd3e4a5610623fe4e61b82819",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1752_centranthus_ruber_albus/small/51873705008_1258b0e546_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff293e230f773c40982f1dbd1c65e4a17903ccabdbad0baccc4a4194bfae4abc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1752_centranthus_ruber_albus/thumbnail/51873705008_1258b0e546_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62cf2448f08eda7b846bca8b927894800ede251711959accf121bac8afd9529e"
+      }
+    },
+    {
+      "id": 1753,
+      "common_name": "red valerian",
+      "scientific_name": [
+        "Centranthus ruber 'Pretty Betsy'"
+      ],
+      "other_name": [
+        "Jupiter's beard"
+      ],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pretty Betsy",
+      "variety": null,
+      "species_epithet": "ruber",
+      "genus": "Centranthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1753_centranthus_ruber_pretty_betsy/og/52117607601_8e9cd8a485_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8365efdeb2942c594b3aaeded43ce54d48e0a82123c56ae1dcefed7f075bc596",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1753_centranthus_ruber_pretty_betsy/regular/52117607601_8e9cd8a485_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbc05aa3652d3556cf1d83c46757d54938e125064c28a2be2e039fe19815a545",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1753_centranthus_ruber_pretty_betsy/medium/52117607601_8e9cd8a485_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=607f84d722e856a5f2f023c6070b0c2dc148f3ce674a36badb4b358ee9e2df9b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1753_centranthus_ruber_pretty_betsy/small/52117607601_8e9cd8a485_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=275bb38a22c731cd1a50fff659926675336d744ce37e8a5ea955881f221253bc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1753_centranthus_ruber_pretty_betsy/thumbnail/52117607601_8e9cd8a485_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72b046f2226e8d2f6ce26ca5e80e990a7052d2d5161f2ced8d43756bd2ab1a81"
+      }
+    },
+    {
+      "id": 1754,
+      "common_name": "bachelor's button",
+      "scientific_name": [
+        "Centratherum punctatum 'Button Beauty'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Button Beauty",
+      "variety": null,
+      "species_epithet": "punctatum",
+      "genus": "Centratherum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1754_centratherum_punctatum_button_beauty/og/2560px-Centratherum_punctatum_-_Brazilian_Button_Flower_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3cd832adc1dbb5f5f2180aeb3b89bfacf88250e2f35069d5018d44f6e94a159",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1754_centratherum_punctatum_button_beauty/regular/2560px-Centratherum_punctatum_-_Brazilian_Button_Flower_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b462db112be179b5ef78a250505e50ad46175c3d4831b495a354ef4b71f14bc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1754_centratherum_punctatum_button_beauty/medium/2560px-Centratherum_punctatum_-_Brazilian_Button_Flower_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb24dd14473dea82c1e32a82170ed5e4236e5b5a76e2415d0056e9381f027b09",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1754_centratherum_punctatum_button_beauty/small/2560px-Centratherum_punctatum_-_Brazilian_Button_Flower_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d9e23efb111d9b1a88134f20475ff9dc7e77e79ce1c45f5202f041451418b4b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1754_centratherum_punctatum_button_beauty/thumbnail/2560px-Centratherum_punctatum_-_Brazilian_Button_Flower_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbbf3f9be7745894370824e021013450f200eb17b4ea40405c3cb4bcf8f2aff2"
+      }
+    },
+    {
+      "id": 1755,
+      "common_name": "buttonbush",
+      "scientific_name": [
+        "Cephalanthus occidentalis"
+      ],
+      "other_name": [
+        "Common Buttonbush",
+        "Button Willow",
+        "Button Ball",
+        "Button Willow",
+        "Button Ball"
+      ],
+      "family": "Rubiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "occidentalis",
+      "genus": "Cephalanthus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1755_cephalanthus_occidentalis/og/52140527402_128a8af17f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cae78e2213665dd8f15f16ee97fe911cfc537c2701fecaef01c13e2059ff7fd7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1755_cephalanthus_occidentalis/regular/52140527402_128a8af17f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ed40519732405bc0ffcd7c1db7ca8dd4c6aee9725b7a0a5d2be86c7ffc5f566",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1755_cephalanthus_occidentalis/medium/52140527402_128a8af17f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02c19176063ac08cf19c0c978dc54338d52206e68bbb448437574e2d25e5c345",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1755_cephalanthus_occidentalis/small/52140527402_128a8af17f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfc9e969418b1cdf043c2a0a95fa490628ebbd69fba5041b591f7550484f4008",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1755_cephalanthus_occidentalis/thumbnail/52140527402_128a8af17f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a929ae440101ae6ed4b75235608972e288d46442eb6509bbfca1307b2a0eeafd"
+      }
+    },
+    {
+      "id": 1756,
+      "common_name": "giant pincushion flower",
+      "scientific_name": [
+        "Cephalaria gigantea"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gigantea",
+      "genus": "Cephalaria",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1756_cephalaria_gigantea/og/14309558510_2edddd8e05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c97f3729d4095c85315664813c34910fcb876013cd232ae58de02a2b607ec3a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1756_cephalaria_gigantea/regular/14309558510_2edddd8e05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ce187093272e9ed75432b4a985cd0d152d7214f9c8cee65a9310d30ed580260",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1756_cephalaria_gigantea/medium/14309558510_2edddd8e05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e86401eba8f1157be46f572f4896a7a9327faec0cbfad521033cb018dc67562e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1756_cephalaria_gigantea/small/14309558510_2edddd8e05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a22a5ac3001ca21a92e4b2f8103ddaa309638be513379923d37161ee7d4a5227",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1756_cephalaria_gigantea/thumbnail/14309558510_2edddd8e05_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb05453539a322dabd9dcd663f1fd6dd13c04651facb556ab24f4e95dc31e6da"
+      }
+    },
+    {
+      "id": 1757,
+      "common_name": "Chinese plum yew",
+      "scientific_name": [
+        "Cephalotaxus fortunei"
+      ],
+      "other_name": [],
+      "family": "Taxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Cephalotaxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1757_cephalotaxus_fortunei/og/33454539652_e304f79620_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c331a38749171f21b8a2fad10233d43c97d88f9b24717a5e1a194ad1caf35815",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1757_cephalotaxus_fortunei/regular/33454539652_e304f79620_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63e2c1387e06261ec7f82af89e1d939a2b4320dc083afee2a284f28a2a0bcd14",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1757_cephalotaxus_fortunei/medium/33454539652_e304f79620_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fafae4bc829131338ac0ce0db135bb0932008202e29e2276879f75d373fd7199",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1757_cephalotaxus_fortunei/small/33454539652_e304f79620_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3aca16933c03894aeab54f210c3a6f7b4b0b2d3ede1af1f4b226c839cf57463",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1757_cephalotaxus_fortunei/thumbnail/33454539652_e304f79620_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9a5c07d81fd5b6f7ecefb912aef15844d68822667bd64d6543fa4f801312710"
+      }
+    },
+    {
+      "id": 1758,
+      "common_name": "Japanese plum yew",
+      "scientific_name": [
+        "Cephalotaxus harringtonia"
+      ],
+      "other_name": [],
+      "family": "Taxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "harringtonia",
+      "genus": "Cephalotaxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1758_cephalotaxus_harringtonia/og/6273814612_aeb86dc705_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39f8c46581338a7c2e99ff935d9431efecfb1ba764cff8ef5cefaef02c68f01a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1758_cephalotaxus_harringtonia/regular/6273814612_aeb86dc705_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19e0f98c1d0aa68f26f0d5180780ba6ad90ed3a033759d952ee7f8ba0fbc7985",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1758_cephalotaxus_harringtonia/medium/6273814612_aeb86dc705_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8dce5f83718e6e50abefc05a6769b688d1d0909efe5e609706ba00ad4655b220",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1758_cephalotaxus_harringtonia/small/6273814612_aeb86dc705_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0e26aed938b36d09d2eb2632ffcd285e0c1b9a4b6db8d3932b6812571c2279d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1758_cephalotaxus_harringtonia/thumbnail/6273814612_aeb86dc705_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69e099affdc7777f1b2ca6313bda3015d46899316574e7812341774ea02a0549"
+      }
+    },
+    {
+      "id": 1759,
+      "common_name": "Japanese plum yew",
+      "scientific_name": [
+        "Cephalotaxus harringtonia 'Fastigiata'"
+      ],
+      "other_name": [
+        "Japanese plum-yew"
+      ],
+      "family": "Taxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fastigiata",
+      "variety": null,
+      "species_epithet": "harringtonia",
+      "genus": "Cephalotaxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1759_cephalotaxus_harringtonia_fastigiata/og/2560px-Cephalotaxus_harringtonia_27Fastigiata27_-_Tyler_Arboretum_-_DSC01886.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea6cd51e34339d310bd7975a741325d7086adcf4edaa1e329c6a138caf36f6c8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1759_cephalotaxus_harringtonia_fastigiata/regular/2560px-Cephalotaxus_harringtonia_27Fastigiata27_-_Tyler_Arboretum_-_DSC01886.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d68309d6824936933f71c152d8de56b48670eb7e4db3cde12a37bebccdf34f9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1759_cephalotaxus_harringtonia_fastigiata/medium/2560px-Cephalotaxus_harringtonia_27Fastigiata27_-_Tyler_Arboretum_-_DSC01886.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef831a13e060ac63b191b82bc5fb6ae31923fc29144fa32f8aa37b61650520c5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1759_cephalotaxus_harringtonia_fastigiata/small/2560px-Cephalotaxus_harringtonia_27Fastigiata27_-_Tyler_Arboretum_-_DSC01886.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2329f431c3a4cdd7756f13946372c485e0a1392511517c60d07119f443cf19f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1759_cephalotaxus_harringtonia_fastigiata/thumbnail/2560px-Cephalotaxus_harringtonia_27Fastigiata27_-_Tyler_Arboretum_-_DSC01886.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6186d4f68d3c144d7ca13403f5f4bb848864416a3f738a95376925ef6ca7589"
+      }
+    },
+    {
+      "id": 1760,
+      "common_name": "cow's tail pine",
+      "scientific_name": [
+        "Cephalotaxus harringtonia 'Nana'"
+      ],
+      "other_name": [],
+      "family": "Taxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nana",
+      "variety": null,
+      "species_epithet": "harringtonia",
+      "genus": "Cephalotaxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1760_cephalotaxus_harringtonia_nana/og/Cephalotaxus_harringtonia_var._nana_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=544a2745dae8664cfe7d971a52fe4f08d2f12d73fe9b03ea527864f94b8522fe",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1760_cephalotaxus_harringtonia_nana/regular/Cephalotaxus_harringtonia_var._nana_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce0f4f632a832f8f703a4702a5761e9f9c5c20bc2ba5e588a648ae69599fa3e3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1760_cephalotaxus_harringtonia_nana/medium/Cephalotaxus_harringtonia_var._nana_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70465a3dd1b251fb69d50809dbd99e963e98b38df1e8bd9041d129002acbaff3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1760_cephalotaxus_harringtonia_nana/small/Cephalotaxus_harringtonia_var._nana_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f88c7a318efa61660217a99e38987027faf5d48a3cb4dc3d4ce53e1b06a21dd8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1760_cephalotaxus_harringtonia_nana/thumbnail/Cephalotaxus_harringtonia_var._nana_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63a9b05ac10e935ac5296e170c43e964a393df2be36d24c77ab75eb0b43b5446"
+      }
+    },
+    {
+      "id": 1761,
+      "common_name": "field chickweed",
+      "scientific_name": [
+        "Cerastium arvense"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arvense",
+      "genus": "Cerastium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1761_cerastium_arvense/og/51881741515_3bc241c34a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=919bf9a75f1359dfb0888e3754663995710d0140bfeb6c62f3e0c5aef67cd8f8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1761_cerastium_arvense/regular/51881741515_3bc241c34a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f85174f1a6469cc6954af24ca97c06b4c1b95f971705154907efaddd46ad0b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1761_cerastium_arvense/medium/51881741515_3bc241c34a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c5c90fa3e313622a55e390daa0bc8c56b885ca1af56944877614ad30d6449a5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1761_cerastium_arvense/small/51881741515_3bc241c34a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8a7614741d4622c619066552556a655e0f072602e999204557b77358e682e95",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1761_cerastium_arvense/thumbnail/51881741515_3bc241c34a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07a7ef9fc9bd9b92ba265cf7eead8b04a2575f1f165c748011da32d13d535bea"
+      }
+    },
+    {
+      "id": 1762,
+      "common_name": "mouse-ear chickweed",
+      "scientific_name": [
+        "Cerastium arvense subsp. glandulosum"
+      ],
+      "other_name": [],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arvense",
+      "genus": "Cerastium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1762_cerastium_arvense_subsp_glandulosum/og/51873958295_57b10ae3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b129ee8c6aef2e9b9e07b3d4b63f5087a7ae68ef43bffc4adffe55eb4a882735",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1762_cerastium_arvense_subsp_glandulosum/regular/51873958295_57b10ae3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6270bc05f8071dec8f0bd530895c1b3ac77b52c157ba407a7fe282e51f3f9df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1762_cerastium_arvense_subsp_glandulosum/medium/51873958295_57b10ae3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a9bacbce6e83de77945ce919c687e7762a03313cc1a714cf34e16be0b1a418e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1762_cerastium_arvense_subsp_glandulosum/small/51873958295_57b10ae3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ebfbb1682bb6bfe9d7b8fb93eccac2db8e9740a0361819581dcbc02bbbd7e8c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1762_cerastium_arvense_subsp_glandulosum/thumbnail/51873958295_57b10ae3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51ea5c7f0c377ce8be8a82be0396920bbc4bd09f00be99c508c218a9d9c86845"
+      }
+    },
+    {
+      "id": 1763,
+      "common_name": "snow-in-summer",
+      "scientific_name": [
+        "Cerastium tomentosum"
+      ],
+      "other_name": [
+        "Dusty Miller"
+      ],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tomentosum",
+      "genus": "Cerastium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1763_cerastium_tomentosum/og/49944784118_3376c20f9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab6d87384259cc737af3a92841d10081c833875356d1aa76176b72ab031b22ca",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1763_cerastium_tomentosum/regular/49944784118_3376c20f9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d584cade607e2d8d1f1e51a4c09c891bf66d6f500095fb71273a787aa20d51e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1763_cerastium_tomentosum/medium/49944784118_3376c20f9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa09e72810fcc705e3c23f193347b44088a54619b65067a696a79003ad802aac",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1763_cerastium_tomentosum/small/49944784118_3376c20f9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3bbe5cbb45999d3bf4d40d45e71bfe290fe2f3f354640a6a603b1edb838d85a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1763_cerastium_tomentosum/thumbnail/49944784118_3376c20f9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79f8f7b386a92b280a577c8831dc23c8e36bc6348cdd76d5b4b1e374c697b068"
+      }
+    },
+    {
+      "id": 1764,
+      "common_name": "snow-in-summer",
+      "scientific_name": [
+        "Cerastium tomentosum 'Olympia'"
+      ],
+      "other_name": [
+        "Dusty Miller"
+      ],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Olympia",
+      "variety": null,
+      "species_epithet": "tomentosum",
+      "genus": "Cerastium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1764_cerastium_tomentosum_olympia/og/52013582323_a2ff3a4baf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83e1e6d8084eb9f4bf2a6198a37f1a07aaf45a037f0151d11c8b3f4be8957779",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1764_cerastium_tomentosum_olympia/regular/52013582323_a2ff3a4baf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22674f0d5cbf94bd9ec18d282ce645f60273455fb78945eef5379965b0d92036",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1764_cerastium_tomentosum_olympia/medium/52013582323_a2ff3a4baf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9567ec1f222cd1632911ba8f930645cf9f5ca51c7872f3b7d43c12c8a0fddf36",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1764_cerastium_tomentosum_olympia/small/52013582323_a2ff3a4baf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7416034e9a7e6b14dc86d58cda0bc8671fed4cd8604022e4421bbe40e28bf233",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1764_cerastium_tomentosum_olympia/thumbnail/52013582323_a2ff3a4baf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e5c3d594b5dced29244fd2b7964561cc4c0bbf71f7c98847efe76932c756713"
+      }
+    },
+    {
+      "id": 1765,
+      "common_name": "snow-in-summer",
+      "scientific_name": [
+        "Cerastium tomentosum 'Yo Yo'"
+      ],
+      "other_name": [
+        "Dusty Miller"
+      ],
+      "family": "Caryophyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yo Yo",
+      "variety": null,
+      "species_epithet": "tomentosum",
+      "genus": "Cerastium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1765_cerastium_tomentosum_yo_yo/og/1365px-Cerastium_tomentosum_27Yo_Yo27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d25441b021c3292aeeebfd67692df70bbc52c1735073ee315c31ab03a4e803d4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1765_cerastium_tomentosum_yo_yo/regular/1365px-Cerastium_tomentosum_27Yo_Yo27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39f25de5e4435849f5c930e6aa666ef97a915e125225ff35e1b342e72de26d9a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1765_cerastium_tomentosum_yo_yo/medium/1365px-Cerastium_tomentosum_27Yo_Yo27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=58e4af755014e92b56a21879258c98fb397c047fb4b9bd2024c7b427eebda076",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1765_cerastium_tomentosum_yo_yo/small/1365px-Cerastium_tomentosum_27Yo_Yo27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c5fc8876fc52b8dad6164ddc0155ba4b16aae94193c501e48bb9846cba3164e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1765_cerastium_tomentosum_yo_yo/thumbnail/1365px-Cerastium_tomentosum_27Yo_Yo27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5305ec413268bb5c655105e5b1e74a07ce3728dc748d5983f803993785e7bea"
+      }
+    },
+    {
+      "id": 1766,
+      "common_name": "St. John's bread",
+      "scientific_name": [
+        "Ceratonia siliqua"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "siliqua",
+      "genus": "Ceratonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1766_ceratonia_siliqua/og/51727496702_12a8e930cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd7b319cbe95e5877194abd40c63de72e1afe5838c5d2102fe98e3b1ce0ea684",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1766_ceratonia_siliqua/regular/51727496702_12a8e930cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c73f7378b2e9112f34a65666bc974f8fefc0875709776d4911d505aefec02fc1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1766_ceratonia_siliqua/medium/51727496702_12a8e930cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d625cadcafe0f2d40a81118cec1a3658bd99027267707b1c165fd181f1180923",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1766_ceratonia_siliqua/small/51727496702_12a8e930cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83148bf6f7e4ffc57fd997729cc3a5af54fbeaeb9f1078500d98c806f1e5f505",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1766_ceratonia_siliqua/thumbnail/51727496702_12a8e930cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45a0c1f63e91e74daff858f851adbf2ab804078fad7dcf3ae3ff2e51f45d540d"
+      }
+    },
+    {
+      "id": 1767,
+      "common_name": "ceratostigma",
+      "scientific_name": [
+        "Ceratostigma abyssinicum"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "abyssinicum",
+      "genus": "Ceratostigma",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1767_ceratostigma_abyssinicum/og/af3144c03bd96ecffba9e8c066ab007965503450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6861284005104ddfaad968216a0992c425da54967e7f2ff074f47772f3872f5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1767_ceratostigma_abyssinicum/regular/af3144c03bd96ecffba9e8c066ab007965503450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb20a502a71fa87f9392a245e047590cf90acb1a15e079750329113d54181730",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1767_ceratostigma_abyssinicum/medium/af3144c03bd96ecffba9e8c066ab007965503450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3bdbed122bfbe4a270d278b8e718aa85b0a959849a7ed1604442bd3979e570a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1767_ceratostigma_abyssinicum/small/af3144c03bd96ecffba9e8c066ab007965503450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c9a3d544113aa679c6e55869a6a53ddb19aa53569cea740e4da331a333cdf67",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1767_ceratostigma_abyssinicum/thumbnail/af3144c03bd96ecffba9e8c066ab007965503450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d9eedd609713b1f9658e1f0b93c7335e127082dc8a1f4057dfbb6a5207b22fa"
+      }
+    },
+    {
+      "id": 1768,
+      "common_name": "plumbago",
+      "scientific_name": [
+        "Ceratostigma plumbaginoides"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "plumbaginoides",
+      "genus": "Ceratostigma",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1768_ceratostigma_plumbaginoides/og/1638px-Ceratostigma_plumbaginoides_-_Fleurs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=873a260be9a2beeaa29931c4d35f10d54a763571114864d7dd23cd6206cf3795",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1768_ceratostigma_plumbaginoides/regular/1638px-Ceratostigma_plumbaginoides_-_Fleurs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56d761e0e80022efb7d92a0c65c4aeb99494ed8407878fe4b48130f3f9b68702",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1768_ceratostigma_plumbaginoides/medium/1638px-Ceratostigma_plumbaginoides_-_Fleurs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc0a9cc8195542738a0e8aeb69c4d184858454ddf30c6eed07a55ed15047252e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1768_ceratostigma_plumbaginoides/small/1638px-Ceratostigma_plumbaginoides_-_Fleurs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c07ed00a4716ab641a3b717cbcb0a871b2d8875fc2b77178c0b83c355f88a1c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1768_ceratostigma_plumbaginoides/thumbnail/1638px-Ceratostigma_plumbaginoides_-_Fleurs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84cf83084def14c9d98b211d085c732b90aa7ddc51374017979ed7017962dfe0"
+      }
+    },
+    {
+      "id": 1769,
+      "common_name": "katsura tree",
+      "scientific_name": [
+        "Cercidiphyllum japonicum 'Heronswood Globe'"
+      ],
+      "other_name": [],
+      "family": "Cercidiphyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Heronswood Globe",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Cercidiphyllum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1769_cercidiphyllum_japonicum_heronswood_globe/og/50414007646_24eff7abbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15fadcf36ccfcc7b9e18720c630e5afc260fc5536a8f7c9d3a82d721751d0808",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1769_cercidiphyllum_japonicum_heronswood_globe/regular/50414007646_24eff7abbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74b7f05d2e38de2571df58c825d688a4c164bea678d1a7cdf12a12f329b50db8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1769_cercidiphyllum_japonicum_heronswood_globe/medium/50414007646_24eff7abbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f6a7c39915f1111054776195ee3fb92c34ad522b01e51a3d1c91d02e0988681",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1769_cercidiphyllum_japonicum_heronswood_globe/small/50414007646_24eff7abbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd00fc666cdba951b103646b39f6a39f6e393fa9d67b5b6a6904ce4282a5a9c6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1769_cercidiphyllum_japonicum_heronswood_globe/thumbnail/50414007646_24eff7abbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2da7868c2639072330c9e4a3b44b20f603d926fcb3425925eb9007f0749094ed"
+      }
+    },
+    {
+      "id": 1770,
+      "common_name": "katsura tree",
+      "scientific_name": [
+        "Cercidiphyllum japonicum 'Rotfuchs' RED FOX"
+      ],
+      "other_name": [],
+      "family": "Cercidiphyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rotfuchs",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Cercidiphyllum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1770_cercidiphyllum_japonicum_rotfuchs_red_fox/og/35433006266_edd002e8f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db74944e53f8ba89aecd8fffc5e1b1cd84f0746750dfaf283007b8f7804fb642",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1770_cercidiphyllum_japonicum_rotfuchs_red_fox/regular/35433006266_edd002e8f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87cac98d1d8c5a959b71a9975026abcf7b973115e6a049b3c240f01456f76232",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1770_cercidiphyllum_japonicum_rotfuchs_red_fox/medium/35433006266_edd002e8f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a70d87156d4f7b6e1d4eec0123a7760d240eb471246987410c2ff9e16e46162",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1770_cercidiphyllum_japonicum_rotfuchs_red_fox/small/35433006266_edd002e8f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3be4bbed8e104395a738bd4d2935a3c582aa65c40cb071458964eef6920637a5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1770_cercidiphyllum_japonicum_rotfuchs_red_fox/thumbnail/35433006266_edd002e8f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133439Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=600e034c57b23af56de507bfd203e846ada8f7ede554b079f5633e599893861f"
+      }
+    }
+  ],
+  "to": 1770,
+  "per_page": 30,
+  "current_page": 59,
+  "from": 1741,
+  "last_page": 337,
+  "total": 10102
+}

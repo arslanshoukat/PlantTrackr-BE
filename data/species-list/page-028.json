@@ -1,0 +1,782 @@
+{
+  "data": [
+    {
+      "id": 811,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone coronaria"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "coronaria",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/811_anemone_coronaria/og/52260833549_23ea6dc46a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8185350d2368ff8e9f8f90e04f9940eabbcb25396203c407ee61bca5f0b462b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/811_anemone_coronaria/regular/52260833549_23ea6dc46a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3d8743c16dc292869cece935d2e4508b856a81a0e93bdb037958a495a17000a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/811_anemone_coronaria/medium/52260833549_23ea6dc46a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec9ac103fd4368e7775c4dec1a6cd016017cb8fb3453d99a13691549aeb1e278",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/811_anemone_coronaria/small/52260833549_23ea6dc46a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da99a8f9d994707b44478542fc4b0b9d186c609c7fb0c0bc4b832f00cbadc5ef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/811_anemone_coronaria/thumbnail/52260833549_23ea6dc46a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe47ea16fdbd6eb808d6154abcd641b22a6bee1c4a4ad1db3df4f17ea5fb4414"
+      }
+    },
+    {
+      "id": 812,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone cylindrica"
+      ],
+      "other_name": [
+        "Prairie Thimbleweed",
+        "Long Fruited Anemone",
+        "Long Headed Thimbleweed",
+        "Long Fruited Anemone",
+        "Long Headed Thimbleweed"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cylindrica",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/812_anemone_cylindrica/og/5959733369_0139125c27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3397c340fd39b5a7a5f67bfd765d4fa1356184048b97aa4882c2f0b60edbe5e2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/812_anemone_cylindrica/regular/5959733369_0139125c27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89500089d10c22b854d7f0b3b72ea2ed2101a25ff91fcee09d8a5fd311e22e81",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/812_anemone_cylindrica/medium/5959733369_0139125c27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e81d95f0d9045ab5b525224a29229751fb798123131301a250b16d380e1b9100",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/812_anemone_cylindrica/small/5959733369_0139125c27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3b792e60f308a96afc1336bb3f0f848e36a6b22581a40295184b40edf89e2dd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/812_anemone_cylindrica/thumbnail/5959733369_0139125c27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45d4fd78aa2993e660614bf9e1b65db6f086615459dec886a1d4adb12e307c37"
+      }
+    },
+    {
+      "id": 813,
+      "common_name": "Japanese thimbleweed",
+      "scientific_name": [
+        "Anemone hupehensis"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hupehensis",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/813_anemone_hupehensis/og/52608428002_6b03ebb072_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=215fe8b00f8bc1514bfb7ad62b89726547d4a71c093428f94f2d87be66488363"
+      }
+    },
+    {
+      "id": 814,
+      "common_name": "Japanese anemone",
+      "scientific_name": [
+        "Anemone hupehensis 'Hadspen Abundance'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hadspen Abundance",
+      "variety": null,
+      "species_epithet": "hupehensis",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/814_anemone_hupehensis_hadspen_abundance/og/Anemone_vitifolia_-_Botanischer_Garten2C_Frankfurt_am_Main_-_DSC03300.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81116bd411071254e47751fc590ea0b29e335e274f815bd19d57e4a5764c2f2e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/814_anemone_hupehensis_hadspen_abundance/regular/Anemone_vitifolia_-_Botanischer_Garten2C_Frankfurt_am_Main_-_DSC03300.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2390bbfe2f3fbbf148aca367cc78d7939a8281b2f64105ea159ef8242371476",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/814_anemone_hupehensis_hadspen_abundance/medium/Anemone_vitifolia_-_Botanischer_Garten2C_Frankfurt_am_Main_-_DSC03300.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c72910f475a32d0784ec0d742e7af6940e865ba2bac30349dfe8973933ac11b7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/814_anemone_hupehensis_hadspen_abundance/small/Anemone_vitifolia_-_Botanischer_Garten2C_Frankfurt_am_Main_-_DSC03300.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=828473f005fa150bd7be6366ed5908fd1858d30508ed3aadf814d45649695483",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/814_anemone_hupehensis_hadspen_abundance/thumbnail/Anemone_vitifolia_-_Botanischer_Garten2C_Frankfurt_am_Main_-_DSC03300.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ed8a035499cd8b80e7a2965eba486d630ad1d86c25db08b9571a039b0e382f7"
+      }
+    },
+    {
+      "id": 815,
+      "common_name": "Japanese anemone",
+      "scientific_name": [
+        "Anemone hupehensis var. japonica 'Bodnant Burgundy'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bodnant Burgundy",
+      "variety": "var. japonica ",
+      "species_epithet": "hupehensis",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/815_anemone_hupehensis_var_japonica_bodnant_burgundy/og/52300293719_c54dcdc233_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76ddeaa9701905f814ad35d3f7b402ac37705b5eec5ba20e97035a963ea75bc0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/815_anemone_hupehensis_var_japonica_bodnant_burgundy/regular/52300293719_c54dcdc233_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=695cff9588f6fb2060e8ba887e034a08326d475333dbef5f79152b452bed6dc9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/815_anemone_hupehensis_var_japonica_bodnant_burgundy/medium/52300293719_c54dcdc233_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f926760c14729c4adeccf7ffb04eb98866252462bded530a88da946c09cf6a0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/815_anemone_hupehensis_var_japonica_bodnant_burgundy/small/52300293719_c54dcdc233_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8332cbe8554678d896acecd0beb21880f07d2f3838f5dc6ea35933a2d651652e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/815_anemone_hupehensis_var_japonica_bodnant_burgundy/thumbnail/52300293719_c54dcdc233_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18a02a953b2def46469efc0dbac2f4a8b6ef56e43815f7e5b373b6e88a673be5"
+      }
+    },
+    {
+      "id": 816,
+      "common_name": "Japanese anemone",
+      "scientific_name": [
+        "Anemone hupehensis var. japonica 'Pamina'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pamina",
+      "variety": "var. japonica ",
+      "species_epithet": "hupehensis",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/816_anemone_hupehensis_var_japonica_pamina/og/9652131321_b41d54fe89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32d0d9040e1f9f1b5a8c67f4352c11b323cecdd59aad0f8dda2434ec1b0032bd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/816_anemone_hupehensis_var_japonica_pamina/regular/9652131321_b41d54fe89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13ad9cc0616d1c2706fba0be8194e47cbc44d59435a20c012a6e75674fd2f328",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/816_anemone_hupehensis_var_japonica_pamina/medium/9652131321_b41d54fe89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5658c6b8e450741aa28357723f7e2c5808964d5f1132dec5f8bdbdbd0e2b2af0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/816_anemone_hupehensis_var_japonica_pamina/small/9652131321_b41d54fe89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a84024322cb36c9040ee965a960ff8ecbe479c1d0f0562d5a129e10f7a7cfca7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/816_anemone_hupehensis_var_japonica_pamina/thumbnail/9652131321_b41d54fe89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a683bb6ea387fcf2146a0c8b3dac9ffb62cdedab133c83d8d0fb127e5b42c195"
+      }
+    },
+    {
+      "id": 817,
+      "common_name": "Japanese anemone",
+      "scientific_name": [
+        "Anemone hupehensis var. japonica 'Prinz Heinrich'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Prinz Heinrich",
+      "variety": "var. japonica ",
+      "species_epithet": "hupehensis",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/817_anemone_hupehensis_var_japonica_prinz_heinrich/og/52319889353_607924bbf8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d6213da563b379c7bad5f6d8ecb4e3fbb6e45f635f1f8be19331f0aca5d0e98",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/817_anemone_hupehensis_var_japonica_prinz_heinrich/regular/52319889353_607924bbf8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87f985e2ece2d20c044c9c5c248581bf0b08ff76154556de8e3860fca3cc1841",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/817_anemone_hupehensis_var_japonica_prinz_heinrich/medium/52319889353_607924bbf8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ba68db88427e40bb63270c3d660edec4936618e43097577bd18248279a6c9d3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/817_anemone_hupehensis_var_japonica_prinz_heinrich/small/52319889353_607924bbf8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1d201b07540bc4d77a802284246027cc869dd839c836292440fba53abbb80fb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/817_anemone_hupehensis_var_japonica_prinz_heinrich/thumbnail/52319889353_607924bbf8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a6ba7726c6db6c449166493aff8421f2980cd56470f0f59a62b0cd7219e9ebc"
+      }
+    },
+    {
+      "id": 818,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone hybrida 'Andrea Atkinson'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Andrea Atkinson",
+      "variety": null,
+      "species_epithet": "hybrida",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/818_anemone_hybrida_andrea_atkinson/og/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b008b2c8406ae562079a059487a32194924e098abc531ee0a169dfebf536c448",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/818_anemone_hybrida_andrea_atkinson/regular/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2dc034dad8e41238433142588bfdc28cdc23b079ba77621584f66a98fba85d9a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/818_anemone_hybrida_andrea_atkinson/medium/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed11a46bde4c8a3e3905b06f11aff29581cdb8a38e6755320259c07bbce4d9b8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/818_anemone_hybrida_andrea_atkinson/small/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11318b89530954ec697ea18a7eb4da87c02e1623f1429a59568aba76ed9a381f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/818_anemone_hybrida_andrea_atkinson/thumbnail/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a69aa3cdcfdfc26d975c250d18368368c147aedaaeb4c6db618b0f7252191563"
+      }
+    },
+    {
+      "id": 819,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone hybrida 'Honorine Jobert'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Honorine Jobert",
+      "variety": null,
+      "species_epithet": "hybrida",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/819_anemone_hybrida_honorine_jobert/og/52425466309_585747043d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=288cb240397ee47c7b4fa6f454de1dc35abef9a86170cd29cc7ebf6483b6343f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/819_anemone_hybrida_honorine_jobert/regular/52425466309_585747043d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6cc2fcdb34e174f74f4bd998ef53e542e227414164a8f0709bcfb5229751d6fd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/819_anemone_hybrida_honorine_jobert/medium/52425466309_585747043d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5fb3d7726ced953acb79b655d10d32b93165b555e8df43f218b00eaed074d63",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/819_anemone_hybrida_honorine_jobert/small/52425466309_585747043d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b5882af3ebb20106ef2c8e838e73cff589a796af6d45a7be0a3b63f055ce404",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/819_anemone_hybrida_honorine_jobert/thumbnail/52425466309_585747043d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6842901612c3ce0a6ba01be738addf7f1dcc718d0ea0f48691321baae2cbca67"
+      }
+    },
+    {
+      "id": 820,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone hybrida 'Königin Charlotte' QUEEN CHARLOTTE"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Königin Charlotte",
+      "variety": null,
+      "species_epithet": "hybrida",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/820_anemone_hybrida_k%C3%B6nigin_charlotte_queen_charlotte/og/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a69f7092ac850a62cea2aa459c36933638ae2e631591548a7d94d4659e9774d6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/820_anemone_hybrida_k%C3%B6nigin_charlotte_queen_charlotte/regular/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de6b423edc8d0990f5ca31962eee192c7d545b3a70ae19c69e3cbd90b48ea857",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/820_anemone_hybrida_k%C3%B6nigin_charlotte_queen_charlotte/medium/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebadbe1fb81ed069c040744f01393758a74eeeeb61ea64b96d2dabb53a582271",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/820_anemone_hybrida_k%C3%B6nigin_charlotte_queen_charlotte/small/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd4580298494e909b59fd671831b9d213d37e373a3b755edc4f3ac9e91ea321f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/820_anemone_hybrida_k%C3%B6nigin_charlotte_queen_charlotte/thumbnail/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4e3491744e59588560d2e55c6906c4deb1f73b7d90d605a6ac27bc3d3754073"
+      }
+    },
+    {
+      "id": 821,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone hybrida 'Lady Gilmour'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lady Gilmour",
+      "variety": null,
+      "species_epithet": "hybrida",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/821_anemone_hybrida_lady_gilmour/og/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3e02d7e8ef1526fb962547aefe6e0074ad292cc94836ef3318162ca9c75fdc8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/821_anemone_hybrida_lady_gilmour/regular/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be89d1c0934373ce261be80bdd4e9b6202a370af59a4b3d96a6337ca1f0ab6ce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/821_anemone_hybrida_lady_gilmour/medium/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2f32c22bf6b2f15a53e740a9e2f38911ab04656ed02297da92eaaefa56687e2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/821_anemone_hybrida_lady_gilmour/small/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=71bbcfd2cb66fc551f45037ac5865d96c766a7cccefb8f7ebeab90b815071888",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/821_anemone_hybrida_lady_gilmour/thumbnail/51559945315_4df8ec30b5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebf757ed8b293edc2596febfbc4f035ebdf6a72781522113d592ee9e792c9b39"
+      }
+    },
+    {
+      "id": 822,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone hybrida 'Pretty Lady Diana'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pretty Lady Diana",
+      "variety": null,
+      "species_epithet": "hybrida",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/822_anemone_hybrida_pretty_lady_diana/og/52319580076_763cef45d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6b191bab19af9bd75e6f171b5284d3fc338e76bef421ba95398f4349ce930e8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/822_anemone_hybrida_pretty_lady_diana/regular/52319580076_763cef45d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d35fa5090c77ad5d7ffff19730f81290d5521f1c83d1d641812a7336b3d9967f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/822_anemone_hybrida_pretty_lady_diana/medium/52319580076_763cef45d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53bba16d6eb56c8ca924d818147665508aa41eee25affa21d27f7f5642c245db",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/822_anemone_hybrida_pretty_lady_diana/small/52319580076_763cef45d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=040717b02a2bd0b046b65ab47c607d0fb2a6807aa2e9235a65990fbf5bb6c920",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/822_anemone_hybrida_pretty_lady_diana/thumbnail/52319580076_763cef45d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b9016d54f6e9ffa79333ea428666b03274131f4dee35678cedb79d920cfe8a2"
+      }
+    },
+    {
+      "id": 823,
+      "common_name": "Japanese anemone",
+      "scientific_name": [
+        "Anemone hybrida 'September Charm'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "September Charm",
+      "variety": null,
+      "species_epithet": "hybrida",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/823_anemone_hybrida_september_charm/og/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f437c171e8e323307496b22bb39e0a9ca19ce1e355b56d1202103925f74705eb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/823_anemone_hybrida_september_charm/regular/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09ddd359ff8f509295318181a4f96697b321d2351e025b7828b75977c34f86fa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/823_anemone_hybrida_september_charm/medium/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c28121fce5336b20a06ad60b4daaaaa513fb92562e80573f4368156d8332761",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/823_anemone_hybrida_september_charm/small/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fa4dea4fb40d4e30e6b9c6046f2b9f7d5b8a921bc84e65adc15f96870adb4f2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/823_anemone_hybrida_september_charm/thumbnail/51559268558_10f14c4f4d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0f3eab1298f93603fb0c63f2b00fc800e120e1eb575cd50ed3b66aacbb76b7d"
+      }
+    },
+    {
+      "id": 824,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone lesseri"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lesseri",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/824_anemone_lesseri/og/43338290505_fcec8c2095_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a76bd1c0381183331f891075c0aa2bb79804be9ade1d6cb7fb0813e1527d14f2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/824_anemone_lesseri/regular/43338290505_fcec8c2095_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53152a3d5c1629aeb49ce10886d8933ab9392d593c59f4a89537d9241c1b1917",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/824_anemone_lesseri/medium/43338290505_fcec8c2095_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=055df4f7bc87d526c3a3f472a4a4be7d8a6f6194ac9d8cf1697016eb927db39a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/824_anemone_lesseri/small/43338290505_fcec8c2095_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94b10a41276a1bc17f7d9a81b0838a0ffdc286b2bebcd06e8818cbf121749492",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/824_anemone_lesseri/thumbnail/43338290505_fcec8c2095_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ed504b1f4b264840436dedf2c7d9972a7995c1d5eaf7c23da954548683fa9a7"
+      }
+    },
+    {
+      "id": 825,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone narcissiflora"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "narcissiflora",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/825_anemone_narcissiflora/og/14217262619_b5abd1be88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee078b76431bb7d807c4afcc3965248ab3600a656233647c8b39a8ea24e200b7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/825_anemone_narcissiflora/regular/14217262619_b5abd1be88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df4e4205479fe2e8fcaf0f20642c548fc11b2b6d1e28e9574f0c2a78348b7ea0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/825_anemone_narcissiflora/medium/14217262619_b5abd1be88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8be66f3eef040a69cf896eda3987c157b9437c5aa8ed2bf3cec930f2644d14b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/825_anemone_narcissiflora/small/14217262619_b5abd1be88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce717c33dac1bbaea5886a7eeec20720ae379b2ec47b351e42618e79919a60d9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/825_anemone_narcissiflora/thumbnail/14217262619_b5abd1be88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e538a11b9bcee183442696a7fe230307b1761c243ec36ef9013daa0bdcc6d7ac"
+      }
+    },
+    {
+      "id": 826,
+      "common_name": "wood anemone",
+      "scientific_name": [
+        "Anemone nemorosa"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nemorosa",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/826_anemone_nemorosa/og/52443714108_e9618a2a5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6150ab928bf6d4adbcd54b8c07a6909fa3d8129a3b02b87086fd0803241278a5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/826_anemone_nemorosa/regular/52443714108_e9618a2a5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb4abc87e375aa1a4510122b52b08e64cc26e6dedeb2b63b55581f142cb56ffa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/826_anemone_nemorosa/medium/52443714108_e9618a2a5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8682df0bf55220050f92a8e4bf8e050903df38eb8616e6b3a015561a0546ee27",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/826_anemone_nemorosa/small/52443714108_e9618a2a5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e937390727b833679e3206ce9498b6981b549e6515545071beffabf6e3173cfe",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/826_anemone_nemorosa/thumbnail/52443714108_e9618a2a5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d07d978da7528fae6bb0798c580bd4cba55e4d1277e407fbd2ae8a40c150496"
+      }
+    },
+    {
+      "id": 827,
+      "common_name": "wood anemone",
+      "scientific_name": [
+        "Anemone nemorosa 'Blue Eyes'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Eyes",
+      "variety": null,
+      "species_epithet": "nemorosa",
+      "genus": "Anemone",
+      "default_image": null
+    },
+    {
+      "id": 828,
+      "common_name": "wood anemone",
+      "scientific_name": [
+        "Anemone nemorosa 'Lychette'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lychette",
+      "variety": null,
+      "species_epithet": "nemorosa",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/828_anemone_nemorosa_lychette/og/5660933866_cb30a833f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be25c0ddb87886a48ea29b44e0a1710e8159e1d727f035d6aed5c5e907db5272",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/828_anemone_nemorosa_lychette/regular/5660933866_cb30a833f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b54accf817f97b27892d79bbb89c474bd18ea22d7f4cdecc858e7f12d0b7189",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/828_anemone_nemorosa_lychette/medium/5660933866_cb30a833f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac41606972ef6f36e0edde4145b2fde7ee96d5972dea6ba4564018c4bb972e0a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/828_anemone_nemorosa_lychette/small/5660933866_cb30a833f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22df2871340fa8b7d6af49ea8de1146cdf870859fe8f921f80f17e7ab61b911e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/828_anemone_nemorosa_lychette/thumbnail/5660933866_cb30a833f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1d5555af732b6861f312936743ee278888303b284f63dbd499e70cec8240ff7"
+      }
+    },
+    {
+      "id": 829,
+      "common_name": "small-flowered anemone",
+      "scientific_name": [
+        "Anemone parviflora"
+      ],
+      "other_name": [
+        "Few Flowered Anemone",
+        "Northern White Anemone",
+        "Northern Anemone",
+        "Northern White Anemone",
+        "Northern Anemone"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "parviflora",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/829_anemone_parviflora/og/48384220576_b47c56a026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11926d77ce252cb4032d8afa6e0b37a7c5c84ea6984c99188e7af54ee3a64041"
+      }
+    },
+    {
+      "id": 830,
+      "common_name": "Japanese anemone",
+      "scientific_name": [
+        "Anemone 'Red Riding Hood'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Riding Hood",
+      "variety": null,
+      "species_epithet": "'Red",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/830_anemone_red_riding_hood/og/Anemone_hupehensis_27Splendens27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8447436b1047574ecb2373cdf572c68bd1e65aaa86eccfe6e879a202a39d4fde",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/830_anemone_red_riding_hood/regular/Anemone_hupehensis_27Splendens27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f28cb297f91f142e0be05e19a569670208432a5394029dcc4ade071ea894731",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/830_anemone_red_riding_hood/medium/Anemone_hupehensis_27Splendens27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e9a596990d1cacf2be4e0283cbb4d9aff352c921f492b521b272f601b9ad158",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/830_anemone_red_riding_hood/small/Anemone_hupehensis_27Splendens27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=030e56da624870fe7d2e77991713d1a50e9a445b79cd673f0218e11e68d4276e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/830_anemone_red_riding_hood/thumbnail/Anemone_hupehensis_27Splendens27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56f329766b4846feb0596a307cab574aa9283051c7f72a685697c3277e1d0862"
+      }
+    },
+    {
+      "id": 831,
+      "common_name": "snowdrop windflower",
+      "scientific_name": [
+        "Anemone sylvestris"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sylvestris",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/831_anemone_sylvestris/og/52128583712_9d5e9ee8b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=282d07af648e566e5b791cc8e3720a1a6377e4e4ef8db1c6dbc7d4b0b4eaa39f"
+      }
+    },
+    {
+      "id": 832,
+      "common_name": "windflower",
+      "scientific_name": [
+        "Anemone tomentosa"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tomentosa",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/832_anemone_tomentosa/og/8380351694_9c902c1225_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c7696d00bcab3e1d0f08f1fb65bf8fe2cb37edfc25da6aa938d5b04379aa9a9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/832_anemone_tomentosa/regular/8380351694_9c902c1225_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab56ab13242e81865ca47f556716c4c6a62186c54fbfe0b86181a520760f8946",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/832_anemone_tomentosa/medium/8380351694_9c902c1225_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48f5ed995b05d39a3a3b216c0bbfb14185ea2b4a477f07152ce2dd35ffd491a9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/832_anemone_tomentosa/small/8380351694_9c902c1225_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02389565887b13a87ba4e9b81886b54932f6fcdf98a4d29c1168795956962931",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/832_anemone_tomentosa/thumbnail/8380351694_9c902c1225_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d42ad3552757e6a94148196c96db95ff849945357e984cee5af4ae56968e6085"
+      }
+    },
+    {
+      "id": 833,
+      "common_name": "thimbleweed",
+      "scientific_name": [
+        "Anemone virginiana"
+      ],
+      "other_name": [
+        "Thimbleweed",
+        "Tall Thimbleweed"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "virginiana",
+      "genus": "Anemone",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/833_anemone_virginiana/og/51378330438_1d02259787_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b80e9d0000e03b0b5a2726b3dcc1260055f3e980141b461496cb9b54816dccb6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/833_anemone_virginiana/regular/51378330438_1d02259787_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=387fa2a0fbe26d2307895a95534ec25b72fff8b812dd35bc4aecbd5e4d8c6df1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/833_anemone_virginiana/medium/51378330438_1d02259787_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9bd7abaf5a0bf209c0f7bd9cd116eff86979c2d304cc4c71209053b41d07407a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/833_anemone_virginiana/small/51378330438_1d02259787_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a6dc1365bd4c433ca6ac8b1493445bbf1fbe7460de30ff284c84b2780463d85",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/833_anemone_virginiana/thumbnail/51378330438_1d02259787_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cc713b1fdc4030870272fb043d2e9061cdb2da329acbec0d994f4c93ffacffc"
+      }
+    },
+    {
+      "id": 834,
+      "common_name": "dill",
+      "scientific_name": [
+        "Anethum graveolens"
+      ],
+      "other_name": [],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "graveolens",
+      "genus": "Anethum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/834_anethum_graveolens/og/52142605681_267b587549_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05156c17fb3c2cbe71bd409e07e1662738f7e17d4a4e9c7f56a84a747d30a751",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/834_anethum_graveolens/regular/52142605681_267b587549_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=448ded062393599899e954730b1ab224224c6cbb3ff290c495fbdce9ed13a1fa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/834_anethum_graveolens/medium/52142605681_267b587549_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8278853f83ef28e53a8d23bc9efe9ee4c5ca709ddcbb4492db8554007fcdfa81",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/834_anethum_graveolens/small/52142605681_267b587549_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2070aa777c3e4cad7db45c2c291e9c91788880f0b394e9cf91e5b69b87f2b58",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/834_anethum_graveolens/thumbnail/52142605681_267b587549_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecd8ed16075c9dcec333e15994433dbecd361d6bbd2a7e753221d5f245d45ea3"
+      }
+    },
+    {
+      "id": 835,
+      "common_name": "garden angelica",
+      "scientific_name": [
+        "Angelica archangelica"
+      ],
+      "other_name": [],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "archangelica",
+      "genus": "Angelica",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/835_angelica_archangelica/og/51176080890_5d26acfcb9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1af346447b7fadf401b26c86281a41ecbc9927985f94eaa2305a5be436f11dd8"
+      }
+    },
+    {
+      "id": 836,
+      "common_name": "masterwort",
+      "scientific_name": [
+        "Angelica atropurpurea"
+      ],
+      "other_name": [
+        "Purplestem Angelica"
+      ],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "atropurpurea",
+      "genus": "Angelica",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/836_angelica_atropurpurea/og/35714170910_fd537f4e01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f24aa7d10a1355fcc82cf1a839ff760ca02d76741faaf269201d1d3b6043eb42",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/836_angelica_atropurpurea/regular/35714170910_fd537f4e01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad14e1bdaccb52b9fa1c426f142a37605b22f5853b0d5a6d2851fa3984a2f11e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/836_angelica_atropurpurea/medium/35714170910_fd537f4e01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95b7127200facf4bd28a34c67e8daff633299cc07625b6ba5f184ad4b90f7bf7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/836_angelica_atropurpurea/small/35714170910_fd537f4e01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb1af034b2ae1e81554dbc6e7b436864e1fdfd9016e7b28e653585a1a9336245",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/836_angelica_atropurpurea/thumbnail/35714170910_fd537f4e01_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70efd374549af8b72380cc97dd1b4160aa97acb565b0d544cf551f2062097585"
+      }
+    },
+    {
+      "id": 837,
+      "common_name": "angelonia",
+      "scientific_name": [
+        "Angelonia angustifolia"
+      ],
+      "other_name": [],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "angustifolia",
+      "genus": "Angelonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/837_angelonia_angustifolia/og/49828843068_aca58431e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ad6fe038ebc90dfed3b3f3352cceb2ef369471ed28419d77f8947b5266624f7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/837_angelonia_angustifolia/regular/49828843068_aca58431e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9af77a01b5e2592b449ed31e678951ea033737969689e09f5f6a9d4bc0c73ce7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/837_angelonia_angustifolia/medium/49828843068_aca58431e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b02d2930e4f95ba7b892964fd8dd58dde09f187225b8ad6c221f574fc8abdf8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/837_angelonia_angustifolia/small/49828843068_aca58431e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82a523e5d23efcd54caf562648e340425e411a8edf9c0c46c80286aac751830f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/837_angelonia_angustifolia/thumbnail/49828843068_aca58431e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10bfba736bdd791301b0d7612a55abcd43430e3ad694f7cff574f36e95eb58e0"
+      }
+    },
+    {
+      "id": 838,
+      "common_name": "angelonia",
+      "scientific_name": [
+        "Angelonia angustifolia SERENA MIXTURE"
+      ],
+      "other_name": [],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "angustifolia",
+      "genus": "Angelonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/838_angelonia_angustifolia_serena_mixture/og/52274368957_b523f5f315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=560f273beef090f570a6f6b90bd3d13e0a59d8442895861aac225953f3ff0c74",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/838_angelonia_angustifolia_serena_mixture/regular/52274368957_b523f5f315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=520308d52dbe0036c6ed81a41a232595ae6f4cea32c749620b9f3b57889bc401",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/838_angelonia_angustifolia_serena_mixture/medium/52274368957_b523f5f315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=084c923504a64ecbdb90f7fef4547f529465a7501dc9736ee3e886d7aa1cfa92",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/838_angelonia_angustifolia_serena_mixture/small/52274368957_b523f5f315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f58348f5db5efcb8eac905b30eb99b5974e5d8e9b4824bc3163240ce6403be80",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/838_angelonia_angustifolia_serena_mixture/thumbnail/52274368957_b523f5f315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10d0818f70a45f250e93224c322c57bb875e266667424aeecc447ad1908f1aa6"
+      }
+    },
+    {
+      "id": 839,
+      "common_name": "tall kangaroo paw",
+      "scientific_name": [
+        "Anigozanthos flavidus"
+      ],
+      "other_name": [],
+      "family": "Haemodoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "flavidus",
+      "genus": "Anigozanthos",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/839_anigozanthos_flavidus/og/50336336492_6d9c104690_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fff092e88cde6f0e713c384c86a9876cf6d7a15a614ade317f8e69f7ee08ffa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/839_anigozanthos_flavidus/regular/50336336492_6d9c104690_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a3c34057474e70bffcd471d566b0c6e04cc18b52b59539b47c469ccb775c35b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/839_anigozanthos_flavidus/medium/50336336492_6d9c104690_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c10e78eb2ce7425fb5945c9d3c69eef9f050e822d35f6d37d7b25b09cd16ee15",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/839_anigozanthos_flavidus/small/50336336492_6d9c104690_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3268b42a312fc70a5cc8a79ebb8060652da8482efb996f77b6a492b26d3e3c82",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/839_anigozanthos_flavidus/thumbnail/50336336492_6d9c104690_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccc19dd1421986a0b2bb7dd05ab9a820ae0827fce542dc0f3668d0053c43d15d"
+      }
+    },
+    {
+      "id": 840,
+      "common_name": "kangaroo paw",
+      "scientific_name": [
+        "Anigozanthos 'Joe Joe Red'"
+      ],
+      "other_name": [],
+      "family": "Haemodoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Joe Joe Red",
+      "variety": null,
+      "species_epithet": "'Joe",
+      "genus": "Anigozanthos",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/840_anigozanthos_joe_joe_red/og/15699356497_9b52c7dae1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bee82d905c077639a4849d1fc0ade66e04b13544eb3bfdb5f3bc68c3e87322ac",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/840_anigozanthos_joe_joe_red/regular/15699356497_9b52c7dae1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29906c2024b542396438f4b657675c3297c6676dd75b9e59031770575316a56c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/840_anigozanthos_joe_joe_red/medium/15699356497_9b52c7dae1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b46ee4ee4f2539b42d048b2b16924079d8c8e1c6e736c187e6bb6bf7882b7ebe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/840_anigozanthos_joe_joe_red/small/15699356497_9b52c7dae1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b50fe4a881c1bd7f6c5cb0c214475743353bd8eb0723b6cd718e86c4cfc134cc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/840_anigozanthos_joe_joe_red/thumbnail/15699356497_9b52c7dae1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133313Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee813965484166b290035bfdc93bd9364b0db151581b867620341598849867b2"
+      }
+    }
+  ],
+  "to": 840,
+  "per_page": 30,
+  "current_page": 28,
+  "from": 811,
+  "last_page": 337,
+  "total": 10102
+}

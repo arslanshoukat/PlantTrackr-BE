@@ -1,0 +1,787 @@
+{
+  "data": [
+    {
+      "id": 661,
+      "common_name": "northern water plantain",
+      "scientific_name": [
+        "Alisma triviale"
+      ],
+      "other_name": [
+        "Water Plantain"
+      ],
+      "family": "Alismataceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "triviale",
+      "genus": "Alisma",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/661_alisma_triviale/og/48516632562_3366929100_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b92b3b2f98605208ccc9fd7c197e46b4df6a4c9741b336ebd0d2b50cfe1f27c7"
+      }
+    },
+    {
+      "id": 662,
+      "common_name": "bush allamanda",
+      "scientific_name": [
+        "Allamanda schottii"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "schottii",
+      "genus": "Allamanda",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/662_allamanda_schottii/og/46903965462_bb70dc339e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c138b69b59752e141714cc58486f299a96cce2c149e69987a91fe7ffb9d2c9ee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/662_allamanda_schottii/regular/46903965462_bb70dc339e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89e535f30c83ef372d11c116e9f18004d33c0b156baaffb7dd34113121bfa496",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/662_allamanda_schottii/medium/46903965462_bb70dc339e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9a6a0a39496bf41a974ea212eb04665500f2ab43cb92e25036e3f4aaf5ddbc2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/662_allamanda_schottii/small/46903965462_bb70dc339e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef653b3334f49fe75500bbda7b4d99db4e9102b09513843e470c6001da43269b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/662_allamanda_schottii/thumbnail/46903965462_bb70dc339e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ae9dc306386f074540d3e9b2cba859b1eb72dd88edf5cc83f3f6f3bff3468a5"
+      }
+    },
+    {
+      "id": 663,
+      "common_name": "onion",
+      "scientific_name": [
+        "Allium altaicum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "altaicum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/663_allium_altaicum/og/1365px-Allium_altaicum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=887700c84b166ccd2cc10ea507aa1cff8f6f3e558e4404391a49debbd8bac145",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/663_allium_altaicum/regular/1365px-Allium_altaicum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca58734e88611d297ec2d97bcbf38fd2991af6b17ff6c0e9af6631b224ab917b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/663_allium_altaicum/medium/1365px-Allium_altaicum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b1fb6865029553dbd2546182da4696e27400e811cb2ea97cff0af338d9b818d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/663_allium_altaicum/small/1365px-Allium_altaicum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=effd09752c7d5508f8b1025984cd0181a65db7ad4ef543a0e3e7b8c86785bcb1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/663_allium_altaicum/thumbnail/1365px-Allium_altaicum_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c98bd9253fb11c782fa4ab52953ae85fa17e6e76e0b9b8818b9522168edad39d"
+      }
+    },
+    {
+      "id": 664,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Ambassador'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ambassador",
+      "variety": null,
+      "species_epithet": "'Ambassador'",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/664_allium_ambassador/og/52265692295_ef78282782_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33653480454848afe9322dc378fd111b156a5fcb1435eca7758b41259f9586d8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/664_allium_ambassador/regular/52265692295_ef78282782_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d070a04dc609a995603873d28589adf9fad942d09d61b9b8115714c94fd3611",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/664_allium_ambassador/medium/52265692295_ef78282782_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=661776e49f1f0b122aecc2fc2bd99ec049fc2059042b3b0b4e0b78c2b5e366f8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/664_allium_ambassador/small/52265692295_ef78282782_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=799bf4ab80c02bdb48959123c4cca588f007c876478a4212198f63411f28ad13",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/664_allium_ambassador/thumbnail/52265692295_ef78282782_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ba12d31b053aad1d8a02c6b9b51b6b0f156b25f40dfd114718486f5327596c7"
+      }
+    },
+    {
+      "id": 665,
+      "common_name": "leek",
+      "scientific_name": [
+        "Allium ampeloprasum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ampeloprasum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/665_allium_ampeloprasum/og/49970438148_ca26f3b176_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0fa2003a71e4ffabc864dc91839223a1d077067e630cc9f984a504dda23ddb2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/665_allium_ampeloprasum/regular/49970438148_ca26f3b176_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=987a591ac71fae124fae577fcfd155abf795a733ad8db601ca86b5943de61617",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/665_allium_ampeloprasum/medium/49970438148_ca26f3b176_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b83edaebfc3a95b09ad3970bd51b9825eaaf261f934906fda9219dfe005ed471",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/665_allium_ampeloprasum/small/49970438148_ca26f3b176_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab079016dfe43c06c95872ae464aa799700da5a8f1aadf0d103e891a1c89f9b3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/665_allium_ampeloprasum/thumbnail/49970438148_ca26f3b176_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9adf2799a6465b89a877dea3f86c7e60bea12a172d3f37d20a222daf2177dc18"
+      }
+    },
+    {
+      "id": 666,
+      "common_name": "wild leek",
+      "scientific_name": [
+        "Allium babingtonii"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "babingtonii",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/666_allium_babingtonii/og/52351525043_11e6f924f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08cb495a3085907ca1c4ce72ab37cf067066f0b7e08b1792994f0dfdc7612ae5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/666_allium_babingtonii/regular/52351525043_11e6f924f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15106023d1d1bedc9926712a2527ff403fcaa63427a6e3c9c2949577be633f41",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/666_allium_babingtonii/medium/52351525043_11e6f924f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=099a39ea20bfebbca6ecbce11c7a9f889905c677ce9bd5ec1437a71b14fb0b46",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/666_allium_babingtonii/small/52351525043_11e6f924f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97b752f0a402a0cb4339a05dbcb2f134ff615ba24293fa139bebde6ed3c0812c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/666_allium_babingtonii/thumbnail/52351525043_11e6f924f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1afd566896bd4b0d16f587fc1a3e91ee19332ba331f99a2dbf154002137638c4"
+      }
+    },
+    {
+      "id": 667,
+      "common_name": "onion",
+      "scientific_name": [
+        "Allium cepa"
+      ],
+      "other_name": [
+        "spring onion",
+        "shallot"
+      ],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cepa",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/667_allium_cepa/og/24466615444_a161c175d3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=632ec39deffcef4bbcceb30cc7a67149ec3b50d1f67da7e0ca8b6f479686e9c4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/667_allium_cepa/regular/24466615444_a161c175d3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd393075ff172748b56f6c35f7a9fcfc198758bbccaa8ae4c444fa3e2d069e12",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/667_allium_cepa/medium/24466615444_a161c175d3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94701747629ca2fdccd8d56a17189559205b1c4321a3236d839dccc6c553afa3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/667_allium_cepa/small/24466615444_a161c175d3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10b997625a9c5932e640f5bd72860d0d84ebcf11ae0de845126e5e8cbbb553bb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/667_allium_cepa/thumbnail/24466615444_a161c175d3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=553ada03a23c439274fb0b5782c53fdc0acdc7f31059ff8e7cf2382a5b608689"
+      }
+    },
+    {
+      "id": 668,
+      "common_name": "nodding onion",
+      "scientific_name": [
+        "Allium cernuum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cernuum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/668_allium_cernuum/og/52520397273_a3366abb1a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e77debf53e489ea9bfcfc7cf68a12bb809e4151a22dacbf683677f316ad2d86a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/668_allium_cernuum/regular/52520397273_a3366abb1a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39bb477d28ecb5bc69f79db72e89a540c986ac6e27486f8e9732f73f778f0b52",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/668_allium_cernuum/medium/52520397273_a3366abb1a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06daf71c7ed2c14d514582dca07aaceecebb5a34c383f0c14973492815cb0af3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/668_allium_cernuum/small/52520397273_a3366abb1a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a7bb422b0019edbd654fbca7093c6b58f65ace9773e9ea4ca25f3f4a2a14e21",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/668_allium_cernuum/thumbnail/52520397273_a3366abb1a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17fc88918f4c18a2db0dc62f2a03a243c05741b0a08cae1c47b45beeca7584e9"
+      }
+    },
+    {
+      "id": 669,
+      "common_name": "chives",
+      "scientific_name": [
+        "Allium 'Chivette'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chivette",
+      "variety": null,
+      "species_epithet": "'Chivette'",
+      "genus": "Allium",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/669_allium_chivette/og/pexels-photo-8332487.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66b5baf2537e9ffb8ec4c4c8be72fc39bb7410e04ea3de9403186e84f26b904f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/669_allium_chivette/regular/pexels-photo-8332487.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adf1b0188f9062ca545c593d782b496b4b64eac832f7b3de279008124bf3b5e2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/669_allium_chivette/medium/pexels-photo-8332487.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dc30949061627e0304a614b9a51c2a29c04dd410fa15568763bc08f7a5f560a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/669_allium_chivette/small/pexels-photo-8332487.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e763c213c6a1bfcf13421dee28be14ac76eba2cfed5cd3ed54a2ed15bfb7957d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/669_allium_chivette/thumbnail/pexels-photo-8332487.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=469999af309df5aefc8fa2fbd570e24da94747872ab4f3486cc8d5c0bd713a2a"
+      }
+    },
+    {
+      "id": 670,
+      "common_name": "star of Persia",
+      "scientific_name": [
+        "Allium cristophii"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cristophii",
+      "genus": "Allium",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/670_allium_cristophii/og/17713493889_de7ca1604d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf003dfd68fa3f4765eb534937f8ecdb310ce5192ad31c35b08fa449de79e6c3"
+      }
+    },
+    {
+      "id": 671,
+      "common_name": "scallion",
+      "scientific_name": [
+        "Allium fistulosum"
+      ],
+      "other_name": [
+        "Welsh onion",
+        "Japanese bunching onion",
+        "Japanese bunching onion"
+      ],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fistulosum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/671_allium_fistulosum/og/25082567665_7c36a69c15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02a3a66b5ac5293d19be61219cc6c810208097af3e02fb4084bc1420c0f7bb41",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/671_allium_fistulosum/regular/25082567665_7c36a69c15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32c020951880362ac87bc67844a5ee704bcd08143fa555d200b0f35819f7414a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/671_allium_fistulosum/medium/25082567665_7c36a69c15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c01af1cfa2939c9413559df7b0df05e9ef8fb3489fd2122607568205c57ea89c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/671_allium_fistulosum/small/25082567665_7c36a69c15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8c677de7699369b1df6c15ea358eb1307ae9df6429d50dd97b5ef15a3271909",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/671_allium_fistulosum/thumbnail/25082567665_7c36a69c15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fef1dc13e9e0a87499755da30fdfcebee90adb7d193fc57a3253631e970ee5b"
+      }
+    },
+    {
+      "id": 672,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Forelock'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Forelock",
+      "variety": null,
+      "species_epithet": "'Forelock'",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/672_allium_forelock/og/2560px-Allium_27Forelock27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fd926bc3bf761a549db060871d58a81461fb289568d45a71b3d64f8bfaf623b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/672_allium_forelock/regular/2560px-Allium_27Forelock27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f98277582496393bbcadcf741eae1c8803e0dc3c3ade6ba55333028f57015d1a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/672_allium_forelock/medium/2560px-Allium_27Forelock27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a7d9b7b002a3204b437ae4f005712833e01a58bdd386231523a93966804f606",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/672_allium_forelock/small/2560px-Allium_27Forelock27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c30d12efffe17acd7054b44999bbe0290de9ff0f99fe7c343a956bf9224f9a38",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/672_allium_forelock/thumbnail/2560px-Allium_27Forelock27_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8cddf588645b01d71eb31c4de1399af4f1e20d8014ea10ec455734a0a94a20a"
+      }
+    },
+    {
+      "id": 673,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Globemaster'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Globemaster",
+      "variety": null,
+      "species_epithet": "'Globemaster'",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/673_allium_globemaster/og/52086870581_256c261e14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a8487ee49d85a98b71fd0d2bb9658e8fc758989ad4346b8bdda478d463084d3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/673_allium_globemaster/regular/52086870581_256c261e14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=740fc2ece4e01ea23f148dc4a98bc3724f746a876724e7a108a0cac943b323e9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/673_allium_globemaster/medium/52086870581_256c261e14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95e97693964ba75746332975adad464aa0215788ea45195cd542fbffc7160917",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/673_allium_globemaster/small/52086870581_256c261e14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cb94c8b6bcdcabab21b215ef38f2a6461db8543b651cd237c206b8a5ad58b11",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/673_allium_globemaster/thumbnail/52086870581_256c261e14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b547886d7e3e69eeacf019c00ad875464bf03cff82d8cd6dc28491e3c0a0b71"
+      }
+    },
+    {
+      "id": 674,
+      "common_name": "Hooker's onion",
+      "scientific_name": [
+        "Allium hookeri var. muliense"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. muliense",
+      "species_epithet": "hookeri",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/674_allium_hookeri_var_muliense/og/Allium_hookeri_var._muliense.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecdf680898c9d88553cdd17dbd1eae2e109773d26016491c168d6d0645e4ea70",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/674_allium_hookeri_var_muliense/regular/Allium_hookeri_var._muliense.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=239f176ec66fddef2ce891a8f1370f5d0276ae0f713ae4940b6f81fb8488e5d6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/674_allium_hookeri_var_muliense/medium/Allium_hookeri_var._muliense.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a5727e1918daae01a7e05cdc74eff348f6770fc40c06acaff0dd5bd95e404dd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/674_allium_hookeri_var_muliense/small/Allium_hookeri_var._muliense.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab0435fa66bc992427acec4b59d565639015ae923c6389502376b850987d778d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/674_allium_hookeri_var_muliense/thumbnail/Allium_hookeri_var._muliense.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69415570bad1aa6187fa5b613e32a99580d3de7708b7cc277aa5b74737ac7a72"
+      }
+    },
+    {
+      "id": 675,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium karataviense"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "karataviense",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/675_allium_karataviense/og/27838217802_ea1b2fd173_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b58490a5be2b9abacf208e78224643b605576dbefdd6ee86216f5c62e28347ca",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/675_allium_karataviense/regular/27838217802_ea1b2fd173_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a17c9724ecb21285987693c6b14fc86e24c6c024f97e67377696a1c2f995992d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/675_allium_karataviense/medium/27838217802_ea1b2fd173_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97a8ffe171bb5bae210ff9779806fb22196ea14e2c4ae8af3afb697bd3e1a32f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/675_allium_karataviense/small/27838217802_ea1b2fd173_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95c766c307ba66bce32ca20e1b5186c3a4a7c6314692d8418f8ee27fbe4332c9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/675_allium_karataviense/thumbnail/27838217802_ea1b2fd173_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b19b30d8bb62920f81f73a851fcab01d09145127d4d137586f509211bf0dc05f"
+      }
+    },
+    {
+      "id": 676,
+      "common_name": "allium",
+      "scientific_name": [
+        "Allium kunthianum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "kunthianum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/676_allium_kunthianum/og/52682376381_361b1dbf1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3360b08f84452be65411a6faccf731104450d95461c0407c4a8ee06c6c764b42",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/676_allium_kunthianum/regular/52682376381_361b1dbf1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bf4125ea9f9c1e433bf4a043db7146b14e768af9379bb1b5675fca80525f50e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/676_allium_kunthianum/medium/52682376381_361b1dbf1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=708cb152a9db5fa595eef7c54c9910cf7f9f3c8d1afb575ec6f9092ee4522da7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/676_allium_kunthianum/small/52682376381_361b1dbf1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=721bb5cb5b41a5ea5dd40808f9976b451e6b7d20eb42e3bca1607a60d221f2da",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/676_allium_kunthianum/thumbnail/52682376381_361b1dbf1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d0e337efc26f0c46bf450d31c6308500c6350ab36ad7f709cec59f7271b2ca2"
+      }
+    },
+    {
+      "id": 677,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Lavender Bubbles'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lavender Bubbles",
+      "variety": null,
+      "species_epithet": "'Lavender",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/677_allium_lavender_bubbles/og/35648651144_c62b038777_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a6456674b41518f927cece31a34acaa9f1fbab3e547b36f7a48cdc0b4e5b760",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/677_allium_lavender_bubbles/regular/35648651144_c62b038777_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=978c579c616febc37191132d67b94c7f20c1ea1042354c5b64d92f0a6ef0ad0e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/677_allium_lavender_bubbles/medium/35648651144_c62b038777_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48c34814fd0dab98a53e1d5453af71ca45c458d438a7df7972318970f399731f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/677_allium_lavender_bubbles/small/35648651144_c62b038777_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65056e15cd120fb2d3abd5f05cda7a3a4cc6afbbece5df8048a368ffd089c083",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/677_allium_lavender_bubbles/thumbnail/35648651144_c62b038777_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38a7b07e1a1b5db661135ef91c7160a49e0d7bf6e30554b589ef3725665974db"
+      }
+    },
+    {
+      "id": 678,
+      "common_name": "German garlic",
+      "scientific_name": [
+        "Allium lusitanicum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lusitanicum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/678_allium_lusitanicum/og/52284274607_40b7c8241e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c9868240cdfab1b5ca91da1be34edde26d930f423cc82cfc8cc19dfa53ed1db",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/678_allium_lusitanicum/regular/52284274607_40b7c8241e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f62a56169032d59df0a808e7c700b2c659e98cf43a3312f1e10c4710b23854d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/678_allium_lusitanicum/medium/52284274607_40b7c8241e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73160b1608de08ee4274ad5403ae3e85ac0d985d0e836e8f83976f98ed91da68",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/678_allium_lusitanicum/small/52284274607_40b7c8241e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83cb4408cc98f3dcf201f1c4bd3d2831c9e1682ddd3c3a26f14fb240481a3c64",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/678_allium_lusitanicum/thumbnail/52284274607_40b7c8241e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=064eefa17dd02186f5d433399c2c9605ca1c4b8cbe6f99dc36c1b0a6990e8524"
+      }
+    },
+    {
+      "id": 679,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Millenium'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Millenium",
+      "variety": null,
+      "species_epithet": "'Millenium'",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/679_allium_millenium/og/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ac028000d62d478672e52b0088610e810001bd04635de781f46acc7797a6be2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/679_allium_millenium/regular/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7dc3163ed3579e26bc0beef14eb46270bdb12284bb1fd0bc5f39bfeff6b8f51b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/679_allium_millenium/medium/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d34e788444574067ef7233d59156ef22a0c5efc9ee95b702ffbd7e5e1ee0226",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/679_allium_millenium/small/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1337eeab4bb3980f5229be887f373fdb159128c6bf815954a66736fbb762c576",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/679_allium_millenium/thumbnail/52265227333_7085ef5c9f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f360dd75792e7343eec8dcfcf351f5f0d8dcb0b2397e657baede65d52e795bf"
+      }
+    },
+    {
+      "id": 680,
+      "common_name": "golden garlic",
+      "scientific_name": [
+        "Allium moly"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "moly",
+      "genus": "Allium",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/680_allium_moly/og/50075615478_d6f19a7e42_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4c8efbe4eceb80ff8bcb8de465ff37cf085aa4b6b099a053750f5ee44101371"
+      }
+    },
+    {
+      "id": 681,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium 'Purple Sensation'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Sensation",
+      "variety": null,
+      "species_epithet": "'Purple",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/681_allium_purple_sensation/og/52094660963_e58708ba0c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8449baebe68e517e11da90be3dc0fa58f49801548257b1ceb23b3caa712cd58",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/681_allium_purple_sensation/regular/52094660963_e58708ba0c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46a23521575b5c98c8c4502b4bf6d446d2f0f6f646626d43421802e69aba5698",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/681_allium_purple_sensation/medium/52094660963_e58708ba0c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c20acfb4676763cdb81aefc99a93cd6f46fc6bad67e2b387f2260377e5259222",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/681_allium_purple_sensation/small/52094660963_e58708ba0c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63bec4070517e6ca27370464da6afc6f45542b403e9d94683ed833ebbf218642",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/681_allium_purple_sensation/thumbnail/52094660963_e58708ba0c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93bb401dc97c9d4b44d675710976c5fb177b6693723534b2dcf9edceaf50a7b8"
+      }
+    },
+    {
+      "id": 682,
+      "common_name": "garlic",
+      "scientific_name": [
+        "Allium sativum 'Inchelium Red'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Inchelium Red",
+      "variety": null,
+      "species_epithet": "sativum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/682_allium_sativum_inchelium_red/og/11301560876_8e5813f1a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d55f97041b32c1e0facf926efdee3458d9c02958b270660f3375f26c958a8df5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/682_allium_sativum_inchelium_red/regular/11301560876_8e5813f1a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bae87e1a7813c7af7a991c5cefcf44836a21ddd3850531bcfafedb4934577b5d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/682_allium_sativum_inchelium_red/medium/11301560876_8e5813f1a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b068bd008ae080547eeeec76d2955d8c1e687315a66e00b6f38ab75a85018ea8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/682_allium_sativum_inchelium_red/small/11301560876_8e5813f1a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea76487a274f9a80b8558290c0e368e5466b6a88225f7bdd3b1eea26c15f6c3f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/682_allium_sativum_inchelium_red/thumbnail/11301560876_8e5813f1a9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64564a84f48ae7a2126d421043d29d673d2df3ec119eed765a90cb26fc3b1b52"
+      }
+    },
+    {
+      "id": 683,
+      "common_name": "garlic",
+      "scientific_name": [
+        "Allium sativum 'Music'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Music",
+      "variety": null,
+      "species_epithet": "sativum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/683_allium_sativum_music/og/52585999934_4393704522_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=511b6e70ed292ed948844b99fb662bbb66e3f85b6e3c2b1fa5bf76e04b0cd2eb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/683_allium_sativum_music/regular/52585999934_4393704522_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5141c0ecc9a4aa5d00b22e5a6276a843e845afb5c9bb0cc140adad8343025ff9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/683_allium_sativum_music/medium/52585999934_4393704522_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92f89922edbab0e0fc2349fac429fbf0b5793220419b43e9fccb6390392a180d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/683_allium_sativum_music/small/52585999934_4393704522_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=542766f3f345d3dc3fe164a427a10e9800970abe02d3356271b583273c33a13c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/683_allium_sativum_music/thumbnail/52585999934_4393704522_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6ba949238de7aca4c5e1a2b7485b79cb2e6d0c8304d55326495e1c14b61e9d5"
+      }
+    },
+    {
+      "id": 684,
+      "common_name": "garlic",
+      "scientific_name": [
+        "Allium sativum 'Spanish Roja'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Spanish Roja",
+      "variety": null,
+      "species_epithet": "sativum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/684_allium_sativum_spanish_roja/og/garlic_tuber_frisch_spice_food_mediterranean_healthy_smell-528638.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0388cecc810c46d8bf9f8b540970c4a4232ff6a274f513067baaef2cc8624c3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/684_allium_sativum_spanish_roja/regular/garlic_tuber_frisch_spice_food_mediterranean_healthy_smell-528638.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6908c297bcaedad08cc9ce0fa8ef0ae73f7ae717424bcd74d2feaab28a92f812",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/684_allium_sativum_spanish_roja/medium/garlic_tuber_frisch_spice_food_mediterranean_healthy_smell-528638.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df705c54e4db16628689bb9c68cf4e911de2576382fa2ad7aed158850b1631f5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/684_allium_sativum_spanish_roja/small/garlic_tuber_frisch_spice_food_mediterranean_healthy_smell-528638.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5750fe20e2202f97c4cddfb8ecdfab4690d7baeba5eac0f773878db59eb489a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/684_allium_sativum_spanish_roja/thumbnail/garlic_tuber_frisch_spice_food_mediterranean_healthy_smell-528638.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ed80af2f9976eecf2520151b9a792090039dfacf70520abb12e62f647c03dcf"
+      }
+    },
+    {
+      "id": 685,
+      "common_name": "chives",
+      "scientific_name": [
+        "Allium schoenoprasum"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "schoenoprasum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/685_allium_schoenoprasum/og/52051352635_47e6334d92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8077112a3a05a0f862998870db5ea77e5ee997ce3da42ca878482894393c312",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/685_allium_schoenoprasum/regular/52051352635_47e6334d92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af9b991d001f140b8930ccb0ff4329ae88195966749fab9d3a6d859da97977b2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/685_allium_schoenoprasum/medium/52051352635_47e6334d92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83a8d872d78606606d8ba7abd71e69c75a2f8da4f37005987360a933781c5440",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/685_allium_schoenoprasum/small/52051352635_47e6334d92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3380dd3047838a986ba76ef618f766f1376a655a5c988b382aeade026e7200cb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/685_allium_schoenoprasum/thumbnail/52051352635_47e6334d92_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6c572a00a158d4bfb40c0e27a540f7c1647e5d40fa3bbb0c9131336017e0cf0"
+      }
+    },
+    {
+      "id": 686,
+      "common_name": "chives",
+      "scientific_name": [
+        "Allium schoenoprasum 'Snowcap'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Snowcap",
+      "variety": null,
+      "species_epithet": "schoenoprasum",
+      "genus": "Allium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/686_allium_schoenoprasum_snowcap/og/Allium_schoenoprasum_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3dda3260e4b052ec51d8f73c4fb0d4dedb8f60454f06244f22d4a53d4029ba87",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/686_allium_schoenoprasum_snowcap/regular/Allium_schoenoprasum_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2c705d363264ec2b9366527afdf528b99734ea9997ce6b67d04b1395470f3f6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/686_allium_schoenoprasum_snowcap/medium/Allium_schoenoprasum_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=460ca5da422f27835a1da407d8a476bad528b266cf251951f49ab1a7d1d6c9cd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/686_allium_schoenoprasum_snowcap/small/Allium_schoenoprasum_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f299198f95d955fc3f77022eba85667519b0d1e0c0bdbb36f07edb656ba1705",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/686_allium_schoenoprasum_snowcap/thumbnail/Allium_schoenoprasum_001.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=049b3a25d27546ecd1343eb85d66c37b5496281e6129851521172a55a400bbc7"
+      }
+    },
+    {
+      "id": 687,
+      "common_name": "ornamental onion",
+      "scientific_name": [
+        "Allium schubertii"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "schubertii",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/687_allium_schubertii/og/8818678410_bd98f28d7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa1878c2fcfaaee4ac0e55975dc9158abe0e8de9f82fc8b19a2c873a138fec31",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/687_allium_schubertii/regular/8818678410_bd98f28d7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c275110f33d69b2fb65dff4828be817f53d417c4f2e3de1af20393a7fd69e3ae",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/687_allium_schubertii/medium/8818678410_bd98f28d7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94cba4c1638c3006ee14dff74ac19ecee0bced041aae820547ff35b5a0686cd9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/687_allium_schubertii/small/8818678410_bd98f28d7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3dd464f503c75d1b4c9f9cc69d219adec3fabce365d7e7a06c2126e0582a1a33",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/687_allium_schubertii/thumbnail/8818678410_bd98f28d7d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d6975f88fc55495f3c4bc380188aa8841a433493ecd0b20796b598763a69452"
+      }
+    },
+    {
+      "id": 688,
+      "common_name": "German garlic",
+      "scientific_name": [
+        "Allium senescens"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "senescens",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/688_allium_senescens/og/49188833203_d33c16cbe0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54d012afbf7ab68da2639b8ac65d58b9dcb0b379d9607b9f02c109b18d02f34d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/688_allium_senescens/regular/49188833203_d33c16cbe0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9294113bf6735ff534538f4b6062c1e4b675fbee8d7289ad6ffb8a8012c43c00",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/688_allium_senescens/medium/49188833203_d33c16cbe0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d07c20a6060b35daa6f5b8d203378f7b6a586d5c894660cbf4605b2068f69c68",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/688_allium_senescens/small/49188833203_d33c16cbe0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb836126b37621eb2da351636f351b9a6ce464806ea95347b2b6b59c44e0e0af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/688_allium_senescens/thumbnail/49188833203_d33c16cbe0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdd748e2a684547230221edfb115a8845467b23b5da5a534fd0572ccce74c9b3"
+      }
+    },
+    {
+      "id": 689,
+      "common_name": "German garlic",
+      "scientific_name": [
+        "Allium senescens 'Blue Eddy'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Eddy",
+      "variety": null,
+      "species_epithet": "senescens",
+      "genus": "Allium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/689_allium_senescens_blue_eddy/og/51427651469_d70657fa4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4afdbeb9913c2e6ed9415ca61935f33434017b59907383ead3f36fff0c1a18c7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/689_allium_senescens_blue_eddy/regular/51427651469_d70657fa4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a3fcafa6baa922f230413aaaa1ab78890464cdf8a19e81732e34f2e350dd52e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/689_allium_senescens_blue_eddy/medium/51427651469_d70657fa4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=659e35ae7a400319ca3ed2036225184d0331bacd23aaab0f0bb643ce77460d92",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/689_allium_senescens_blue_eddy/small/51427651469_d70657fa4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88cf13dfc97655f53fbc83d60a8b60516bd44c5b0a9e69ff29d435b71fb21d0f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/689_allium_senescens_blue_eddy/thumbnail/51427651469_d70657fa4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75a869996df98d48042b924e8b4709005c599cfe3c1a2f4790c4d9c67aff47f7"
+      }
+    },
+    {
+      "id": 690,
+      "common_name": "German garlic",
+      "scientific_name": [
+        "Allium senescens 'Blue Twister'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Twister",
+      "variety": null,
+      "species_epithet": "senescens",
+      "genus": "Allium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/690_allium_senescens_blue_twister/og/5298052391_062ee461c0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6d6fd0b60bbdadb59f2816d02b570387b7c3463ff94feb8e469b63d359ae77e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/690_allium_senescens_blue_twister/regular/5298052391_062ee461c0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2e38936e2dd0df72019160ecae78bbe04266b5ac98aefaeb2842e0e84f74798",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/690_allium_senescens_blue_twister/medium/5298052391_062ee461c0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1eb31ed896812c492b45b9dfc78739dde3325480a07304c572925175a6bb101",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/690_allium_senescens_blue_twister/small/5298052391_062ee461c0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53e0c046004c57e8dec008e211e2f76523f7f30cfb6b391a32d3bf59fbc690c8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/690_allium_senescens_blue_twister/thumbnail/5298052391_062ee461c0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133259Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7776ac443a2debfea71d841f41fa9cfd7d9e4a687240bb6bb989a19781d71963"
+      }
+    }
+  ],
+  "to": 690,
+  "per_page": 30,
+  "current_page": 23,
+  "from": 661,
+  "last_page": 337,
+  "total": 10102
+}

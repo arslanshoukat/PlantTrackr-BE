@@ -1,0 +1,764 @@
+{
+  "data": [
+    {
+      "id": 2821,
+      "common_name": "escallonia",
+      "scientific_name": [
+        "Escallonia rigida"
+      ],
+      "other_name": [],
+      "family": "Escalloniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rigida",
+      "genus": "Escallonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2821_escallonia_rigida/og/9252385535_9521f01616_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94da7c531b376abdf77e3cbf38e9c313dff398dda8d8917bc63dbe157f4ea63d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2821_escallonia_rigida/regular/9252385535_9521f01616_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf5dcacca53d6d738566352fdd98193a9840fdfd224f6ea5cb18d704f7ebedcf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2821_escallonia_rigida/medium/9252385535_9521f01616_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d6950465bc5ecf61ef234c0ba05c54633b70df0370d3fe5e421f86cab2ec748",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2821_escallonia_rigida/small/9252385535_9521f01616_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dad0adcd4547007d5cae4145e07a19bd42f91f60a2ebb6759de7d2c9ec8ae4c4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2821_escallonia_rigida/thumbnail/9252385535_9521f01616_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92b0e12625effd262b18e89200791dc69d803a4ef0fffe3a827b9433325635c1"
+      }
+    },
+    {
+      "id": 2822,
+      "common_name": "California poppy",
+      "scientific_name": [
+        "Eschscholzia californica"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "californica",
+      "genus": "Eschscholzia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2822_eschscholzia_californica/og/52215972223_7538e57706_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=619d2640fcce1555d31b0031345f7f8efc25882843da8011bc03ece0f67f1fcf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2822_eschscholzia_californica/regular/52215972223_7538e57706_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=727c8d74a2939a61125ff300f5350bd9675160a0b62117f52f74de71ddde011c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2822_eschscholzia_californica/medium/52215972223_7538e57706_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81bf7fa4b8e3adf0d0e6c151ec24551633fee60c270e9e7f9eae5208114647af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2822_eschscholzia_californica/small/52215972223_7538e57706_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff0aa32b9e305e7c35b38ff0ad9a3f1f4de34c61a02eb9ae33a7ce047f30df2d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2822_eschscholzia_californica/thumbnail/52215972223_7538e57706_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a7a37502abdab46ee681c4e5fb3dc8912c27f3a865b53ef041ae0750f521c3f"
+      }
+    },
+    {
+      "id": 2823,
+      "common_name": "torch ginger",
+      "scientific_name": [
+        "Etlingera elatior"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "elatior",
+      "genus": "Etlingera",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2823_etlingera_elatior/og/27955726500_9b9213a47a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=778e4761bfd6845344018aa6c336dee6a139a9073f0e2f2a510f72df6e5ff868",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2823_etlingera_elatior/regular/27955726500_9b9213a47a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bae16f7ee9dec7a89a54a0c5467a6385447a370e4ac54afb075bd87f21d98639",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2823_etlingera_elatior/medium/27955726500_9b9213a47a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80e3c2594cecd075c1b1924fd8188210fe2fcec0ce9061302bac1f1d6ea6dd84",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2823_etlingera_elatior/small/27955726500_9b9213a47a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d89b3850b41cb352ec9c45c73de27b782e4855504cb76c87ee08516c32b7d36",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2823_etlingera_elatior/thumbnail/27955726500_9b9213a47a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a626427f4f6cbb7dc81b4538e65bb7182acd843eca84e71e7de4771119691ecb"
+      }
+    },
+    {
+      "id": 2824,
+      "common_name": "Eubotrys",
+      "scientific_name": [
+        "Eubotrys racemosa"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "racemosa",
+      "genus": "Eubotrys",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2824_eubotrys_racemosa/og/7497899218_c4981bec61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7123fbb98fc5e9d8d11ad3bc9eb8318b81abd4d3bd9690bc85a03b6755a42691",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2824_eubotrys_racemosa/regular/7497899218_c4981bec61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=85a582c7b4cb9e2ad86a09760977c3a039c201d01a5e0280154ea53ae560a6ac",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2824_eubotrys_racemosa/medium/7497899218_c4981bec61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d30cf3c6b6119945c0b389e6cd467b614da4c084271301756bdf76774ec9431e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2824_eubotrys_racemosa/small/7497899218_c4981bec61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe48b84038912a5c04a97a9c29e8e778dcdd1853f0a64e1f1922ce3be372fdc2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2824_eubotrys_racemosa/thumbnail/7497899218_c4981bec61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a83f5bf5823a19fd15754211778384b441178abbb2ae2d78bc4c13c2a65f7022"
+      }
+    },
+    {
+      "id": 2825,
+      "common_name": "argyle-apple",
+      "scientific_name": [
+        "Eucalyptus cinerea"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cinerea",
+      "genus": "Eucalyptus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2825_eucalyptus_cinerea/og/24714386799_a1369f7350_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68e95c6872b6ed0a997b5d32d4efa0badd8765d22bb40d80a1bfa6dab4aa91ab",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2825_eucalyptus_cinerea/regular/24714386799_a1369f7350_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cae9202389d685742c645cb2dff64c216d36263c3a1d30eab243e3a39ea8b5c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2825_eucalyptus_cinerea/medium/24714386799_a1369f7350_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=916c27af1644fe836f5985c29eac8a31bcbed85347068276042a0e67042e45a6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2825_eucalyptus_cinerea/small/24714386799_a1369f7350_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d59daa9dbdf380964f8d6c1cc2707fc4b0ee38968c3c99ee7bd058948b40b6a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2825_eucalyptus_cinerea/thumbnail/24714386799_a1369f7350_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eebf79a5f5d5bd711d5374414f630dfa5adf99ba2c195fa7c50f6a3ad56eb201"
+      }
+    },
+    {
+      "id": 2826,
+      "common_name": "mountain gum",
+      "scientific_name": [
+        "Eucalyptus dalrympleana"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dalrympleana",
+      "genus": "Eucalyptus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2826_eucalyptus_dalrympleana/og/14406450326_8f72aa6962_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=561e05ff413b891d0513469e5a20bdf41a6687ee92e73e5ecfad341a700a178e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2826_eucalyptus_dalrympleana/regular/14406450326_8f72aa6962_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6651fc16828e45b9e1af9592c961d5bc263a308293d385640049f7aacdd1c707",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2826_eucalyptus_dalrympleana/medium/14406450326_8f72aa6962_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc6d72b70c2e998f82c1b8b037ec792a0e026d0928dde4a8a0cdfd6beaa2a8c3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2826_eucalyptus_dalrympleana/small/14406450326_8f72aa6962_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7935b19b163d16714155163e3ed2b52f54f68756b2ac899866afd6f780fe7345",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2826_eucalyptus_dalrympleana/thumbnail/14406450326_8f72aa6962_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0df41dfa69e1bea42814f58aba75efa694850af5bd93793cf9a90023ba8cc951"
+      }
+    },
+    {
+      "id": 2827,
+      "common_name": "Indonesian gum",
+      "scientific_name": [
+        "Eucalyptus deglupta"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "deglupta",
+      "genus": "Eucalyptus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2827_eucalyptus_deglupta/og/52433263296_9f00f1313f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3a960687368da5f5a01731a6174020b4b218941c9bc41ab21cb96417e94c0ea",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2827_eucalyptus_deglupta/regular/52433263296_9f00f1313f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cb20193f108e2a6b1b5ee9e4c54252d856da5ef3abd61483537464b48a716bc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2827_eucalyptus_deglupta/medium/52433263296_9f00f1313f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0882013e943b0d7845041252253c8c651d6762061cafb6f6c2e5e6468ab4f0fb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2827_eucalyptus_deglupta/small/52433263296_9f00f1313f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db4ed8d5a132e2d6a3a5018dd49e9f4acd491af27dc96bb04335446a1b35ed7d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2827_eucalyptus_deglupta/thumbnail/52433263296_9f00f1313f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96c562c7a7245ff7ae5f86d84a249d2aa6c099109fbf0b1bb005f2286779f758"
+      }
+    },
+    {
+      "id": 2828,
+      "common_name": "silver-dollar gum",
+      "scientific_name": [
+        "Eucalyptus perriniana"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "perriniana",
+      "genus": "Eucalyptus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2828_eucalyptus_perriniana/og/Eucalyptus_perriniana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3711bef1201196c3e6f0e787aa045b894a2e976be8e45dd3e5e87c5e89f8bcb4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2828_eucalyptus_perriniana/regular/Eucalyptus_perriniana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d46a5ec6c06f1b6de16eb2000dc04d5692c744c71bf2dd33d92b566e06d4d65",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2828_eucalyptus_perriniana/medium/Eucalyptus_perriniana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd263d6a7d02ffbd39a11b029abe3f63626bacd184c7538716102c2c4ae4eb38",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2828_eucalyptus_perriniana/small/Eucalyptus_perriniana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81aeb37854298a018bd9d2e21b88882dc017963f843f78f79c5d30fd1e41473c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2828_eucalyptus_perriniana/thumbnail/Eucalyptus_perriniana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ad87490056b869c86d3dcf8a7afe4869359cd81435f4ca0cbf30e4de6f73f01"
+      }
+    },
+    {
+      "id": 2829,
+      "common_name": "Amazon lily",
+      "scientific_name": [
+        "Eucharis amazonica"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "amazonica",
+      "genus": "Eucharis",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2829_eucharis_amazonica/og/a7ee110c200b4b9aa0ae464784f932f9c6ee57ae.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa6f83ce2bc49b7655d437ed4d6fc220a5ea5721ccb91cf228f74456157576ba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2829_eucharis_amazonica/regular/a7ee110c200b4b9aa0ae464784f932f9c6ee57ae.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b98848d3a6ece28808ba9cadc7cd1a434540a0368667ac13753758d3f529b7be",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2829_eucharis_amazonica/medium/a7ee110c200b4b9aa0ae464784f932f9c6ee57ae.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=266532c268e89c006ccd278dd27cc9a7619a16a33588fc68fd80eea145ff0308",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2829_eucharis_amazonica/small/a7ee110c200b4b9aa0ae464784f932f9c6ee57ae.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f8d7b8ddb1b6fd82cf12e1a14a1c2637d3202ef758836d994d34392c7676b760",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2829_eucharis_amazonica/thumbnail/a7ee110c200b4b9aa0ae464784f932f9c6ee57ae.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6625eeb7144abc597412942a1f9f4df8a4b67253363df243a3fb19ab4628b2b2"
+      }
+    },
+    {
+      "id": 2830,
+      "common_name": "pineapple lily",
+      "scientific_name": [
+        "Eucomis comosa"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "comosa",
+      "genus": "Eucomis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2830_eucomis_comosa/og/2560px-Eucomis_bicolor_2191.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87d4cc23a732c4f5052a667b51a49b40fa1105654cb4b58e8fdf7d622a604d93",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2830_eucomis_comosa/regular/2560px-Eucomis_bicolor_2191.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80d364f7198986f5366236a904154811dd11eaf9592a59bf53127e83450cc45e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2830_eucomis_comosa/medium/2560px-Eucomis_bicolor_2191.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=098c4aff300bfed7930a665542d042c899b8b7390109aa65a037a6ff87eaea8c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2830_eucomis_comosa/small/2560px-Eucomis_bicolor_2191.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a16a8de09f4a2c896ab28791acf5d75ee80483ae125e9c810979d7ca26ec0dec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2830_eucomis_comosa/thumbnail/2560px-Eucomis_bicolor_2191.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c655b152689f088b796861b9a474defeb21eb89d937df42e05dece95d34c17dc"
+      }
+    },
+    {
+      "id": 2831,
+      "common_name": "pineapple lily",
+      "scientific_name": [
+        "Eucomis comosa 'Sparkling Burgundy'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sparkling Burgundy",
+      "variety": null,
+      "species_epithet": "comosa",
+      "genus": "Eucomis",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2831_eucomis_comosa_sparkling_burgundy/og/1d995209be59f8aa3e7683167f0dfd89a79024a5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7144994b0090300736fc0f5a30c97e2fd0f15a9cef688429a2a4f3f58c3b7909",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2831_eucomis_comosa_sparkling_burgundy/regular/1d995209be59f8aa3e7683167f0dfd89a79024a5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8283372eaebcc52aaba3fa639b729566e58fa92589c60d4478e130b63d6ace32",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2831_eucomis_comosa_sparkling_burgundy/medium/1d995209be59f8aa3e7683167f0dfd89a79024a5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3454c4bdea9ebf206959f04a326565c9925f56b058ff395d9b7f3809f062b269",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2831_eucomis_comosa_sparkling_burgundy/small/1d995209be59f8aa3e7683167f0dfd89a79024a5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de7992ed16a3c2c5484deb01cf9d6b50290a46a27497311ecd0257a994fe8392",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2831_eucomis_comosa_sparkling_burgundy/thumbnail/1d995209be59f8aa3e7683167f0dfd89a79024a5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3751f4fefa3f16b1fdfe84998216c758da2043bb076419eebe88d2df4b7ef62f"
+      }
+    },
+    {
+      "id": 2832,
+      "common_name": "pineapple lily",
+      "scientific_name": [
+        "Eucomis 'Dark Star'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dark Star",
+      "variety": null,
+      "species_epithet": "'Dark",
+      "genus": "Eucomis",
+      "default_image": null
+    },
+    {
+      "id": 2833,
+      "common_name": "pineapple lily",
+      "scientific_name": [
+        "Eucomis 'Freckles'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Freckles",
+      "variety": null,
+      "species_epithet": "'Freckles'",
+      "genus": "Eucomis",
+      "default_image": null
+    },
+    {
+      "id": 2834,
+      "common_name": "hardy rubber tree",
+      "scientific_name": [
+        "Eucommia ulmoides"
+      ],
+      "other_name": [],
+      "family": "Eucommiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ulmoides",
+      "genus": "Eucommia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2834_eucommia_ulmoides/og/28064522623_c1864b2c73_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e52eb6aac1544ecfd9ea6f1cf3f1944119a12dc73d8dd59836f18cda80d20274",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2834_eucommia_ulmoides/regular/28064522623_c1864b2c73_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ae1f0f1f08f7e6eac053c1413f608485439bf8492ea00d8f3baf76a9b5c5f41",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2834_eucommia_ulmoides/medium/28064522623_c1864b2c73_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2df64151d37a7245d8559c32cd17b22dc9288501df6c1f62c44a267df8c264c0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2834_eucommia_ulmoides/small/28064522623_c1864b2c73_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab3a57d9b934fcacdb3e0da9a5cca242af0ceb2a58d3e3757c8b8f1c82af800d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2834_eucommia_ulmoides/thumbnail/28064522623_c1864b2c73_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2c64bb5c08d36ba6e8de33e7a8fce14ac2c466ff57e97d12ce941bb2e05eaf1"
+      }
+    },
+    {
+      "id": 2835,
+      "common_name": "winged spindle tree",
+      "scientific_name": [
+        "Euonymus alatus"
+      ],
+      "other_name": [
+        "winged euonymus",
+        "winged burning bush"
+      ],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alatus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2835_euonymus_alatus/og/24015828458_d2e56cca3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5898703fc2eccc5339acfdf96d2dc5742c2d53f7e3af3a181a50884fb092aa72",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2835_euonymus_alatus/regular/24015828458_d2e56cca3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fdb79a1131299725f61c0c54594f047b5510d68b248e8dacfc1d403247dae9e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2835_euonymus_alatus/medium/24015828458_d2e56cca3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=706d14cc1522dc581d7e3763e22320a279b372997a3bcafb2b510ddb59db63ca",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2835_euonymus_alatus/small/24015828458_d2e56cca3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81c70ce5dcfde88055b2c601b3f64730362475a783cef0dae709021b54f35e05",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2835_euonymus_alatus/thumbnail/24015828458_d2e56cca3b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7993e63423191b3ce11d698636354ba744f9890671155c481e14201ff2811f0e"
+      }
+    },
+    {
+      "id": 2836,
+      "common_name": "dwarf-winged burning bush",
+      "scientific_name": [
+        "Euonymus alatus 'Compactus'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Compactus",
+      "variety": null,
+      "species_epithet": "alatus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2836_euonymus_alatus_compactus/og/48996178963_572296deff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8534ee27bbe0ff7c290a7f43029ada56ceeb186653640aae84b7fb2103caaf3b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2836_euonymus_alatus_compactus/regular/48996178963_572296deff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da89611a79a5d398ca4672053382dfe8eb2e5df4c206006139bef34d89adba0a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2836_euonymus_alatus_compactus/medium/48996178963_572296deff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e83400618439ec97813ca5f2000f2ffd4d11f4d3f27bcba0f7d5bee957e2a09",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2836_euonymus_alatus_compactus/small/48996178963_572296deff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1633eda948b2c03a141aabd2fc9d71d9f8da187077b657bfd255da145e623f6c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2836_euonymus_alatus_compactus/thumbnail/48996178963_572296deff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=456b6308f8d55f2c41ebd6f39cdfbcf9665e04d7258f2adbddb766ea4bd15120"
+      }
+    },
+    {
+      "id": 2837,
+      "common_name": "winged spindle tree",
+      "scientific_name": [
+        "Euonymus alatus 'Odom' LITTLE MOSES"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Odom",
+      "variety": null,
+      "species_epithet": "alatus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2837_euonymus_alatus_odom_little_moses/og/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7535cea5247e4cbbc3e812a43665194a2e52f8df45700a1e6a2f99ab5156db2b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2837_euonymus_alatus_odom_little_moses/regular/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc95baca9f3a0013dc4ed77f2411289374a1eb3008344fb5c2c91b876e8c888e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2837_euonymus_alatus_odom_little_moses/medium/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c560ec4099f54a6bb4370c4b02a474f74e0535385c8bd474a5373ffc30842f53",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2837_euonymus_alatus_odom_little_moses/small/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e204b2b58ccdad571cfc017dbc1438001a145e6b0934102dc27e0f7989b88597",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2837_euonymus_alatus_odom_little_moses/thumbnail/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f5fb899bb68579eee2dd4bde7e112c3239e95aaed609dc86023867a23cb0804"
+      }
+    },
+    {
+      "id": 2838,
+      "common_name": "winged spindle tree",
+      "scientific_name": [
+        "Euonymus alatus 'Rudy Haag'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rudy Haag",
+      "variety": null,
+      "species_epithet": "alatus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2838_euonymus_alatus_rudy_haag/og/51585637749_1e749a2af9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3189f7b9000f92a18cde5ddcb23403e1d82a38a11472ae40383eedc7c182a378",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2838_euonymus_alatus_rudy_haag/regular/51585637749_1e749a2af9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3b694185887be552289962105ee445502b50dc13da57933aaeb1332b6590e86",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2838_euonymus_alatus_rudy_haag/medium/51585637749_1e749a2af9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57beadd8f25dcea4b4be82ec49e1cd90d2c3ab5a610f658917fcb7e3e0b83061",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2838_euonymus_alatus_rudy_haag/small/51585637749_1e749a2af9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b25374dc3d97775c3f4063acf230a8922488eb5b320d4e7997c3ebf058eb6d70",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2838_euonymus_alatus_rudy_haag/thumbnail/51585637749_1e749a2af9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb01f6fd10653c8c9261ede8f9dc13117a4ac5d9e79f2659230292a0641fb978"
+      }
+    },
+    {
+      "id": 2839,
+      "common_name": "strawberry bush",
+      "scientific_name": [
+        "Euonymus americanus"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americanus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2839_euonymus_americanus/og/30304872435_08d1dcc9ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cb26c4c4b60339152cecab51a14dbeb06f3bb166a2dea750781c14dddd0d39a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2839_euonymus_americanus/regular/30304872435_08d1dcc9ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec8249f6fdb9a499da4a768007619bcdcb9fcada483b249b9e290626b999daa7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2839_euonymus_americanus/medium/30304872435_08d1dcc9ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=456a75268a386b3ae38f2e221da4aba8c2ca7dd2a3184ea07140d19dc48f60b0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2839_euonymus_americanus/small/30304872435_08d1dcc9ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94aa850667ccde46af1116c27c27ea624168fa7bea53b4163dc4ccf049a2b392",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2839_euonymus_americanus/thumbnail/30304872435_08d1dcc9ff_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce29fffc4ca0318c2930d269e16441b7a4ab770791ca122ce78abee3c3fb5b67"
+      }
+    },
+    {
+      "id": 2840,
+      "common_name": "eastern wahoo",
+      "scientific_name": [
+        "Euonymus atropurpureus"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "atropurpureus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2840_euonymus_atropurpureus/og/21907988729_2f5d885885_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b745e923c2820c425e3d182f239065fc61a8ad9938cc2df39f1f6c73cd0f25fd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2840_euonymus_atropurpureus/regular/21907988729_2f5d885885_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df12662c1480f8220f5321a8d0213a6c7e166be53e90d1c961975392551fb054",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2840_euonymus_atropurpureus/medium/21907988729_2f5d885885_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef81657603b7d7865efbb8d052969ac46b755ba8e6893bc516ce8931036e812f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2840_euonymus_atropurpureus/small/21907988729_2f5d885885_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b641657e9f00f76566a6cf191af2204ac0a99e70945731795eba6c4cccedf78f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2840_euonymus_atropurpureus/thumbnail/21907988729_2f5d885885_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=733696d4bbe9707b1c3c9dea9f4bd719c99f78dcdec8f1ec3017c7c8cc2752cf"
+      }
+    },
+    {
+      "id": 2841,
+      "common_name": "spindletree",
+      "scientific_name": [
+        "Euonymus bungeanus"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bungeanus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2841_euonymus_bungeanus/og/3941970608_bce47abc83_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c55b43d5d457461a3ce0774332a706a4330bee856a5c15fa94cb4d4e4823a0b5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2841_euonymus_bungeanus/regular/3941970608_bce47abc83_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b236524599ff3fd2552e0c44decf28e617bc344537ea64f458a1279781f85a1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2841_euonymus_bungeanus/medium/3941970608_bce47abc83_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88a92a25bc0323cdf62d397e8bde4f11de751c597423e028be07135c67c0ed56",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2841_euonymus_bungeanus/small/3941970608_bce47abc83_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34c1ee326f499a84b455e5f816f5c9a901f5fc13e2ef2d30d32fa7194c63f7de",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2841_euonymus_bungeanus/thumbnail/3941970608_bce47abc83_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81d8df79b30345300c13b3da0f0d82151f19ad04ca9199dc2dbd103ec37ad680"
+      }
+    },
+    {
+      "id": 2842,
+      "common_name": "spindletree",
+      "scientific_name": [
+        "Euonymus bungeanus 'Verona' PRAIRIE RADIANCE"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Verona",
+      "variety": null,
+      "species_epithet": "bungeanus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2842_euonymus_bungeanus_verona_prairie_radiance/og/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb4e06a7e474921db6e0d410869ad3f1f8c553c9e26917b9d6f331ea541e283c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2842_euonymus_bungeanus_verona_prairie_radiance/regular/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a1ca37ee7f8b57d97fc8c8d563e8b14eed4955d6788663619f5145984b92c8a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2842_euonymus_bungeanus_verona_prairie_radiance/medium/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56111631847c14af689c23856fcc83ec7735c622d6aa9a3cf6aee2c77e760a48",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2842_euonymus_bungeanus_verona_prairie_radiance/small/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=274cb32bd357a4fe18a21bdc4dc699fdce32f9f2163744248b522e613d733219",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2842_euonymus_bungeanus_verona_prairie_radiance/thumbnail/48996924512_6cbcc33026_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa3028e157b355b8a77d0e075f21460182467ccf88616e4b67b9787fdff4343a"
+      }
+    },
+    {
+      "id": 2843,
+      "common_name": "euonymus",
+      "scientific_name": [
+        "Euonymus carnosus"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "carnosus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2843_euonymus_carnosus/og/1252px-Euonymus_carnosus_flower_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88bc135a3ea5b007d63d1ebc8b058992aa076a73fd83d1b064378dcb58163444",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2843_euonymus_carnosus/regular/1252px-Euonymus_carnosus_flower_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b4c93fb8ce61734b6fd2a036cf4374f00919c6f3bcb8daedbf67b7ca59a2eb5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2843_euonymus_carnosus/medium/1252px-Euonymus_carnosus_flower_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32bf9871396237d992e6c443cd483fd4c7f4c484aa39339b3057329ba5e80451",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2843_euonymus_carnosus/small/1252px-Euonymus_carnosus_flower_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9f3b3b939e98a226ca6f5953be452ee85a419d5beab0833bb5302813f453ae3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2843_euonymus_carnosus/thumbnail/1252px-Euonymus_carnosus_flower_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed814d2930b987554677b615b61fcbd8bf4c669b66f1ac4337c6fe7bd91e9df1"
+      }
+    },
+    {
+      "id": 2844,
+      "common_name": "winter creeper",
+      "scientific_name": [
+        "Euonymus fortunei"
+      ],
+      "other_name": [
+        "winter creeper"
+      ],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2844_euonymus_fortunei/og/52002678608_63a0f5259f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9932f637d10cb7079383509cb0eb0ebad8279ffbdf63a8ed4e1111fb36509bd1"
+      }
+    },
+    {
+      "id": 2845,
+      "common_name": "wintercreeper euonymus",
+      "scientific_name": [
+        "Euonymus fortunei 'Canadale Gold'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Canadale Gold",
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2845_euonymus_fortunei_canadale_gold/og/1365px-Euonymus_fortunei_27Canadale_Gold27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2440acf7e4b9252ed00b231cec8552daf81e708db7276dddd796bbe7005d0ae8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2845_euonymus_fortunei_canadale_gold/regular/1365px-Euonymus_fortunei_27Canadale_Gold27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a51e50ac3e34f2d20744de307ea5e41202b77f3d7e10c3e3851bb29e0ba5e555",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2845_euonymus_fortunei_canadale_gold/medium/1365px-Euonymus_fortunei_27Canadale_Gold27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd1d464551f407321a3e1c8d37a7d298e6295ef7bcfe5bfbe1027f7a6ba97857",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2845_euonymus_fortunei_canadale_gold/small/1365px-Euonymus_fortunei_27Canadale_Gold27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86fe6684e7e84d5fa05d7d5b30638932114bcd274d8d7882c6d584b9fa48ae43",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2845_euonymus_fortunei_canadale_gold/thumbnail/1365px-Euonymus_fortunei_27Canadale_Gold27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a19a45f8f408ada17ce4d947efd8f19807d36315afb6399277c72ebca746910e"
+      }
+    },
+    {
+      "id": 2846,
+      "common_name": "wintercreeper euonymus",
+      "scientific_name": [
+        "Euonymus fortunei 'Emerald Gaiety'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Emerald Gaiety",
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Euonymus",
+      "default_image": null
+    },
+    {
+      "id": 2847,
+      "common_name": "wintercreeper euonymus",
+      "scientific_name": [
+        "Euonymus fortunei 'Emerald 'n' Gold'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Emerald ",
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2847_euonymus_fortunei_emerald_n_gold/og/2560px-Euonymus_fortunei_var._radicans_27Emerald27n_Gold27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e8e291d8698ecac35ca5d744651f6f2937fc47353f173d6c7442111d59aa183",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2847_euonymus_fortunei_emerald_n_gold/regular/2560px-Euonymus_fortunei_var._radicans_27Emerald27n_Gold27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ba2708712a02a975638478857b1b55713ad7c88a32b18c3bf065fad7afe7821",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2847_euonymus_fortunei_emerald_n_gold/medium/2560px-Euonymus_fortunei_var._radicans_27Emerald27n_Gold27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbd617bc187efd94082da0993f5d76e15de9fd839324108a8f0319e3170ef7d8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2847_euonymus_fortunei_emerald_n_gold/small/2560px-Euonymus_fortunei_var._radicans_27Emerald27n_Gold27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22c2d3a3f437fa6c8c89d3ad2dfa5d96a3eaf42c2230e02fa2e5ec3e497b0490",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2847_euonymus_fortunei_emerald_n_gold/thumbnail/2560px-Euonymus_fortunei_var._radicans_27Emerald27n_Gold27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a63017cccee95f7e50b71bcdabd3c8423ddbdac42c6b9b1f4e58b727fc3ed07"
+      }
+    },
+    {
+      "id": 2848,
+      "common_name": "wintercreeper euonymus",
+      "scientific_name": [
+        "Euonymus fortunei 'Kewensis'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kewensis",
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2848_euonymus_fortunei_kewensis/og/2560px-Euonymus_fortunei_27Minimus27_Trzmielina_pnC485ca_2018-09-02_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2e8be04c13ba97140f494b9abc57724fd95d93068ba4308c522c4a86cf9cc5b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2848_euonymus_fortunei_kewensis/regular/2560px-Euonymus_fortunei_27Minimus27_Trzmielina_pnC485ca_2018-09-02_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24d0eb66c8dba51b218c7c94d4fabeacc7268182fea2b8b1d313a8701dbc92c9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2848_euonymus_fortunei_kewensis/medium/2560px-Euonymus_fortunei_27Minimus27_Trzmielina_pnC485ca_2018-09-02_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=622be48e335fbc355112a7cc52ec7e4de767b4150ecb48ab2385009c97cdbdc6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2848_euonymus_fortunei_kewensis/small/2560px-Euonymus_fortunei_27Minimus27_Trzmielina_pnC485ca_2018-09-02_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab31255c2cb8c41d0f969ae0c80f28e6bbf34a9bc0cbf63fbdefc01ec2a3aad8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2848_euonymus_fortunei_kewensis/thumbnail/2560px-Euonymus_fortunei_27Minimus27_Trzmielina_pnC485ca_2018-09-02_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2609172fd7798c4f3985979f2e261c317f0346d80ddcc0835e59b82eebc69fb"
+      }
+    },
+    {
+      "id": 2849,
+      "common_name": "wintercreeper",
+      "scientific_name": [
+        "Euonymus fortunei 'Variegatus'"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegatus",
+      "variety": null,
+      "species_epithet": "fortunei",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2849_euonymus_fortunei_variegatus/og/634528085_98ff30955b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d740bfd0266f475a6715e6753d25c5580f157395bc385297c2b7797cc3096fe3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2849_euonymus_fortunei_variegatus/regular/634528085_98ff30955b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38efa0d34b6a544d1e3f8a8fe2fd6659e366201ab6d38a97b2258d33c50158eb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2849_euonymus_fortunei_variegatus/medium/634528085_98ff30955b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e68cced65d6e0b220182c691e6bce87a5664a8455b46f50ecbef0f4b6e26cad7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2849_euonymus_fortunei_variegatus/small/634528085_98ff30955b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c5ff2070b9668ed0442cea28b63f90acb9b78c7e92a09c62bce8e721a7425fd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2849_euonymus_fortunei_variegatus/thumbnail/634528085_98ff30955b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdc53e438ca47dd574e65b2da76b9deab48bfcb47ec474ffd19664d1a684f9f8"
+      }
+    },
+    {
+      "id": 2850,
+      "common_name": "spindletree",
+      "scientific_name": [
+        "Euonymus grandiflorus"
+      ],
+      "other_name": [],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandiflorus",
+      "genus": "Euonymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2850_euonymus_grandiflorus/og/6301491227_f2e7041018_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8137c0d47416dd4c26ecad96ac81fd8356ffd20258da9c05ee003235da2e8e2f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2850_euonymus_grandiflorus/regular/6301491227_f2e7041018_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07be95160e93445cfc9b5dcfa4f8099677c69d5716214d4e9db35ed00ac7243c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2850_euonymus_grandiflorus/medium/6301491227_f2e7041018_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5355d9618740210375b4cbbdc506d79fac26fdef9d0ae234bdaa0f0d55457bda",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2850_euonymus_grandiflorus/small/6301491227_f2e7041018_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b405ed9acb09f9fa2f01e700f7b5ddc7dc07baee45471d7315d6a47fe7ab9d87",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2850_euonymus_grandiflorus/thumbnail/6301491227_f2e7041018_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133755Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90fba16b529eb4b137cc85ac27ee5b562331d2abea6d1870726ae48bb23fac33"
+      }
+    }
+  ],
+  "to": 2850,
+  "per_page": 30,
+  "current_page": 95,
+  "from": 2821,
+  "last_page": 337,
+  "total": 10102
+}

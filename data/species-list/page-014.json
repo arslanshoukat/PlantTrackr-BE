@@ -1,0 +1,834 @@
+{
+  "data": [
+    {
+      "id": 391,
+      "common_name": "Arbequina European Olive",
+      "scientific_name": [
+        "Olea europaea 'Arbequina'"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arbequina",
+      "variety": null,
+      "species_epithet": "europaea",
+      "genus": "Olea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/391_olea_europaea_arbequina/og/Oliva_arbequina.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94553ce144f009c918208d54f32b955b59045a3525e980f0fce6cdcde5669a93",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/391_olea_europaea_arbequina/regular/Oliva_arbequina.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d932c9128d520c020f6b86dc4854e2589d927ed0403117ef870fb1150436298a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/391_olea_europaea_arbequina/medium/Oliva_arbequina.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78cb6f7040b985eb5857c793efd13fed6549e0d0a4cca3e8d02f2cec0d586e20",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/391_olea_europaea_arbequina/small/Oliva_arbequina.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac08fe66df444499fb1de74f14372a628f2a25797e987fc84566a9d77f0fc24a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/391_olea_europaea_arbequina/thumbnail/Oliva_arbequina.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=479e83fccd487a83c837cbba63e1eb2b7ec52d23f283773ca08f86592fbe74d3"
+      }
+    },
+    {
+      "id": 392,
+      "common_name": "Sourwood",
+      "scientific_name": [
+        "Oxydendron arboreum"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arboreum",
+      "genus": "Oxydendron",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/392_oxydendron_arboreum/og/22511463730_9ffccbc95e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bd7bdea3979cf64d110831b5363c7665a6ee4b5cdfdb8b94b0fd283b5afad69",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/392_oxydendron_arboreum/regular/22511463730_9ffccbc95e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21cce52b7b1a1e5371251b9874136d2bd30832a6e79808ddb7a076ca2655790b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/392_oxydendron_arboreum/medium/22511463730_9ffccbc95e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae6bf204810b9ca4bd9ab293867a788605be488a83c5f32cc0304451b82b9269",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/392_oxydendron_arboreum/small/22511463730_9ffccbc95e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f330cc5496ab36ee366511d561168c7a80c7daeb41da1c1e1f6cd64434ec63c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/392_oxydendron_arboreum/thumbnail/22511463730_9ffccbc95e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b18f63156ad129689cdd4520f7f2bda580eed994f53dff829c4853b78393fe8"
+      }
+    },
+    {
+      "id": 393,
+      "common_name": "Persian Parrotia",
+      "scientific_name": [
+        "Parrotia persica"
+      ],
+      "other_name": [
+        "Persian Ironwood",
+        "Persian ironwood"
+      ],
+      "family": "Hamamelidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "persica",
+      "genus": "Parrotia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/393_parrotia_persica/og/50082932326_cf57855708_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fac20dd3bd04b43f9277aeb288ff560a87fd57aa80d11cd853135ad4a07659b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/393_parrotia_persica/regular/50082932326_cf57855708_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d13c9c8b1947310d67216568e3488e6903277cff64a7645e1529ddc5ae5a395a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/393_parrotia_persica/medium/50082932326_cf57855708_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a84e2e44a424e5e1eb21072c8ff87e7b6caeb9054947c1fa4e3aca8c79f8e3e4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/393_parrotia_persica/small/50082932326_cf57855708_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfcfaef358bc814d63bf833b74a56840c10f66b7ba45355feb51d1ccb38831de",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/393_parrotia_persica/thumbnail/50082932326_cf57855708_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cda4d11fec464296070a1cc4a7ef4dc5621cd54deceff0bfc27f17d5a9aedcc9"
+      }
+    },
+    {
+      "id": 394,
+      "common_name": "Royal Empress Tree",
+      "scientific_name": [
+        "Paulownia tomentosa"
+      ],
+      "other_name": [
+        "Princess Tree",
+        "empress tree"
+      ],
+      "family": "Paulowniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tomentosa",
+      "genus": "Paulownia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/394_paulownia_tomentosa/og/cherry_blossom_tree_bloom_nature_spring_flowers_pink-975171.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d974e0192bf1da518dbb599f5d129d1542c7e75dde8946bd283bf6f48f58baf6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/394_paulownia_tomentosa/regular/cherry_blossom_tree_bloom_nature_spring_flowers_pink-975171.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a90acac7e90d48120ac8d8fa778f0b6267549b2c2193aed370b528740901ed4c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/394_paulownia_tomentosa/medium/cherry_blossom_tree_bloom_nature_spring_flowers_pink-975171.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7f9aab9b562cd671bdb41b8d407c7d0aa16cf812b75096ffc9b8cd2401861c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/394_paulownia_tomentosa/small/cherry_blossom_tree_bloom_nature_spring_flowers_pink-975171.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fd240b2707b6fee6cbfc9fd640b1fb327986bd78ed3f3978b5723159a374540",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/394_paulownia_tomentosa/thumbnail/cherry_blossom_tree_bloom_nature_spring_flowers_pink-975171.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9010c7f0e75ce2879e9d1b43e26a3eb9424e6f86dd859fb86e09abfe036ff2a1"
+      }
+    },
+    {
+      "id": 395,
+      "common_name": "Norway Spruce",
+      "scientific_name": [
+        "Picea abies"
+      ],
+      "other_name": [
+        "Norwegian Spruce"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "abies",
+      "genus": "Picea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/395_picea_abies/og/52568050018_002cd3ebe7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f066bc1693d986e0786e6b23322935d90ed3c01918c93ad255240b5ba7c5b4d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/395_picea_abies/regular/52568050018_002cd3ebe7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d505bfb35d45650ec5c9e29023eb6ad38e66098a4ed9c357a1a7d52f869ba7d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/395_picea_abies/medium/52568050018_002cd3ebe7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=954ef39f79db5533eddb749464af8c51a4f562e8b581c1d87a55f91d5aae645e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/395_picea_abies/small/52568050018_002cd3ebe7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1788aaab0383b64097d605372e576f3ba4566cd7e1e7ceb929fbcf358405bc8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/395_picea_abies/thumbnail/52568050018_002cd3ebe7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79fb7334010b02f72c89abb279eeedef13555f99f978b9e55ef2347b77131ce6"
+      }
+    },
+    {
+      "id": 396,
+      "common_name": "Golden Norway Spruce",
+      "scientific_name": [
+        "Picea abies 'Aurea'"
+      ],
+      "other_name": [
+        "Norwegian Spruce"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "abies",
+      "genus": "Picea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/396_picea_abies_aurea/og/26671120711_4b5e70ebc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2c79534dfdec17c5172e854cfece07148d5b7a4c9e42ec01afb9646835489e1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/396_picea_abies_aurea/regular/26671120711_4b5e70ebc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=390e8ed759b1ddb7e7c8dd67a44635749e44ffd5e50c04ffe2099f5d3e0d5c42",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/396_picea_abies_aurea/medium/26671120711_4b5e70ebc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbc8efdc71e5e7205a4d902bc42b39ec20df513e47621bb3e4e4126d7c972378",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/396_picea_abies_aurea/small/26671120711_4b5e70ebc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=939182b52fd70857710ceb9bb28cbbc12001ff2731658a867d77b9904dc668b6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/396_picea_abies_aurea/thumbnail/26671120711_4b5e70ebc8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e60b8c9d33323d67d0fa3ea9148301afd3ee0ea09b70de37376170427d6ea3a8"
+      }
+    },
+    {
+      "id": 397,
+      "common_name": "Columnar Norway Spruce",
+      "scientific_name": [
+        "Picea abies 'Cupressina'"
+      ],
+      "other_name": [
+        "Norwegian Spruce"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cupressina",
+      "variety": null,
+      "species_epithet": "abies",
+      "genus": "Picea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/397_picea_abies_cupressina/og/49401283911_53b0de4b2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a74ab7982d1716bf562610f8443541408ae54ee358d0708111fcad13b6b9a100",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/397_picea_abies_cupressina/regular/49401283911_53b0de4b2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61bb723fa494f9a5fba40197098b2728ede76c036e9a85dff6e9eddc34230263",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/397_picea_abies_cupressina/medium/49401283911_53b0de4b2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da50271e7d9b0dfd29159ad8e8cceb5a9a15ac88d9b0407a7d68e5ffe04634f9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/397_picea_abies_cupressina/small/49401283911_53b0de4b2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8392acd7d078d7d1152d16654559e5b8c01e542ea0c0cb5e9c908c17ee7ed8ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/397_picea_abies_cupressina/thumbnail/49401283911_53b0de4b2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63a71528e279b7dc2b04cb387e56d8f47cf61b3fe19f4a6bf2d9d3e99ed5ef3b"
+      }
+    },
+    {
+      "id": 398,
+      "common_name": "Chinese abelia",
+      "scientific_name": [
+        "Abelia chinensis"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "chinensis",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/398_abelia_chinensis/og/6189995427_71561e14d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55bc0cbb1a9bdf1194857538bd6425f38bc8d8be083ddf4a798adf87047e975b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/398_abelia_chinensis/regular/6189995427_71561e14d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1647db2079335f0bbb307a66817cd726235e2de1117dd03aba35120c18f2799",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/398_abelia_chinensis/medium/6189995427_71561e14d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c77d082172cd91a0ba2dc6646af513120ab4311e4767ca195134f2e0fa37e7e8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/398_abelia_chinensis/small/6189995427_71561e14d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01a75dbdaca50006aa4824e69506ac48dc393517b346c96d2e39fb29f4b405fd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/398_abelia_chinensis/thumbnail/6189995427_71561e14d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5d0bdb4eb24ce2d0a05508606bfd9f06d3a64c5d76ac8c1294ec69f4f4f5594"
+      }
+    },
+    {
+      "id": 399,
+      "common_name": "abelia",
+      "scientific_name": [
+        "Abelia 'Edward Goucher'"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Edward Goucher",
+      "variety": null,
+      "species_epithet": "'Edward",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/399_abelia_edward_goucher/og/30233051927_a89cd43d8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1ee2403ec6252361d0705f0dbe9b740fcff00c2595fe63fabbc38366c62a1b0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/399_abelia_edward_goucher/regular/30233051927_a89cd43d8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5579e01c0ab926729632a34cdb171bf47450f19590580a1b7927a7b95933760b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/399_abelia_edward_goucher/medium/30233051927_a89cd43d8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d806fcab5b5d695534f5e430a32c5bbaa9e23cecdba97563368c43fdfce1b2c7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/399_abelia_edward_goucher/small/30233051927_a89cd43d8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=306862fcefed4cc4732bd1ff177c072bf99b54a0409d4f031e138ebddf6f8c1a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/399_abelia_edward_goucher/thumbnail/30233051927_a89cd43d8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3442a2a3032f154806d200d46a7e5d580ac163b54bc1b32e0c72f4627042fc76"
+      }
+    },
+    {
+      "id": 400,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/400_abelia_grandiflora/og/52152430649_8d9ddd2cf5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=574bc48de1932329e405138a4f6b300a2953ca6a7a3747a7a527bb4c04395684",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/400_abelia_grandiflora/regular/52152430649_8d9ddd2cf5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9ae389da0a7c8c164c0955b47920b47817edd6790227355457311e7ca4b2084",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/400_abelia_grandiflora/medium/52152430649_8d9ddd2cf5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1d91fef63bcf14babb92d5dbdbb82aa5a096c2ad1847742916c10a588e15c50",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/400_abelia_grandiflora/small/52152430649_8d9ddd2cf5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bd60b2324c5bb6331908acdd72600364a3b478b176841837c5b205d1d2b6699",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/400_abelia_grandiflora/thumbnail/52152430649_8d9ddd2cf5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b64dde8c548e1966b0dd0bf2628e78c6b856f7e817dcab2663a9b807a1e46736"
+      }
+    },
+    {
+      "id": 401,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora 'Hopleys' MISS LEMON"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hopleys",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/401_abelia_grandiflora_hopleys_miss_lemon/og/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9102b0ab9938e9a5db5a98a1758750397373fe62f03e6aa45bd88d1593ceb690",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/401_abelia_grandiflora_hopleys_miss_lemon/regular/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=517a0abce809b264f93811ebecd3842ad3cb93504cf2a701f08b098904542256",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/401_abelia_grandiflora_hopleys_miss_lemon/medium/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffe11c6e506b1b492312b3dc71acd7ec7edad01d60654c23995da0f033fec31b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/401_abelia_grandiflora_hopleys_miss_lemon/small/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45af2ce1375ec2589f7215e72285e0dcd5b41778e6e3264f5f25bcb48f77b44d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/401_abelia_grandiflora_hopleys_miss_lemon/thumbnail/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79ccf6e23e2312d8bb2753e13c3fb5366048044c5b75457dcbc0e484d1315e60"
+      }
+    },
+    {
+      "id": 402,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora 'Kaleidoscope'"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kaleidoscope",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/402_abelia_grandiflora_kaleidoscope/og/2963747142_cf7dbe5032_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7039b3178fd5580de4844e146bf7fc273b0f7e743033f61ade7056f2af42c381",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/402_abelia_grandiflora_kaleidoscope/regular/2963747142_cf7dbe5032_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d33d5418c79fb97e235ac4e81f8f1a0a326051b4557f260e065e11f7cfe0000",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/402_abelia_grandiflora_kaleidoscope/medium/2963747142_cf7dbe5032_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63e970df5054011f49cc28b38c87a68d552d2c2f6f24ea3dc48deecaf4de7cbe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/402_abelia_grandiflora_kaleidoscope/small/2963747142_cf7dbe5032_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b2b68ae79b880d1fce61ecf0d7aee5c498072b56b476f5e399796c276813fef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/402_abelia_grandiflora_kaleidoscope/thumbnail/2963747142_cf7dbe5032_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f5cc5328ee648fd37c89db8529c27ccf076874d4b4044bf44137e2e73dd5492"
+      }
+    },
+    {
+      "id": 403,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora 'MINDUO1' SUNNY ANNIVERSARY"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "MINDUO1",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/403_abelia_grandiflora_minduo1_sunny_anniversary/og/800px-Abelia_X_Grandiflora_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95a4bd6d3ee2e5c5d1b45ba0eeb5022704a1960a6f0b18843c35ce99b0562501",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/403_abelia_grandiflora_minduo1_sunny_anniversary/regular/800px-Abelia_X_Grandiflora_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80000e2178143711e1a470a4228ffeb9a8405945e2c7a2f2d02d3b3794c4f833",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/403_abelia_grandiflora_minduo1_sunny_anniversary/medium/800px-Abelia_X_Grandiflora_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=861b66e909f0b275599234cb588d7a1f2ada0badc2d7aacad52d7becd60fafb1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/403_abelia_grandiflora_minduo1_sunny_anniversary/small/800px-Abelia_X_Grandiflora_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=945101b8f13b5079377732931307dfda11a49a3983cd6d87599275c02e288777",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/403_abelia_grandiflora_minduo1_sunny_anniversary/thumbnail/800px-Abelia_X_Grandiflora_6.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7431f64ae9e3ab92219200ae4977138c827d351b24752dc0937cce2cd39e660c"
+      }
+    },
+    {
+      "id": 404,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora 'Minipan' GOLDEN ANNIVERSARY"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Minipan",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/404_abelia_grandiflora_minipan_golden_anniversary/og/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=255f8ef5d803328bc78af96599fb9f20648a87b92784afd1af0e4466be48e5f7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/404_abelia_grandiflora_minipan_golden_anniversary/regular/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28435a3495aac0f6823d77388f637020b8f81dd8f06e744e9d6c7c6b4f6ab0f6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/404_abelia_grandiflora_minipan_golden_anniversary/medium/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95590557bbb434888b14d9d5e68b63f3edee45612f884c17a8b03793a2970f19",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/404_abelia_grandiflora_minipan_golden_anniversary/small/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe3a1c6b6e0dcbddb108d21577c74525ebb4451c8a5fd231db0916d5f157e800",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/404_abelia_grandiflora_minipan_golden_anniversary/thumbnail/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b7e4aebf880fb26b509244b9378cd8ca47545a2756041a70da870da4542224a"
+      }
+    },
+    {
+      "id": 405,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora 'Panache' SILVER ANNIVERSARY"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Panache",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/405_abelia_grandiflora_panache_silver_anniversary/og/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6fda2cdf21d77b607e7d47f824ef179d4ae98d73607eeff49ef29b56ac87c58",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/405_abelia_grandiflora_panache_silver_anniversary/regular/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64ab57f483cb376580116e41f9284a5d9acfe60d73bed85ae0e21f6e434fa251",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/405_abelia_grandiflora_panache_silver_anniversary/medium/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=563b812faaeb80ea9e2342d04ead7702842e7572823bb21f188c23fb0c2ae032",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/405_abelia_grandiflora_panache_silver_anniversary/small/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=386ae68ab31352c06633f810a01b3a0919bba93668c57f4bdd67aed6799fad57",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/405_abelia_grandiflora_panache_silver_anniversary/thumbnail/24864929776_d7cf2968b6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=103397564ade8b89792b47bbef020bb59577ac75d9b0aa74c68386d401107855"
+      }
+    },
+    {
+      "id": 406,
+      "common_name": "glossy abelia",
+      "scientific_name": [
+        "Abelia grandiflora 'Sherwoodii'"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sherwoodii",
+      "variety": null,
+      "species_epithet": "grandiflora",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/406_abelia_grandiflora_sherwoodii/og/52106182224_01c590c1c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec4855c2e72e2004af8140d2c010c206c68696eac73a6c7ccb1988055ac3a6ff",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/406_abelia_grandiflora_sherwoodii/regular/52106182224_01c590c1c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=412c5ebe3b2e8e25bbda89765c7d8342fdc2f4684de99c94e9ff0e0f06990e07",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/406_abelia_grandiflora_sherwoodii/medium/52106182224_01c590c1c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01002a7f4ba6642bf5bb5d7d1e863637fc555befe6b4911412f1a3f57cda422a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/406_abelia_grandiflora_sherwoodii/small/52106182224_01c590c1c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f36666e3972330359b02c247efbac450ce8fa93c956b8a55390ef321b35e560",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/406_abelia_grandiflora_sherwoodii/thumbnail/52106182224_01c590c1c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56bba5cb6e1acaad4425214c818e600d7937652c54ed19e78b25de56dfa4e967"
+      }
+    },
+    {
+      "id": 407,
+      "common_name": "fragrant abelia",
+      "scientific_name": [
+        "Abelia mosanensis 'SMNAMDS' SWEET EMOTION"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "SMNAMDS",
+      "variety": null,
+      "species_epithet": "mosanensis",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/407_abelia_mosanensis_smnamds_sweet_emotion/og/715px-Abelia_mosanensis_2015-05-29_OB_335.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=799118a608e80e7d6974ddcb870ee22a9470a80abb8f46c54c8495f7fde815cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/407_abelia_mosanensis_smnamds_sweet_emotion/regular/715px-Abelia_mosanensis_2015-05-29_OB_335.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3bcc01fc8f75987b1d8d34a330baef7a7d3ac349892b825a4194458f7379d41c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/407_abelia_mosanensis_smnamds_sweet_emotion/medium/715px-Abelia_mosanensis_2015-05-29_OB_335.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb7e7693fdf723c30f3b5796e467ebbe298b0f8a1614a7afe82ee47862299436",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/407_abelia_mosanensis_smnamds_sweet_emotion/small/715px-Abelia_mosanensis_2015-05-29_OB_335.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f873f5420ce50f52cbcc806a5069dc6d40aa8a003ed95af72e6c35b738dba25d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/407_abelia_mosanensis_smnamds_sweet_emotion/thumbnail/715px-Abelia_mosanensis_2015-05-29_OB_335.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ddc972f0b2f9430838c76a2c8f693e5e21f04d7beb3dde06e210407142ce0d2"
+      }
+    },
+    {
+      "id": 408,
+      "common_name": "abelia",
+      "scientific_name": [
+        "Abelia 'Rose Creek'"
+      ],
+      "other_name": [],
+      "family": "Caprifoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rose Creek",
+      "variety": null,
+      "species_epithet": "'Rose",
+      "genus": "Abelia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/408_abelia_rose_creek/og/21931595768_e94f9b5c49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b19e881890e777e791d4d2d36caa7ee88fe8714b4450376f8c2a3257df181857",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/408_abelia_rose_creek/regular/21931595768_e94f9b5c49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5534c81ef2ee259611120a3f00cb33109475acbe69f516cdcc95f36674e1ce3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/408_abelia_rose_creek/medium/21931595768_e94f9b5c49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac75e84994118d6905dd1d7073ba3b84a08919e7ca2482cd63683b88c4765f0b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/408_abelia_rose_creek/small/21931595768_e94f9b5c49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f6ff98aeac521bcc3dd88c0dafa0f6bbe825626d3c4a3fc51b14ebaadcc82b2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/408_abelia_rose_creek/thumbnail/21931595768_e94f9b5c49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea6b6900ff40ea913584da3fb820928fdd910f9f032827a081edd4b50d648d4b"
+      }
+    },
+    {
+      "id": 409,
+      "common_name": "white forsythia",
+      "scientific_name": [
+        "Abeliophyllum distichum"
+      ],
+      "other_name": [],
+      "family": "Oleaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "distichum",
+      "genus": "Abeliophyllum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/409_abeliophyllum_distichum/og/25532100204_8e1e352054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52ad2f9f9d09e1be1103e0bad94162d73494b850859e9a006b054f5ef6c579cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/409_abeliophyllum_distichum/regular/25532100204_8e1e352054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5617a3598f689b9dddfa018930447e54e218ed731d4c69e091505db36c2c3267",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/409_abeliophyllum_distichum/medium/25532100204_8e1e352054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f9456a057fc7d13eb22745b6a8e3af63d2053360a4b592091409c5c2e7f6e73",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/409_abeliophyllum_distichum/small/25532100204_8e1e352054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5473e342293209afd42eb23526d2121cc2bfc2214da7099083276257a3edf80",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/409_abeliophyllum_distichum/thumbnail/25532100204_8e1e352054_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3b43b328ac10ced7bcde2029d3f4b0e775e64a4fd85aff2526cbed26623f43b"
+      }
+    },
+    {
+      "id": 410,
+      "common_name": "okra",
+      "scientific_name": [
+        "Abelmoschus esculentus"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "esculentus",
+      "genus": "Abelmoschus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/410_abelmoschus_esculentus/og/48879233903_b29f90fefd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56d3d84f398551fc9d6717b423761a50ffc5f70712c4ebad738c9661385ca965",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/410_abelmoschus_esculentus/regular/48879233903_b29f90fefd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd5cf30d21c1e31a25aa84e59ec08df31a83e1fb4bcc8feb7331c2d049dd9109",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/410_abelmoschus_esculentus/medium/48879233903_b29f90fefd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9bf49c63ced6424c18ca481fa283c8a91a98e9af17952c764369786614c6995",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/410_abelmoschus_esculentus/small/48879233903_b29f90fefd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0c50e208b0d2bedb87224d18ab3710e0ce5baf919f23f83980298b282088bb4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/410_abelmoschus_esculentus/thumbnail/48879233903_b29f90fefd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db5e48b8664e71f5fc558eb69ddc22af07991e38fb41182e19b364bc3295e3ae"
+      }
+    },
+    {
+      "id": 411,
+      "common_name": "okra",
+      "scientific_name": [
+        "Abelmoschus esculentus 'Baby Bubba'"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Baby Bubba",
+      "variety": null,
+      "species_epithet": "esculentus",
+      "genus": "Abelmoschus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/411_abelmoschus_esculentus_baby_bubba/og/52333641227_4d57f05922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7b170111994d46f04b47bb7a3318cb6390f859b99b78c7dcafe337872552086",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/411_abelmoschus_esculentus_baby_bubba/regular/52333641227_4d57f05922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fec269011a1cfb5a3607604b833b04c49e8d310e5f61b402632e3821c80d223",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/411_abelmoschus_esculentus_baby_bubba/medium/52333641227_4d57f05922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6412348ff67256ab03dfb1542ea4bd889704138edc18a2535e0ef8097ce6eacb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/411_abelmoschus_esculentus_baby_bubba/small/52333641227_4d57f05922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2558ea5b6a68a6404ac9ed10ef41b47f89b2fafee9258e4159d188d403c949a8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/411_abelmoschus_esculentus_baby_bubba/thumbnail/52333641227_4d57f05922_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fb5f92cb03a85669ef27b3cf743a6b137dae706b796a8256d8ab32297800082"
+      }
+    },
+    {
+      "id": 412,
+      "common_name": "sunset huskmallow",
+      "scientific_name": [
+        "Abelmoschus manihot"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "manihot",
+      "genus": "Abelmoschus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/412_abelmoschus_manihot/og/14884640072_2e21234175_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89319bd0026db3951ad43454bc84c222d49190eba5bbd10755f1a5770ef0bd05",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/412_abelmoschus_manihot/regular/14884640072_2e21234175_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9c9871d8d3e931cbcd9fb893862d950b2a3c509475fd0781e1e6a39767970df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/412_abelmoschus_manihot/medium/14884640072_2e21234175_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95b6cf87d7ccf71f292c63650943ad3d58324a1dabb29843641bb11922ba7dc2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/412_abelmoschus_manihot/small/14884640072_2e21234175_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc49a241ece24608522e4c75e41c3a5f3ff90a415b8966ef8c4efd65de834ba9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/412_abelmoschus_manihot/thumbnail/14884640072_2e21234175_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cda2a9594213b419e735a41102cf6f2f695fef9fec8fb867a29dfe44e780d87d"
+      }
+    },
+    {
+      "id": 413,
+      "common_name": "musk mallow",
+      "scientific_name": [
+        "Abelmoschus moschatus"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "moschatus",
+      "genus": "Abelmoschus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/413_abelmoschus_moschatus/og/51850304040_56db43daec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee3cbedee4d2aee6eec4214dd38ca0ee3284de9027c7e5a9b90d22e23d81bd1c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/413_abelmoschus_moschatus/regular/51850304040_56db43daec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6cad525778412d9f2619baac6fdda7b2f23c3b5ed583258f4be3e7d4e71c3a1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/413_abelmoschus_moschatus/medium/51850304040_56db43daec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b540a6b71e7361669d324cf8abc3bac5d93d0e428c15c343812465a8f973f77",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/413_abelmoschus_moschatus/small/51850304040_56db43daec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c0d881741711ec000d00141e6a0b274fa2d5d85a47760c682939b4d3f303604",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/413_abelmoschus_moschatus/thumbnail/51850304040_56db43daec_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7488933f0af23b4fa241fa3e51c8f4248b3f7260c3a8583261e71eb65bf0ca75"
+      }
+    },
+    {
+      "id": 414,
+      "common_name": "balsam fir",
+      "scientific_name": [
+        "Abies balsamea"
+      ],
+      "other_name": [
+        "Canada Balsam",
+        "Eastern Fir",
+        "Bracted Balsam Fir",
+        "Blister Fir",
+        "White Fir",
+        "Eastern Fir",
+        "Bracted Balsam Fir",
+        "Blister Fir",
+        "White Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "balsamea",
+      "genus": "Abies",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/414_abies_balsamea/og/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8572684ca162a921b60df448e7552793a3e667fc1f1092ccf484120ba557f087",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/414_abies_balsamea/regular/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7d37c52b2f5c20bd52b870f99bcbeec3052a05f5bbc90b1b529ada6b9afad82",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/414_abies_balsamea/medium/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f461954b0e8e05b06fef588fbe2c63ee2c7439ac0e07bc83964e5fce38b22009",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/414_abies_balsamea/small/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bf37a4ceb5585e1076caa5db2f6af84534d9a2ef016a456742e7b8583d50ccb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/414_abies_balsamea/thumbnail/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=688361a940b8aaf44c62691ad47ef101a02d4ae77ef560ecc05142571b314514"
+      }
+    },
+    {
+      "id": 415,
+      "common_name": "balsam fir",
+      "scientific_name": [
+        "Abies balsamea 'Jamy'"
+      ],
+      "other_name": [
+        "Canada Balsam",
+        "Eastern Fir",
+        "Bracted Balsam Fir",
+        "Blister Fir",
+        "White Fir",
+        "Eastern Fir",
+        "Bracted Balsam Fir",
+        "Blister Fir",
+        "White Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jamy",
+      "variety": null,
+      "species_epithet": "balsamea",
+      "genus": "Abies",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/415_abies_balsamea_jamy/og/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=366248fc352b5652515e817ef0dd0631de617be9763bde20da6092ba910d7e99",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/415_abies_balsamea_jamy/regular/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17793566dc7308e47d860acdb75837d16e16082ea3b5acd85ad2248efaa5dc74",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/415_abies_balsamea_jamy/medium/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ba85330bed0bb6269d25970083c61cbb8a3b46c710547f85220a19cf105c95e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/415_abies_balsamea_jamy/small/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9e595931cae0da10e5dffba35121c0d9e5590d3a7613510d2c22700410a8b97",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/415_abies_balsamea_jamy/thumbnail/52421343776_54c3d13710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a26457863933e78477016d5672fdd779c0a2019dc550d44c0018154502557c24"
+      }
+    },
+    {
+      "id": 416,
+      "common_name": "balsam fir",
+      "scientific_name": [
+        "Abies balsamea 'Nana'"
+      ],
+      "other_name": [
+        "Canada Balsam",
+        "Eastern Fir",
+        "Bracted Balsam Fir",
+        "Blister Fir",
+        "White Fir",
+        "Eastern Fir",
+        "Bracted Balsam Fir",
+        "Blister Fir",
+        "White Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nana",
+      "variety": null,
+      "species_epithet": "balsamea",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/416_abies_balsamea_nana/og/49256446427_a39070cf8f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1a67de68201e044650097ca91c86196b6a8165b61327c0de7a153f42844db99",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/416_abies_balsamea_nana/regular/49256446427_a39070cf8f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8df50dd972feb2000b656caf7ef41316ea9169c2cfeb9d6e91a835624103cee0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/416_abies_balsamea_nana/medium/49256446427_a39070cf8f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2591e6dd69afdba964c548a78ec5e76cd8377822d0c93f0f7456ac9ed78e70c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/416_abies_balsamea_nana/small/49256446427_a39070cf8f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78a573d1d22a819de5ebd2ac0bc32b6df9e0eaaa1dca4ec8e0da99cc6d877939",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/416_abies_balsamea_nana/thumbnail/49256446427_a39070cf8f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a46001d2c1538698cd681d8dbdba63e2cfd86da8aef2478209bbbcfe7b3c50f"
+      }
+    },
+    {
+      "id": 417,
+      "common_name": "momi fir",
+      "scientific_name": [
+        "Abies firma"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "firma",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/417_abies_firma/og/49284511967_369192470b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0bada2b3c7a8291445d1ceda6f0a96b5425cda963c2b07245181eea2811a15c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/417_abies_firma/regular/49284511967_369192470b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72ed1225f8f607befd46ee4920c17057f3de9cc5262ce32bede49ecaba4f2a8d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/417_abies_firma/medium/49284511967_369192470b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d0667ed69557ddd0db0a38688a4d51bee60eb79192a223a2d39fbc4e2abda65",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/417_abies_firma/small/49284511967_369192470b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdadbc932c15a09e5eed166bbad2c280d710cced98b89d89f326471f430536eb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/417_abies_firma/thumbnail/49284511967_369192470b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=752cbbc7f54294bbac31fa8f4b31c7bc0fac10605a1224227ece539b8db54800"
+      }
+    },
+    {
+      "id": 418,
+      "common_name": "grand fir",
+      "scientific_name": [
+        "Abies grandis"
+      ],
+      "other_name": [
+        "Lowland Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandis",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/418_abies_grandis/og/49215359123_fd53ec05f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=935c209af0f22e785907fceb633e48db31dc9bc49179c688751f5f3201fde9bb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/418_abies_grandis/regular/49215359123_fd53ec05f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2d6a74e5aee7756fca3e5789f9ad52164ff110be333478960e64b975b6aba82",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/418_abies_grandis/medium/49215359123_fd53ec05f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0eab2f2639fc5795e679950ebed91f44f79997a3e641882ae784653823258239",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/418_abies_grandis/small/49215359123_fd53ec05f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d808a92a017bd23ec75d5dd4998a1b08b75a9cd7ec59b077ac91a3c01917330",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/418_abies_grandis/thumbnail/49215359123_fd53ec05f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61db69852c571105967562d9c3da6048251d4ea18d4a04d1fa18ef5f47b6cf39"
+      }
+    },
+    {
+      "id": 419,
+      "common_name": "Nikko fir",
+      "scientific_name": [
+        "Abies homolepis"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "homolepis",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/419_abies_homolepis/og/49284318506_fe4d6f0cd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1e79d52148802776d94a088cf1e85f1abb986f182aa56f0cdb3af44d21754fd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/419_abies_homolepis/regular/49284318506_fe4d6f0cd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=85263d1aea9d3c2ba8268f769f043797625a7cc588a3ef2eabdff2b54c89b2de",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/419_abies_homolepis/medium/49284318506_fe4d6f0cd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5276dde4b930915423d7fcfc2bd8cfa4d0b35b972f9aae245b050118f3e7f9f7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/419_abies_homolepis/small/49284318506_fe4d6f0cd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45c32f78b2faa87f66d74969e5f13ce24539cf713aa6bdfaed92b885da4a6d16",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/419_abies_homolepis/thumbnail/49284318506_fe4d6f0cd3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16b130dc4eb3641bd251d845e5461150b354830ceea6ca063387527dc15c1b17"
+      }
+    },
+    {
+      "id": 420,
+      "common_name": "Korean fir",
+      "scientific_name": [
+        "Abies koreana 'Silberlocke'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silberlocke",
+      "variety": null,
+      "species_epithet": "koreana",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/420_abies_koreana_silberlocke/og/49235093158_4fb1b74f2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66a375aa48d5fd222b6cc738abd9c100e9969e15946709f1d39fefac41233c34",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/420_abies_koreana_silberlocke/regular/49235093158_4fb1b74f2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9aecb4f87874bf00b06aedc7765156c9114d4881bf04e86c8e976a7a2c74f2df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/420_abies_koreana_silberlocke/medium/49235093158_4fb1b74f2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b944dd912cdf02b8822acdf79fe204e5f7bc02fd20c202c1a2d76072411edf92",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/420_abies_koreana_silberlocke/small/49235093158_4fb1b74f2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1995b5dd02e5593c2bf143b735373244a7fc5b1579cb83e80819247d302f18b7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/420_abies_koreana_silberlocke/thumbnail/49235093158_4fb1b74f2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=198675c2aaa104081a1b80613716d742711f65623326442015106697baf7dd69"
+      }
+    }
+  ],
+  "to": 420,
+  "per_page": 30,
+  "current_page": 14,
+  "from": 391,
+  "last_page": 337,
+  "total": 10102
+}

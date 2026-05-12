@@ -1,0 +1,785 @@
+{
+  "data": [
+    {
+      "id": 1021,
+      "common_name": "whorled milkweed",
+      "scientific_name": [
+        "Asclepias verticillata"
+      ],
+      "other_name": [
+        "Eastern Whorled Milkweed"
+      ],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "verticillata",
+      "genus": "Asclepias",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1021_asclepias_verticillata/og/29538479571_3ef54dd273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fdc9265dbc9384086fd11bf75ec3aaa8515d8d0e5c3d904eb5f569362724a1c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1021_asclepias_verticillata/regular/29538479571_3ef54dd273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45d58c269bea33b7f8ad81635435b0c61ec9e9ce475bd83eb12964f8db531a0b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1021_asclepias_verticillata/medium/29538479571_3ef54dd273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77f6e994e7724e45d513e00a04e9986e2cd41ad8916a4963332222037b877781",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1021_asclepias_verticillata/small/29538479571_3ef54dd273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef6f263435da93db9f6afd84ffbed39cf8d0a079c7a0b49f71fb5d17386d9285",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1021_asclepias_verticillata/thumbnail/29538479571_3ef54dd273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fce651adf04d2beadd361a94c05416cce91f48e94d51e582258a2f6baf9512a9"
+      }
+    },
+    {
+      "id": 1022,
+      "common_name": "green milkweed",
+      "scientific_name": [
+        "Asclepias viridis"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "viridis",
+      "genus": "Asclepias",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1022_asclepias_viridis/og/9123680137_d82dea1342_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72f2f2cd7cc7486d60d5c0400d6527a12896772c39d5191ae5f2bd5a7b7e68b6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1022_asclepias_viridis/regular/9123680137_d82dea1342_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e5af59661be206a08d4e27fc535f7723fd2aa20352729717b5c4397efcd2f02",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1022_asclepias_viridis/medium/9123680137_d82dea1342_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e483bc9d6de04ce9487ed166a3c6d4b4b14beaf60ef8f3e38432c5f44aff69c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1022_asclepias_viridis/small/9123680137_d82dea1342_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4eedd69b09bd9d9eceaa1c63b0493dbcd42546b3cefb55311293d9a06fbc545b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1022_asclepias_viridis/thumbnail/9123680137_d82dea1342_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b1129ee7b9797cb8abe5fc263c1a1b50ace839d52cb9e20c0a0073e780c7677"
+      }
+    },
+    {
+      "id": 1023,
+      "common_name": "Sprenger's asparagus fern",
+      "scientific_name": [
+        "Asparagus densiflorus"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "densiflorus",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1023_asparagus_densiflorus/og/49289066276_4bbe4e5b94_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb3a81df9a4bb1328c6c4ead304a58c3234e2c3aa18d9ff2384e430d4f41a907",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1023_asparagus_densiflorus/regular/49289066276_4bbe4e5b94_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db95b5882cdda460d6c8c76f1af90ecb7f17b32c395b0d77d4587467cdbc63e4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1023_asparagus_densiflorus/medium/49289066276_4bbe4e5b94_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d262d489a30d0e747a8b48223ff45e8023a2b957abee6eeb2c9c7b7f644d8db8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1023_asparagus_densiflorus/small/49289066276_4bbe4e5b94_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0e72c499a052c71b517b79e3e29473d7a1545d247fcd400b1d87cfca560e58f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1023_asparagus_densiflorus/thumbnail/49289066276_4bbe4e5b94_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb56eea26735ee7e76048173c83cb3d5400fd2692d9e5146afac10fc338a4385"
+      }
+    },
+    {
+      "id": 1024,
+      "common_name": "asparagus fern",
+      "scientific_name": [
+        "Asparagus densiflorus 'Myersii'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Myersii",
+      "variety": null,
+      "species_epithet": "densiflorus",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1024_asparagus_densiflorus_myersii/og/24611964210_ce3afbb0e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ab9cc5bce8b3c270c270a1bc64fd257920179ac3ca2392119d3d6a37fc3a791",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1024_asparagus_densiflorus_myersii/regular/24611964210_ce3afbb0e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48ff8593e9869593c271d549f7eb6a49df95e8084f8cb7445b13e28daf80a344",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1024_asparagus_densiflorus_myersii/medium/24611964210_ce3afbb0e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=007b95586b64e751aa89e9eb85e2fc87b0553c02e7b3c4022b1fb5ef1c73c1cf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1024_asparagus_densiflorus_myersii/small/24611964210_ce3afbb0e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7bd1725cfff204adece848cd83451b8aa118807aadab2e7fa9d451315b00720b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1024_asparagus_densiflorus_myersii/thumbnail/24611964210_ce3afbb0e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33e00bfe870bb3ccba8a504643d44311e99383f1aa8fe5f1ca6717aba2e2d057"
+      }
+    },
+    {
+      "id": 1025,
+      "common_name": "asparagus fern",
+      "scientific_name": [
+        "Asparagus densiflorus 'Sprengeri'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sprengeri",
+      "variety": null,
+      "species_epithet": "densiflorus",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1025_asparagus_densiflorus_sprengeri/og/24818361201_11881d4f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb8eda7432673e7e7e0d56d9fbaca7cd301790ba4c88fbc5dd2aa140af3ca98f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1025_asparagus_densiflorus_sprengeri/regular/24818361201_11881d4f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67085ee24a09fc5e851eaf0204c124b2024c3dd17d14c869f2a20ab785eda65c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1025_asparagus_densiflorus_sprengeri/medium/24818361201_11881d4f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdeb507951ee9c607536566f8b050731dab7bff6f9858cbcffbd6373023bb703",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1025_asparagus_densiflorus_sprengeri/small/24818361201_11881d4f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa36e2f917fe3ed5b1e4a7c803a775bdd885841e1cc6e28020ab89458f46b7d7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1025_asparagus_densiflorus_sprengeri/thumbnail/24818361201_11881d4f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7baac1bbf3068d6dc392798735c2eb720d510b757521f1aa56c624917f67fbdd"
+      }
+    },
+    {
+      "id": 1026,
+      "common_name": "asparagus",
+      "scientific_name": [
+        "Asparagus officinalis"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1026_asparagus_officinalis/og/52041907263_69f432ed57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38e23efb3bed7477f4d782b05edf18bc8f220b52c2a67255fef59a9a09fc3894",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1026_asparagus_officinalis/regular/52041907263_69f432ed57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7f481f1e16221d4bb63deb10bb17bb0c2da40b0c0def2c8cdf0d73e92ccc4ad",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1026_asparagus_officinalis/medium/52041907263_69f432ed57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9819e1e8a86e4bb06207bcdd6ac6912876498e4e37e6d24fd4543e46e5788b36",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1026_asparagus_officinalis/small/52041907263_69f432ed57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ae3b343e921b64420c6505d509f2a9c67acc69fae2a6b44e8840755525c1f9e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1026_asparagus_officinalis/thumbnail/52041907263_69f432ed57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e6708482ac845ffd777d873b8fee0eda38747851b1c3118c02cf44d3647fe18"
+      }
+    },
+    {
+      "id": 1027,
+      "common_name": "asparagus",
+      "scientific_name": [
+        "Asparagus officinalis 'Jersey Knight'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jersey Knight",
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1027_asparagus_officinalis_jersey_knight/og/green-asparagus-asparagus-green-vegetables-eat-healthy.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f01c51964952ef717d8cf338d94b63247a2166c01b509afa7f7f1805a91ceda8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1027_asparagus_officinalis_jersey_knight/regular/green-asparagus-asparagus-green-vegetables-eat-healthy.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0da945d7e44c1f91fb5de1bbe7f78c12e32091560034ce1c43852a669a4a7667",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1027_asparagus_officinalis_jersey_knight/medium/green-asparagus-asparagus-green-vegetables-eat-healthy.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b11e5e72a41e8b59b38c899832165558d4cdefe98d8c921810b999362597cd2b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1027_asparagus_officinalis_jersey_knight/small/green-asparagus-asparagus-green-vegetables-eat-healthy.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd7fa25e0357ef2995a58123915357f5e783fc32eb9cfbb73563abed0d1614ce",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1027_asparagus_officinalis_jersey_knight/thumbnail/green-asparagus-asparagus-green-vegetables-eat-healthy.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b829b7567fc810cb4bf4d370fa3b0c97661b2888da5d7127fab852b1e10571b"
+      }
+    },
+    {
+      "id": 1028,
+      "common_name": "asparagus",
+      "scientific_name": [
+        "Asparagus officinalis 'Mary Washington'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mary Washington",
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1028_asparagus_officinalis_mary_washington/og/2048px-Asparagus_officinalis-IMG_7258.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05526cbb3c1f80ed89830a28bcd50e868367547a5c13c1c9fdd66a9c2cf00363",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1028_asparagus_officinalis_mary_washington/regular/2048px-Asparagus_officinalis-IMG_7258.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=834990247bc4461f41230e9cc0bf1d54a8e387264b7b9f3ad0365c8750e33335",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1028_asparagus_officinalis_mary_washington/medium/2048px-Asparagus_officinalis-IMG_7258.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4056836b680686519224b0e60733436cdb0dc35d222b9d01b5120fe247dfd6f2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1028_asparagus_officinalis_mary_washington/small/2048px-Asparagus_officinalis-IMG_7258.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd0e6730771826b694b7e3ad94d8931e4f0f2566027235a81154956744b637ca",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1028_asparagus_officinalis_mary_washington/thumbnail/2048px-Asparagus_officinalis-IMG_7258.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2e39c1b93479e2e17f1a32ef414f43524c4cef8d7effa246aeb310482c24bfa"
+      }
+    },
+    {
+      "id": 1029,
+      "common_name": "asparagus",
+      "scientific_name": [
+        "Asparagus officinalis 'Purple Passion'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Passion",
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Asparagus",
+      "default_image": null
+    },
+    {
+      "id": 1030,
+      "common_name": "Ming fern",
+      "scientific_name": [
+        "Asparagus retrofractus"
+      ],
+      "other_name": [
+        "pom pom asparagus fern"
+      ],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "retrofractus",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1030_asparagus_retrofractus/og/Starr_071024-9887_Asparagus_densiflorus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6acbdf2409d209f8bd882efefe62f3ac750120c834c7cc2860b2ef47e62c1f3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1030_asparagus_retrofractus/regular/Starr_071024-9887_Asparagus_densiflorus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25e975fff988b8da6224e27bf5d92f94e900ee669ee3afc672b24e996c9979d5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1030_asparagus_retrofractus/medium/Starr_071024-9887_Asparagus_densiflorus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b9f730f5cf3fe3b872c5d0ec974e84fad82c0138c040e8661fb783764e464d5d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1030_asparagus_retrofractus/small/Starr_071024-9887_Asparagus_densiflorus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dedd1a5590185b4016ce5ab39eed871ca8c10f29b50bebf0db18b7dbbac2400e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1030_asparagus_retrofractus/thumbnail/Starr_071024-9887_Asparagus_densiflorus.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1706e529658d841b6b90f7f309e21328f33d9d657209901d8adc8a21f1a2781"
+      }
+    },
+    {
+      "id": 1031,
+      "common_name": "asparagus fern",
+      "scientific_name": [
+        "Asparagus setaceus"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "setaceus",
+      "genus": "Asparagus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1031_asparagus_setaceus/og/24274026853_98d1a2733a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=798b2b76daff7642dd84470d707cce81f322cee6b3f31abe5fe26c95df62ee6e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1031_asparagus_setaceus/regular/24274026853_98d1a2733a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4d4f20c1617d6646bf5c7a57bdc1bedcb486069377e303f7f73ddd8ec686989",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1031_asparagus_setaceus/medium/24274026853_98d1a2733a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b54aa22f5900be69f16a642a33f7a233b795ed77ceb5a3d15f5ba8ecff5b309",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1031_asparagus_setaceus/small/24274026853_98d1a2733a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ae74aa1fb19ca0d9b96a0acd527c6a5bdce85613cdb2b15293c4b666b367ecb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1031_asparagus_setaceus/thumbnail/24274026853_98d1a2733a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02b2439fcdc0b473874b9a1d528ac1e6213ad8c6863d7c3b09bafb2411cae553"
+      }
+    },
+    {
+      "id": 1032,
+      "common_name": "woodruff",
+      "scientific_name": [
+        "Asperula gussonii"
+      ],
+      "other_name": [],
+      "family": "Rubiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gussonii",
+      "genus": "Asperula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1032_asperula_gussonii/og/Asperula_gussonii_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1cf5b2a1bf78f040b4a9802d9470228a2393ebe5722c0e3aed9c82afefc2bd8b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1032_asperula_gussonii/regular/Asperula_gussonii_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38456056d579b21f53d39a15a47ff61f4fa6e45a848d7ad7ed40d0d234e1dbd2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1032_asperula_gussonii/medium/Asperula_gussonii_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4352cb935faabed310836bbaf62c541c5d556e88b17117fe8089703ef499e01",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1032_asperula_gussonii/small/Asperula_gussonii_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79147b7b533771820fe47247dbc5d01361fd1d81f96e08792298b29100fcb7ff",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1032_asperula_gussonii/thumbnail/Asperula_gussonii_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4aad598ed85039564d294d000b953f22c4badb7ab9729e542dbde82c32f312de"
+      }
+    },
+    {
+      "id": 1033,
+      "common_name": "woodruff",
+      "scientific_name": [
+        "Asperula tinctoria"
+      ],
+      "other_name": [],
+      "family": "Rubiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tinctoria",
+      "genus": "Asperula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1033_asperula_tinctoria/og/49988194711_f81a03d6e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a83653a92ba1b385069e7388775c38ea7748e72c05bc6a61ea85a9f7f05fab0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1033_asperula_tinctoria/regular/49988194711_f81a03d6e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b7d22bb5214734e54a6352d4413c5335073b77d5d8f0f1cf0ebd9b45d3c0ec0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1033_asperula_tinctoria/medium/49988194711_f81a03d6e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5bb3c9905e7271a1e316619d6c038eda8c9c31c3595ec501df37771f8d272f49",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1033_asperula_tinctoria/small/49988194711_f81a03d6e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=503accccec46f4149c9e379aafa14792507bb4109e59857c85e18fe74794b06d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1033_asperula_tinctoria/thumbnail/49988194711_f81a03d6e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0063132b7d59b8ef103f40e5be486cb16180f3c1e35d99df3c2b7eda4e7b58e"
+      }
+    },
+    {
+      "id": 1034,
+      "common_name": "king's spear",
+      "scientific_name": [
+        "Asphodeline lutea"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lutea",
+      "genus": "Asphodeline",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1034_asphodeline_lutea/og/8869006693_cd691deaed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93d62ce608a158cda44feb5987b8bdbcc134f7b6c7ebf201a730a115b5332ca6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1034_asphodeline_lutea/regular/8869006693_cd691deaed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=925537f0c5e556976466f982edcefab9d220d82ce263365596b4fc396cff573b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1034_asphodeline_lutea/medium/8869006693_cd691deaed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=778ea3542459fd22d5b680b2c4eb41cf08f14ea2ebd5b3061860ffca6aabb5c9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1034_asphodeline_lutea/small/8869006693_cd691deaed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc37c9a421655c749245c3e65eefd04e97decb4ca2ab60112cd8aeda2bc531ec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1034_asphodeline_lutea/thumbnail/8869006693_cd691deaed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c6c36c007a12b10039195a147d3484aafee7d3c6f40189a3688a2b137367010"
+      }
+    },
+    {
+      "id": 1035,
+      "common_name": "white-flowered asphodel",
+      "scientific_name": [
+        "Asphodelus albus"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "albus",
+      "genus": "Asphodelus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1035_asphodelus_albus/og/51165198881_b75d352195_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78f7305318137dbc50c4ed4a54a537b0ccb9191a291d5c5d4fbe555ace647ad7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1035_asphodelus_albus/regular/51165198881_b75d352195_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb31ed032996b2a4cf8ca4fe38c6411a86b5b4a04114063f27b875dc681a3df7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1035_asphodelus_albus/medium/51165198881_b75d352195_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe1277aa1d062ca304634c7ee6990e8dae7d64e72dcf4ea273358abcdc45ae1f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1035_asphodelus_albus/small/51165198881_b75d352195_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e5516f98c1486a7268c787d611f6add5dc539cdbf61f6bc72808239e8baf447",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1035_asphodelus_albus/thumbnail/51165198881_b75d352195_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82d15f427536315b5b935a09ca820f9ead10d96e73fc10d7cea6123ab3f51183"
+      }
+    },
+    {
+      "id": 1036,
+      "common_name": "cast-iron plant",
+      "scientific_name": [
+        "Aspidistra elatior"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "elatior",
+      "genus": "Aspidistra",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1036_aspidistra_elatior/og/e5c6a91ae63e816bdb0d287f549bd74829e09923.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d18b18d16b6a54d2e8b014c78638b783f77dca228bdf1cfb746301ec80382dab",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1036_aspidistra_elatior/regular/e5c6a91ae63e816bdb0d287f549bd74829e09923.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17f00679f06d5754ebe2e16693c5cf6e6ecf2f558d7f35e372951bdda7b7c103",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1036_aspidistra_elatior/medium/e5c6a91ae63e816bdb0d287f549bd74829e09923.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=298268ec6ba02d0ff69d6ef6dfb332e9d10af8fef860cd58190fe0e1fa28ffb0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1036_aspidistra_elatior/small/e5c6a91ae63e816bdb0d287f549bd74829e09923.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d73fd58052dfc0cc5b1a77a45198aa7385fb123762b08ba7b0aa677212135589",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1036_aspidistra_elatior/thumbnail/e5c6a91ae63e816bdb0d287f549bd74829e09923.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da02f3322ec92bdc3aa7ad017a731ad2b443b11585b5f3d9a57dfa527799b71e"
+      }
+    },
+    {
+      "id": 1037,
+      "common_name": "walking spleenwort",
+      "scientific_name": [
+        "Asplenium ebenoides"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ebenoides",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 5,
+        "license_name": null,
+        "license_url": null,
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1037_asplenium_ebenoides/og/4991032969_910e731977_z.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=605262b9cd3604179c6dca5d0316bec2fa0e634c4861cf8eda0085b46704f735",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1037_asplenium_ebenoides/regular/4991032969_910e731977_z.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86731db5455183cbf9908fdda07effc7b9e224e8e42269504ba9867d2e766779",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1037_asplenium_ebenoides/medium/4991032969_910e731977_z.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=424f6038c8a477b902d1c993b5c66111cd88a8ca43d77b3c77fc8fd4c2b0f61c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1037_asplenium_ebenoides/small/4991032969_910e731977_z.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ed6338466ff36ccacbf3f7d4fe88dd0eaec4c321a3b40042ed84e22a71dc83e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1037_asplenium_ebenoides/thumbnail/4991032969_910e731977_z.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a693ac1ca04a5415001000cbe851818c736d6ca84f00afccad8aa630208d6f3"
+      }
+    },
+    {
+      "id": 1038,
+      "common_name": "bird's nest fern",
+      "scientific_name": [
+        "Asplenium nidus 'Antiquum'"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Antiquum",
+      "variety": null,
+      "species_epithet": "nidus",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1038_asplenium_nidus_antiquum/og/29457334967_82a2d8789c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06222e93f574e21a2ca36178980f1daf2c77acc9e12909817b0ecfc10522c8bc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1038_asplenium_nidus_antiquum/regular/29457334967_82a2d8789c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faae7aee037a64c0aa0bec1a1d03ad8de66339dcc44e8581e47567270a03bba0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1038_asplenium_nidus_antiquum/medium/29457334967_82a2d8789c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa795d8531866774d6ce0014a86688082df7ad6b5c833cf3ff73f09db50c08bc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1038_asplenium_nidus_antiquum/small/29457334967_82a2d8789c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=383cc982404233d13c5470ee69e6089e5a1574b68361c18487add4dfddd67c46",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1038_asplenium_nidus_antiquum/thumbnail/29457334967_82a2d8789c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fbdf83a928647c2db9b3e46421360d38520fea169acf2adf83c871dc753e6eb"
+      }
+    },
+    {
+      "id": 1039,
+      "common_name": "ebony spleenwort",
+      "scientific_name": [
+        "Asplenium platyneuron"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "platyneuron",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1039_asplenium_platyneuron/og/52117887278_1388a4ee0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98811a0e95f1f8b0708c17bc927777132a8e58aa04fc91b63ac1a3d9b9c43fa0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1039_asplenium_platyneuron/regular/52117887278_1388a4ee0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d14e4fc6dc387fe039636ffab41fae272f599bfca2a7c4ea3e75fef6ebfd7d29",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1039_asplenium_platyneuron/medium/52117887278_1388a4ee0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1a0249b79ecc7506dadef275f7631f9a9b130e261b76ca50e5fbda8722e29f0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1039_asplenium_platyneuron/small/52117887278_1388a4ee0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ada56f36423930dc03a226e9f4e47fdf490dc56a555a87457eab78ebdfb315c8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1039_asplenium_platyneuron/thumbnail/52117887278_1388a4ee0a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcc2bc5bdc035798b97b2fe255d064393890eaef4168eee47b93cc5a72e5fb04"
+      }
+    },
+    {
+      "id": 1040,
+      "common_name": "hart's tongue fern",
+      "scientific_name": [
+        "Asplenium scolopendrium"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "scolopendrium",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1040_asplenium_scolopendrium/og/35131361740_d7dc5930c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef29c2b301c77ca6f17fbd277e460658e4100739af92da3fee7e7b7073b379d3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1040_asplenium_scolopendrium/regular/35131361740_d7dc5930c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60402a14f4ba2e0cdd58b6540077f74bf930a5b3bd98e13aa06925481ec888db",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1040_asplenium_scolopendrium/medium/35131361740_d7dc5930c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ca8667ef55411139cd0c8f7975b0b45f57f4a1b952b2a5aaa89e5e981d326f1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1040_asplenium_scolopendrium/small/35131361740_d7dc5930c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b8528f71adf4c5763bfaa3af15d64c31bba0ccc279782cdf9cbb9fe8ee2cbcd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1040_asplenium_scolopendrium/thumbnail/35131361740_d7dc5930c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec3fece164568ce8124d8386c7faedc7a400f00313981700b514921281e865ff"
+      }
+    },
+    {
+      "id": 1041,
+      "common_name": "hart's tongue fern",
+      "scientific_name": [
+        "Asplenium scolopendrium (Crispum Group)"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "scolopendrium",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1041_asplenium_scolopendrium_crispum_group/og/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ef83621bab2d89c83961e8545d577d58afe5a5fa64b2162f80e85e99b468a2d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1041_asplenium_scolopendrium_crispum_group/regular/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5357c40c1860b680c1c9a983267d34803987ba4ac4a0a941c768e6ded7ea830d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1041_asplenium_scolopendrium_crispum_group/medium/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2a6193a3cce5dd3cded2748df6170fd92019fc38a08fa183079fe6706198763",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1041_asplenium_scolopendrium_crispum_group/small/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8684f38c9875f8e84b2b7d0694e35535e61e11e100f3bf13fce7a23a9e5dc9a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1041_asplenium_scolopendrium_crispum_group/thumbnail/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2257f6abb611805f6e0050531f01cecf4b8b266ccfc580c64ef07e4a14ca7be4"
+      }
+    },
+    {
+      "id": 1042,
+      "common_name": "hart's tongue fern",
+      "scientific_name": [
+        "Asplenium scolopendrium (Undulatum Group)"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "scolopendrium",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1042_asplenium_scolopendrium_undulatum_group/og/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3995ee73aadf137f0698294bbc3bda041c76bb81bddde5803e379d1ba169a884",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1042_asplenium_scolopendrium_undulatum_group/regular/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3be778958a56f6cf44840d1ab6514f8d52b518495ee614758141a0f04fb17be",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1042_asplenium_scolopendrium_undulatum_group/medium/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a32f5f56531459adf4494df6332db99679f7ec7f9be9b1bb700991195d43f47e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1042_asplenium_scolopendrium_undulatum_group/small/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05e581b9e06d6b2df0e63efbfb7445b83b297efd4adbbbac5b7ad845479c9546",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1042_asplenium_scolopendrium_undulatum_group/thumbnail/51173252594_82e874318c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1c40a15fae69d92f06a62bfba2e3bc5548b5eab2bb18123eac2550bd9ee0606"
+      }
+    },
+    {
+      "id": 1043,
+      "common_name": "maidenhair spleenwort",
+      "scientific_name": [
+        "Asplenium trichomanes"
+      ],
+      "other_name": [],
+      "family": "Aspleniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "trichomanes",
+      "genus": "Asplenium",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1043_asplenium_trichomanes/og/51698793799_a69d99ba08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a314f525710f764272bf6deec5e50efaa7285b87ff73776056ba7096fa099214",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1043_asplenium_trichomanes/regular/51698793799_a69d99ba08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ad28e78090f489ec444be09571a41f071434f71ce1c7aca020bef9912bd65f7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1043_asplenium_trichomanes/medium/51698793799_a69d99ba08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d49b460f8c2b9b560e9710c1bdbb3bdc0266a2ea5182e710177842fd6d2f0af9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1043_asplenium_trichomanes/small/51698793799_a69d99ba08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01d610532beb185c49df6a7321db44b3ebff3014e5d5889490a5abc6d0d5ad25",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1043_asplenium_trichomanes/thumbnail/51698793799_a69d99ba08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=808fa62b067e06334664506fbd7cee9b71abd9e1a50824cc25e1563ad94edca7"
+      }
+    },
+    {
+      "id": 1044,
+      "common_name": "Italian aster",
+      "scientific_name": [
+        "Aster amellus 'Veilchenkönigin' VIOLET QUEEN"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Veilchenkönigin",
+      "variety": null,
+      "species_epithet": "amellus",
+      "genus": "Aster",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1044_aster_amellus_veilchenk%C3%B6nigin_violet_queen/og/herfstasters-aster-autumn-purple-garden-petals.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3057db29d32a6d21dd2601273ac7b37e29d3f5a45f9e2cc83320f6b06262352e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1044_aster_amellus_veilchenk%C3%B6nigin_violet_queen/regular/herfstasters-aster-autumn-purple-garden-petals.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0181c807bc2c6faa0f741a43ae1219d3b933612d9076e34fc12f084da9a57bfe",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1044_aster_amellus_veilchenk%C3%B6nigin_violet_queen/medium/herfstasters-aster-autumn-purple-garden-petals.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a49e94e5f012beb4509a11292732b0b297e7188e80f0e010071ed3279e196f13",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1044_aster_amellus_veilchenk%C3%B6nigin_violet_queen/small/herfstasters-aster-autumn-purple-garden-petals.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed08881ad33e653f2df809ad9b89e788fb80019a9cd500eb6c915c90506a1630",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1044_aster_amellus_veilchenk%C3%B6nigin_violet_queen/thumbnail/herfstasters-aster-autumn-purple-garden-petals.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e729dbb9fb01370c3a62c6c6270033ac26781dfdd3d0e8268ef2a56d1d4be7a4"
+      }
+    },
+    {
+      "id": 1045,
+      "common_name": "michaelmas daisy",
+      "scientific_name": [
+        "Aster 'Celeste'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Celeste",
+      "variety": null,
+      "species_epithet": "'Celeste'",
+      "genus": "Aster",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1045_aster_celeste/og/flowers-garden-petals-nature-aroma-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4894a46746ed60a261521168e60da2e49423dacf02daebc4eb896db19b2d10f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1045_aster_celeste/regular/flowers-garden-petals-nature-aroma-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06b9aaafdbc6e3874e97381fc0dad796e965c75a7ff9aad6fd7acd66c3397ebd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1045_aster_celeste/medium/flowers-garden-petals-nature-aroma-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1986053f683b5e07460c7f4d308eba2655d0e8d24a1edae467df977fc75818e2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1045_aster_celeste/small/flowers-garden-petals-nature-aroma-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9dc38c3c3bc23faae4283961ea85525d1e1d9bc8aab46d05254d0a2aacc1bf15",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1045_aster_celeste/thumbnail/flowers-garden-petals-nature-aroma-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbd2dcdac06c3e7b05a5728f3b680c3b56ea159aa4a032e62000b0fe7ae148c0"
+      }
+    },
+    {
+      "id": 1046,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster frikartii 'Flora's Delight'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Flora",
+      "variety": null,
+      "species_epithet": "frikartii",
+      "genus": "Aster",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1046_aster_frikartii_floras_delight/og/1536px-Asterales_-_Aster_C397_frikartii_-_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8744d50ddca8ddbd69b92e04af05e52175e0b6c481cd769d492d4431272541bb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1046_aster_frikartii_floras_delight/regular/1536px-Asterales_-_Aster_C397_frikartii_-_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aaa2249cccb2c2aa8a709c57e8d6091c69636c5068fba412c661ea8fcaf0111a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1046_aster_frikartii_floras_delight/medium/1536px-Asterales_-_Aster_C397_frikartii_-_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2288d3146440f1111e363d2d41c225557293b50b00d26051539938ee6b434df3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1046_aster_frikartii_floras_delight/small/1536px-Asterales_-_Aster_C397_frikartii_-_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43c165852d0fc8bf80334bbd42cc4a695e33d0e7202ac29f755bea8d5cf85e3f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1046_aster_frikartii_floras_delight/thumbnail/1536px-Asterales_-_Aster_C397_frikartii_-_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b227a6597d45fc999c0587d877932046eb3182a030d70e44dac58c3385053ba4"
+      }
+    },
+    {
+      "id": 1047,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster frikartii 'Jungfrau'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jungfrau",
+      "variety": null,
+      "species_epithet": "frikartii",
+      "genus": "Aster",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1047_aster_frikartii_jungfrau/og/52507829377_f521fff932_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c06aa1427816471219a86d04cfce48eb8fca5be6b817d2a731f0e3ee4bf61b4d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1047_aster_frikartii_jungfrau/regular/52507829377_f521fff932_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b645fc6027f983c44434073e17cc9a470369472dd434b3e41319b30eae25346",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1047_aster_frikartii_jungfrau/medium/52507829377_f521fff932_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1cc33ddaca0d0a2557a46fffcb219916a02d4afd29d4aa7711c8769a41192c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1047_aster_frikartii_jungfrau/small/52507829377_f521fff932_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa2339ff458482d3ab9cae5c1aa75c6b57f35465b54fe2bba7626a4c5ffbc3c1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1047_aster_frikartii_jungfrau/thumbnail/52507829377_f521fff932_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38912e91f8d1770969e1eb8f887bb565b2bd8b6d13a7bdca5510770e02784893"
+      }
+    },
+    {
+      "id": 1048,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster frikartii 'Monch'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Monch",
+      "variety": null,
+      "species_epithet": "frikartii",
+      "genus": "Aster",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1048_aster_frikartii_monch/og/30640639764_7f78bbdce6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0a91613d74eabbd2c51473b378b25d7d024307cde00ecdfbddad1172deec57d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1048_aster_frikartii_monch/regular/30640639764_7f78bbdce6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f66ae7cc0bd029de2002c410cd63a263e7ac882c135315b7610ca5d589ff8cd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1048_aster_frikartii_monch/medium/30640639764_7f78bbdce6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c455e782a2c2d03dc585bfc7aaad3dca179f617d9e3d5caf36b89fef7853bd6e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1048_aster_frikartii_monch/small/30640639764_7f78bbdce6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bffca8bea43b558867c152a0f4eedffd7693d35ea7d3e89b2b7150d3b5b7902",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1048_aster_frikartii_monch/thumbnail/30640639764_7f78bbdce6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51db508cdc10eadf98bd2a36a12bf53a9ceb8cc13f9d50f0b46f3a5567d024e9"
+      }
+    },
+    {
+      "id": 1049,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster frikartii 'Wunder von Stafa'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wunder von Stafa",
+      "variety": null,
+      "species_epithet": "frikartii",
+      "genus": "Aster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1049_aster_frikartii_wunder_von_stafa/og/52607416463_b69975d63a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=508a7b080c8688a0c4f58d9c35c6b0f9d46a0114032b904f3202f0d403309915",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1049_aster_frikartii_wunder_von_stafa/regular/52607416463_b69975d63a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=805d0676994f9a1a50c09a553df5f106e00cf324c2152727e4dac232cbf2d3d1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1049_aster_frikartii_wunder_von_stafa/medium/52607416463_b69975d63a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12befb924ce7149188573a2f38a3f1f98efe9621f171c3cee19858beee2948b0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1049_aster_frikartii_wunder_von_stafa/small/52607416463_b69975d63a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95d15fecbad4037901394cb4d437c507cb46f2e417dbfd53df09a3e2e63d3a3b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1049_aster_frikartii_wunder_von_stafa/thumbnail/52607416463_b69975d63a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91d4860451aa463a3d4b0bda9c58e28ee6cb2856797d34ac2bcb0bde80661fa9"
+      }
+    },
+    {
+      "id": 1050,
+      "common_name": "aster",
+      "scientific_name": [
+        "Aster 'Little Carlow'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Little Carlow",
+      "variety": null,
+      "species_epithet": "'Little",
+      "genus": "Aster",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1050_aster_little_carlow/og/49748669603_2bc9ccaa9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07efd98779d0776b3b637a75c8b6299be4d101241b022d4f3c0c20d17cf73d83",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1050_aster_little_carlow/regular/49748669603_2bc9ccaa9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e6e879da2daa4a60636c99b25c6d41756839cd9eb7e1f9a5ffe57b0d0a21981",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1050_aster_little_carlow/medium/49748669603_2bc9ccaa9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6ee2c97db8f64c16ccbc8d2e028332df1a86a11934bcbf65631352a78cb409b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1050_aster_little_carlow/small/49748669603_2bc9ccaa9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32ff9edbe43168a6d3cf7ca66dec4046f7627073f0da3b907c88c16c03cdf418",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1050_aster_little_carlow/thumbnail/49748669603_2bc9ccaa9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f5a9256bab23f36b44931e7363fa996348e9cb53691e583e54f742f1e0fe01c"
+      }
+    }
+  ],
+  "to": 1050,
+  "per_page": 30,
+  "current_page": 35,
+  "from": 1021,
+  "last_page": 337,
+  "total": 10102
+}

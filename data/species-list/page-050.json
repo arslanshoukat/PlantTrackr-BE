@@ -1,0 +1,760 @@
+{
+  "data": [
+    {
+      "id": 1471,
+      "common_name": "zebra plant",
+      "scientific_name": [
+        "Calathea zebrina"
+      ],
+      "other_name": [],
+      "family": "Marantaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "zebrina",
+      "genus": "Calathea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1471_calathea_zebrina/og/24798559861_0c6830ba26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1885e2bf985714bdaba097b8e6c3f18b1567a62103997476cfa8542878972df2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1471_calathea_zebrina/regular/24798559861_0c6830ba26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b059f6545626317001fa00f9d6b65c5961e594a4f82e01c3f8f94cd0f0b5b84",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1471_calathea_zebrina/medium/24798559861_0c6830ba26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1c51fe3c9cf82ff4c99e671959f5584a54d5fa031d5c3ee0e55826974c976b5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1471_calathea_zebrina/small/24798559861_0c6830ba26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13ab922bfe32e55d4bf61be5ee4abfe8573ee089f7c43e38c7edcac3b3cfa7d8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1471_calathea_zebrina/thumbnail/24798559861_0c6830ba26_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc6055a9e9da4e2a9e7f790bf11738dd0bbe203933bd0251ff9b83193040fc45"
+      }
+    },
+    {
+      "id": 1472,
+      "common_name": "slipper flower",
+      "scientific_name": [
+        "Calceolaria (Herbeohybrida Group)"
+      ],
+      "other_name": [
+        "pouch flower",
+        "lady's slipper"
+      ],
+      "family": "Calceolariaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(Herbeohybrida",
+      "genus": "Calceolaria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1472_calceolaria_herbeohybrida_group/og/2428017395_db5e093bd6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9124d775da480363f283b7103aa70b5d53e706346469e40a8ff8b6a34c2e6f9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1472_calceolaria_herbeohybrida_group/regular/2428017395_db5e093bd6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=364fb7b10512c4c812c625857a7449ba1e0d9b344063234434a19a53b2dda911",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1472_calceolaria_herbeohybrida_group/medium/2428017395_db5e093bd6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b4534e1b2d2daac4fd90350ad9887876f25f5c297a7abd2184fd7baff767980",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1472_calceolaria_herbeohybrida_group/small/2428017395_db5e093bd6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faa68baa2e492b121afce7583ac9dd73759d320401d5ffca6cdb40d8bf86325c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1472_calceolaria_herbeohybrida_group/thumbnail/2428017395_db5e093bd6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dcefb9f216598b9ed081682bf2025c20fd6eddf7caae2e6d9f719d0c3b583b0"
+      }
+    },
+    {
+      "id": 1473,
+      "common_name": "marigold",
+      "scientific_name": [
+        "Calendula officinalis"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Calendula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1473_calendula_officinalis/og/52278754303_ec74264930_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b639a2c3a41a177ffdddb9054a60d97af94dce32a02cea6b0deecef1054083a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1473_calendula_officinalis/regular/52278754303_ec74264930_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffa837a4d09dceb96b74daf54167f152e003e69fa61f28ac70d1eaadcdb961ce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1473_calendula_officinalis/medium/52278754303_ec74264930_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc86105b216eeaaae62c9e2e5d48e1691956ed77e22d224e5dcef5077736b421",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1473_calendula_officinalis/small/52278754303_ec74264930_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18a98bed7b68e666bbd9aa2c7400e68830230ab0fafd67f1352c4581d7fc0c7d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1473_calendula_officinalis/thumbnail/52278754303_ec74264930_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d96707577506952fab61787682447ffba750bfac79535447eaede0630923e17b"
+      }
+    },
+    {
+      "id": 1474,
+      "common_name": "million bells",
+      "scientific_name": [
+        "Calibrachoa (group)"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Calibrachoa",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1474_calibrachoa_group/og/flowers-nature-plant-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=557f9d4bd4665a64ebbf181975abdd5b0c4af2a857994398232aa6ed4fffc265",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1474_calibrachoa_group/regular/flowers-nature-plant-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8ef83635e2e480b5633769935d960390ea1eaf6983dc72234f753cf1def9145",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1474_calibrachoa_group/medium/flowers-nature-plant-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=487e69244390d04c812ac2e8e9d89e260d1fd3cbb29845b41221bcf933944ada",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1474_calibrachoa_group/small/flowers-nature-plant-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24e4b87782823f6da2d4d390070d64f84cbc4313f6e0539acf44ea745ef3ce4b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1474_calibrachoa_group/thumbnail/flowers-nature-plant-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=318a0be76e7e2267a0842c3642b403875b5b04b7cac91701b649daa69224ca88"
+      }
+    },
+    {
+      "id": 1475,
+      "common_name": "million bells",
+      "scientific_name": [
+        "Calibrachoa 'Sunbelkist' MILLION BELLS TERRA COTTA"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sunbelkist",
+      "variety": null,
+      "species_epithet": "'Sunbelkist'",
+      "genus": "Calibrachoa",
+      "default_image": null
+    },
+    {
+      "id": 1476,
+      "common_name": "water arum",
+      "scientific_name": [
+        "Calla palustris"
+      ],
+      "other_name": [
+        "Water Arum"
+      ],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "palustris",
+      "genus": "Calla",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1476_calla_palustris/og/52126915441_df34301803_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22206c8e97f145dbb1ea23f0474a96a709db173b50ec349c7f98cb29200e3f7f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1476_calla_palustris/regular/52126915441_df34301803_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a19a854a08b3f06ba5061f9f04f003a82ddbd614677433757139e2f57068b9bb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1476_calla_palustris/medium/52126915441_df34301803_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8368b499373eba91720b45577e01b2d9bf02a7e12029c824a231b7312d7ed032",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1476_calla_palustris/small/52126915441_df34301803_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0fc09e0a91275de1c4d8f2c18f73f8c14bd16f82ccb2297e73aaf3969ffb9c1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1476_calla_palustris/thumbnail/52126915441_df34301803_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=049cb4596f9a2975fd79a9420fda3444fa645cffbfa69fe2052c3e3b22cf6fe2"
+      }
+    },
+    {
+      "id": 1477,
+      "common_name": "powder puff tree",
+      "scientific_name": [
+        "Calliandra haematocephala"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "haematocephala",
+      "genus": "Calliandra",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1477_calliandra_haematocephala/og/52063600268_834ebc0538_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fcb15af189e56bc70c0812ebd1eddf944eaab63d584fb55717e29b58d571fe70",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1477_calliandra_haematocephala/regular/52063600268_834ebc0538_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8cd72857c27eb788d536ef302188a64831e952910ba13684ae3433aba385efe2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1477_calliandra_haematocephala/medium/52063600268_834ebc0538_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82b047642fb9e357a2843147ec3f73adf18695f4c2aef08964eec41b33913517",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1477_calliandra_haematocephala/small/52063600268_834ebc0538_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f804c8fb896aae7acba3bca8d772f621de741722026f58feaaa2c11e9201661",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1477_calliandra_haematocephala/thumbnail/52063600268_834ebc0538_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e8ee7b1f701944209a805d4e87382b3674d626e331730a15762db1ea3ddc5b8"
+      }
+    },
+    {
+      "id": 1478,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa americana"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americana",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1478_callicarpa_americana/og/51661452592_e28f0a0bbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dde9c1b3d754aecec8821e31e2f9da66a78fc52ef74011198af4593a1ba888a7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1478_callicarpa_americana/regular/51661452592_e28f0a0bbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fcaf8fa657f929ddc60cf189a95b1ced40e50159f04b114712d77ce320dfa7be",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1478_callicarpa_americana/medium/51661452592_e28f0a0bbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a1b3ffedf2049ea130d236ad4156b80aec490e847efa0a7d0aaa1bf1764be0c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1478_callicarpa_americana/small/51661452592_e28f0a0bbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=453617100398b3ae3caa871c30cb8b56a8276534f1159cce186f939c52f65a7d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1478_callicarpa_americana/thumbnail/51661452592_e28f0a0bbc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9eb6a77515ff1409bc66535179ae7c1487f8b9fefdf601772c50f34e6f72ea1d"
+      }
+    },
+    {
+      "id": 1479,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa bodinieri"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bodinieri",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1479_callicarpa_bodinieri/og/8083128825_496da137e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af1c207d04cc3ed35b90deaeea48055170e772bf0dd6157f000cbcafc18437fe",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1479_callicarpa_bodinieri/regular/8083128825_496da137e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4874762ac031b1c0371a9b441d6517f50e70c1ae4b66df90c56f4526d729ccdf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1479_callicarpa_bodinieri/medium/8083128825_496da137e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14c55513fb48c2d78b052fbc73968b7961fa5bb25de7923ff2eb0221fda950c0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1479_callicarpa_bodinieri/small/8083128825_496da137e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3484f47f8b1b07515bbb977ade5281d792f794a4e295ff94a0e2bdb2ea3caffa",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1479_callicarpa_bodinieri/thumbnail/8083128825_496da137e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8aa53eea6cff1003597d17dfb9e4f2115974539118c54845f2eb565bf30d9f5"
+      }
+    },
+    {
+      "id": 1480,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa bodinieri var. giraldii 'Profusion'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Profusion",
+      "variety": "var. giraldii ",
+      "species_epithet": "bodinieri",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1480_callicarpa_bodinieri_var_giraldii_profusion/og/2963617640_80e6793e1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f24132438214bdd9a7fd9d9834b1a42a0477f32942993ab89021f8b4e62eaf2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1480_callicarpa_bodinieri_var_giraldii_profusion/regular/2963617640_80e6793e1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70ef525032c4242a8ceb10b82166ad273ab07cadbadd8f2ca1c1823a59bddd5e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1480_callicarpa_bodinieri_var_giraldii_profusion/medium/2963617640_80e6793e1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74263b30b50c210f06d7936faf707cb9c1a68056a64bdfd015c66bc7176509a8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1480_callicarpa_bodinieri_var_giraldii_profusion/small/2963617640_80e6793e1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c427a806b45332bcb761805633b05210f1b275f9f3beb340ef8cad2a8d0d4a3b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1480_callicarpa_bodinieri_var_giraldii_profusion/thumbnail/2963617640_80e6793e1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54065d162ef2d2f69f38f700b905fb55e690ec5d0cde2ce25d613ed0b4fdbfcf"
+      }
+    },
+    {
+      "id": 1481,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa cathayana"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cathayana",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1481_callicarpa_cathayana/og/1365px-Callicarpa_cathayana_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48bbed13aa3acb784934df33d422a5f0c90b9b5b8cdc4d30bcedc4ad720d2e23",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1481_callicarpa_cathayana/regular/1365px-Callicarpa_cathayana_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4610d702062d6bca45ee604b2c96b8b4de5d37582ed7cecd15869e0c813a0273",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1481_callicarpa_cathayana/medium/1365px-Callicarpa_cathayana_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27aff6fba05134d455174685693b9684b32e96905e5b94287caf9347452b98be",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1481_callicarpa_cathayana/small/1365px-Callicarpa_cathayana_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e280e81ed0f417a882a1976d3d325dda8b962c583b9ac5751e6ea307af49cd57",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1481_callicarpa_cathayana/thumbnail/1365px-Callicarpa_cathayana_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03b1db08699741f081bd51359e2292e24e29df49342b6f883223ff1e5b4d0988"
+      }
+    },
+    {
+      "id": 1482,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa dichotoma"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dichotoma",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1482_callicarpa_dichotoma/og/22834639981_2124dc9f72_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20967b8c513e6ec0135773f584f4a0ef96cd912ec69f3af10251de0f0ecac221",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1482_callicarpa_dichotoma/regular/22834639981_2124dc9f72_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52c3ff6116199bbf0cfb5522c6629de83a21f251332ad901dd81180771f95996",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1482_callicarpa_dichotoma/medium/22834639981_2124dc9f72_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3150b8bd0c2543955ad6945066bb9be2509047070791affe000dbf8091c2f24",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1482_callicarpa_dichotoma/small/22834639981_2124dc9f72_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62e54ac52700e08bfda7a970575b7564c683bc50d8ddc03dc31df94159db22aa",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1482_callicarpa_dichotoma/thumbnail/22834639981_2124dc9f72_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7e74253bd75d86f318abcdd2b569f4370f695a276da33b38cb3ed9543a7a639f"
+      }
+    },
+    {
+      "id": 1483,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa dichotoma 'Early Amethyst'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Early Amethyst",
+      "variety": null,
+      "species_epithet": "dichotoma",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1483_callicarpa_dichotoma_early_amethyst/og/20886301236_3e808fee6f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ab640e5b23e510297c627c31b2dd58cdfb7fd81263e54b2153010c6575e5f9c"
+      }
+    },
+    {
+      "id": 1484,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa dichotoma f. albifructa"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dichotoma",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1484_callicarpa_dichotoma_f_albifructa/og/51527109061_94d2055471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66ab54db46ac530d0f5592cc448d73ab0379eeaff0a9dd65dd8ca74e097bfea1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1484_callicarpa_dichotoma_f_albifructa/regular/51527109061_94d2055471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=949e6651806fd040829c157603987da0e1be5c966923a19bbc46a8977533a007",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1484_callicarpa_dichotoma_f_albifructa/medium/51527109061_94d2055471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2d5a7f3fc6f52b52d1fe9a995434070079162f6bfbd926b561e4d98cc9c805e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1484_callicarpa_dichotoma_f_albifructa/small/51527109061_94d2055471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de49132f02b396a45b2b84ac4abd667c613dab4b736278c8900b374c7e9ab443",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1484_callicarpa_dichotoma_f_albifructa/thumbnail/51527109061_94d2055471_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ede7eaab9f58075dea25a7b124b5da0d546b943bcda4dc72e47193197e3c7ede"
+      }
+    },
+    {
+      "id": 1485,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa dichotoma f. albifructa 'Duet'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Duet",
+      "variety": null,
+      "species_epithet": "dichotoma",
+      "genus": "Callicarpa",
+      "default_image": null
+    },
+    {
+      "id": 1486,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa dichotoma 'Issai'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Issai",
+      "variety": null,
+      "species_epithet": "dichotoma",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1486_callicarpa_dichotoma_issai/og/21657444630_e0b677c2e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=617ebf53a0ee6b1ca832de815bf2f0a84b778b72d3e264811dbd5bcd9da1695f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1486_callicarpa_dichotoma_issai/regular/21657444630_e0b677c2e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db010a795f3e64bac78f217774c23068cfb57f1eb08e3ae9a2df25a6a8e51478",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1486_callicarpa_dichotoma_issai/medium/21657444630_e0b677c2e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1857927ccf797015092448211aa25032b5f17533f48f54b79d15d9918f8d55ab",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1486_callicarpa_dichotoma_issai/small/21657444630_e0b677c2e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d925a19deaf4d6baf3dfcbf682ea64200429d8b2c2767496af8afc38cc995689",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1486_callicarpa_dichotoma_issai/thumbnail/21657444630_e0b677c2e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d3efa6b8402c550271cf0986b9b32dce6eac72441ad2b6e571fcebe0a6262b2"
+      }
+    },
+    {
+      "id": 1487,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa dichotoma 'Shiji Murasaki' WINE SPRITZER"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Shiji Murasaki",
+      "variety": null,
+      "species_epithet": "dichotoma",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1487_callicarpa_dichotoma_shiji_murasaki_wine_spritzer/og/52312086886_59f835089c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c125462f7c389ba2ea1647cf837713e71b64aacb3193d2d51f369d7a0ff66a02",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1487_callicarpa_dichotoma_shiji_murasaki_wine_spritzer/regular/52312086886_59f835089c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=870594dc2d846c1b499574c395821ced87e33a3078a19323d535b4d8b5cd884f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1487_callicarpa_dichotoma_shiji_murasaki_wine_spritzer/medium/52312086886_59f835089c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=342cc0f0c685d88bc66a388d739e64f47bdbdbdf713cd7d37d9f924169729ac6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1487_callicarpa_dichotoma_shiji_murasaki_wine_spritzer/small/52312086886_59f835089c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f552f9b326d079d6369720c34c4ed59e6b670319780815b62749df72b1b84620",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1487_callicarpa_dichotoma_shiji_murasaki_wine_spritzer/thumbnail/52312086886_59f835089c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1084c49ce01662b60ebdbcd65c7ef9e443d35315a91acce67cdd1e3a0f5ace08"
+      }
+    },
+    {
+      "id": 1488,
+      "common_name": "Japanese beautyberry",
+      "scientific_name": [
+        "Callicarpa japonica"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1488_callicarpa_japonica/og/50519037076_6a78000b65_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=011b4ff4ec2023bec8da47128dfa6ce9249f31162cf75be70439577c9143d293",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1488_callicarpa_japonica/regular/50519037076_6a78000b65_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a30ae58d51d11a456a267b1d22784c39d7953e4721188d858a693049000f40c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1488_callicarpa_japonica/medium/50519037076_6a78000b65_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d1a20468033e1744a0584b5966ef206a87673b38ad2d941a0612967b739cb71",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1488_callicarpa_japonica/small/50519037076_6a78000b65_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96abe0ead5cc2559572673ed5906e3529a1cccfa27de1418c98efa0ffa670e58",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1488_callicarpa_japonica/thumbnail/50519037076_6a78000b65_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75acf3450326a19dd42615a9c5922ea72ba2aca03c88b067ccc2893ce765e798"
+      }
+    },
+    {
+      "id": 1489,
+      "common_name": "beautyberry",
+      "scientific_name": [
+        "Callicarpa japonica 'Heavy Berry'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Heavy Berry",
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1489_callicarpa_japonica_heavy_berry/og/50533974651_142f00f78a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6047ae8de6ed5cebd69d2401251a410274383cb25883e206d1f4c6476528383",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1489_callicarpa_japonica_heavy_berry/regular/50533974651_142f00f78a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f61d85188c0da098a527ebd5a9a983bb670ec5b690793bdfe3886d0422f2949",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1489_callicarpa_japonica_heavy_berry/medium/50533974651_142f00f78a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e46ad32be3e57ca9aae7f3a02286b78b49dbbc4e6424778f284f2f195cadf90b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1489_callicarpa_japonica_heavy_berry/small/50533974651_142f00f78a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3da1bd8746dbdebb1425683a76eb84517d61b4c5a0e2a3ddd6e0df52b8e44ed5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1489_callicarpa_japonica_heavy_berry/thumbnail/50533974651_142f00f78a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cb90b24cbcce125c21f7192b3f07d9a6f209ce9dba6a0c38061761263b961b3"
+      }
+    },
+    {
+      "id": 1490,
+      "common_name": "shikoku beautyberry",
+      "scientific_name": [
+        "Callicarpa shikokiana"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "shikokiana",
+      "genus": "Callicarpa",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1490_callicarpa_shikokiana/og/7985396230_5581715566_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87d28e30d6e55e1a90e533e174c8d031d755991a3e67ca50ff6e073dca9019a9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1490_callicarpa_shikokiana/regular/7985396230_5581715566_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d51868ea6ce33d4201b4574e9c4775bb57365e8e8dec5cf360f25a0e6f3cdae",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1490_callicarpa_shikokiana/medium/7985396230_5581715566_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c259fe2eb12a7ebd715c3e76106086fcb1dce16a7806a5d18d8555e39eab2db",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1490_callicarpa_shikokiana/small/7985396230_5581715566_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3e25b1948661fcd73c0592e4b282a2c25d25b32c6043af1f7a12565d73a4336",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1490_callicarpa_shikokiana/thumbnail/7985396230_5581715566_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b662feb86900d871dbd76aeb58e2ee7d39a4fad4d9f36b7cb8e1a8b577458276"
+      }
+    },
+    {
+      "id": 1491,
+      "common_name": "black wattle",
+      "scientific_name": [
+        "Callicoma serratifolia"
+      ],
+      "other_name": [],
+      "family": "Cunoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "serratifolia",
+      "genus": "Callicoma",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1491_callicoma_serratifolia/og/6075978469_129d324aef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e92dfe96d877509c7e10d1a219a2796db27e47aec7062c11c0d2c5d94a92ff2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1491_callicoma_serratifolia/regular/6075978469_129d324aef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9ec99bcf4c655556b457a99fbd71369ba696b96e044a8de8d61ee6eaba6937b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1491_callicoma_serratifolia/medium/6075978469_129d324aef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed4ddc9f17ff3a5271f5b2a0cc80721e300d9968f1f1829fca26f41e52821e64",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1491_callicoma_serratifolia/small/6075978469_129d324aef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1187435e48e98a6ecb7c018fd2d22e41262607cdaac996c122c4c5281d7be716",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1491_callicoma_serratifolia/thumbnail/6075978469_129d324aef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64cab567fb8c3022ae475c67c8078cecb794515a52c364c9821b06d15f5785ba"
+      }
+    },
+    {
+      "id": 1492,
+      "common_name": "prairie poppy mallow",
+      "scientific_name": [
+        "Callirhoe alcaeoides"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alcaeoides",
+      "genus": "Callirhoe",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1492_callirhoe_alcaeoides/og/2447818602_51b8d96c16_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d4781c915bbbca473f040a4f91068f7557fd06b983013ff8cd10327891004e8"
+      }
+    },
+    {
+      "id": 1493,
+      "common_name": "prairie poppy mallow",
+      "scientific_name": [
+        "Callirhoe alcaeoides 'Logan Calhoun'"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Logan Calhoun",
+      "variety": null,
+      "species_epithet": "alcaeoides",
+      "genus": "Callirhoe",
+      "default_image": null
+    },
+    {
+      "id": 1494,
+      "common_name": "Bush's poppy mallow",
+      "scientific_name": [
+        "Callirhoe bushii"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bushii",
+      "genus": "Callirhoe",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1494_callirhoe_bushii/og/2560px-Poppymallow_1331.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8efe57207cc6ed8b032e7f902a2c14828d52fb9696305627d8ed367aefac3158",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1494_callirhoe_bushii/regular/2560px-Poppymallow_1331.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c19226f036f490085ac2fb347cdfe744f29285bec95295c08edc043d3a5ea085",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1494_callirhoe_bushii/medium/2560px-Poppymallow_1331.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff8f4fa79391fa7cce9085333b7abfcff009342982c932d03a911d50cfa4de50",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1494_callirhoe_bushii/small/2560px-Poppymallow_1331.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20bc0c63c43226316a8ef2de1de69095b30b480dcce4a4007563b124678e033c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1494_callirhoe_bushii/thumbnail/2560px-Poppymallow_1331.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57915306c2a84366d9ff200f8042c761937bd7b2b57ff016ea43b4c4bbf52866"
+      }
+    },
+    {
+      "id": 1495,
+      "common_name": "fringed poppy mallow",
+      "scientific_name": [
+        "Callirhoe digitata"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "digitata",
+      "genus": "Callirhoe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1495_callirhoe_digitata/og/43006813335_4f259472cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3044f82157c8a9f8aac7e7fc5bcebcb42c558cee5cc10504a87b3434738cd5a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1495_callirhoe_digitata/regular/43006813335_4f259472cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa5b173c6660ea76fac837d2eb852a9bdd70bd7bc1c281ed06218f0570e61d82",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1495_callirhoe_digitata/medium/43006813335_4f259472cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d43301c9198bd943554dcb8d9248d31bfa668889e5816067efc2ed7e4fb795b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1495_callirhoe_digitata/small/43006813335_4f259472cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f5fec4e181ca09583ef25961f528503a59451101c1da6afa5c4c75996110536",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1495_callirhoe_digitata/thumbnail/43006813335_4f259472cb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14b963c5433edf447106c2bb55a7bc1e7534a21713a1e90c633202c122268932"
+      }
+    },
+    {
+      "id": 1496,
+      "common_name": "purple poppy mallow",
+      "scientific_name": [
+        "Callirhoe involucrata"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "involucrata",
+      "genus": "Callirhoe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1496_callirhoe_involucrata/og/20955754593_d8dc04c810_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4db3648f6ca12fbc1c6dec397f4e32adf461072e9b9e6fd04ed8baac6957ff52",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1496_callirhoe_involucrata/regular/20955754593_d8dc04c810_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5886f3b0968c62eb9eebd7b69dc1509f0d4b178b9402e2d840d3c6ea8d6d64b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1496_callirhoe_involucrata/medium/20955754593_d8dc04c810_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f32958d03e2df92f2e6dbf9a3afe9c01e4155ca41894dd13281cef52f22ea77",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1496_callirhoe_involucrata/small/20955754593_d8dc04c810_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2031fcad7c1967d2db223a56f679883eac1b9be1c0eb71abac992a3a439f726",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1496_callirhoe_involucrata/thumbnail/20955754593_d8dc04c810_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b8f413dedf91e2e6fdebe85bd8a7ba54746cee7e7a49085f1a8880e84ddbaf2"
+      }
+    },
+    {
+      "id": 1497,
+      "common_name": "clustered poppy mallow",
+      "scientific_name": [
+        "Callirhoe triangulata"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "triangulata",
+      "genus": "Callirhoe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1497_callirhoe_triangulata/og/19679462245_a9b827a99f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79cd7a65dc69039645f7879435e8f0adc8676b1dc2e1c2cb2d6d4d413294b305",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1497_callirhoe_triangulata/regular/19679462245_a9b827a99f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4519462f6eee07955892abeec621c5a5bc3e9c7fcae004ee0acb81dbf5ac7506",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1497_callirhoe_triangulata/medium/19679462245_a9b827a99f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=457124b2a36c15d06924e0ca7e68b15e11eac13b6ab9117848dcbd5225dca98c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1497_callirhoe_triangulata/small/19679462245_a9b827a99f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4f9f8f5dca4ddf82463af272af45e44eb434516b0bf3849243deeb1773ec644",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1497_callirhoe_triangulata/thumbnail/19679462245_a9b827a99f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21b42ea5fc064b5a4e45167484fed6eb8371199697c552b7993c19a61d5b6289"
+      }
+    },
+    {
+      "id": 1498,
+      "common_name": "bottlebrush bush",
+      "scientific_name": [
+        "Callistemon acuminatus"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "acuminatus",
+      "genus": "Callistemon",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1498_callistemon_acuminatus/og/2560px-Melaleuca_flammea_28leaves_and_flowers29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5a3b440fe8a0a1d4676d7a4744e7b667e961bd9504d5db30525809fcc6797de",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1498_callistemon_acuminatus/regular/2560px-Melaleuca_flammea_28leaves_and_flowers29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5f2453d977c23f164b0bdafc096d8247c59f2a3ab79272d7e55c89f3cfabd8f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1498_callistemon_acuminatus/medium/2560px-Melaleuca_flammea_28leaves_and_flowers29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13ac64be846771cf38e026b17f02cd705ca95f73c674934b2a8f267fb435b8b1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1498_callistemon_acuminatus/small/2560px-Melaleuca_flammea_28leaves_and_flowers29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d98db49991ce42b737e0093f80ef87934f5bd5ce0f38567858fcd2b28c2de444",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1498_callistemon_acuminatus/thumbnail/2560px-Melaleuca_flammea_28leaves_and_flowers29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70be526477f6b61d1ac50f522c55100b22371aca47059176d13ad79ee036cca4"
+      }
+    },
+    {
+      "id": 1499,
+      "common_name": "crimson bottlebrush",
+      "scientific_name": [
+        "Callistemon citrinus"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "citrinus",
+      "genus": "Callistemon",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1499_callistemon_citrinus/og/49024199786_85bea4772f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64d1df71799f8e3d6fbf7ad15b2bdf93df09c94cd8c8f7abfb2f552f90259578",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1499_callistemon_citrinus/regular/49024199786_85bea4772f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd0f4e833d0214d48a87ca92756475bc3274a8b11cc04b963f5174ad57c5590b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1499_callistemon_citrinus/medium/49024199786_85bea4772f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f035197a235c4b151dc5eb648c702d41bb59856ec4979183cbfdcdd8e06194c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1499_callistemon_citrinus/small/49024199786_85bea4772f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f30ebbd6bff247ad0413f11e47926b349851421b3125832b22f0c4753f24213",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1499_callistemon_citrinus/thumbnail/49024199786_85bea4772f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d944ed9eebbcead18f97d4a947f69db7852cd3ff1d1e1c5d8143ec9267e4a490"
+      }
+    },
+    {
+      "id": 1500,
+      "common_name": "lemon bottlebrush",
+      "scientific_name": [
+        "Callistemon pallidus"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pallidus",
+      "genus": "Callistemon",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1500_callistemon_pallidus/og/5455833449_010993bd69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c62baa235e42c8eb94ac2409d47195b10f3de8f0e47472254f8481124c4d9a96",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1500_callistemon_pallidus/regular/5455833449_010993bd69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64d043b0ce7760aa63324b85bf04904157ea18d1e2d3be9e6be83dfb8669757e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1500_callistemon_pallidus/medium/5455833449_010993bd69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=026c152480bdafae2fa0a59847b3da678ee712646794cbd7c484f38824ee7f37",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1500_callistemon_pallidus/small/5455833449_010993bd69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e5b39603beb485aafaa6b47e82b675cea4899b9a0d7b50352541fd3738653ef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1500_callistemon_pallidus/thumbnail/5455833449_010993bd69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c443212371009ca0740c39fdbcd48480e6db72478907d3f4de8bb47f9c3ab3a"
+      }
+    }
+  ],
+  "to": 1500,
+  "per_page": 30,
+  "current_page": 50,
+  "from": 1471,
+  "last_page": 337,
+  "total": 10102
+}

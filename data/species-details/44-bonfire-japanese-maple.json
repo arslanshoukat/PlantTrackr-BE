@@ -1,0 +1,122 @@
+{
+  "id": 44,
+  "common_name": "Bonfire Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Bonfire'"
+  ],
+  "other_name": [
+    "Seigai"
+  ],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Bonfire",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 10,
+      "max_value": 10,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "7",
+    "max": "7"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=44&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=44&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "leaves",
+      "color": [
+        "red-burgundy"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "red"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=44&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Bonfire Japanese Maple (Acer palmatum 'Bonfire') is an amazing variety of maple that stands out for its stunning display of blazing scarlet new growth throughout the growing season. The lime green foliage that emerges in spring is a lovely contrast against the fiery foliage that comes later. This is one tree everyone will admire and appreciate. Not only is it gorgeous, it is easy to care for and compact, making it a garden favorite. It can also be grown in containers and provides much needed color and interest in autumn. All of these unique qualities make the Bonfire Japanese Maple a truly special addition to any garden.",
+  "default_image": {
+    "license": 451,
+    "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/44_acer_palmatum_bonfire/og/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144155Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca34e4946d99ea5c7f06ea3e99d89d4ec9cbba2aaca15741597b2fb8d0fe16a0",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/44_acer_palmatum_bonfire/regular/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144155Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c26f289f0dd7ef8edb468705abf58bbd492c9668c8e3ef8041853e52c2073bc2",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/44_acer_palmatum_bonfire/medium/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144155Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe579115444a355ac0838a51ed340825d0821da990c6a390414ae691e8bebb15",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/44_acer_palmatum_bonfire/small/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144155Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=972fdef268c11e10c3d605850fc280be02cc0d16ebf1114a66d8b1629689f5e8",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/44_acer_palmatum_bonfire/thumbnail/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144155Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4112006613f9baca2e76b016c4aa4bd47bcb5448d0da56e4700635bd51448da"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

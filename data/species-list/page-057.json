@@ -1,0 +1,786 @@
+{
+  "data": [
+    {
+      "id": 1681,
+      "common_name": "common hornbeam",
+      "scientific_name": [
+        "Carpinus betulus 'Columnaris Nana'"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Columnaris Nana",
+      "variety": null,
+      "species_epithet": "betulus",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1681_carpinus_betulus_columnaris_nana/og/51874473616_ed686d6be8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecd995fb65340f7b33f6b0029bd6784f2d5292f074a3e3f1027b6d5c61150227",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1681_carpinus_betulus_columnaris_nana/regular/51874473616_ed686d6be8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcb6522bf8c369f05bf7f3743decbc76445d07e25fc712f67e53a10ed6d53623",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1681_carpinus_betulus_columnaris_nana/medium/51874473616_ed686d6be8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8af4e3ec73715850f9bc42d82815ff004915995c3485338409d397d4bc095904",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1681_carpinus_betulus_columnaris_nana/small/51874473616_ed686d6be8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94dcb50a9e6f85477d5a1ce06c68c2d5d271e521aef8c2d40be9658faee683af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1681_carpinus_betulus_columnaris_nana/thumbnail/51874473616_ed686d6be8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f0c2c491dea3c281a0e52eed3da28e4458f757edd22e2806f00d24aeb0ee267"
+      }
+    },
+    {
+      "id": 1682,
+      "common_name": "American hornbeam",
+      "scientific_name": [
+        "Carpinus caroliniana"
+      ],
+      "other_name": [
+        "Blue Beech",
+        "Water Beech",
+        "Ironwood",
+        "Musclewood",
+        "Water Beech",
+        "Ironwood",
+        "Musclewood"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "caroliniana",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1682_carpinus_caroliniana/og/30764165451_028cd12a07_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3dbeae6228e0b146268c7f345d069dfb5c0e9d7fc1bf7fe3b445ef6ecbf85e69",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1682_carpinus_caroliniana/regular/30764165451_028cd12a07_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=837d4a7879045015bd51a558a7e55e1e51b2d425e5899eec579cf145f11e66b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1682_carpinus_caroliniana/medium/30764165451_028cd12a07_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac679ac98f0751013ff38190663acd2dd95c26a65096eef393c9c5e4fe156820",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1682_carpinus_caroliniana/small/30764165451_028cd12a07_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dddb351914c6960d20bb8507e2d2b598328fe6f7f065490a28d01b302a63096f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1682_carpinus_caroliniana/thumbnail/30764165451_028cd12a07_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70992343fcd897b46387871df6edbb64c9a56a70429079096e55c810173783c2"
+      }
+    },
+    {
+      "id": 1683,
+      "common_name": "hornbeam",
+      "scientific_name": [
+        "Carpinus cordata"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cordata",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1683_carpinus_cordata/og/1365px-Carpinus_cordata_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fc103734f961ed86873c5e009bee696b9e25e9828acb7971e2ee88cfd9f318b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1683_carpinus_cordata/regular/1365px-Carpinus_cordata_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccce65320d441681062a72e2520bebc5e2d6113d2a7951f442f5b08e6a9f6778",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1683_carpinus_cordata/medium/1365px-Carpinus_cordata_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b48f0c3d09487b256595cbb5d73df1754a2fec284abbed0c7265522109c1a51e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1683_carpinus_cordata/small/1365px-Carpinus_cordata_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=654fc0174c5e7b46a3a2dab6e40eb1c2ac0bc624ec2546715568eb440e9c2b72",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1683_carpinus_cordata/thumbnail/1365px-Carpinus_cordata_04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7c255888fe290579cd3d2bb1ab808e37ca2d09b4e4608ec80c115addeedc0b2"
+      }
+    },
+    {
+      "id": 1684,
+      "common_name": "oriental hornbeam",
+      "scientific_name": [
+        "Carpinus orientalis"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "orientalis",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1684_carpinus_orientalis/og/2527px-Carpinus_orientalis_multi-stemmed.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc384263b8185a28b8f8890b769df1103e6fb072ac9a6465a49b595d3278ffda",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1684_carpinus_orientalis/regular/2527px-Carpinus_orientalis_multi-stemmed.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f81a7ef3e327c1178ae946d941958346228bd4805388d2dc81873f5b0826a41",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1684_carpinus_orientalis/medium/2527px-Carpinus_orientalis_multi-stemmed.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c9dbac85883cb094e616b79051221c15171ebdcc13a0472f18b148e5b657fbb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1684_carpinus_orientalis/small/2527px-Carpinus_orientalis_multi-stemmed.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fad900ffa7c682b741a49bc9abd0c8bbe9abf5ea6a3bfcc81aa43b6cc9b4d73e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1684_carpinus_orientalis/thumbnail/2527px-Carpinus_orientalis_multi-stemmed.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47f666fbee9e5f831c768d062f635ac9d79b2b6e03d1e2aabc7e3e245321a98a"
+      }
+    },
+    {
+      "id": 1685,
+      "common_name": "bitternut hickory",
+      "scientific_name": [
+        "Carya cordiformis"
+      ],
+      "other_name": [
+        "Swamp Hickory",
+        "Pignut",
+        "Pignut"
+      ],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cordiformis",
+      "genus": "Carya",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1685_carya_cordiformis/og/35706708956_7827e0db18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0239a42440c4b01cfa709e92c392b4e93d28e7dfd21d87347adf0fb5d3b7020",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1685_carya_cordiformis/regular/35706708956_7827e0db18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c248e53a01ed1b5a5ab4a24b44fdbf5ce03c4addec5438f0462fb30add31aa1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1685_carya_cordiformis/medium/35706708956_7827e0db18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=013f4239c5117b2f850c88b05df4b3d36e47c49108c028b5933dd923643ad3fd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1685_carya_cordiformis/small/35706708956_7827e0db18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9382d6e812de55c60c0225decf71b0b29cb18c9a7bfb0e75fc589feffd03588b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1685_carya_cordiformis/thumbnail/35706708956_7827e0db18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6eedce5cedddaac8d18c7d43ce570e6b0be5d7d55a6960b9853fe48d201cf99"
+      }
+    },
+    {
+      "id": 1686,
+      "common_name": "pignut",
+      "scientific_name": [
+        "Carya glabra"
+      ],
+      "other_name": [
+        "Black Hickory",
+        "Broom Hickory",
+        "Smoothbark Hickory",
+        "Sweet Pignut Hickory",
+        "False Shagbark Hickory"
+      ],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glabra",
+      "genus": "Carya",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1686_carya_glabra/og/52367535256_a4a2c600a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=200992e1961f37f6f0cfdc02bd1f68c880bb9ce646d5e806da0196f7bafeaac6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1686_carya_glabra/regular/52367535256_a4a2c600a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b811f4933390fa41f729d12b5c1b63ac7cd0491cf4a3b5be61e38d265b067c9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1686_carya_glabra/medium/52367535256_a4a2c600a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=251e097d968c3711512b7bbb613612a9281836f7d1b151e316bd534d50ab972c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1686_carya_glabra/small/52367535256_a4a2c600a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e822c6e38e7b0e26d2695582d009b6eeda0f5af99a55e4e8a6187e345c286ebd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1686_carya_glabra/thumbnail/52367535256_a4a2c600a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef15ce11d3f3b856a2c9b542f8d301a32ec64b3ae2a686c286a3efbc4c20d06f"
+      }
+    },
+    {
+      "id": 1687,
+      "common_name": "hardy pecan",
+      "scientific_name": [
+        "Carya illinoinensis"
+      ],
+      "other_name": [],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "illinoinensis",
+      "genus": "Carya",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1687_carya_illinoinensis/og/51708881782_0c05c83815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cce2412b64830efa12a32faa898b7b07efeb1c9142eb5c3aa129a3e7873491f5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1687_carya_illinoinensis/regular/51708881782_0c05c83815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7d4b54f8bcb62229a5d90f85bbf05d6c7f7f5510ba86eec4778ba581e6e7c5c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1687_carya_illinoinensis/medium/51708881782_0c05c83815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7115d2c30144554e599e895a60e0788f2e5a26860ac91d725f65c42a6b3898f5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1687_carya_illinoinensis/small/51708881782_0c05c83815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abcc33441c598450c242bf794e5e042be8f51cd89735433308ade7bbafee05d6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1687_carya_illinoinensis/thumbnail/51708881782_0c05c83815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccbb9e0e7ed4a2737906a48e251442f68ba42303bea8e5052b173211df6c50cf"
+      }
+    },
+    {
+      "id": 1688,
+      "common_name": "hardy pecan",
+      "scientific_name": [
+        "Carya illinoinensis 'Montgomery'"
+      ],
+      "other_name": [],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Montgomery",
+      "variety": null,
+      "species_epithet": "illinoinensis",
+      "genus": "Carya",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1688_carya_illinoinensis_montgomery/og/Carya_illinoinensis_foliagenuts1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a32c557d7da55a5b6f5206c1f49c882333750ae139043ca9d10512eb05fd5981",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1688_carya_illinoinensis_montgomery/regular/Carya_illinoinensis_foliagenuts1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=104c6403f25e206bae95d6906eff22d73d7f08f8bc790b1008f979d319d74794",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1688_carya_illinoinensis_montgomery/medium/Carya_illinoinensis_foliagenuts1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95b472c7b2cfb866493ace63ea992fe62c5afc37e147686ef9f37b8f6f3876a9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1688_carya_illinoinensis_montgomery/small/Carya_illinoinensis_foliagenuts1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=183634f97122e5491d59f1cf37b1f19297935e4fe437cad91cc45c1e84d762ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1688_carya_illinoinensis_montgomery/thumbnail/Carya_illinoinensis_foliagenuts1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ac19dc3b92a6ef10c1978e2d4e6ddb54b9bb299bde763a1ccd1c97899f90c10"
+      }
+    },
+    {
+      "id": 1689,
+      "common_name": "shellbark hickory",
+      "scientific_name": [
+        "Carya laciniosa"
+      ],
+      "other_name": [
+        "Kingnut Hickory",
+        "Bigleaf",
+        "Bottom Shellbark",
+        "Big Shagbark Hickory",
+        "Big Shellbark Hickory"
+      ],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "laciniosa",
+      "genus": "Carya",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1689_carya_laciniosa/og/35359612770_43b6e0bd1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d2f2ed79e40b16fc14eed66f81cabd160bcdcd321ac07b6337fad68de4e6457",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1689_carya_laciniosa/regular/35359612770_43b6e0bd1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32fd0e48bb2465f9ec3d2503adb61cbbff6a93b1ab2cb562f9903b67b16f017d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1689_carya_laciniosa/medium/35359612770_43b6e0bd1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64e7616554a2631bc4b07426fb5e27320bdb255b70537d3c3b271245d5fa4456",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1689_carya_laciniosa/small/35359612770_43b6e0bd1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a808545e48cf222b869b9a1d7e226eed8c4033f868ff66539ae54e12ffdda1bc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1689_carya_laciniosa/thumbnail/35359612770_43b6e0bd1e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4aaf8cb4c3030765f6c82a01cd609756ed37937efc6d2b07e6dd3857c25509b4"
+      }
+    },
+    {
+      "id": 1690,
+      "common_name": "hickory",
+      "scientific_name": [
+        "Carya laneyi"
+      ],
+      "other_name": [],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "laneyi",
+      "genus": "Carya",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1690_carya_laneyi/og/52637828200_ab9d23d9a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=742c76d0c6f5771370dffbca68ab3a0a8d27a9d203e977b824ec1ec060b765fa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1690_carya_laneyi/regular/52637828200_ab9d23d9a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5da34b44e1118c6528c8b91fa15fafea495a79ccdb0bc89d4dacced257c23b2a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1690_carya_laneyi/medium/52637828200_ab9d23d9a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b454b368a7a095ca4f83a6a5334290720e8db3ceb80ffce444b614082f54cb00",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1690_carya_laneyi/small/52637828200_ab9d23d9a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd6a1ce7ed7260bc4905a0ac0cf02bd5b0769c7c5420d3569d6a926db51e21dc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1690_carya_laneyi/thumbnail/52637828200_ab9d23d9a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c38c543e4ac795d136870c539cf195dad483db3c5d88f8c8927756917c12db5b"
+      }
+    },
+    {
+      "id": 1691,
+      "common_name": "shagbark hickory",
+      "scientific_name": [
+        "Carya ovata"
+      ],
+      "other_name": [
+        "Upland Hickory",
+        "Scalybark Hickory",
+        "Scalybark Hickory"
+      ],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ovata",
+      "genus": "Carya",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1691_carya_ovata/og/9062760925_26a70e37b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=655e8ac3204c5b573b21f9bb11bedcf37113eb73a6c145c5211c5303e9090a6f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1691_carya_ovata/regular/9062760925_26a70e37b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dda29e9b8d4725f46d6d069fa58a8e182d6dedb1ffd427495cea07117a031eff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1691_carya_ovata/medium/9062760925_26a70e37b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88cf802ba11895268f59a4e16d1e80e3734acd960ca589fccb99ccae64783fca",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1691_carya_ovata/small/9062760925_26a70e37b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b88bf7c6022a843f30be7f4181839114a3412945c12bff1979c5db42250296f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1691_carya_ovata/thumbnail/9062760925_26a70e37b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dabd3e26542024b652e1c7407f0f5ccbd1373ab328977ff96dc77099a25aa109"
+      }
+    },
+    {
+      "id": 1692,
+      "common_name": "mockernut",
+      "scientific_name": [
+        "Carya tomentosa"
+      ],
+      "other_name": [],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tomentosa",
+      "genus": "Carya",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1692_carya_tomentosa/og/52487088885_5bec97cef5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abd16d0dbac4f17e7925cce046c386ba4cf70b7cb519e91914f7506bb5c1b3bd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1692_carya_tomentosa/regular/52487088885_5bec97cef5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13675e9390f85eba34ddc06f21d7e196c0c0f85934dfcdf586d0d517afd25694",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1692_carya_tomentosa/medium/52487088885_5bec97cef5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65b66eff4217a8573f8e0ab0b1b524060436a93ee56d0f188d5d405b00097485",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1692_carya_tomentosa/small/52487088885_5bec97cef5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40d244946335a635ec6d5ddbd5d7fb25ce4433ee87d5e4019cb6915192f1ba2f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1692_carya_tomentosa/thumbnail/52487088885_5bec97cef5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a33dcabbb2fb65e1d89d838ee1b4408d2780d40905fd2512ff2315aef9d34b8"
+      }
+    },
+    {
+      "id": 1693,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Arthur Simmonds'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arthur Simmonds",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1693_caryopteris_clandonensis_arthur_simmonds/og/2560px-Caryopteris_x_clandonensis_Dark_Knight_8zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8dda62edd844dfc46e70a6610c9487a049ee841d1614ace087f7993189c86395",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1693_caryopteris_clandonensis_arthur_simmonds/regular/2560px-Caryopteris_x_clandonensis_Dark_Knight_8zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59e7c8751c3abe5ab10d526e7d428aabff3fbf795e07180ead15225748108532",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1693_caryopteris_clandonensis_arthur_simmonds/medium/2560px-Caryopteris_x_clandonensis_Dark_Knight_8zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f5d35f55c36b47a7ade7b26ee64d0deb932589ae2fc1c3b3edf82aad834fade",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1693_caryopteris_clandonensis_arthur_simmonds/small/2560px-Caryopteris_x_clandonensis_Dark_Knight_8zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e59dd0ae40c9b3f91149ece8be181be4a8fb236b832624d62a68f4d48e61385",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1693_caryopteris_clandonensis_arthur_simmonds/thumbnail/2560px-Caryopteris_x_clandonensis_Dark_Knight_8zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d169824ab8e1d791f723c6faf487d98d8313a65b454ca1222b7a5679355a6394"
+      }
+    },
+    {
+      "id": 1694,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Blauer Splatz' SAPPHIRE SURF"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blauer Splatz",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1694_caryopteris_clandonensis_blauer_splatz_sapphire_surf/og/52320192489_00b1a18ea3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fdd6cab7d87a957240a62d4a611655c79eef9d4c37450f01dbf7b71e23b01df"
+      }
+    },
+    {
+      "id": 1695,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Blue Mist'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Mist",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1695_caryopteris_clandonensis_blue_mist/og/1556566827_717e744688_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22ee3e22846115ffa65cdfcd92bb3f1a362b9d7a95f1895c123364e5f0ba6cf7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1695_caryopteris_clandonensis_blue_mist/regular/1556566827_717e744688_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c74c0d2eb06178d75f323f9bd07a19a58f606e0dc4e960637c20a0588b22359",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1695_caryopteris_clandonensis_blue_mist/medium/1556566827_717e744688_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2449d620ce0086ce5cbc18576e0acf83b73bf88dda4e90ac21a5fa3c9fecb1f2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1695_caryopteris_clandonensis_blue_mist/small/1556566827_717e744688_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e127cb57d3564bb42aceec08e7b8c17120da7a59157f22f47475eaf0c6156df6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1695_caryopteris_clandonensis_blue_mist/thumbnail/1556566827_717e744688_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fae684c957dec1d306e442839379d67e4fd401458801cf3cded5aabc44438a24"
+      }
+    },
+    {
+      "id": 1696,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Dark Knight'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dark Knight",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1696_caryopteris_clandonensis_dark_knight/og/9731211607_aa918c69a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09fd11836564f729232f5b093b4fe5c7466bf9360522d2417e56077c22e71213",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1696_caryopteris_clandonensis_dark_knight/regular/9731211607_aa918c69a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bdd5f897fdf46e43150c163b1122317b596f1424114bac4c6b060ca159663fee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1696_caryopteris_clandonensis_dark_knight/medium/9731211607_aa918c69a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e00656ccc49e8300bb5e34fe8faa9af3796f58ad30a09723f187c8e2013e47b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1696_caryopteris_clandonensis_dark_knight/small/9731211607_aa918c69a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48566eb78f4781ebd58adc80fd91d3dd715b2b6fe872f50f1dca75f8d2d746cb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1696_caryopteris_clandonensis_dark_knight/thumbnail/9731211607_aa918c69a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0c7b22272330bd69d877e06ca0c9f81064886e990aca1bb7e7c1cc8a7e443f8"
+      }
+    },
+    {
+      "id": 1697,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Heavenly Blue'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Heavenly Blue",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1697_caryopteris_clandonensis_heavenly_blue/og/52347781641_41591bf851_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e73210541eae4e2730f5baf45dada72997e05afdb4d9c5bdc92a4c310c07f924"
+      }
+    },
+    {
+      "id": 1698,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Inoveris' GRAND BLEU"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Inoveris",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1698_caryopteris_clandonensis_inoveris_grand_bleu/og/26447159909_53dfb81c04_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=970080a5d5b1bf503e4ed46121546a16821fafa17cbaeaf5517b38104b3a84ee"
+      }
+    },
+    {
+      "id": 1699,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Lissilv' STERLING SILVER"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lissilv",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1699_caryopteris_clandonensis_lissilv_sterling_silver/og/49a3fbc6e0fdb34f572eac93a5bd9b171a74df48.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f8a32ea10a0c59107b667f861b3417578132c6ce8ddff73d1b57fb1f75ecaba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1699_caryopteris_clandonensis_lissilv_sterling_silver/regular/49a3fbc6e0fdb34f572eac93a5bd9b171a74df48.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe70a7e1bd438bb830cde9daa884771eddbb45fcd34d3ca4020de6e9072deb16",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1699_caryopteris_clandonensis_lissilv_sterling_silver/medium/49a3fbc6e0fdb34f572eac93a5bd9b171a74df48.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcc2d657629011d89ecd69d5e7bcbe4b7fa1283c0e2bf4b7e4e536f0cb3d583f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1699_caryopteris_clandonensis_lissilv_sterling_silver/small/49a3fbc6e0fdb34f572eac93a5bd9b171a74df48.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c77a591bf6778939465dd2d72649310b6fbec60ca242320d42ee5596e9f89c6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1699_caryopteris_clandonensis_lissilv_sterling_silver/thumbnail/49a3fbc6e0fdb34f572eac93a5bd9b171a74df48.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4d386d3847cba8988c2a6ef01878d8775ba55693be63dc57c30cb0528715b75"
+      }
+    },
+    {
+      "id": 1700,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Longwood Blue'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Longwood Blue",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1700_caryopteris_clandonensis_longwood_blue/og/bart-flower-blue-garden-ornamental-shrub-verbena-plant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6e3b402ead461bb8c2c958c28e16aed6ba13ee84b9c97bfc52ad57723836218",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1700_caryopteris_clandonensis_longwood_blue/regular/bart-flower-blue-garden-ornamental-shrub-verbena-plant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ee2d38be2c56be951e8db77ed25dcd1e54879c0f5776d997eddd9f7519ed16b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1700_caryopteris_clandonensis_longwood_blue/medium/bart-flower-blue-garden-ornamental-shrub-verbena-plant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91e00fff5693e0ac717de5c1651bc6f0114df1fc8dc190ca698dd386fb0a1dba",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1700_caryopteris_clandonensis_longwood_blue/small/bart-flower-blue-garden-ornamental-shrub-verbena-plant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=156fe468267de41e0e044308e28e3a0d482f32e9001d2027b823a4791735ac9b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1700_caryopteris_clandonensis_longwood_blue/thumbnail/bart-flower-blue-garden-ornamental-shrub-verbena-plant.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16479487aa301d1ba6752645a89148779117afdba03a8eeb412195ff14203f5f"
+      }
+    },
+    {
+      "id": 1701,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Summer Sorbet'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summer Sorbet",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1701_caryopteris_clandonensis_summer_sorbet/og/2560px-Caryopteris_clandonensis_Summer_Sorbet_2018-09-14_0460.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=134e7b30bfeac63110c9bb85e502d03ca6dfc4cd887f91ccc1b7ba67de3fe746",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1701_caryopteris_clandonensis_summer_sorbet/regular/2560px-Caryopteris_clandonensis_Summer_Sorbet_2018-09-14_0460.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02283757f81ad341225099e3d5d0dfed40d7faa99ef2f5d7077ac453eb7d96c3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1701_caryopteris_clandonensis_summer_sorbet/medium/2560px-Caryopteris_clandonensis_Summer_Sorbet_2018-09-14_0460.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c77aa9feafd0f74b2686d00565a9f51fb864918661daea284cf2cc7ecee7756e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1701_caryopteris_clandonensis_summer_sorbet/small/2560px-Caryopteris_clandonensis_Summer_Sorbet_2018-09-14_0460.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53bc7716efee4ab4ac1108dce45b5f079a3310afbb3c92905a575898d53aebfe",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1701_caryopteris_clandonensis_summer_sorbet/thumbnail/2560px-Caryopteris_clandonensis_Summer_Sorbet_2018-09-14_0460.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c13d5b32b683da68546a855e2ae2fb9e4769ed391f21430a075aa44967418729"
+      }
+    },
+    {
+      "id": 1702,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris clandonensis 'Worcester Gold'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Worcester Gold",
+      "variety": null,
+      "species_epithet": "clandonensis",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1702_caryopteris_clandonensis_worcester_gold/og/2560px-Caryopteris_x_clandonensis_Worcester_Gold_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1a4640a7be19b455ffa98c7d213d71ecc261058dd4020660101d724a160bb30",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1702_caryopteris_clandonensis_worcester_gold/regular/2560px-Caryopteris_x_clandonensis_Worcester_Gold_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07aba02460cbc601c76759db514596134220922fd5a09f2c04abdce405afc9c5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1702_caryopteris_clandonensis_worcester_gold/medium/2560px-Caryopteris_x_clandonensis_Worcester_Gold_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7995b0ca05c72e62df61b891860efbecdb54b8c793a528273fa0cdadc5ad646c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1702_caryopteris_clandonensis_worcester_gold/small/2560px-Caryopteris_x_clandonensis_Worcester_Gold_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0b4e7d1ccb7a088743b749e63a8ed1ad2a9408367c7df819d422f009d45ab4a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1702_caryopteris_clandonensis_worcester_gold/thumbnail/2560px-Caryopteris_x_clandonensis_Worcester_Gold_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5c4aca2ce2a1ec1bb324d1cb84dc1165aed2eaaf63c0a350cb0a7bb120a9f64"
+      }
+    },
+    {
+      "id": 1703,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris incana 'Blue Myth'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Myth",
+      "variety": null,
+      "species_epithet": "incana",
+      "genus": "Caryopteris",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1703_caryopteris_incana_blue_myth/og/52347781641_41591bf851_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e0d5d6166bcc55de367325ec13073e0133a756fae0b171b575596c2a31dee26"
+      }
+    },
+    {
+      "id": 1704,
+      "common_name": "bluebeard",
+      "scientific_name": [
+        "Caryopteris incana 'DCARBEYBAR' BEYOND PINK'D"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "DCARBEYBAR",
+      "variety": null,
+      "species_epithet": "incana",
+      "genus": "Caryopteris",
+      "default_image": null
+    },
+    {
+      "id": 1705,
+      "common_name": "wishing tree",
+      "scientific_name": [
+        "Cassia bakeriana"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bakeriana",
+      "genus": "Cassia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1705_cassia_bakeriana/og/50013535496_091986a639_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5b9c5d4e211eedb2fc9f09fa9185b5aaa9cbd124fa07acc045507053ee4025e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1705_cassia_bakeriana/regular/50013535496_091986a639_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8c432e40d5c58baac178921426bf79d14acb8b93b8735a48131c2cc0d433837",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1705_cassia_bakeriana/medium/50013535496_091986a639_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f33fa40286d9ca31fa785717a16fee077dee96af125d9d1fe2db7913de62bd56",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1705_cassia_bakeriana/small/50013535496_091986a639_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82dc8b07506d6436a124bc84ea166c92436d4fa73ddfaa673deff0c3829225c6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1705_cassia_bakeriana/thumbnail/50013535496_091986a639_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43f434bbe5ab0af824ca7c09204faa05ace50d7d6a5aeefb45a57bfdc312fdfe"
+      }
+    },
+    {
+      "id": 1706,
+      "common_name": "pink shower",
+      "scientific_name": [
+        "Cassia grandis"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "grandis",
+      "genus": "Cassia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1706_cassia_grandis/og/40347833374_d5e4e8c241_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ea08fa0829bb9c995fb5218777dc3d5a3c1cec5ed6867504f71937bacc4806d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1706_cassia_grandis/regular/40347833374_d5e4e8c241_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ecaec34547947d81bb2db5a40f811ca7e3bf532b6639ce948eef1b23478638e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1706_cassia_grandis/medium/40347833374_d5e4e8c241_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66ec2393032d62cdd32d75dd86c122488267944adde04068239353a88e857cd6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1706_cassia_grandis/small/40347833374_d5e4e8c241_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=077947a4e44ee78092cc599e523847a04e61a1b32af0e155a8e64fee96d42068",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1706_cassia_grandis/thumbnail/40347833374_d5e4e8c241_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=477d6152412d1ab6a535fc10d45135269a73b916fc00c619413b36219e2a7773"
+      }
+    },
+    {
+      "id": 1707,
+      "common_name": "pink shower",
+      "scientific_name": [
+        "Cassia nealiae 'Queen's Hospital White'"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Queen",
+      "variety": null,
+      "species_epithet": "nealiae",
+      "genus": "Cassia",
+      "default_image": null
+    },
+    {
+      "id": 1708,
+      "common_name": "cassiope",
+      "scientific_name": [
+        "Cassiope 'Randle Cooke'"
+      ],
+      "other_name": [],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Randle Cooke",
+      "variety": null,
+      "species_epithet": "'Randle",
+      "genus": "Cassiope",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1708_cassiope_randle_cooke/og/51653085164_3d9d2cbe8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a9565f1181ce63c6da29f2aa4b058ce138233aba14bc2277b5e0715cfc8ea51",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1708_cassiope_randle_cooke/regular/51653085164_3d9d2cbe8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5f606938704c683383bdabb002aa65a31d0ac144e53455ab3026384960760e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1708_cassiope_randle_cooke/medium/51653085164_3d9d2cbe8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba49062300020ef5f7a928426cf89badce8495eefe25b0829cde94118b14070d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1708_cassiope_randle_cooke/small/51653085164_3d9d2cbe8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b8aa3083e4a092bc4efdea6aa494a0314f7e2a8225e791f1e6478849675e6d2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1708_cassiope_randle_cooke/thumbnail/51653085164_3d9d2cbe8a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d368c136785e8ac5b50a3c1fb5d92928224b2c36db1807b4c3143e7117ef6ec1"
+      }
+    },
+    {
+      "id": 1709,
+      "common_name": "Japanese chestnut",
+      "scientific_name": [
+        "Castanea crenata"
+      ],
+      "other_name": [],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "crenata",
+      "genus": "Castanea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1709_castanea_crenata/og/23010217995_178aa8aabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7f46b7a4e231bb1464200baaafc88c3d343ba6d8ec11235537a6cdce8ef3461",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1709_castanea_crenata/regular/23010217995_178aa8aabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9d9b94d798e9f43477e2cb11e86bafb07a92b33f286ae8279cc3661bdcc7b6d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1709_castanea_crenata/medium/23010217995_178aa8aabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47fe8bb2a08d1736bd725e68c7781e2edab53c120c3cf643ade0171dccc6a4e3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1709_castanea_crenata/small/23010217995_178aa8aabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73e94731970afcd318e433f6b115a2fd0d86f008f5a963548762e09901a985e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1709_castanea_crenata/thumbnail/23010217995_178aa8aabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adeba1df8b2fa5c2f8ea66873f025e80f6b4f46fca7242fc39f2cc7251b794e6"
+      }
+    },
+    {
+      "id": 1710,
+      "common_name": "American chestnut",
+      "scientific_name": [
+        "Castanea dentata"
+      ],
+      "other_name": [
+        "Sweet Chestnut"
+      ],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dentata",
+      "genus": "Castanea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1710_castanea_dentata/og/50331266137_77acd7616d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dca36dc2c56e259c229da1013ab80d6e98417f252acd27f4e32872970ab6251",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1710_castanea_dentata/regular/50331266137_77acd7616d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59c7f315e6e7753c299e1b385177e9dde4a757f05ec81ca41cace753a595d8d4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1710_castanea_dentata/medium/50331266137_77acd7616d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4812676eea0afed7a5048b37fd53f0202bac49f312e42ac1f38f5f189f6716f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1710_castanea_dentata/small/50331266137_77acd7616d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb53dc82c67ba180a3c3c867b0fbf86ed67b73bdd20f682fc8f56daed2edbc5f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1710_castanea_dentata/thumbnail/50331266137_77acd7616d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133434Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fbd1ca066b418cc6953a073e9fd83c076cd04fde458310955759c41e27502e1"
+      }
+    }
+  ],
+  "to": 1710,
+  "per_page": 30,
+  "current_page": 57,
+  "from": 1681,
+  "last_page": 337,
+  "total": 10102
+}

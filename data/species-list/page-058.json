@@ -1,0 +1,787 @@
+{
+  "data": [
+    {
+      "id": 1711,
+      "common_name": "Ozark chinquapin",
+      "scientific_name": [
+        "Castanea ozarkensis"
+      ],
+      "other_name": [],
+      "family": "Fagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ozarkensis",
+      "genus": "Castanea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1711_castanea_ozarkensis/og/2560px-Atlas_roslin_pl_Kasztan_jadalny_10922_8628.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=321d4e0f02f3810425bd68290481d8dd5d6c363d32c55cec945d3d14fe482326",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1711_castanea_ozarkensis/regular/2560px-Atlas_roslin_pl_Kasztan_jadalny_10922_8628.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7d5bdb048ef85f9f9512907bfe7eb478591779223738912d03f26af51ec4250",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1711_castanea_ozarkensis/medium/2560px-Atlas_roslin_pl_Kasztan_jadalny_10922_8628.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97cc652f02b56f2605a91245fe43cb50e4f7da6ab39953d595f0e1f486afdfc1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1711_castanea_ozarkensis/small/2560px-Atlas_roslin_pl_Kasztan_jadalny_10922_8628.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f25815acc33cc1cfc389c9fa643f8000de8fa9cd7a9e517423be2aedd42041bd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1711_castanea_ozarkensis/thumbnail/2560px-Atlas_roslin_pl_Kasztan_jadalny_10922_8628.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff5a69f31cdfe32d0d95ffa04cc2d9c9a6f12824045114432bf9aa2d32e2f653"
+      }
+    },
+    {
+      "id": 1712,
+      "common_name": "Indian paintbrush",
+      "scientific_name": [
+        "Castilleja coccinea"
+      ],
+      "other_name": [
+        "Indian Paintbrush",
+        "Scarlet Paintbrush",
+        "Scarlet Painted Cup",
+        "Scarlet Paintbrush",
+        "Scarlet Painted Cup"
+      ],
+      "family": "Orobanchaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "coccinea",
+      "genus": "Castilleja",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1712_castilleja_coccinea/og/24470364784_a15f1dfc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9eeb87f3d06e86dbe0806c65d0efecdc5aa54caa439f6a46e4541ef182f104df",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1712_castilleja_coccinea/regular/24470364784_a15f1dfc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35fa054f4f798b877cd726268a427e5d8c10cd4dde73b9e78ef0100705286127",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1712_castilleja_coccinea/medium/24470364784_a15f1dfc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e482a68ea74064fcc11e275c928ae9aa6bd93e340538a744323cce2614e65487",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1712_castilleja_coccinea/small/24470364784_a15f1dfc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99090d1682dce4fb5c25555ae39e3dc85c6ef90f158b23a1b9b79271b586c32a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1712_castilleja_coccinea/thumbnail/24470364784_a15f1dfc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a866bc5badfdc0de4b0978e2a40c2c71e1faeda54560115629344dd9fe7e81fa"
+      }
+    },
+    {
+      "id": 1713,
+      "common_name": "Chinese catalpa",
+      "scientific_name": [
+        "Catalpa ovata"
+      ],
+      "other_name": [],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ovata",
+      "genus": "Catalpa",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1713_catalpa_ovata/og/46053174505_f56c3d040b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcff983d7e9ac29a04412c3171949edfde4897ec0314d981bf509cc8b62efcbd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1713_catalpa_ovata/regular/46053174505_f56c3d040b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=698dcd43f84a0f13cd5ed4338f11210fef22ac75e6adaef851191526e776c9b5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1713_catalpa_ovata/medium/46053174505_f56c3d040b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba9b8bcd101779d71c4ce02f635611ab4503b01326d4b272f6264687ec81d46c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1713_catalpa_ovata/small/46053174505_f56c3d040b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9ca7ee9bfa1c9d3a7dfc78e720afffe6d5ac89f062ff90fde8a8d4005c13451",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1713_catalpa_ovata/thumbnail/46053174505_f56c3d040b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=036b8f5e7d430afd8371c88a01ea56aac888533eac895ebe54840cdf23bc826f"
+      }
+    },
+    {
+      "id": 1714,
+      "common_name": "cupid's dart",
+      "scientific_name": [
+        "Catananche caerulea"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "caerulea",
+      "genus": "Catananche",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1714_catananche_caerulea/og/48187616897_659f5186e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=924ae77635ade07e75469749135eae75bf49cae242d182436f4b5e867a0acf0e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1714_catananche_caerulea/regular/48187616897_659f5186e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe3b2d9bb5e041a8897de194273ffc4185df3010a0d81b228003d3202a842175",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1714_catananche_caerulea/medium/48187616897_659f5186e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=867ec2af109ec2cd7ca55815396c1ccaf77e0255eae8c197565c126628454613",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1714_catananche_caerulea/small/48187616897_659f5186e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=120776dedf5b81e8e906ab368c8256e4bdc5df054601399a2ca7b7f6815384d3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1714_catananche_caerulea/thumbnail/48187616897_659f5186e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0535dc4351692e05703ec8429312bccf41738331ae25fe6616b40a24bb72ebf"
+      }
+    },
+    {
+      "id": 1715,
+      "common_name": "Madagascar periwinkle",
+      "scientific_name": [
+        "Catharanthus roseus"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "roseus",
+      "genus": "Catharanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1715_catharanthus_roseus/og/49305331131_4e5ab296ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6fbc255a9a5cfb990b87fbe0565fa18e400bb784e25e388538ad1845aa2a7ee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1715_catharanthus_roseus/regular/49305331131_4e5ab296ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3fe22e9d95b8829db55f51046071384d973f20ed9f4b8fac143cb9945a66868",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1715_catharanthus_roseus/medium/49305331131_4e5ab296ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=462524fa159504170b5f274eba7c1b90b11e3e47f9140683461697b7df3343a4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1715_catharanthus_roseus/small/49305331131_4e5ab296ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5520e6ba1e61cd47e8f72974132736deaf70f8d0bcdb8356c203ac856dbe087",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1715_catharanthus_roseus/thumbnail/49305331131_4e5ab296ac_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79221f05f32b7c7089f430338a5104b4bde061a53c0ebc4ef7962546cfe875a0"
+      }
+    },
+    {
+      "id": 1716,
+      "common_name": "orchid",
+      "scientific_name": [
+        "Cattleya (group)"
+      ],
+      "other_name": [],
+      "family": "Orchidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Cattleya",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1716_cattleya_group/og/orchid-flower-colombia-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a46c576805766b9a08733acf023cee7f3cf2e31235b61bf8200d1887df662844",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1716_cattleya_group/regular/orchid-flower-colombia-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f8be0b6b3cca1bc72431c8653886e317f58e0483ed2f9b2f8fb46dc72690709a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1716_cattleya_group/medium/orchid-flower-colombia-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b7f2af2719536aa9ad6ebc105b9f477ebcd9b743691a03b5fba940ec11fc612",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1716_cattleya_group/small/orchid-flower-colombia-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d7ecacaffce40a3f875f96d7bc7f580b9a3c7748b22334ac112e4cf3d30087e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1716_cattleya_group/thumbnail/orchid-flower-colombia-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0af2e90d7cce420ab13cbdce03fe9b85bc9cbf41aa20fad7fb0cc23159c99b9a"
+      }
+    },
+    {
+      "id": 1717,
+      "common_name": "cautleya",
+      "scientific_name": [
+        "Cautleya cathcartii"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cathcartii",
+      "genus": "Cautleya",
+      "default_image": null
+    },
+    {
+      "id": 1718,
+      "common_name": "cautleya",
+      "scientific_name": [
+        "Cautleya gracilis"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gracilis",
+      "genus": "Cautleya",
+      "default_image": null
+    },
+    {
+      "id": 1719,
+      "common_name": "cavanillesia",
+      "scientific_name": [
+        "Cavanillesia platanifolia"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "platanifolia",
+      "genus": "Cavanillesia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1719_cavanillesia_platanifolia/og/7167520234_bc9c2272c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9238f6b763e7ac22ffa52b50ec668bd7b950a0cdc8aabe579f272a4b2b726470",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1719_cavanillesia_platanifolia/regular/7167520234_bc9c2272c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c813846678b63f21e086e9e6ba20aa578d81da6ed71306d1ed085d7142308294",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1719_cavanillesia_platanifolia/medium/7167520234_bc9c2272c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=687417fd648c3cf05b9a22dba968743c0ef4f82f0a12e5a13b136e9944abf2b4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1719_cavanillesia_platanifolia/small/7167520234_bc9c2272c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=563abba182089a7c09d2c721d2aee0185198cdb8ab27f8f821826aa005cfdfbf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1719_cavanillesia_platanifolia/thumbnail/7167520234_bc9c2272c8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63ea6d3823ce92b6fd70ed189be6f0f5916b37f97fda1aceb645c9abf4bc2be6"
+      }
+    },
+    {
+      "id": 1720,
+      "common_name": "New Jersey tea",
+      "scientific_name": [
+        "Ceanothus americanus"
+      ],
+      "other_name": [
+        "Red Root"
+      ],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americanus",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1720_ceanothus_americanus/og/52602569619_d23bae5d14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17ed8b91de015a18b82ee9bbb9bb355669ee72dabdfe990afb3cdf6b61c32781",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1720_ceanothus_americanus/regular/52602569619_d23bae5d14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f5df2f26ae0018975c89fca6386aa45b7d42fa1c55d85f47fb8210f33cdf7c1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1720_ceanothus_americanus/medium/52602569619_d23bae5d14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a791b22bc2da90161a2c65dce2b6a6930ebe5ee8c50403ddcb4c5b93cbf3b365",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1720_ceanothus_americanus/small/52602569619_d23bae5d14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb02fc310336a9963dfcac7b87d938c11dff3d59ee3baab9290346cce16bb9d9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1720_ceanothus_americanus/thumbnail/52602569619_d23bae5d14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef6310b52a712d7cb63bfae3f7c42edca4e31f901363326ce37c14f8b819767a"
+      }
+    },
+    {
+      "id": 1721,
+      "common_name": "California lilac",
+      "scientific_name": [
+        "Ceanothus 'Concha'"
+      ],
+      "other_name": [],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Concha",
+      "variety": null,
+      "species_epithet": "'Concha'",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1721_ceanothus_concha/og/4869288563_dc99c607ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b29885d37e0dc054e9cc7b5a56b33d9a42d327b1946f6ee7676ccb8d236e4b60",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1721_ceanothus_concha/regular/4869288563_dc99c607ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77349ed735e40dd0dfa4d20ab971a632ccc1f509ff3725feaf642ea6096f48f3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1721_ceanothus_concha/medium/4869288563_dc99c607ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccbda113dfdca5cce2379e1b2a8d96568144b252cf3a708a6515fb5bb122b625",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1721_ceanothus_concha/small/4869288563_dc99c607ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92724bec364d9f0d48b8f82fab799f792b63904d5b15d464081af472e4bb2269",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1721_ceanothus_concha/thumbnail/4869288563_dc99c607ee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=467c4a6688880aeeb0505e5699c7593fb948b4c856e00b326ab3a520a87bd35f"
+      }
+    },
+    {
+      "id": 1722,
+      "common_name": "California lilac",
+      "scientific_name": [
+        "Ceanothus delileanus 'Gloire de Versailles'"
+      ],
+      "other_name": [],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gloire de Versailles",
+      "variety": null,
+      "species_epithet": "delileanus",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1722_ceanothus_delileanus_gloire_de_versailles/og/52014465203_75291d81cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44cc2d67f8c60c70f22d089035a3fb55f73331f7ad97eb9145a9bd0529eb8345",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1722_ceanothus_delileanus_gloire_de_versailles/regular/52014465203_75291d81cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fbee87d657544956956e51a670fc48f1d09de64ff1bd41f092005c4a598f5df7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1722_ceanothus_delileanus_gloire_de_versailles/medium/52014465203_75291d81cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb2ce2a951982a4a3b41e2c68526724f7ad528313b28bdffd7c30df84a9e4069",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1722_ceanothus_delileanus_gloire_de_versailles/small/52014465203_75291d81cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66bc6532db162274e2e90b1b54fdaba4e3dc1480e84f161fb122bc262d87cf84",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1722_ceanothus_delileanus_gloire_de_versailles/thumbnail/52014465203_75291d81cd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aba5ab58a10f9c80bd0dbab437cc717bee1c6bf25a91a70e42e50d6dcbca9d9a"
+      }
+    },
+    {
+      "id": 1723,
+      "common_name": "inland New Jersey tea",
+      "scientific_name": [
+        "Ceanothus herbaceus"
+      ],
+      "other_name": [
+        "Jersey Tea"
+      ],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "herbaceus",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1723_ceanothus_herbaceus/og/8932989532_3fd2610379_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9f910f64c4fdb8a2bd1bc141869c89e1e9b56a2189fc9942613b5ca907da780",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1723_ceanothus_herbaceus/regular/8932989532_3fd2610379_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbf1fd9ebf0bcc17f7deb9f427803b70bbf988d51d73784f72a059e45b4e01e2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1723_ceanothus_herbaceus/medium/8932989532_3fd2610379_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=042ac721118c0e8ba91f98af46cb69234a1adead2a8e28b7708b2ac2740bd7e9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1723_ceanothus_herbaceus/small/8932989532_3fd2610379_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d410280d359289bf1d38691af835bc94afffab6bdb86651ce1ceefcc30583a0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1723_ceanothus_herbaceus/thumbnail/8932989532_3fd2610379_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebfa43a79cb624e2ca8d8104106d14b250eb7c8b6c0f97cadcf5bf4b5f032842"
+      }
+    },
+    {
+      "id": 1724,
+      "common_name": "California lilac",
+      "scientific_name": [
+        "Ceanothus 'Minmarose' MARIE ROSE"
+      ],
+      "other_name": [],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Minmarose",
+      "variety": null,
+      "species_epithet": "'Minmarose'",
+      "genus": "Ceanothus",
+      "default_image": null
+    },
+    {
+      "id": 1725,
+      "common_name": "California lilac",
+      "scientific_name": [
+        "Ceanothus pallidus 'Marie Simon'"
+      ],
+      "other_name": [],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Marie Simon",
+      "variety": null,
+      "species_epithet": "pallidus",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1725_ceanothus_pallidus_marie_simon/og/Ceanothus_pallidus_Marie_Simon_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecba16b86856a39f22c877640b9cae37d746b2b412a9fdcc2d8f46c5f195fd49",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1725_ceanothus_pallidus_marie_simon/regular/Ceanothus_pallidus_Marie_Simon_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac06aeb4b02201d879137cbabb303373f545b2d26992adf322a82f296d4c199b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1725_ceanothus_pallidus_marie_simon/medium/Ceanothus_pallidus_Marie_Simon_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66108b10879196a516b189eb00383f14dc2402b7d7848597426124d067847616",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1725_ceanothus_pallidus_marie_simon/small/Ceanothus_pallidus_Marie_Simon_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7505099dfd04d5908ebb0e62bad04f669e7ac7c4c21f8ef39a1dbfa38da3c50",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1725_ceanothus_pallidus_marie_simon/thumbnail/Ceanothus_pallidus_Marie_Simon_A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a357f279d827a3d28522dba106d216ab85bddfea84e942d3be3fba200e5383d9"
+      }
+    },
+    {
+      "id": 1726,
+      "common_name": "California lilac",
+      "scientific_name": [
+        "Ceanothus pallidus 'Minmari' MARIE BLEU"
+      ],
+      "other_name": [],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Minmari",
+      "variety": null,
+      "species_epithet": "pallidus",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1726_ceanothus_pallidus_minmari_marie_bleu/og/52014664734_a573945d5e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c2115124e027139a5a20bd55bc9030ac4251ca131f7e6af2b84c95d01add060",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1726_ceanothus_pallidus_minmari_marie_bleu/regular/52014664734_a573945d5e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47325bf705ba6e7ad7be027973bc43c617b658a020854108708431a01e5e544d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1726_ceanothus_pallidus_minmari_marie_bleu/medium/52014664734_a573945d5e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76c8d2a797f18e843c5868e223546ccc6a798898de84525d75482f7073bb5805",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1726_ceanothus_pallidus_minmari_marie_bleu/small/52014664734_a573945d5e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e81391f1b67cc98d1b15f587dbcd2b0e12cdbfc3efccfb298b9948bf7fa4b2d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1726_ceanothus_pallidus_minmari_marie_bleu/thumbnail/52014664734_a573945d5e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4999de13e14ccbcd86c788a88cd45986ad1042fdff1677c7d4a163d268c4f6b2"
+      }
+    },
+    {
+      "id": 1727,
+      "common_name": "blue mountain lilac",
+      "scientific_name": [
+        "Ceanothus thyrsiflorus 'Skylark'"
+      ],
+      "other_name": [],
+      "family": "Rhamnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Skylark",
+      "variety": null,
+      "species_epithet": "thyrsiflorus",
+      "genus": "Ceanothus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1727_ceanothus_thyrsiflorus_skylark/og/Ceanothus_thyrsiflorus_27Skylark27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5e57256e5106093743e08995c18d24497880870f8f9f99dd7ffa1ad480429ef",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1727_ceanothus_thyrsiflorus_skylark/regular/Ceanothus_thyrsiflorus_27Skylark27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57d39830957b648fadab6f06a2d750f868a62e4526d421cf814b3f8dccfbe191",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1727_ceanothus_thyrsiflorus_skylark/medium/Ceanothus_thyrsiflorus_27Skylark27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c408bf317af044a18bbe484d7b4b39e510c47c47596d52c10579fad865c87aec",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1727_ceanothus_thyrsiflorus_skylark/small/Ceanothus_thyrsiflorus_27Skylark27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=666e275cc772e5a0b7015867d675b7445526325fbbbb07d342f9a2bbc1cfd275",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1727_ceanothus_thyrsiflorus_skylark/thumbnail/Ceanothus_thyrsiflorus_27Skylark27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fa295bddc57ba90fe4e1ef2443f4d40425c1f49bbf760aa924f297f160d2e81"
+      }
+    },
+    {
+      "id": 1728,
+      "common_name": "blue atlas cedar",
+      "scientific_name": [
+        "Cedrus atlantica (Glauca Group)"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "atlantica",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1728_cedrus_atlantica_glauca_group/og/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec34de8a633880934831d13f6415643ab679a8b0d494e05b2c562f0c51096734",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1728_cedrus_atlantica_glauca_group/regular/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ab8ddf019ed4cb7b0e0aa561128d6b5c8a23226d61e0e2205dbbc40594e1af4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1728_cedrus_atlantica_glauca_group/medium/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c3b079a67350bceb19b0ccad4d8efe7f99598e8050b675072e2657ec51edcc1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1728_cedrus_atlantica_glauca_group/small/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a9deec7d8ef54811dc51d774f87af6ba39c04906abddb14971a8c4fa15a559c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1728_cedrus_atlantica_glauca_group/thumbnail/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faf6bcb1e1e8c866b4e55b4c8a205d882b772b08738131cca9d8d09bdd7b34d5"
+      }
+    },
+    {
+      "id": 1729,
+      "common_name": "blue atlas cedar",
+      "scientific_name": [
+        "Cedrus atlantica (Glauca Group) 'Glauca Pendula'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Glauca Pendula",
+      "variety": null,
+      "species_epithet": "atlantica",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1729_cedrus_atlantica_glauca_group_glauca_pendula/og/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1270cfed827a1134ef1902e6c65063401fc33446776a98cccfdc808f223340f8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1729_cedrus_atlantica_glauca_group_glauca_pendula/regular/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=316bbf775a8eba4fc9ae2f64b67dfc85b7c1fb32dfa36f77df14408cdcda4201",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1729_cedrus_atlantica_glauca_group_glauca_pendula/medium/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbeb3a0197ea24e610e62cd3bceeb2ac66f9925e0e71dc675733ed79a24028ba",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1729_cedrus_atlantica_glauca_group_glauca_pendula/small/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a15c63286797e77ec5ac591a904042e40c299616472cdca738bd7dbe39f90b8d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1729_cedrus_atlantica_glauca_group_glauca_pendula/thumbnail/49401485092_4eb861b2a5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3e0da067a70b9161085f2cfc4d1bee4dc659426ee2529586d6f7d50e00eae55"
+      }
+    },
+    {
+      "id": 1730,
+      "common_name": "Himalayan cedar",
+      "scientific_name": [
+        "Cedrus deodara 'Shalimar'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Shalimar",
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1730_cedrus_deodara_shalimar/og/1536px-Cedrus_deodara_27Shalimar27_cone_at_the_New_York_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c0c10858ccd9f78045b75cb2568d06c649d03b1b38c9d44c29b30a771048868",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1730_cedrus_deodara_shalimar/regular/1536px-Cedrus_deodara_27Shalimar27_cone_at_the_New_York_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8db2a1a5fd87c2f931d0670287f3985522e32382b0ee0fc0a00ec338327c5a04",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1730_cedrus_deodara_shalimar/medium/1536px-Cedrus_deodara_27Shalimar27_cone_at_the_New_York_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e4ef8faa76ed8059eabf907a393690ad5db1a0267b70abdfa6600086496dc25",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1730_cedrus_deodara_shalimar/small/1536px-Cedrus_deodara_27Shalimar27_cone_at_the_New_York_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b26efeb8396430bb7233a77b58875b1b9bfc6db2d0ffd3f0c93ab944f3a59ec5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1730_cedrus_deodara_shalimar/thumbnail/1536px-Cedrus_deodara_27Shalimar27_cone_at_the_New_York_Botanical_Garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=58be2a0eb423bcb1f46830a892ae02d234ea51b722a55759b11999ed5580eee1"
+      }
+    },
+    {
+      "id": 1731,
+      "common_name": "cedar of Lebanon",
+      "scientific_name": [
+        "Cedrus libani 'Hedgehog'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hedgehog",
+      "variety": null,
+      "species_epithet": "libani",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1731_cedrus_libani_hedgehog/og/2560px-Cedrus_libani_foliage_PAN.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdb6b7922c8c872b8e2799ee87fafda4fa1ff4e065408a0b6039a0065f49528d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1731_cedrus_libani_hedgehog/regular/2560px-Cedrus_libani_foliage_PAN.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b663b2073c3a0a55bdbdedd7e553fd66849b406a0a374442291bba7890a58c23",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1731_cedrus_libani_hedgehog/medium/2560px-Cedrus_libani_foliage_PAN.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=494ec98e96d180802f4287142ddc58344fe38c626e643c486f0b5cd5851bb577",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1731_cedrus_libani_hedgehog/small/2560px-Cedrus_libani_foliage_PAN.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd2a78b3a86e6b81c54fd7f9835e054191a6739e908ddc56e9a1cba29f2c3c3e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1731_cedrus_libani_hedgehog/thumbnail/2560px-Cedrus_libani_foliage_PAN.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd65c2007beee4f47fd1da0092f4b07aa810d2f156d7a75a1d0ea136c45694a7"
+      }
+    },
+    {
+      "id": 1732,
+      "common_name": "cedar of Lebanon",
+      "scientific_name": [
+        "Cedrus libani 'Sargentii'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sargentii",
+      "variety": null,
+      "species_epithet": "libani",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1732_cedrus_libani_sargentii/og/2560px-Cedrus_libani_var._brevifolia_kz39.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36651b83c98819a75033fc700bd8244b2bb49cee04692515fd9bff03bccf5418",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1732_cedrus_libani_sargentii/regular/2560px-Cedrus_libani_var._brevifolia_kz39.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a67727e5aba1810a780eeb565489e0cfe15d2987b49942ac7074b4f8d9bdc821",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1732_cedrus_libani_sargentii/medium/2560px-Cedrus_libani_var._brevifolia_kz39.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9429fd166e229353cd0654aa6b0190d8e898d914ffe5a7ad4c44e0c3b214fe93",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1732_cedrus_libani_sargentii/small/2560px-Cedrus_libani_var._brevifolia_kz39.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df9b0555a0e95b60275af0ee0bbd9292874c086a71b0028aebe688fc8294f245",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1732_cedrus_libani_sargentii/thumbnail/2560px-Cedrus_libani_var._brevifolia_kz39.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=539a397c210b0a61aaa2611017bae321bb5feea11d78ea30d351cc509f2b83cc"
+      }
+    },
+    {
+      "id": 1733,
+      "common_name": "cedar of Lebanon",
+      "scientific_name": [
+        "Cedrus libanitica subsp. stenocoma"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "libanitica",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1733_cedrus_libanitica_subsp_stenocoma/og/46763928234_0a94f2275b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9eae43649139ab7467fb45c366a329e8e3f48956eb4927a5246049cec5464ebc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1733_cedrus_libanitica_subsp_stenocoma/regular/46763928234_0a94f2275b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d57a4ffdbf1266d6308121011730b698c3cfc7cbbe20fb8e4e975f97d465773c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1733_cedrus_libanitica_subsp_stenocoma/medium/46763928234_0a94f2275b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cfce5d29815d597d121d4388c7047b84da46e73dae100d17ab62b0094673d419",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1733_cedrus_libanitica_subsp_stenocoma/small/46763928234_0a94f2275b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=861c13e530c3f053e63545668ffac8d6584b8af9c25e336808b460bb6b7dd099",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1733_cedrus_libanitica_subsp_stenocoma/thumbnail/46763928234_0a94f2275b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1713361c71de551a19527f2095bce3224c560216d3a5088dee7752f160ac28eb"
+      }
+    },
+    {
+      "id": 1734,
+      "common_name": "kapoktree",
+      "scientific_name": [
+        "Ceiba pentandra"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pentandra",
+      "genus": "Ceiba",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1734_ceiba_pentandra/og/52577950949_ae4e9bf649_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=948fe214ff7a9da573c9ca5011bf377f7b156fbc8fd7ba293df395d48dcfdef6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1734_ceiba_pentandra/regular/52577950949_ae4e9bf649_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2d167778cb6bfdef036d4e86f336210f92bb6ffc6d687e14f609204d439c610",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1734_ceiba_pentandra/medium/52577950949_ae4e9bf649_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3354dbecdd6c5c1369b83efe84bd4f86660b28cdccd00ee428c3d7e02474a436",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1734_ceiba_pentandra/small/52577950949_ae4e9bf649_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0561b7a4381942e4163ea6c141836bf0ef8b4284981d3811b2be9de7102f5916",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1734_ceiba_pentandra/thumbnail/52577950949_ae4e9bf649_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bb25cea4ce558c51618111bd9747fbf734f96573789de79c710c9cf95a7aedf"
+      }
+    },
+    {
+      "id": 1735,
+      "common_name": "oriental bittersweet",
+      "scientific_name": [
+        "Celastrus orbiculatus"
+      ],
+      "other_name": [
+        "Oriental Bittersweet"
+      ],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "orbiculatus",
+      "genus": "Celastrus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1735_celastrus_orbiculatus/og/49056908163_e5da42d657_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd860de7ebdf5ac830bd6c84bb52d5f3da709c06aaa8a4cb6c94873847171eee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1735_celastrus_orbiculatus/regular/49056908163_e5da42d657_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f58ccda8a6f2cf389651d6fcfbd0b6d49c0aff986cccf664574316355a258bcc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1735_celastrus_orbiculatus/medium/49056908163_e5da42d657_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c9cd7cd02a0abec99a8c406ceb21c1f68f5f1489d432c9c48d9cce5a5925bf6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1735_celastrus_orbiculatus/small/49056908163_e5da42d657_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ffcab7ca91edcf0bd8aff6b60d667a2f13b66ca0dc52a60f2dc31c2f59961c1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1735_celastrus_orbiculatus/thumbnail/49056908163_e5da42d657_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1f2f864cc9c1ad29ee01a4c9363e026f830c2b320bdafc29915379dbaf3610c"
+      }
+    },
+    {
+      "id": 1736,
+      "common_name": "American bittersweet",
+      "scientific_name": [
+        "Celastrus scandens"
+      ],
+      "other_name": [
+        "Climbing Bittersweet",
+        "False Bittersweet",
+        "Climbing Orangeroot",
+        "Fevertwig",
+        "Staffvine",
+        "Jacob's Ladder",
+        "False Bittersweet",
+        "Climbing Orangeroot",
+        "Fevertwig",
+        "Staffvine",
+        "Jacob's Ladder"
+      ],
+      "family": "Celastraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "scandens",
+      "genus": "Celastrus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1736_celastrus_scandens/og/9054601510_525c180013_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c48c7674c24b789c0f7e1996f95d312db5f3c94f504f1b6df771d52e0dabbd6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1736_celastrus_scandens/regular/9054601510_525c180013_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2ccc8c473262abfd486acfa50a5343003a98c1f5495b51e447f90d43c4812b1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1736_celastrus_scandens/medium/9054601510_525c180013_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7a20dbcc6989ac3ba7725382e00b13326a0d550ced7132242380b9eed1ed4a5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1736_celastrus_scandens/small/9054601510_525c180013_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73cdbd3498db452ac6100b846febe57e27ac9161ae71f05290ad800f05562a26",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1736_celastrus_scandens/thumbnail/9054601510_525c180013_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=746f474893fd419c118c5cce766fb4d1b4e995700467073fb018b6754b9982c3"
+      }
+    },
+    {
+      "id": 1737,
+      "common_name": "feather celosia",
+      "scientific_name": [
+        "Celosia argentea (Plumosa Group) 'New Look'"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "New Look",
+      "variety": null,
+      "species_epithet": "argentea",
+      "genus": "Celosia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1737_celosia_argentea_plumosa_group_new_look/og/25239758668_5a07eb9a24_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=746480a63bbbca7df95821523a7b081ef660c997a995aeb1760ccf6870b61c61",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1737_celosia_argentea_plumosa_group_new_look/regular/25239758668_5a07eb9a24_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=feae6435c837b44534b208700b8b04f3fdc315228802685dcea830ee4adec9b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1737_celosia_argentea_plumosa_group_new_look/medium/25239758668_5a07eb9a24_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4830ca4268b150251899ee200d711fbeaeda1d1f1682466d89053a2787f0797",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1737_celosia_argentea_plumosa_group_new_look/small/25239758668_5a07eb9a24_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e6100e083e054f28e5bc6d118bb6304a6acdc5d8cfcbeed1903eb7c661ca381",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1737_celosia_argentea_plumosa_group_new_look/thumbnail/25239758668_5a07eb9a24_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=277cfef9e7771675172e66f7c7afe3257ce2b9d924fefff739d7b93b74a223a3"
+      }
+    },
+    {
+      "id": 1738,
+      "common_name": "feather celosia",
+      "scientific_name": [
+        "Celosia argentea (Plumosa Group) 'Sylphid'"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sylphid",
+      "variety": null,
+      "species_epithet": "argentea",
+      "genus": "Celosia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1738_celosia_argentea_plumosa_group_sylphid/og/338600741_c0600eec57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7706deb99dda7bc21c5501a58120eb05c70941dcb45d2d38d621fb8e57bd481",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1738_celosia_argentea_plumosa_group_sylphid/regular/338600741_c0600eec57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abee92018c8fd5864ebf8d58c6a2ed8c627dece543f57647d6f527255ef2a31c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1738_celosia_argentea_plumosa_group_sylphid/medium/338600741_c0600eec57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3203235134c2ed960bab013f79a57382f431bf2a009fc1bf4bf5f424005d76a5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1738_celosia_argentea_plumosa_group_sylphid/small/338600741_c0600eec57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e80ae059b0c895ab22037cdc06332d2da4cf7d6e5167bfce92a859ee1669352",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1738_celosia_argentea_plumosa_group_sylphid/thumbnail/338600741_c0600eec57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4a85ee384595cc57faf5565253af60bb56aa74b0cf5b4d79c392930c12de2c4"
+      }
+    },
+    {
+      "id": 1739,
+      "common_name": "cockscomb",
+      "scientific_name": [
+        "Celosia argentea var. cristata (Cristata Group)"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. cristata ",
+      "species_epithet": "argentea",
+      "genus": "Celosia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1739_celosia_argentea_var_cristata_cristata_group/og/flowers-field-people-red-nature-wild-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35120ac87916bbea3747110a395053bb5c58fb78893140b4ab60163b38997c49",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1739_celosia_argentea_var_cristata_cristata_group/regular/flowers-field-people-red-nature-wild-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed6ef724229da3983529041ce6590f61e0ebe547d62efe47d33a8bd428bda8f7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1739_celosia_argentea_var_cristata_cristata_group/medium/flowers-field-people-red-nature-wild-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=116dfc58db4a6db57ec26f14a2260f659c8c44bd65226e2ed29c97cb62d3e52a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1739_celosia_argentea_var_cristata_cristata_group/small/flowers-field-people-red-nature-wild-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c00642df1d40b46430f0049238773e994b81ea4a4869ac04389946169d78a2d3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1739_celosia_argentea_var_cristata_cristata_group/thumbnail/flowers-field-people-red-nature-wild-flowers.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11a86793bd29f31640f5069470c2bb3d410b6103e9b49a5c8b79953df71975f6"
+      }
+    },
+    {
+      "id": 1740,
+      "common_name": "feather celosia",
+      "scientific_name": [
+        "Celosia argentea var. cristata (Plumosa Group)"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. cristata ",
+      "species_epithet": "argentea",
+      "genus": "Celosia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1740_celosia_argentea_var_cristata_plumosa_group/og/9190646855_7e1b192b1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0965ca0d6f5ae878da4fb9890fd313dad1a6fea6bfd0dd8972ea88a7d4f3efa3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1740_celosia_argentea_var_cristata_plumosa_group/regular/9190646855_7e1b192b1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=200e64c00c3559fbd05ea3dbebd2c442bfdea9b891c59dc9714e23e4d005503d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1740_celosia_argentea_var_cristata_plumosa_group/medium/9190646855_7e1b192b1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11877cc0685732c0bb7778008edd0dbe1b0bbe7a12637a1f6a9ff4c0c932ad67",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1740_celosia_argentea_var_cristata_plumosa_group/small/9190646855_7e1b192b1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19f5244ace3324b317bb7153eef6d4631ba97a04c9d9e42c4dfbdeca6d1f26b3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1740_celosia_argentea_var_cristata_plumosa_group/thumbnail/9190646855_7e1b192b1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20438f3d4f41765a7d47dd375dc7f2aff358f28c0c7a42633fd66c377061469a"
+      }
+    }
+  ],
+  "to": 1740,
+  "per_page": 30,
+  "current_page": 58,
+  "from": 1711,
+  "last_page": 337,
+  "total": 10102
+}

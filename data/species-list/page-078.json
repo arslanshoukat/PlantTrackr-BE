@@ -1,0 +1,757 @@
+{
+  "data": [
+    {
+      "id": 2311,
+      "common_name": "mezereon",
+      "scientific_name": [
+        "Daphne mezereum"
+      ],
+      "other_name": [],
+      "family": "Thymelaeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "mezereum",
+      "genus": "Daphne",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2311_daphne_mezereum/og/51031068503_b62fec2e03_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e4ac0d64303beb35da67cd980355b7ac45ace15b60a0ac62fa706d87cbc404e"
+      }
+    },
+    {
+      "id": 2312,
+      "common_name": "winter daphne",
+      "scientific_name": [
+        "Daphne odora"
+      ],
+      "other_name": [],
+      "family": "Thymelaeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "odora",
+      "genus": "Daphne",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2312_daphne_odora/og/Daphne_odora-ja01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccb0c62846625f659255754c50d5f1bfcbe0b37b76a0d43631d5be995b6d3566",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2312_daphne_odora/regular/Daphne_odora-ja01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f133792591ce4fee35a8dc5315c78b27e6d91bdfe36e9b66c8505d5c7faa49ed",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2312_daphne_odora/medium/Daphne_odora-ja01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7ab46b286ab26ad043cface96008b9876512ac79798636b0c99c041089715a4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2312_daphne_odora/small/Daphne_odora-ja01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbd9f82790b44f2b09795bf24bc7cef7611be0aaae0d38afc5b49530fd75815e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2312_daphne_odora/thumbnail/Daphne_odora-ja01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=000013db58d42a56ff3c14edac551e9626121c4cf0b744fe8c13188d5a5301b2"
+      }
+    },
+    {
+      "id": 2313,
+      "common_name": "winter daphne",
+      "scientific_name": [
+        "Daphne odora 'Aureomarginata'"
+      ],
+      "other_name": [],
+      "family": "Thymelaeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aureomarginata",
+      "variety": null,
+      "species_epithet": "odora",
+      "genus": "Daphne",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2313_daphne_odora_aureomarginata/og/Daphne_Odora_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ec4d94be293d76bd8903a22aa42962058cd18545051b36c499939d3a12970b4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2313_daphne_odora_aureomarginata/regular/Daphne_Odora_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=196511a8eb01465be8163890fce0587999d30eea1aa8367f82c513aac978f6f6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2313_daphne_odora_aureomarginata/medium/Daphne_Odora_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90476f50ce17eb86969e9ff08f6fd15055b60e22ebf84444edb1c52d6f0bd043",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2313_daphne_odora_aureomarginata/small/Daphne_Odora_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae01ec3f5246be5c50716e9dc5d1019c0b54ceb4f29c5bf8b3cee727c076167d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2313_daphne_odora_aureomarginata/thumbnail/Daphne_Odora_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5024f5c0843d8c5d5535a49d149a44fbf13b30f979c3431f6179fa4bb712009"
+      }
+    },
+    {
+      "id": 2314,
+      "common_name": "daphne",
+      "scientific_name": [
+        "Daphne transatlantica 'Blafra' ETERNAL FRAGRANCE"
+      ],
+      "other_name": [],
+      "family": "Thymelaeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blafra",
+      "variety": null,
+      "species_epithet": "transatlantica",
+      "genus": "Daphne",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2314_daphne_transatlantica_blafra_eternal_fragrance/og/Daphne_C397_burkwoodii003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dfda03a9de2571be900a226cf38614cde4432cbe798905c7b7b18421903da573",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2314_daphne_transatlantica_blafra_eternal_fragrance/regular/Daphne_C397_burkwoodii003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52168a729de37ed7f6ca65813961b8047e493b467a86d3dcbafd1f4df208d653",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2314_daphne_transatlantica_blafra_eternal_fragrance/medium/Daphne_C397_burkwoodii003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f1d135808260d8d7302e1095fe9716e41e74a17bcbda453afca5f2884b164fb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2314_daphne_transatlantica_blafra_eternal_fragrance/small/Daphne_C397_burkwoodii003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40798e1557319c37d36def67ec561f6f9de5bbefd9efb8aabb63be19d9dca924",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2314_daphne_transatlantica_blafra_eternal_fragrance/thumbnail/Daphne_C397_burkwoodii003.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c4e60ce4b93646cd22dd7fe647534e9fe1fe59184971bf303d4ec3992baaff6"
+      }
+    },
+    {
+      "id": 2315,
+      "common_name": "daphniphyllum",
+      "scientific_name": [
+        "Daphniphyllum macropodum"
+      ],
+      "other_name": [],
+      "family": "Daphniphyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macropodum",
+      "genus": "Daphniphyllum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2315_daphniphyllum_macropodum/og/46253671694_294c25d315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c066184ae44df0b1cbf5d4f8e7d127760c080e2bf2ae40133138fcab347f9a68",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2315_daphniphyllum_macropodum/regular/46253671694_294c25d315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6589ded67467aab0e0b1c9e97cafd01a798b0712efe127016e3f42c895575d13",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2315_daphniphyllum_macropodum/medium/46253671694_294c25d315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df243279f2f34669651ba774b11222d87d24465f9b913d930db620b3697dae8f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2315_daphniphyllum_macropodum/small/46253671694_294c25d315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5c882ffa3fd4556ecb0d43426c12d5979db74027e76a9b44208215797322e70",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2315_daphniphyllum_macropodum/thumbnail/46253671694_294c25d315_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbc1f25dcd69de3e4158ac3463a7293b17d0cea674836d339986eca5b2990c6c"
+      }
+    },
+    {
+      "id": 2316,
+      "common_name": "daphniphyllum",
+      "scientific_name": [
+        "Daphniphyllum macropodum subsp. humile"
+      ],
+      "other_name": [],
+      "family": "Daphniphyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macropodum",
+      "genus": "Daphniphyllum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2316_daphniphyllum_macropodum_subsp_humile/og/Daphniphyllum_macropodum_subsp._humile_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee797ffe08c91914f372e57cd4a5c45fc65a97a6b12a63c315aa664487534c16",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2316_daphniphyllum_macropodum_subsp_humile/regular/Daphniphyllum_macropodum_subsp._humile_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=405f014d0802643ea31f078898d18c30c4cfc9d62fc67849cf07f9ec9498f3db",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2316_daphniphyllum_macropodum_subsp_humile/medium/Daphniphyllum_macropodum_subsp._humile_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab434732014bca283bab32dd8f9f883f79060ad8137805b32a2fd8afb5b51c9f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2316_daphniphyllum_macropodum_subsp_humile/small/Daphniphyllum_macropodum_subsp._humile_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07130d56e7a71020cc966a01f6c506702eee8b3427509fa8dbbc39fb4a806f17",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2316_daphniphyllum_macropodum_subsp_humile/thumbnail/Daphniphyllum_macropodum_subsp._humile_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7eedb7c9316ec159f69728b90e608d01efc3ec9b44bacb9a88da43efb30c1017"
+      }
+    },
+    {
+      "id": 2317,
+      "common_name": "umbrella plant",
+      "scientific_name": [
+        "Darmera peltata"
+      ],
+      "other_name": [],
+      "family": "Saxifragaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "peltata",
+      "genus": "Darmera",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2317_darmera_peltata/og/5049071562_972141239b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6f37237205ec007cc68a4e04efd2038c273456df9c4e2cf792c66813c8e6804",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2317_darmera_peltata/regular/5049071562_972141239b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e9a96362540197be99a8bfdf409316b67ec2d7c2e44b7d3a4bed62fdb8f7386",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2317_darmera_peltata/medium/5049071562_972141239b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3063b95077198c2a6b0cd55df5329d3dbb8cec49bd08643e6f02e24014ddf42c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2317_darmera_peltata/small/5049071562_972141239b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc8fa47624a5c7b85c5a04c5b2fca7f8b6fcdfc5121efe7e1ad1a2ae1d6218d0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2317_darmera_peltata/thumbnail/5049071562_972141239b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9929d2eb7ea43f7f08a8a74b58951559fa92c772f43f81bedfce0565fd67191a"
+      }
+    },
+    {
+      "id": 2318,
+      "common_name": "pricklyburr",
+      "scientific_name": [
+        "Datura inoxia"
+      ],
+      "other_name": [
+        "thorn apple"
+      ],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "inoxia",
+      "genus": "Datura",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2318_datura_inoxia/og/30273977418_24f9b17830_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69183b8c2fae0e27453f30dcd73f0a12b84812e56c8c88947366783303a3c363",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2318_datura_inoxia/regular/30273977418_24f9b17830_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d53ca79edb8a0e78176c0d95178b8cc0ef0d97ef16823444e52bd62dcef0f21",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2318_datura_inoxia/medium/30273977418_24f9b17830_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83b0caf17517c2d2ef41ef7482b5f041b1bf0da24060cb4502d8c2bb4acfd6e3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2318_datura_inoxia/small/30273977418_24f9b17830_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14f841e0f27d393ba5f1b16ef4dc57e215e304df91947e7910ef09eddb8e96ef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2318_datura_inoxia/thumbnail/30273977418_24f9b17830_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f134392048e399ad5e03a770536d50f39f7a67165480896c0abe5d2d365e52ec"
+      }
+    },
+    {
+      "id": 2319,
+      "common_name": "horn-of-plenty",
+      "scientific_name": [
+        "Datura metel"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "metel",
+      "genus": "Datura",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2319_datura_metel/og/48861017193_05f55aca0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=457649f5bb8f61d6ae41c8c1d56f00de0a9860cd9006026a408f7d5dba3d4121",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2319_datura_metel/regular/48861017193_05f55aca0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2b97178758e03a389c74089d2433f0c85769c93b4905ac253832148c474e0c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2319_datura_metel/medium/48861017193_05f55aca0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a43d87843341d43ac60974afcb9836cdb32593e8382c1f1c2fd4c8b6a8203a5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2319_datura_metel/small/48861017193_05f55aca0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30b6eadbb6927f9d56fdd5f5f6a7269534b5dbdf0f81b257ed6542163413feaf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2319_datura_metel/thumbnail/48861017193_05f55aca0f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=382c105d26ed73e6651c4d22faeb7459a09704dd5f1127f87b7988f3ec0389b9"
+      }
+    },
+    {
+      "id": 2320,
+      "common_name": "carrot",
+      "scientific_name": [
+        "Daucus carota var. sativus"
+      ],
+      "other_name": [],
+      "family": "Apiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. sativus",
+      "species_epithet": "carota",
+      "genus": "Daucus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2320_daucus_carota_var_sativus/og/baby-carrot-healthy-vegetable-roots-nutrition-fresh-food.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf37309e79b75e48fba10eef11757e7404306d89cb555e479db938b4ad448154",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2320_daucus_carota_var_sativus/regular/baby-carrot-healthy-vegetable-roots-nutrition-fresh-food.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ce798efdd3c989b4ec2c9e2ff6a490894a731bf1a2ea4579734f5280cd6c114",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2320_daucus_carota_var_sativus/medium/baby-carrot-healthy-vegetable-roots-nutrition-fresh-food.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f4eee55e81fa5c25e756921a24aa97db99a09907d62f568427633a9d0232095",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2320_daucus_carota_var_sativus/small/baby-carrot-healthy-vegetable-roots-nutrition-fresh-food.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15770c1d967a488c1237f36a208534baebd91a13c2df9427d56f56fdddfb4a34",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2320_daucus_carota_var_sativus/thumbnail/baby-carrot-healthy-vegetable-roots-nutrition-fresh-food.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a74f436a192245cfda1015a3df78f29439c1b8aac3d33edb35423b7799ae68cd"
+      }
+    },
+    {
+      "id": 2321,
+      "common_name": "hare's foot fern",
+      "scientific_name": [
+        "Davallia canariensis"
+      ],
+      "other_name": [],
+      "family": "Davalliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "canariensis",
+      "genus": "Davallia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2321_davallia_canariensis/og/32543819634_83ffdf8293_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8660312b28b4fd5257816f99879ea2c238783bec92b8f4149575548f74ad74e"
+      }
+    },
+    {
+      "id": 2322,
+      "common_name": "rabbit's foot fern",
+      "scientific_name": [
+        "Davallia fejeensis"
+      ],
+      "other_name": [],
+      "family": "Davalliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fejeensis",
+      "genus": "Davallia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2322_davallia_fejeensis/og/Davallia_fejeensis_27Plumosa27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8eff85326769546a8f3f3c486f38d7e293413180af1f97ae8241fe22703d8468",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2322_davallia_fejeensis/regular/Davallia_fejeensis_27Plumosa27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e431f68db96ad405efb2007461dfc4ada74aa47f26cab22cf7577ead20cfe9d1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2322_davallia_fejeensis/medium/Davallia_fejeensis_27Plumosa27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1403e4cebb90ac63d80d873425cc0a9a02e2425aa2483c9ff3e64d962e471bb3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2322_davallia_fejeensis/small/Davallia_fejeensis_27Plumosa27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f15a3916d62788f5eb1f313d6a0965e8fa0ef2bb7dc04034783b39e0f022d94",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2322_davallia_fejeensis/thumbnail/Davallia_fejeensis_27Plumosa27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35074303b9aa3bb3a42e2c2c123240de49258c88853cac52f1459d41cd1d9d72"
+      }
+    },
+    {
+      "id": 2323,
+      "common_name": "rabbit's foot fern",
+      "scientific_name": [
+        "Davallia fejeensis 'Dwarf Ripple'"
+      ],
+      "other_name": [],
+      "family": "Davalliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dwarf Ripple",
+      "variety": null,
+      "species_epithet": "fejeensis",
+      "genus": "Davallia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2323_davallia_fejeensis_dwarf_ripple/og/24874441016_691a407183_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73e8411d9dfeaf541709f162588ad2aae12ec1aab8fe3f61e22dac611aaf5982",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2323_davallia_fejeensis_dwarf_ripple/regular/24874441016_691a407183_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94fb981d4f016941ced081fd4a91bee1ee1894b2a8985b1862ae3ebce0dac5c3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2323_davallia_fejeensis_dwarf_ripple/medium/24874441016_691a407183_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5f7327abcc2edf4209510e65ee138e2713346b85cef04b30823d7065b417ea5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2323_davallia_fejeensis_dwarf_ripple/small/24874441016_691a407183_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5fce6687297bab8bfe00677a425ec71eef6a9cebb61fbcbacad505dd72aff8c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2323_davallia_fejeensis_dwarf_ripple/thumbnail/24874441016_691a407183_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=157a817066b2a9005ff2bd45eab2159936c5b4ca618d6fdbd9c5e46ae1a3481a"
+      }
+    },
+    {
+      "id": 2324,
+      "common_name": "dead man's fingers",
+      "scientific_name": [
+        "Decaisnea fargesii"
+      ],
+      "other_name": [],
+      "family": "Lardizabalaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fargesii",
+      "genus": "Decaisnea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2324_decaisnea_fargesii/og/10507754225_cfa8223148_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af1eb0f12dddb7d7b6764225958dcca11d29ae7242940a5259640b5a415ce52c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2324_decaisnea_fargesii/regular/10507754225_cfa8223148_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=907847c7e7251fa371d80f341f9c4e2e1475fcce3921d48e48fe1158ea721eed",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2324_decaisnea_fargesii/medium/10507754225_cfa8223148_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e8b5d619a0e0b4d16707192a1ea03fd0fa8611fa1df33102b9cb1ecddf72cad",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2324_decaisnea_fargesii/small/10507754225_cfa8223148_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08165c041d4f7a3041fd255871f8c99af7334995d2e5179812f3cb32e460df3a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2324_decaisnea_fargesii/thumbnail/10507754225_cfa8223148_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abc6dc4c20aa70cea05e681fb9f6d4b0d1983822f8c40e0dd193163a9c388375"
+      }
+    },
+    {
+      "id": 2325,
+      "common_name": "swamp loosestrife",
+      "scientific_name": [
+        "Decodon verticillatus"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "verticillatus",
+      "genus": "Decodon",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2325_decodon_verticillatus/og/15053814039_93ff05d8bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ccc4f2b029a0d8f7fac159d2450b53ea35a0dc43a170f9fa68c275a4bea9a97",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2325_decodon_verticillatus/regular/15053814039_93ff05d8bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09e4ceaa26f6f9801817858b5400497cede37f66c7d6b276795342503db1dc0e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2325_decodon_verticillatus/medium/15053814039_93ff05d8bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6760e26d7dde42b5ff62dfa957b65014886f1a3c62baa84cfa1fc8352cb3865",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2325_decodon_verticillatus/small/15053814039_93ff05d8bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3c48962c5eace873bbf551c57c6426503a6b57dcf0dfd378a990d31e2d1e102",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2325_decodon_verticillatus/thumbnail/15053814039_93ff05d8bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c23f623bbcda1198b53fe993156eb97d875406c9585e24db763c29293b1ff87"
+      }
+    },
+    {
+      "id": 2326,
+      "common_name": "false hydrangea",
+      "scientific_name": [
+        "Deinanthe bifida"
+      ],
+      "other_name": [],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bifida",
+      "genus": "Deinanthe",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2326_deinanthe_bifida/og/Deinanthe.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0cf3b3834fc2a1df02878ab2ed860ab8cb3c29f62569c8083723d662362db21",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2326_deinanthe_bifida/regular/Deinanthe.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56c8690ab885dd1b48a396fa50f89dde096a6abfa65496538d64a983c1a21e05",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2326_deinanthe_bifida/medium/Deinanthe.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83f977ad3a27aaa195e9bcdcc5a87f53dce3206b3aa838ab02203724bcf21cfc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2326_deinanthe_bifida/small/Deinanthe.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a78da40aecf98dca0ac47ae9dd14e368d5a26cabb5b74909ecbbf226d16c93e2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2326_deinanthe_bifida/thumbnail/Deinanthe.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=156bb91c69305e3fe3f0e811f8e5acce6bdea6eeb8e714473a4f305ad11282de"
+      }
+    },
+    {
+      "id": 2327,
+      "common_name": "false hydrangea",
+      "scientific_name": [
+        "Deinanthe caerulea"
+      ],
+      "other_name": [],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "caerulea",
+      "genus": "Deinanthe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2327_deinanthe_caerulea/og/36425801851_846f3660b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d794633f4d191716709290456a4304e9bc8c2d6bbbb9517067326d974b07c7e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2327_deinanthe_caerulea/regular/36425801851_846f3660b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=100029d5006686aed9702a7b34a5b1ae2d2197b8d514b17305b0b8a0c5661a4e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2327_deinanthe_caerulea/medium/36425801851_846f3660b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=929c18313540704772eb917fd92116999a070546925c6c6e6eaf29934d7bc14a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2327_deinanthe_caerulea/small/36425801851_846f3660b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c55c0aef049fa27fc0400b64a222597ac4d4dd4e638ff99b61ef9b0473473ca9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2327_deinanthe_caerulea/thumbnail/36425801851_846f3660b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b3748999dc7852a2e24bfd81b852adaf527e910d1bbe991bb7a42b0af2cc754"
+      }
+    },
+    {
+      "id": 2328,
+      "common_name": "royal poinciana",
+      "scientific_name": [
+        "Delonix regia"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "regia",
+      "genus": "Delonix",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2328_delonix_regia/og/47962771058_bf601c4a56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c617d01c10abdb933cdea0219ded6f74e6b6d270f606faf126b344b45ca3dd8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2328_delonix_regia/regular/47962771058_bf601c4a56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9354bf5d2ac897e18a5bec9c766a059008a11d9f9f4761c46796da5a15230bdf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2328_delonix_regia/medium/47962771058_bf601c4a56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=189547c01acd15478de9af1d4b37436371c3fde683f47d90807175c7ae1f7818",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2328_delonix_regia/small/47962771058_bf601c4a56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5158252a1d12eb827712684069b295795043042b69bd117e5e762fe1f2ce2a2a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2328_delonix_regia/thumbnail/47962771058_bf601c4a56_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec190b744969e9a0c36539c5f3401caab0678182bd10a7b6ec5c2eeb1a962874"
+      }
+    },
+    {
+      "id": 2329,
+      "common_name": "ice plant",
+      "scientific_name": [
+        "Delosperma cooperi"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cooperi",
+      "genus": "Delosperma",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2329_delosperma_cooperi/og/34251911795_ae5af20f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d02806890a59d3c9bcea7edfb3454905cd4e107cd9bac58cd8a31d864ba877d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2329_delosperma_cooperi/regular/34251911795_ae5af20f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9c00bf80bcaed0ef4d3c419c7fb30e26d10f54f3ff26e3db874979a5452a14a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2329_delosperma_cooperi/medium/34251911795_ae5af20f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba23f10d43a9e8734b2026ab08379e73cf11058bbd3c9d2f17bd9ffa63dbbe4d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2329_delosperma_cooperi/small/34251911795_ae5af20f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18fb5ec9396290f12f27dbf05123f7f8a7352be7af3419bf1cd83ed11530f25a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2329_delosperma_cooperi/thumbnail/34251911795_ae5af20f76_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db5c33555a6d2c5da8091c2094430f77717e949ce11b377c57eff5288d0951c7"
+      }
+    },
+    {
+      "id": 2330,
+      "common_name": "ice plant",
+      "scientific_name": [
+        "Delosperma cooperi 'Jewel of Desert Peridot'"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jewel of Desert Peridot",
+      "variety": null,
+      "species_epithet": "cooperi",
+      "genus": "Delosperma",
+      "default_image": null
+    },
+    {
+      "id": 2331,
+      "common_name": "ice plant",
+      "scientific_name": [
+        "Delosperma cooperi 'WOWDAY2' WHEELS OF WONDER FIRE WONDER"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "WOWDAY2",
+      "variety": null,
+      "species_epithet": "cooperi",
+      "genus": "Delosperma",
+      "default_image": null
+    },
+    {
+      "id": 2332,
+      "common_name": "delosperma",
+      "scientific_name": [
+        "Delosperma floribundum 'Starburst'"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Starburst",
+      "variety": null,
+      "species_epithet": "floribundum",
+      "genus": "Delosperma",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2332_delosperma_floribundum_starburst/og/2560px-Delosperma_floribundum_Starburst_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33259734040f275fc65f8460fbc7429aefbc133e52efc9b00b9b5d2ceb3d9177",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2332_delosperma_floribundum_starburst/regular/2560px-Delosperma_floribundum_Starburst_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e80f3cc5e7b1bbb8264c6471a946249a0cafbc969d97eb465d3b97671197f6af",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2332_delosperma_floribundum_starburst/medium/2560px-Delosperma_floribundum_Starburst_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42b1aee7b9c1334b9f6069feccc156b5bb5a902ddb7ab84311f327c59b45fb4d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2332_delosperma_floribundum_starburst/small/2560px-Delosperma_floribundum_Starburst_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97a115edb3af069e83299223b5ca5fc02d6a92fdca25a96216c06fe7ed453f0e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2332_delosperma_floribundum_starburst/thumbnail/2560px-Delosperma_floribundum_Starburst_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40b5e0d2f6a6adab795cb32bc2406bd93a27b28c6e59a88be259dd6d53d7d29a"
+      }
+    },
+    {
+      "id": 2333,
+      "common_name": "delosperma",
+      "scientific_name": [
+        "Delosperma 'John Proffitt'"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "John Proffitt",
+      "variety": null,
+      "species_epithet": "'John",
+      "genus": "Delosperma",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2333_delosperma_john_proffitt/og/pourpier-vivace-purple-flower-garden-flower-perennial-color.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=794dd57d51ef2219d1fd1a58d5f76d19ac660f8192a3ae16cbe51bc63ceb1d62",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2333_delosperma_john_proffitt/regular/pourpier-vivace-purple-flower-garden-flower-perennial-color.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a8d09c63500ce9fd39b827d21cffbc0fd85290d9517d3621ed5896832f799c8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2333_delosperma_john_proffitt/medium/pourpier-vivace-purple-flower-garden-flower-perennial-color.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4286c92d45ec6955893763c44093b098f4ceb83faa263fd292ad4d52eac47351",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2333_delosperma_john_proffitt/small/pourpier-vivace-purple-flower-garden-flower-perennial-color.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05fcb1c8a8945937d843c955582e37bf90132386e2df20cd7c2f5c0b549b5ef4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2333_delosperma_john_proffitt/thumbnail/pourpier-vivace-purple-flower-garden-flower-perennial-color.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56d8a6a56a896f31a15a87043ddf005c4cd4756b7c9b1d89a6f35495a24f58b1"
+      }
+    },
+    {
+      "id": 2334,
+      "common_name": "ice plant",
+      "scientific_name": [
+        "Delosperma 'Kelaidis'"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kelaidis",
+      "variety": null,
+      "species_epithet": "'Kelaidis'",
+      "genus": "Delosperma",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2334_delosperma_kelaidis/og/32892577133_58329e1202_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b8b89a3e52d6a81bf8b0a9161b5c7a6816c9132f7a1f28cb9e7bf3f680ad57d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2334_delosperma_kelaidis/regular/32892577133_58329e1202_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bba3bed3e4e00e341cb0465d922284ec72563a085328b682b2989f1d62184c89",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2334_delosperma_kelaidis/medium/32892577133_58329e1202_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=394f09af898569b9e8029acd1d9a87a14e49ee86f173f69b7748fb6becb7e534",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2334_delosperma_kelaidis/small/32892577133_58329e1202_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9505bdaff863d838f2a90a59bf90046ab7d3db749de13663d5b402a5a82042b7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2334_delosperma_kelaidis/thumbnail/32892577133_58329e1202_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4aa56bffec1f03ff13ce82cbc27098f3c97535e59d3f4d3266da699a6a514555"
+      }
+    },
+    {
+      "id": 2335,
+      "common_name": "hardy yellow iceplant",
+      "scientific_name": [
+        "Delosperma nubigenum"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nubigenum",
+      "genus": "Delosperma",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2335_delosperma_nubigenum/og/33577021271_55611e5457_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ab4f492d329ccc52633b5a9c60713c31f594a9b3759471afb9d5348d6bfa349",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2335_delosperma_nubigenum/regular/33577021271_55611e5457_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d84603438f4221bff7a72e184bc64201c48799860bb67ca23960ec49902a736",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2335_delosperma_nubigenum/medium/33577021271_55611e5457_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d38accc520c2c223d17c42141dff47718aa9db2661918aafc90b76a011c2a048",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2335_delosperma_nubigenum/small/33577021271_55611e5457_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79c23edc6e6a6ba50cbafdd094c507cda15f44cf406216e557fc21832175dabb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2335_delosperma_nubigenum/thumbnail/33577021271_55611e5457_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f58f826f3727b4dca4553f0592053f3a55f4690b91a89296e7ca9134bcd131c"
+      }
+    },
+    {
+      "id": 2336,
+      "common_name": "ice plant",
+      "scientific_name": [
+        "Delosperma 'Orange Crush'"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Orange Crush",
+      "variety": null,
+      "species_epithet": "'Orange",
+      "genus": "Delosperma",
+      "default_image": null
+    },
+    {
+      "id": 2337,
+      "common_name": "ice plant",
+      "scientific_name": [
+        "Delosperma rogersii 'Mini Wine'"
+      ],
+      "other_name": [],
+      "family": "Aizoaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mini Wine",
+      "variety": null,
+      "species_epithet": "rogersii",
+      "genus": "Delosperma",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2337_delosperma_rogersii_mini_wine/og/2560px-Delosperma_rogersii_27Mini_Wine27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=048f2313f0613668fd08d72c78a7816f4d6cee00a26feceb453ce01f62962e1a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2337_delosperma_rogersii_mini_wine/regular/2560px-Delosperma_rogersii_27Mini_Wine27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=330a686bdf9055cde22b5f874dfa91afd12393ec1e0dde03b9900f76e99f2dc5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2337_delosperma_rogersii_mini_wine/medium/2560px-Delosperma_rogersii_27Mini_Wine27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2505bcbe0edccf4a607e3f4662d42912aa9beb5f686bf8cae49d17c15ef144c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2337_delosperma_rogersii_mini_wine/small/2560px-Delosperma_rogersii_27Mini_Wine27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=599c501939ce84dd0c05c9320d1340a24ec6bb54efcf912551817161af21cdb8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2337_delosperma_rogersii_mini_wine/thumbnail/2560px-Delosperma_rogersii_27Mini_Wine27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38b1147e9c3c013da5c3d68a1108c6c2301dcb834704a89927001f3886ecc3a3"
+      }
+    },
+    {
+      "id": 2338,
+      "common_name": "larkspur",
+      "scientific_name": [
+        "Delphinium (Belladonna Group) 'Casablanca'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Casablanca",
+      "variety": null,
+      "species_epithet": "(Belladonna",
+      "genus": "Delphinium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2338_delphinium_belladonna_group_casablanca/og/52207647769_e05b898d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a07c759a2355e4be4109c038c31e08902ded0d315c7acfb73584bcc3c446dbd5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2338_delphinium_belladonna_group_casablanca/regular/52207647769_e05b898d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12212e7fd1dfa3470849f4d3d3d195f58b0960ffa13428730585b471f7abef5d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2338_delphinium_belladonna_group_casablanca/medium/52207647769_e05b898d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=272c1c6ef6ffafb82ffc700099848b519fd4c46a88383b75c38588aa3185d94d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2338_delphinium_belladonna_group_casablanca/small/52207647769_e05b898d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=221aa20201332f300145ded7f01551ad8ae110c6f42d872a6ca8459c93aac26f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2338_delphinium_belladonna_group_casablanca/thumbnail/52207647769_e05b898d82_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33983b3bc6b486320bdcc4b7fcc79f10d26eebe0220fdd5a8b640e3335d0b029"
+      }
+    },
+    {
+      "id": 2339,
+      "common_name": "cardinal larkspur",
+      "scientific_name": [
+        "Delphinium cardinale"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cardinale",
+      "genus": "Delphinium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2339_delphinium_cardinale/og/8715000276_5a4750b24a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f11d62fd8a7c9a5591c053d111fb6f523c597c8f6ecc432d5367151db7dcc1cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2339_delphinium_cardinale/regular/8715000276_5a4750b24a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e27368b760a0b8c42dfd49d6ee9c3c1a7eacdbd5ba3c591d53d78d2dbca0e4c2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2339_delphinium_cardinale/medium/8715000276_5a4750b24a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04a75b6cbc7c409e2bc1e6e039712f17d1a569fcebd2d051bf0c608bad35b4f0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2339_delphinium_cardinale/small/8715000276_5a4750b24a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c251a4625948c02b6222eb653f500a32dd538761e282a43930f1e92de34a417b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2339_delphinium_cardinale/thumbnail/8715000276_5a4750b24a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bd28b7ec6b264478e791fc26155a9be7ba3f488404c14549dcc9575e08b1e0b"
+      }
+    },
+    {
+      "id": 2340,
+      "common_name": "Carolina larkspur",
+      "scientific_name": [
+        "Delphinium carolinianum"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "carolinianum",
+      "genus": "Delphinium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2340_delphinium_carolinianum/og/9289516039_3a398b68c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13035da84e441146bfbb75254ffd6ce260c194324e988bd36287fcb760f5aaac",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2340_delphinium_carolinianum/regular/9289516039_3a398b68c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9be60bffb1abea5e14f6a2585e3b0741c15f54679d91e763455fcceaccd6ae14",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2340_delphinium_carolinianum/medium/9289516039_3a398b68c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e69d4925bdc95393a378ca160658a2415474419bba66167b78867cca4f8af9d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2340_delphinium_carolinianum/small/9289516039_3a398b68c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eabd709cee933d38c16863e11fa952546bc383bbfab4735b9a7ecc77ff0a685f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2340_delphinium_carolinianum/thumbnail/9289516039_3a398b68c1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133535Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15c349fd75b49e5b8a9723cf324826c6b80c74afa94970ec12a857d94708ce01"
+      }
+    }
+  ],
+  "to": 2340,
+  "per_page": 30,
+  "current_page": 78,
+  "from": 2311,
+  "last_page": 337,
+  "total": 10102
+}

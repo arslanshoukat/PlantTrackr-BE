@@ -1,0 +1,763 @@
+{
+  "data": [
+    {
+      "id": 1921,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis florida var. sieboldiana"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. sieboldiana",
+      "species_epithet": "florida",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1921_clematis_florida_var_sieboldiana/og/5791725997_007d0b489d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ed96851cf56e6b0fc1831d5ddb24e3c5e6bfbf997d5316d4d7cccbc6a3a4917",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1921_clematis_florida_var_sieboldiana/regular/5791725997_007d0b489d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f65180f2dd693f515b7193fc6af94341dea76ae1668f34346c028fe711de621f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1921_clematis_florida_var_sieboldiana/medium/5791725997_007d0b489d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b6478feefe881b3bcfa6297a70f5292a85867e145130ced542913189e4765a9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1921_clematis_florida_var_sieboldiana/small/5791725997_007d0b489d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39faef51f936b1a92f337ce93d00cd6f06635a6eabed2a7d3454185e2d864077",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1921_clematis_florida_var_sieboldiana/thumbnail/5791725997_007d0b489d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be64492c2a47524ed8f7b0bc90a574501c8b7065a0d95c9d0291edb9706d0bb2"
+      }
+    },
+    {
+      "id": 1922,
+      "common_name": "Fremont's leather flower",
+      "scientific_name": [
+        "Clematis fremontii"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fremontii",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1922_clematis_fremontii/og/48306102187_7de45e1ba4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ae069aef5d91bcc179ca0b272b9c483a86e3ab3a0ae8767d14482c7f7d9b62e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1922_clematis_fremontii/regular/48306102187_7de45e1ba4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b0d7154f1d0abd540e9a5ace753ed8979cdd8ecc027061c7bc87e4256c7d63b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1922_clematis_fremontii/medium/48306102187_7de45e1ba4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70a12ed7ef7e6f994a70782d038ec3487bced8ff57c86fe054a5538249cfade9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1922_clematis_fremontii/small/48306102187_7de45e1ba4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43647ec10d21b4e1fce1d7d306638facc84a082061e49bd2312cbe2b2a217e6a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1922_clematis_fremontii/thumbnail/48306102187_7de45e1ba4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f7b729206639bf2ac2d10ba5266ba75d63470e0d693da5756cc78ce519c0bd0"
+      }
+    },
+    {
+      "id": 1923,
+      "common_name": "Mongolian gold clematis",
+      "scientific_name": [
+        "Clematis fruticosa 'Mongolian Gold'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mongolian Gold",
+      "variety": null,
+      "species_epithet": "fruticosa",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1923_clematis_fruticosa_mongolian_gold/og/frbeech_wood_autumn_autumn-image-kyci3chf.jpg%3Fw%3D800%26dpr%3D1%26fit%3Ddefault%26crop%3Ddefault%26q%3D65%26vib%3D3%26con%3D3%26usm%3D15%26bg%3DF4F4F3%26ixlib%3Djs-2.2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc51c73c0dba812d6925b99a4c5ff3d8959b6104cc7dd1136c17c5ad1323098c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1923_clematis_fruticosa_mongolian_gold/regular/frbeech_wood_autumn_autumn-image-kyci3chf.jpg%3Fw%3D800%26dpr%3D1%26fit%3Ddefault%26crop%3Ddefault%26q%3D65%26vib%3D3%26con%3D3%26usm%3D15%26bg%3DF4F4F3%26ixlib%3Djs-2.2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ce2bfac5e3757b459441947e8631e092689578427a0eb7ad758718185082424",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1923_clematis_fruticosa_mongolian_gold/medium/frbeech_wood_autumn_autumn-image-kyci3chf.jpg%3Fw%3D800%26dpr%3D1%26fit%3Ddefault%26crop%3Ddefault%26q%3D65%26vib%3D3%26con%3D3%26usm%3D15%26bg%3DF4F4F3%26ixlib%3Djs-2.2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73cad46b11ea894c7f9a639a35d522686dbb0a12454ea918f78047ceaa6930c5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1923_clematis_fruticosa_mongolian_gold/small/frbeech_wood_autumn_autumn-image-kyci3chf.jpg%3Fw%3D800%26dpr%3D1%26fit%3Ddefault%26crop%3Ddefault%26q%3D65%26vib%3D3%26con%3D3%26usm%3D15%26bg%3DF4F4F3%26ixlib%3Djs-2.2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4bf829a48d4b68eecbd34f7fedddc610c2cd788a2a6f6d35b9a7cf7fe0450cec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1923_clematis_fruticosa_mongolian_gold/thumbnail/frbeech_wood_autumn_autumn-image-kyci3chf.jpg%3Fw%3D800%26dpr%3D1%26fit%3Ddefault%26crop%3Ddefault%26q%3D65%26vib%3D3%26con%3D3%26usm%3D15%26bg%3DF4F4F3%26ixlib%3Djs-2.2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8284c41a61a90c5804f8e29a938a1b8055feced33a1d282d95329eeb57fd87a0"
+      }
+    },
+    {
+      "id": 1924,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'General Sikorski'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "General Sikorski",
+      "variety": null,
+      "species_epithet": "'General",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1924_clematis_general_sikorski/og/14193662676_a5b4f58918_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88439cf4f3d2ec9367fc0f8f8ccf01004ee07b56e0d321d3d4ace4988ef356e7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1924_clematis_general_sikorski/regular/14193662676_a5b4f58918_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=127151cb45ee320ab86ee2d4ebdd9a7f46ba82747052b9382bf79d448ac94169",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1924_clematis_general_sikorski/medium/14193662676_a5b4f58918_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4077d4c793bc00d3f0bc020dad6ae4dcaaf9e197cbd6a95a930736d3ebfeb81f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1924_clematis_general_sikorski/small/14193662676_a5b4f58918_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2419bd270f1f0bc179f9f31c41410646958581a2c7080362eefad9b9ed876d21",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1924_clematis_general_sikorski/thumbnail/14193662676_a5b4f58918_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=093edfeba1147665a75f9c3d0507f79033b519a612f65fd6294f6a5db2ad9fa6"
+      }
+    },
+    {
+      "id": 1925,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Golden Cross'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Cross",
+      "variety": null,
+      "species_epithet": "'Golden",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1925_clematis_golden_cross/og/52596644039_aa40cbbc61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=150b79299d4a20fe164d787c22b166fb6c06aba30cca779586a097a6a86a1430",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1925_clematis_golden_cross/regular/52596644039_aa40cbbc61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea0089d9f37349293788f3f01c2c47427498dd4d900fb1018c0014ba15e4f241",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1925_clematis_golden_cross/medium/52596644039_aa40cbbc61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d88061a220229ff2c096713a4c570de13146912b805d1dc35cebe93bebcfb38",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1925_clematis_golden_cross/small/52596644039_aa40cbbc61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aae3b2c58ff6e059bdd9db521e66fcf589f08d9b00bb02d7068072df5e09e5c9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1925_clematis_golden_cross/thumbnail/52596644039_aa40cbbc61_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b640a1766cd4d7a980d69cc8dd580312eb405477809d3de8d616bb34b7b6ab0c"
+      }
+    },
+    {
+      "id": 1926,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Gravetye Beauty'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gravetye Beauty",
+      "variety": null,
+      "species_epithet": "'Gravetye",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1926_clematis_gravetye_beauty/og/14661043961_2ac91561b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04c4c033faf42e46c2b145fbe1c03be43d5ce44b1718a22e935e2810f02cbc7a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1926_clematis_gravetye_beauty/regular/14661043961_2ac91561b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a99c2f319ad0511c35f6d724a16730948de33139f4e2a0e8f27177acef60624",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1926_clematis_gravetye_beauty/medium/14661043961_2ac91561b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51806e05cbfd365ac6145dceca40f10db7ed4ff891457fb618cf2fb51e94befb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1926_clematis_gravetye_beauty/small/14661043961_2ac91561b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da1e93542fbf8f89930e4d9448f6361cef5e2f1f2295887b53980239b080531e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1926_clematis_gravetye_beauty/thumbnail/14661043961_2ac91561b1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29e2fe3a91478293e6e9ab5334ccdf7d0fcb1b3fb4f378852edf12a91ad0fed7"
+      }
+    },
+    {
+      "id": 1927,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Hagley Hybrid'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hagley Hybrid",
+      "variety": null,
+      "species_epithet": "'Hagley",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1927_clematis_hagley_hybrid/og/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bb2a9f31201db6608c2fed02d58653ca6ffb562c5794eb73ec3014b345ae0fe",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1927_clematis_hagley_hybrid/regular/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98146a078219ad4a7eb1f5f163183d8557ecf51a6fc93781f70c55882900e2ba",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1927_clematis_hagley_hybrid/medium/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8e2c705f8ec8e20fbd9ebc24366ad42fdd5c00fa33b5a257cc5f1335ebdbbf7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1927_clematis_hagley_hybrid/small/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30629a705dbe7ce745cfefe1c600ea80e95eaec97c4886e7d90b9870b801969c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1927_clematis_hagley_hybrid/thumbnail/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30196397627f31b30cd33b09aefec604a34ff8e68bd27f8190228fe2553ffb13"
+      }
+    },
+    {
+      "id": 1928,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Henryi'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Henryi",
+      "variety": null,
+      "species_epithet": "'Henryi'",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1928_clematis_henryi/og/1954176150_8802c82f6c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=856147fc2aa53cb79745955ed0938e4c8c7d18be3e7d550624730a4a655f433d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1928_clematis_henryi/regular/1954176150_8802c82f6c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a282d7394fc66c9c2759c11bbfe111da08a14a200e7f3f752651aa142be65fb3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1928_clematis_henryi/medium/1954176150_8802c82f6c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86c936d7880696cd307571b2a501f7bb78c87e8832d89ffb44cec7ebc835a312",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1928_clematis_henryi/small/1954176150_8802c82f6c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64732609ab88ee4a550606bcbeeeeda5b52642ae28e352b0d1ca86841208562b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1928_clematis_henryi/thumbnail/1954176150_8802c82f6c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e05399993e5a9ef38fdd15e74b6a47b35580bc5f103cbe5c1cc641a7c807eba"
+      }
+    },
+    {
+      "id": 1929,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis heracleifolia"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "heracleifolia",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1929_clematis_heracleifolia/og/2560px-Clematis_heracleifolia_var_davidiana_2016-09-10_4324b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=163a9483121d85dd809170fb83e0bfa30818fd64dbd55f0ac25660a9e503e635",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1929_clematis_heracleifolia/regular/2560px-Clematis_heracleifolia_var_davidiana_2016-09-10_4324b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a9af504821a2e5cd30d0b61ce0a081ba70061d3c919b60adbd1997e4e245dfb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1929_clematis_heracleifolia/medium/2560px-Clematis_heracleifolia_var_davidiana_2016-09-10_4324b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d449a0795fd1710b08a56bf97790d756f301208d600b02f6ac9979c071ad4731",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1929_clematis_heracleifolia/small/2560px-Clematis_heracleifolia_var_davidiana_2016-09-10_4324b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=26b329cf313eaf4a92078dd822d87c1c303f88b2538f6f2bc59236822c574f0c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1929_clematis_heracleifolia/thumbnail/2560px-Clematis_heracleifolia_var_davidiana_2016-09-10_4324b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3cc5fb04bdd829f2c31fb9c457a493f17c272af5605adabd7622f1633e3511c2"
+      }
+    },
+    {
+      "id": 1930,
+      "common_name": "solitary clematis",
+      "scientific_name": [
+        "Clematis integrifolia"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "integrifolia",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1930_clematis_integrifolia/og/9200878030_d2b4e026b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3a4310c940ac126a08a02cbb39d002fbbdef3bcb31317d0d9df015f74b41b18",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1930_clematis_integrifolia/regular/9200878030_d2b4e026b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0900f6317592e1e0f5868543cde8c8723061d6184b5967fb963f47bf5e3a8c4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1930_clematis_integrifolia/medium/9200878030_d2b4e026b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=014dc425de9091b219d00168ff6833170e7c0316351cbed1f66179f7596e21ca",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1930_clematis_integrifolia/small/9200878030_d2b4e026b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d51f2935f75707da63146f3b0402d58487186d1133a1095dc474eadb38e847c2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1930_clematis_integrifolia/thumbnail/9200878030_d2b4e026b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a39bbf05f7b0d662c5cda569ab47ba15a800a5ea4d6dcfc8537d4eba20a4e55"
+      }
+    },
+    {
+      "id": 1931,
+      "common_name": "solitary clematis",
+      "scientific_name": [
+        "Clematis integrifolia 'Caerulea'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Caerulea",
+      "variety": null,
+      "species_epithet": "integrifolia",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1931_clematis_integrifolia_caerulea/og/Clematis_integrifolia_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e05fd69f44b6a9990f01c041eceeebc6e8359328154a92dd7506387232a45fb8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1931_clematis_integrifolia_caerulea/regular/Clematis_integrifolia_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3c6ff4f9ea81df02b6dbb2e11a997d290029b9a6cfbe059723a62045a734588",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1931_clematis_integrifolia_caerulea/medium/Clematis_integrifolia_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74894ecc3d4d2f311e2006d3703cbaa2ff5a3a2ee27e9707fc91534957edd95c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1931_clematis_integrifolia_caerulea/small/Clematis_integrifolia_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1b94d9522a6519f2b4e8478f25733c4c0ac8d61073daecf76bc8dcd847ba6f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1931_clematis_integrifolia_caerulea/thumbnail/Clematis_integrifolia_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9ee2881b0d01c80c0716ad493829f4d3d087fe82144a350d080b1b0e281ccfa"
+      }
+    },
+    {
+      "id": 1932,
+      "common_name": "solitary clematis",
+      "scientific_name": [
+        "Clematis integrifolia 'Rose Colored Glasses'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rose Colored Glasses",
+      "variety": null,
+      "species_epithet": "integrifolia",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1932_clematis_integrifolia_rose_colored_glasses/og/40784923420_5b0fc3540e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0f13add5c5b659e969be15880739389498d2d0fb058baa964e01a7acaa12e93",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1932_clematis_integrifolia_rose_colored_glasses/regular/40784923420_5b0fc3540e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=845caa26e8758768105470dc561182ffb0eb0a2ff6eff0c388e766eddb66a0dc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1932_clematis_integrifolia_rose_colored_glasses/medium/40784923420_5b0fc3540e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9465f129474a55738e2f87a157c94d58dac01826dadddae79afa3575a144a42a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1932_clematis_integrifolia_rose_colored_glasses/small/40784923420_5b0fc3540e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7b5006fdb09b5264d83e1f987b8772e21952c168842b2c656067a6986c98829",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1932_clematis_integrifolia_rose_colored_glasses/thumbnail/40784923420_5b0fc3540e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bcb8c1463dd5f2859865feb4ecc966c316a011e70f1fbd2c80cf499156631d0"
+      }
+    },
+    {
+      "id": 1933,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Jackmanii'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jackmanii",
+      "variety": null,
+      "species_epithet": "'Jackmanii'",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1933_clematis_jackmanii/og/50378597926_1766fd55ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=810b88c0ef6def0307b78fab9fd1f430864178f3487016e657e336d6514d85f1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1933_clematis_jackmanii/regular/50378597926_1766fd55ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98073e43a62519d24500fb8cc27d8aa912974fce15955f196aafaa785aacb04d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1933_clematis_jackmanii/medium/50378597926_1766fd55ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d887013defc30dcf595c620e1cf729c38a4e23ad0c745831949041f4eafe818d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1933_clematis_jackmanii/small/50378597926_1766fd55ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d43ccf556d95fb282b2bcf787e64d18cc6aa8ed7a5d8f210752d2eb22f8986a6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1933_clematis_jackmanii/thumbnail/50378597926_1766fd55ab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a46b1e7a5c78d4349e40e5ed549d3cb805d710bcd11012f5b6a7b76c109454a"
+      }
+    },
+    {
+      "id": 1934,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Jackmanii Superba'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jackmanii Superba",
+      "variety": null,
+      "species_epithet": "'Jackmanii",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1934_clematis_jackmanii_superba/og/52462026639_fdb821eaf9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a613835f9a3167b6eebf81cf8dc2c96bb31c3226f9640592939520c7f12113a7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1934_clematis_jackmanii_superba/regular/52462026639_fdb821eaf9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4feb0bdc1fdccec31fab94294aa449c1d84257ff10a9872834d66c724837a8d4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1934_clematis_jackmanii_superba/medium/52462026639_fdb821eaf9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a8486d03517dcdf29d23a0d16121dad08ca1622f0ef4254f95ae41cbd30dae1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1934_clematis_jackmanii_superba/small/52462026639_fdb821eaf9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cda1b275a32ab0c89d3fc2871b48b973e48ec1766e9fdf527829e8ddbf32cda2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1934_clematis_jackmanii_superba/thumbnail/52462026639_fdb821eaf9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77e59cfb2854bc65e58e276879d3d553de3150e07d975d3e25f4acd764cbed01"
+      }
+    },
+    {
+      "id": 1935,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'John Huxtable'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "John Huxtable",
+      "variety": null,
+      "species_epithet": "'John",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1935_clematis_john_huxtable/og/52609575523_98fc523349_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f118528937a1b30316bcbfadb3ddb8e2632a13ce0faa74a589a25073b4286d92",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1935_clematis_john_huxtable/regular/52609575523_98fc523349_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0246093d8fb41b0b62b5f642458cc51de6e68ce60cc483a1b59974696e312bf3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1935_clematis_john_huxtable/medium/52609575523_98fc523349_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91942a418d7edad72c24ec2db5cf5daec3909ceb1a09cfa5a6e08bca7ab47539",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1935_clematis_john_huxtable/small/52609575523_98fc523349_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f59e59e8b8988919654699a0c1920152ac74ccd43aebc89d6cb33d50955c2a8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1935_clematis_john_huxtable/thumbnail/52609575523_98fc523349_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf2e8836b0cbc4344731abb17928f35b3e8270499e29d3b7e633399a31a3a08f"
+      }
+    },
+    {
+      "id": 1936,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis jouiniana"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "jouiniana",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1936_clematis_jouiniana/og/2777855567_56f9d94643_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8c6d20efc108f2e2acf0ea87f6faa9126064e4fda7416e13c1f628579be96b9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1936_clematis_jouiniana/regular/2777855567_56f9d94643_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c602c042259321c980181ef28529bc473d956c70c036163eb88f47eb14c9b824",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1936_clematis_jouiniana/medium/2777855567_56f9d94643_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7564a87945f5e8d5e142e6216331188df18d0713e3d07827d311217d1c09c953",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1936_clematis_jouiniana/small/2777855567_56f9d94643_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf66ca1c940eccb27b8f122dbfa4474cc4b02dafc444118062d416453c195492",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1936_clematis_jouiniana/thumbnail/2777855567_56f9d94643_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1118a0d52facad0c1eeef0453564d503a2b6a877ec7a40dac7b66af13eb4694b"
+      }
+    },
+    {
+      "id": 1937,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Little Nell'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Little Nell",
+      "variety": null,
+      "species_epithet": "'Little",
+      "genus": "Clematis",
+      "default_image": null
+    },
+    {
+      "id": 1938,
+      "common_name": "downy clematis",
+      "scientific_name": [
+        "Clematis macropetala"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macropetala",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1938_clematis_macropetala/og/34068299575_48d4eec1a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d44a5099ddfd1c9b93f2c0b595ecdd8c879f60ebaf7fc3a476d2d090a952891e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1938_clematis_macropetala/regular/34068299575_48d4eec1a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e86d90dd186442a27261d0e0e9a198dfc614320da1f18131c898c798609c8476",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1938_clematis_macropetala/medium/34068299575_48d4eec1a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=640ff03054a3c3df2df47d420149a2cdc07c57c0761cb762f4901e0bfdc950f1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1938_clematis_macropetala/small/34068299575_48d4eec1a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19310c76bb1b5a60525cdfd558184bf31cdb93d6e85ac2802b33bd710a1eecc8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1938_clematis_macropetala/thumbnail/34068299575_48d4eec1a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd0df3dcb92ffad60462db6edec908a518767da647e037eb869c1fac9e5bebef"
+      }
+    },
+    {
+      "id": 1939,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Madame Julia Correvon'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Madame Julia Correvon",
+      "variety": null,
+      "species_epithet": "'Madame",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1939_clematis_madame_julia_correvon/og/2560px-Clematite_27Madame_Julia_Correvon27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2bba90b01e5b46a2bf3c0ada342e944b74ad7295104859f813b05ff01f4f576b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1939_clematis_madame_julia_correvon/regular/2560px-Clematite_27Madame_Julia_Correvon27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c97a5fc6086069e4acbca2c86f8fdd22ece58a3fc9e3dce6a8c3ef4998791de4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1939_clematis_madame_julia_correvon/medium/2560px-Clematite_27Madame_Julia_Correvon27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b43c82817b6d1e01bbfb3fce97e0351880c2e70ad8d19f472638aa5bb59ffaa1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1939_clematis_madame_julia_correvon/small/2560px-Clematite_27Madame_Julia_Correvon27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bb4a576f66aeaa04ef2b206d43ad9cadc66ea0a5d7057fdb9d376d8f1229ae0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1939_clematis_madame_julia_correvon/thumbnail/2560px-Clematite_27Madame_Julia_Correvon27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c67e6c033b3addc2eda9539cca112b614a253370c11330fdad005fad16c0c97"
+      }
+    },
+    {
+      "id": 1940,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis montana f. grandiflora"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "montana",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1940_clematis_montana_f_grandiflora/og/Clematis_Montana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdfb73591cb1bbf94669cd02c182bd42f4018e7a56a2b802ba01a92a9935b60e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1940_clematis_montana_f_grandiflora/regular/Clematis_Montana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6885dfb96201b76ee29ebecdfbfc6c6175ab8a1c4e339790cf95f4b14c8781a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1940_clematis_montana_f_grandiflora/medium/Clematis_Montana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bc13b608cffa493c997200bb116e4fc6b84e24d8f72f115a89352291ebd9027",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1940_clematis_montana_f_grandiflora/small/Clematis_Montana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7185524a27b339d7426ead0a1a7b604cf310eb65534ca6b587f45d6c8b926136",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1940_clematis_montana_f_grandiflora/thumbnail/Clematis_Montana.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecbf34fdb37843d5075613f106ba9351c4981148309edf03356e744e3ffbb068"
+      }
+    },
+    {
+      "id": 1941,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'My Angel'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "My Angel",
+      "variety": null,
+      "species_epithet": "'My",
+      "genus": "Clematis",
+      "default_image": null
+    },
+    {
+      "id": 1942,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Nelly Moser'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nelly Moser",
+      "variety": null,
+      "species_epithet": "'Nelly",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1942_clematis_nelly_moser/og/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b8c82506e3a1969b9e635a4311cab71b79457433a652c30de9fd56f7561b276",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1942_clematis_nelly_moser/regular/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea32092ed3601b50a82af3c19da2e4d4c68afd0202fac2391b460194bb376e52",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1942_clematis_nelly_moser/medium/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30a62087febee8c747434562d86bfc78d7fb5109a29c327974e6c24fb119310f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1942_clematis_nelly_moser/small/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56be10843668b6c9b298a491dbda1ce719d9e6725c5d1ce76df700153f092b39",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1942_clematis_nelly_moser/thumbnail/50026651892_70b43e2d95_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb26a411d91b6887ed62552043a136fa6e06f5eb0aca863e03bd4d9deb1bc8c6"
+      }
+    },
+    {
+      "id": 1943,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Niobe'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Niobe",
+      "variety": null,
+      "species_epithet": "'Niobe'",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1943_clematis_niobe/og/52164744197_50396b95b4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06f8406c57044619064839c9eaf1e0ac76776cd94681a05e61b5f3039ec8f3f2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1943_clematis_niobe/regular/52164744197_50396b95b4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=937b591f72d8f8b9df5c7926b51a65970953253c1f50b8b45e854ca371a9b1dc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1943_clematis_niobe/medium/52164744197_50396b95b4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61bd4a386f7185bc217c501848447ae3df0bf4effc93710a9f5a3925f245acd7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1943_clematis_niobe/small/52164744197_50396b95b4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d741dfe43bfa60c701d8a44a81500c358c3cda7b675ca0e8460f1a1eb16faed",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1943_clematis_niobe/thumbnail/52164744197_50396b95b4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e0983d23ed86fef5fd0e1a670aa86796ec9abb333013863436f4df464a7d2d9"
+      }
+    },
+    {
+      "id": 1944,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Paul Farges' SUMMER SNOW"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Paul Farges",
+      "variety": null,
+      "species_epithet": "'Paul",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1944_clematis_paul_farges_summer_snow/og/Clematis_Paul_Farges1UME.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5188682c111438f3565ec5b28c4b388902500979c4e3a5f40a6d7559caba331",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1944_clematis_paul_farges_summer_snow/regular/Clematis_Paul_Farges1UME.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4afb481bd163c96e238f6456a51950526992d24c729e70a6f8ec668973fb405",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1944_clematis_paul_farges_summer_snow/medium/Clematis_Paul_Farges1UME.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b42c5b86c64f20348a55bc078676ce50f24b4afc3ea0adc2ec7da90be5f9e351",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1944_clematis_paul_farges_summer_snow/small/Clematis_Paul_Farges1UME.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=934610fb77a2f1f64c26abb4a43ed3d400ff6cb142f50ba06f7c55f702afb4d3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1944_clematis_paul_farges_summer_snow/thumbnail/Clematis_Paul_Farges1UME.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0111a36e83c71960c531cf4c04891289c3e573282806190a0437fff6ddcbb17d"
+      }
+    },
+    {
+      "id": 1945,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Pink Fantasy'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Fantasy",
+      "variety": null,
+      "species_epithet": "'Pink",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1945_clematis_pink_fantasy/og/clematis-nature-garden-creeper.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e36a5d9e3c6411ad3f2acf14fd77c689df9ae2e8869263c98798845671e0aa2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1945_clematis_pink_fantasy/regular/clematis-nature-garden-creeper.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77dbe30ffc6b2283beabce24a2e19463298e89f83d9beae84e5ea843f67c42cd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1945_clematis_pink_fantasy/medium/clematis-nature-garden-creeper.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ea90775da19136653e91f186459d9bb5dd9ab3edc8419dc000d5111c97d9215",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1945_clematis_pink_fantasy/small/clematis-nature-garden-creeper.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5295a44b24928e4106ba2d6d875d5ebbfe34693fc2f849886e723440163fb2cd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1945_clematis_pink_fantasy/thumbnail/clematis-nature-garden-creeper.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3800768174720b57b9b711ea1d6c7dc76d9b77c0f2e36a804e3740ecb0b747ff"
+      }
+    },
+    {
+      "id": 1946,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis pitcheri"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pitcheri",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1946_clematis_pitcheri/og/42391620810_61aedbe39d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dee40685dd7748787ee9862216ad7b92e08f7ab954b338dff7e8ca9477e6d193",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1946_clematis_pitcheri/regular/42391620810_61aedbe39d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ccb70a68c1f67a7c49da15cc1531f65a9dfee108dbf446c43db19dcdcb117a6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1946_clematis_pitcheri/medium/42391620810_61aedbe39d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8180cd065a889ce19ddf9e00e3e5b87120455f5c43914c752b80ecc0bd96b43",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1946_clematis_pitcheri/small/42391620810_61aedbe39d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e01a0cc88f51d465a98f5b85b7a830167e63e228c79aa0115f133b47a7b7bf2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1946_clematis_pitcheri/thumbnail/42391620810_61aedbe39d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acf5ab4935c32f32d9ff20a6e0e36aee942573fd15772442d38afed8004579b4"
+      }
+    },
+    {
+      "id": 1947,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Princess Diana'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Princess Diana",
+      "variety": null,
+      "species_epithet": "'Princess",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1947_clematis_princess_diana/og/48777145132_b7279ccb06_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f39d459bcaceaf3222e89d03e41a19476878c7f817ecac4b604e713397fc5886",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1947_clematis_princess_diana/regular/48777145132_b7279ccb06_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dfacd69afc0f7eb93298a7cb257c5ca6a9d2c2dd6209dff52da4d154e9f718a8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1947_clematis_princess_diana/medium/48777145132_b7279ccb06_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09e012e08fbaee70136e7100ce7f22efd963ef77d7bb1eba356c31a8b3f1fea3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1947_clematis_princess_diana/small/48777145132_b7279ccb06_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c80e93571101fe942976ba26e5595bc23926f149147104a714b3167278626012",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1947_clematis_princess_diana/thumbnail/48777145132_b7279ccb06_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c251eeab4ed002efa39c3c38e86152ba7f9c99d647c095fc3090b18ca877d5cd"
+      }
+    },
+    {
+      "id": 1948,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Ramona'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ramona",
+      "variety": null,
+      "species_epithet": "'Ramona'",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1948_clematis_ramona/og/43029586755_aa48bc8200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23d2fd07b9d58cb59d1b218382719ff9834ad320cc76ba7e1f5c8fa769a2e782",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1948_clematis_ramona/regular/43029586755_aa48bc8200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe95169792200bb410701911a0f01f04d67431414a91bf785ed55ea68e371e5b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1948_clematis_ramona/medium/43029586755_aa48bc8200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5875fd61e358923714e34583f89229eb1cddca310cce7f0bb42e17d655d434d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1948_clematis_ramona/small/43029586755_aa48bc8200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8233c7ca28180a53db676683e60f719658a4f3c40924f7498c6ee9405fd14b1c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1948_clematis_ramona/thumbnail/43029586755_aa48bc8200_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad2a2fe2f0e33246b0b4e7638afee24e260ec034fc744674d92000fb44765b71"
+      }
+    },
+    {
+      "id": 1949,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis recta 'Purpurea'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purpurea",
+      "variety": null,
+      "species_epithet": "recta",
+      "genus": "Clematis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1949_clematis_recta_purpurea/og/Clematis_recta00.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=515dfdbec470c4d85896652c377544efa85a2d22f6d8e8831aff770a974638d7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1949_clematis_recta_purpurea/regular/Clematis_recta00.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06780f30363dd131d63717b767400f40988a1cb33f32d40039bbec2239b838d3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1949_clematis_recta_purpurea/medium/Clematis_recta00.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a340c72e3a4ef654bdcde3b8dd1dab605e0fb04f47023548c0eb2c3fea35199e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1949_clematis_recta_purpurea/small/Clematis_recta00.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=683060b53f8a9286fc1b54dc3f9d8d35d90116cd6eb76353a5acae115d7c8614",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1949_clematis_recta_purpurea/thumbnail/Clematis_recta00.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133457Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c40fbeacfe9712b1c6ed055f220d61d2f2f345cc7915c5ee27a3b3722435960"
+      }
+    },
+    {
+      "id": 1950,
+      "common_name": "clematis",
+      "scientific_name": [
+        "Clematis 'Rooguchi'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rooguchi",
+      "variety": null,
+      "species_epithet": "'Rooguchi'",
+      "genus": "Clematis",
+      "default_image": null
+    }
+  ],
+  "to": 1950,
+  "per_page": 30,
+  "current_page": 65,
+  "from": 1921,
+  "last_page": 337,
+  "total": 10102
+}

@@ -1,0 +1,777 @@
+{
+  "data": [
+    {
+      "id": 721,
+      "common_name": "aloe",
+      "scientific_name": [
+        "Aloe harlana"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "harlana",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/721_aloe_harlana/og/5582077315_8d613454aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2997b600580ada21288e6b56d10f44bdc961d9cfb848db2acfccf5b130fadcaa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/721_aloe_harlana/regular/5582077315_8d613454aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c2d8ee692dad7ded3ae174757ddba7872f98fe943169c5f1cbbe9102fa6e33ee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/721_aloe_harlana/medium/5582077315_8d613454aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1b1e0c68b6e684d052b2baced2b3972dcc63805b7b72cd130dae0af630a5e93",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/721_aloe_harlana/small/5582077315_8d613454aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47a912d7a972b0de3681676baba45b8a55e86fdd081ae1533cec6cc2f241c361",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/721_aloe_harlana/thumbnail/5582077315_8d613454aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96702037f97b5c638202ee569c156ff121a026d839946a7b06355dcf2d24dea3"
+      }
+    },
+    {
+      "id": 722,
+      "common_name": "Karoo aloe",
+      "scientific_name": [
+        "Aloe longistyla"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "longistyla",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/722_aloe_longistyla/og/pexels-photo-6156450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e719778b07aaecfb9c6e33e4fc8e1c4ce3bafb510a3b29d2df1293a8957a73e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/722_aloe_longistyla/regular/pexels-photo-6156450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=124c07704478ad9543c1b20beee2a6d20a3e9dc9d328e19f1c0920b7860965fa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/722_aloe_longistyla/medium/pexels-photo-6156450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d266bb3582be9f84e5122d3cfae0f4a27b1cac67c76ce539cc8a9f0a7141d60",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/722_aloe_longistyla/small/pexels-photo-6156450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=efa9ad0b81d604040ead8620a53bfba2b5d1a190b453e60e3cb9404e25ca7eb5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/722_aloe_longistyla/thumbnail/pexels-photo-6156450.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=deba0931a76a925123efc33c878fd87a5bc47a32881bd248a7dbae425a1d6cd6"
+      }
+    },
+    {
+      "id": 723,
+      "common_name": "large Chimanimani aloe",
+      "scientific_name": [
+        "Aloe munchii"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "munchii",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/723_aloe_munchii/og/4329678019_9e37d1442d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54a7b4cddb043556dc97be6c9f86ef95998b9e9bdfc095083c8b89b8abb4a1d5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/723_aloe_munchii/regular/4329678019_9e37d1442d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f5238a3889810fef1943247fcf01ecd4a6458eacb26da5513ab830c0ccbf68a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/723_aloe_munchii/medium/4329678019_9e37d1442d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cb3878dcada21b1a247f6a2801fdeb4992b4e812dd472f3663f2c384aa42c16",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/723_aloe_munchii/small/4329678019_9e37d1442d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c2139427e13294c2b72b19e854eb942ffd028a4ee0565a44d7dbb06709503b9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/723_aloe_munchii/thumbnail/4329678019_9e37d1442d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d1ff24a11cef8eece121109a4e12759a31b650c081e2dc28aab7f2d49d647e2"
+      }
+    },
+    {
+      "id": 724,
+      "common_name": "aloe",
+      "scientific_name": [
+        "Aloe rauhii"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rauhii",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/724_aloe_rauhii/og/49632877987_c3e54f1a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=30166e021f77df4377ae7f1a119a9ac8d7c8a0c33d49276b9975e6b91ed9119e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/724_aloe_rauhii/regular/49632877987_c3e54f1a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42581b93d30ccd3043dad01da2b2fdadcfb7e80f04bcd7838838f737760dad38",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/724_aloe_rauhii/medium/49632877987_c3e54f1a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=902b920bb909d0f4c17d75d939d9a5cabfd2ca465704491920917a1828dd3cdd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/724_aloe_rauhii/small/49632877987_c3e54f1a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48d437087b6c61e9e2b52a819a86060c26873c446c8a96cf2ec5c878f683041c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/724_aloe_rauhii/thumbnail/49632877987_c3e54f1a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8bfeb9e45c2fdae9d7201297315052cbd11f85cb6d02813b94b7d447d6170d0"
+      }
+    },
+    {
+      "id": 725,
+      "common_name": "Yemen tree aloe",
+      "scientific_name": [
+        "Aloe sabaea"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sabaea",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/725_aloe_sabaea/og/488c2e98bae5c75ae8edcb2901f56875341dae17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=509562d664513cff1f78ea7395bbc4290895a7fd6c0ed0956c08ff1574c570e7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/725_aloe_sabaea/regular/488c2e98bae5c75ae8edcb2901f56875341dae17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef7ed22f30b0174b5a01b4d3036d47dd228f1983efa9b3517dbb76bba40fdbff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/725_aloe_sabaea/medium/488c2e98bae5c75ae8edcb2901f56875341dae17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c99677720a481bfd982f51bc8fff2743eb4a172c5d6ccaa2f4eec9cc88b35da6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/725_aloe_sabaea/small/488c2e98bae5c75ae8edcb2901f56875341dae17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8603704e3b305a7abf4f5a9aa7f0299b6f18f85e86ce2e4db5212099e9304195",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/725_aloe_sabaea/thumbnail/488c2e98bae5c75ae8edcb2901f56875341dae17.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2250d4277b511e2f7af7063440d982152a48465ff6c989df3fdccbe3aeb0dc84"
+      }
+    },
+    {
+      "id": 726,
+      "common_name": "coral aloe",
+      "scientific_name": [
+        "Aloe striata"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "striata",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/726_aloe_striata/og/46765462314_294129dbb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34d71c9ba62e3143235e017ca2bd7710b9aae55a282fcdcd1634c2c4831b617f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/726_aloe_striata/regular/46765462314_294129dbb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7c5dd84ed70a57132a50d9bd361a923cc1b81959a9acd7be1d1615a935dbf69",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/726_aloe_striata/medium/46765462314_294129dbb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c7ea4578fb656174f4d0036d29bfbdb1e33a545219f0405091c8a333f515758",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/726_aloe_striata/small/46765462314_294129dbb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36f80f232b73af0ade58421c6cc668da13e121467e4695364d064795dc0e279c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/726_aloe_striata/thumbnail/46765462314_294129dbb5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40a1c4cf791596c8ef0b2719ada4f2370b5758dc7ca050a4e31ab6f996d33142"
+      }
+    },
+    {
+      "id": 727,
+      "common_name": "aloe",
+      "scientific_name": [
+        "Aloe suzannae"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "suzannae",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/727_aloe_suzannae/og/23704519300_5ec1807143_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e71ee271b8975d582577957e40a919f63c194a2e6900cad7827b48ea269da8c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/727_aloe_suzannae/regular/23704519300_5ec1807143_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d21e2ff3a5cdfb6e6ce20194e460e991c8accf3d8398e1125754b2bf72a4959",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/727_aloe_suzannae/medium/23704519300_5ec1807143_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=26ba32cafe4eab7eabdf0bb2e2af4048c621aac9d745cc04bdece461251bf89b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/727_aloe_suzannae/small/23704519300_5ec1807143_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09bb0a2229cf5ab9a5cf38b891d9b831261fb15b85877d82265afa0306287d74",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/727_aloe_suzannae/thumbnail/23704519300_5ec1807143_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5400714ffe4f892d6d0330ffbfc8c6e426043277dfc0d9144f99f45e87fd900"
+      }
+    },
+    {
+      "id": 728,
+      "common_name": "aloe",
+      "scientific_name": [
+        "Aloe vera"
+      ],
+      "other_name": [],
+      "family": "Asphodelaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "vera",
+      "genus": "Aloe",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/728_aloe_vera/og/52619084582_6ebcfe6a74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96423663aa175687b5b0cbdaf1179c6ad6369e72ca5b41a76c37d2c788d74e0d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/728_aloe_vera/regular/52619084582_6ebcfe6a74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e1365d4c1f03f05078a724ed8a8d06d66e87c085dd186cf2c5c7034dc809f27",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/728_aloe_vera/medium/52619084582_6ebcfe6a74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c4d927beb53a1dcf71fbb293bdda11b267b73a4892c3bd742386044055794e6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/728_aloe_vera/small/52619084582_6ebcfe6a74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd99e775b80259e0cf5b88996d4adb1035e12811a8695f4a62929eae3f7e09cf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/728_aloe_vera/thumbnail/52619084582_6ebcfe6a74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a772f1048812e55443c6aad836ad2c313425b9bb25b485b9ca9d4ee32a77e5a4"
+      }
+    },
+    {
+      "id": 729,
+      "common_name": "lemon verbena",
+      "scientific_name": [
+        "Aloysia citriodora"
+      ],
+      "other_name": [],
+      "family": "Verbenaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "citriodora",
+      "genus": "Aloysia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/729_aloysia_citriodora/og/49215257062_e24ef40444_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b81d583a52ea533c0c6107bda81b8267403c9f93b8cf4de3e33a16ca4cab75e6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/729_aloysia_citriodora/regular/49215257062_e24ef40444_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f90fbbed6eb190551f0677730e3fdcb21702abaa8bd24210e2b663cf69efc315",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/729_aloysia_citriodora/medium/49215257062_e24ef40444_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4432866ccb6bbd1c3494d6313255d575fe274ce69cf9c38a10dc595e3bc1eb6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/729_aloysia_citriodora/small/49215257062_e24ef40444_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10ce24352070440b1b804cbf3016ed24ec0049b9a1aa77dcd71e6302638114a1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/729_aloysia_citriodora/thumbnail/49215257062_e24ef40444_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d39019b10d73932459a6767397da6f102e99c828716ef21112dc6c04f9eb99f3"
+      }
+    },
+    {
+      "id": 730,
+      "common_name": "sweet almond bush",
+      "scientific_name": [
+        "Aloysia virgata"
+      ],
+      "other_name": [],
+      "family": "Verbenaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "virgata",
+      "genus": "Aloysia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/730_aloysia_virgata/og/52719161032_8ddc25c296_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e05e03fead799e53f08d2a6a7c8329eabb000de5669cd2ce95f4611d9f839489",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/730_aloysia_virgata/regular/52719161032_8ddc25c296_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1c02941de4a85f0d4354169d16f22113f21165cd679bec2377d9bbe804f0b33",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/730_aloysia_virgata/medium/52719161032_8ddc25c296_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c5b4ad42bfaaf3d43ba73d304e5f7f41d33813a6e47a972d7ed7a2b8d184bae",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/730_aloysia_virgata/small/52719161032_8ddc25c296_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7c9d1471ae2f5cfb5eb9006da17fbb8f913669f9e59d6bc62915016f9c7d66d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/730_aloysia_virgata/thumbnail/52719161032_8ddc25c296_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c660affdbf26c243532f5a89525acc3d34796cbfb32e3df0399dd5a6ae09db76"
+      }
+    },
+    {
+      "id": 731,
+      "common_name": "siamese ginger",
+      "scientific_name": [
+        "Alpinia galanga"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "galanga",
+      "genus": "Alpinia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/731_alpinia_galanga/og/48273723091_277cd37b51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06ce4e3f8ad415290b41122c069451738e8c1e9af804eca74ab0d6e22a0c0d97",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/731_alpinia_galanga/regular/48273723091_277cd37b51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c4837fbd073602cb0a3f4d0e70c4661602d55ef2e86c1ec2827c5d2124a6339",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/731_alpinia_galanga/medium/48273723091_277cd37b51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62a5aacef0c9cb4f5737f59f29f44c41f43ce70525842b1dba7e64cde855c36e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/731_alpinia_galanga/small/48273723091_277cd37b51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0eb12c2ddeed1fc8b6b69cb897b7fee4eb85a124ecdb756b83200044c9e2cd8e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/731_alpinia_galanga/thumbnail/48273723091_277cd37b51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5d5b78a434db5173c2a647473cdc11fe61d02d5a36d92d181ebfe4d6130953a"
+      }
+    },
+    {
+      "id": 732,
+      "common_name": "ginger lily",
+      "scientific_name": [
+        "Alpinia japonica"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Alpinia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/732_alpinia_japonica/og/9207617816_a0facab3f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40714ee8e5dace87ed2a98b36d0097bb43054a28346bb76e69e010d1504b37d1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/732_alpinia_japonica/regular/9207617816_a0facab3f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d305b27a132e7771d3d2aceaa02f533fbc9bc2715b9105de30549134151c18d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/732_alpinia_japonica/medium/9207617816_a0facab3f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99174abd82843d07b875745381c47b1e7ed215c318d552283597762307b649c1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/732_alpinia_japonica/small/9207617816_a0facab3f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=401b90c2690371ce0000edd1543c62e4603c7832c489f46af91a568f52fe2d3e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/732_alpinia_japonica/thumbnail/9207617816_a0facab3f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=687ac6c0e8757aac87a8d0dc6b7a221c06b22adf30b4983687040f000f5475e8"
+      }
+    },
+    {
+      "id": 733,
+      "common_name": "shellplant",
+      "scientific_name": [
+        "Alpinia zerumbet"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "zerumbet",
+      "genus": "Alpinia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/733_alpinia_zerumbet/og/50121588037_5c1e5c1272_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd846ceb7318bed02b1f5351e8b7d5d134b610e839052a0b6f6e1b990b9b4e2c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/733_alpinia_zerumbet/regular/50121588037_5c1e5c1272_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3dd80721748c907be98499c8706eb700c00199ec1be7f9f684217ac8c6529212",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/733_alpinia_zerumbet/medium/50121588037_5c1e5c1272_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67249636c3bf358aff078bcc5febd731b54c558c2937a740c3469b750ca69167",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/733_alpinia_zerumbet/small/50121588037_5c1e5c1272_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43d0c8a7b72b0bf91ceb76967d1e2ce54328cc6998c86e6d970620840d660959",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/733_alpinia_zerumbet/thumbnail/50121588037_5c1e5c1272_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb8d5fa71b54288e635d71416fc728010885d6088fa8018514d175bb4ee8e626"
+      }
+    },
+    {
+      "id": 734,
+      "common_name": "shell ginger",
+      "scientific_name": [
+        "Alpinia zerumbet 'Variegata'"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegata",
+      "variety": null,
+      "species_epithet": "zerumbet",
+      "genus": "Alpinia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/734_alpinia_zerumbet_variegata/og/2463223337_25c98419a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c87b053ea55ba472387e01b2848103f7ce5bdc89982d46fb48e3e46074dca20f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/734_alpinia_zerumbet_variegata/regular/2463223337_25c98419a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d9fdb7c72fd87a9909c8f61594593ac0afc99ce57c91b9cd6ad35c64e315a2b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/734_alpinia_zerumbet_variegata/medium/2463223337_25c98419a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a87bca459feba6de7a9b83dd33af74402a77828967d03ee7552cd49dbf1a691d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/734_alpinia_zerumbet_variegata/small/2463223337_25c98419a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c61420880d395ee4ad96093f24f0c49a5b4f2ab45eafd4a3596c60f992d9a5ab",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/734_alpinia_zerumbet_variegata/thumbnail/2463223337_25c98419a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78098b8c1b5596d3dd1fff83c6e76082bda18720b314fbc5ca0e20210fd9bc5c"
+      }
+    },
+    {
+      "id": 735,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria aurea"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "aurea",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/735_alstroemeria_aurea/og/9065256170_72118879aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed76325eba88822dce7975e3ad30a7fb15afde47b25883d4a785570935327991",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/735_alstroemeria_aurea/regular/9065256170_72118879aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a4e10501fde8b8347d581ce9db4372dbce6e7df32739829592d066c87a845f3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/735_alstroemeria_aurea/medium/9065256170_72118879aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6325e6673ab3a37054da05aa22c62da0f183f345621bb6a0c6d3bf22b28e8ea8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/735_alstroemeria_aurea/small/9065256170_72118879aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba53d8a9a30a2910baf463b363e06106de5160af40dce1ceeb3ceff577ebcea7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/735_alstroemeria_aurea/thumbnail/9065256170_72118879aa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=c86118be4a8f8253bf0766c3e15043f0a86c0b24e17719b4231e5cc3ae70af4c"
+      }
+    },
+    {
+      "id": 736,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'Casablanca'"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Casablanca",
+      "variety": null,
+      "species_epithet": "'Casablanca'",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/736_alstroemeria_casablanca/og/51282682179_b3c9afc30d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d72bb088de4001503f2eefa158179b579e9830440253a26e7e5c261a7b36c0e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/736_alstroemeria_casablanca/regular/51282682179_b3c9afc30d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4cb18d1c54b1dd4ad5df4ce68a9b7d61a605abdd3a703b94f903bc2a2efc7856",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/736_alstroemeria_casablanca/medium/51282682179_b3c9afc30d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7dd8fca62c5349835852b13e4f88f8ebd77a19bf36ad19db3ae68ede3062d6b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/736_alstroemeria_casablanca/small/51282682179_b3c9afc30d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83efbeabe77190b00d81ab526262b6bfe25781ba8d063bc7e1753c6be2689b96",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/736_alstroemeria_casablanca/thumbnail/51282682179_b3c9afc30d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=941241757a52b0fc5a0bb1ba311f64080fd50b0c1ece50e68046f074a5e6a21b"
+      }
+    },
+    {
+      "id": 737,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'Glory of the Andes'"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Glory of the Andes",
+      "variety": null,
+      "species_epithet": "'Glory",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/737_alstroemeria_glory_of_the_andes/og/Alstroemeria_Sweet_Laura_28944120806329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df45110cacf03a2562bab7f03f6f46f7fcf74ec854d674ab35719a24c05ffd21",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/737_alstroemeria_glory_of_the_andes/regular/Alstroemeria_Sweet_Laura_28944120806329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=785560962f41452ddc8dd7d754769049f3d0a26992edf83d123f466c9a0e2ac8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/737_alstroemeria_glory_of_the_andes/medium/Alstroemeria_Sweet_Laura_28944120806329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be9064925cac14d84359c4a1e485ab5a1ed3b9c8a0c199a6ca24909b77487537",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/737_alstroemeria_glory_of_the_andes/small/Alstroemeria_Sweet_Laura_28944120806329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2db108cfb6c420d02bbb222fe6ae947540b81043929d472e2b486a171179196d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/737_alstroemeria_glory_of_the_andes/thumbnail/Alstroemeria_Sweet_Laura_28944120806329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a7cc5cb70f784a83593b58f8c52064482bb1d4fa2c2b8f275557acb6f4e1892"
+      }
+    },
+    {
+      "id": 738,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria isabellana"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "isabellana",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/738_alstroemeria_isabellana/og/29065273245_e56206d0d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31432e53cc01e1eb81968b5feb3f0486b876684e8e7d07f2b1f691942bdca2d8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/738_alstroemeria_isabellana/regular/29065273245_e56206d0d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac2739aabaf48b9f96e36c9dcc72acd51a4335e630fb8904bda500c23eb4143b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/738_alstroemeria_isabellana/medium/29065273245_e56206d0d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=549127ecb92313a716366129ef77e86c2f6e291521fc1554ef693fb642c96da4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/738_alstroemeria_isabellana/small/29065273245_e56206d0d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7dd63399348b4c6de1870122509e62dfe4b1a2f3b6fc994b3bde75e387b2cd38",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/738_alstroemeria_isabellana/thumbnail/29065273245_e56206d0d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90707d686233bcad73dd47725d52e999e6e7a6451d34f399a942867684fe887b"
+      }
+    },
+    {
+      "id": 739,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'Jupiter'"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jupiter",
+      "variety": null,
+      "species_epithet": "'Jupiter'",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/739_alstroemeria_jupiter/og/px1609578-image-kwypqzx5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d25c1e8231f7de96a1aeb58f659524145be0f259b61a0c96ec0a987ea91624dd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/739_alstroemeria_jupiter/regular/px1609578-image-kwypqzx5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1436be12af0bbe3110fd15dd7c108a6abd5dcf4109a93aa0867166194a08fdb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/739_alstroemeria_jupiter/medium/px1609578-image-kwypqzx5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb80909deebcafcffb62749b964a48ae7ab73c04b76d3f2cebb0616590de8352",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/739_alstroemeria_jupiter/small/px1609578-image-kwypqzx5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5aa2435825413ec15bc4330b5735d113083d7a20e4cbe6f1ca157f6cd1f3a4a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/739_alstroemeria_jupiter/thumbnail/px1609578-image-kwypqzx5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf7119023430469e3344b55519df867f0ac6e06ef1bf25e0d7ff27dac4367178"
+      }
+    },
+    {
+      "id": 740,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'Koice' INCA ICE"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Koice",
+      "variety": null,
+      "species_epithet": "'Koice'",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/740_alstroemeria_koice_inca_ice/og/51708474372_b2bfbc509a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32b69dfd6476e496a0c329131418913e747689a985641fc6df998471a455b0f9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/740_alstroemeria_koice_inca_ice/regular/51708474372_b2bfbc509a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6812eba988a0e83b5731fca6bada03fec7c30cbd087fc42e71103621c0dbda04",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/740_alstroemeria_koice_inca_ice/medium/51708474372_b2bfbc509a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93e62c270c37ce848b261fad81acf219f94ef971f11fbbc6d2e4c3c42752d144",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/740_alstroemeria_koice_inca_ice/small/51708474372_b2bfbc509a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08ebcc78edb76bf3eb6c9ae8261f6438280f5756173b94e35d0e361ec050259f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/740_alstroemeria_koice_inca_ice/thumbnail/51708474372_b2bfbc509a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fa8c8c718382e2d3b1e52bc7e0a5428a96affa3bcf6810457a5d0e5b3215080"
+      }
+    },
+    {
+      "id": 741,
+      "common_name": "inca lily",
+      "scientific_name": [
+        "Alstroemeria ligtu subsp. incarnata"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ligtu",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/741_alstroemeria_ligtu_subsp_incarnata/og/alstroemeria_pink_flower_summer_flowers-1101402.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbc1e485c020cf525f8489382cf4e672db319d8b318a1328938bd9ab230f38a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/741_alstroemeria_ligtu_subsp_incarnata/regular/alstroemeria_pink_flower_summer_flowers-1101402.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f28a9c3b4502ec5c93a7e683847640b7eda092a80936df13bcf2f7193e50c302",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/741_alstroemeria_ligtu_subsp_incarnata/medium/alstroemeria_pink_flower_summer_flowers-1101402.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7389c9f05e70e4eb3f10b011a6ae42cc0f991601d335391896e8aa750a52f5f5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/741_alstroemeria_ligtu_subsp_incarnata/small/alstroemeria_pink_flower_summer_flowers-1101402.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aceb3145e0aa109ca9823f46391f9498070f15a4eb32755137dd1b80cb64f533",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/741_alstroemeria_ligtu_subsp_incarnata/thumbnail/alstroemeria_pink_flower_summer_flowers-1101402.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5226222a49b797117dc48da21a8f8238359c8fbfcd257119d35bdb4ecfd94b9"
+      }
+    },
+    {
+      "id": 742,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'Pacific Sunset Dark Pink'"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pacific Sunset Dark Pink",
+      "variety": null,
+      "species_epithet": "'Pacific",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/742_alstroemeria_pacific_sunset_dark_pink/og/0a854b252d2533d8fbd907fd371d9ebc493076b2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f7f0256616619da1735861ca8a6e9a881298ee2e117cead6dc1699e61bd8323",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/742_alstroemeria_pacific_sunset_dark_pink/regular/0a854b252d2533d8fbd907fd371d9ebc493076b2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89024202628aaa0a0f6f59961104c3de49fb0b8d2820f103974bd908f6382dd2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/742_alstroemeria_pacific_sunset_dark_pink/medium/0a854b252d2533d8fbd907fd371d9ebc493076b2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78cf616916e85c6932ac57e845d1bb5275b43e04398146ba01bc16bb94fd72ab",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/742_alstroemeria_pacific_sunset_dark_pink/small/0a854b252d2533d8fbd907fd371d9ebc493076b2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f8b1f555dcc673242d2ddc2bd9e69fe112d8cb021248e1006c6aec040922831",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/742_alstroemeria_pacific_sunset_dark_pink/thumbnail/0a854b252d2533d8fbd907fd371d9ebc493076b2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7853618a68747d7f46b58b68fb2df78cb4a6d36de0977fbb1a929e29fb0e19d2"
+      }
+    },
+    {
+      "id": 743,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'Sweet Laura'"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sweet Laura",
+      "variety": null,
+      "species_epithet": "'Sweet",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/743_alstroemeria_sweet_laura/og/9441208197_3a5d7d10fd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=006a928f2c0f7e1a228c240955d428b37a8eca236d330df40175d25638dc6f52",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/743_alstroemeria_sweet_laura/regular/9441208197_3a5d7d10fd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=873beeb0b098b57ffba3650524bd2bfe6f5ce2b7f692c8ba1e3350268ec52bfa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/743_alstroemeria_sweet_laura/medium/9441208197_3a5d7d10fd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73c3ad401e568291235ab4598ffb6e03336f46cebae35701acf5ed727fbc3078",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/743_alstroemeria_sweet_laura/small/9441208197_3a5d7d10fd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=440b901b265bd6ffaeb3620b904b1dfc4d34a0fd35d39b1e97e9240bcef9bd7a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/743_alstroemeria_sweet_laura/thumbnail/9441208197_3a5d7d10fd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d410cd804fa9145c1add79f7b1a2ae07da10869da71afef664e7b9725daf16bd"
+      }
+    },
+    {
+      "id": 744,
+      "common_name": "lily of the Incas",
+      "scientific_name": [
+        "Alstroemeria 'The Third Harmonic'"
+      ],
+      "other_name": [],
+      "family": "Alstroemeriaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "The Third Harmonic",
+      "variety": null,
+      "species_epithet": "'The",
+      "genus": "Alstroemeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/744_alstroemeria_the_third_harmonic/og/Lilium_IMG_5376.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0c112897646f3deb5f70d2a817312a656abf19248c2d816ac72b489c269bad4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/744_alstroemeria_the_third_harmonic/regular/Lilium_IMG_5376.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee7db40ccc3e2825d6883cbbe7afda3c5291dd67cafd4249c9aeec20bb0a6e0d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/744_alstroemeria_the_third_harmonic/medium/Lilium_IMG_5376.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa13d53c64a6ccc8d289db6ac28aa5d4f62b2062348b8ff4ef616672d2b1c67d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/744_alstroemeria_the_third_harmonic/small/Lilium_IMG_5376.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=395400b5c5a700aea0b6725cd148604a59c59bfc4996524e7a836e3021630da7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/744_alstroemeria_the_third_harmonic/thumbnail/Lilium_IMG_5376.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b26a044d0c50a8d058cf3638da59d1d8f13a8d2dbc6999f70a8894a0d395e53e"
+      }
+    },
+    {
+      "id": 745,
+      "common_name": "brazilian joyweed",
+      "scientific_name": [
+        "Alternanthera brasiliana 'Purple Prince'"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Prince",
+      "variety": null,
+      "species_epithet": "brasiliana",
+      "genus": "Alternanthera",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/745_alternanthera_brasiliana_purple_prince/og/Alternanthera_dentata_27Brazilian_Red_Hots27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d50d65fffd7baf3ebc778112a833f7964b1e1a9d520beed895b5d05c7741654c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/745_alternanthera_brasiliana_purple_prince/regular/Alternanthera_dentata_27Brazilian_Red_Hots27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51aab042f527eb56daa7db347495ad01b431ac8e4246867a1c8ea4b73ac553bd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/745_alternanthera_brasiliana_purple_prince/medium/Alternanthera_dentata_27Brazilian_Red_Hots27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb3e5b1e66b774a7608e4930635cd8eb940cd01dd6632db93d981329aab68a58",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/745_alternanthera_brasiliana_purple_prince/small/Alternanthera_dentata_27Brazilian_Red_Hots27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f195331a3d6eac6aef65f683c656cb44a7d52fd816df0c342143f6435a3c492",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/745_alternanthera_brasiliana_purple_prince/thumbnail/Alternanthera_dentata_27Brazilian_Red_Hots27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c09bf2b4d27181bfc5ca9aae81f58a968d0f5fa4c980cc863a0bbadbe883870"
+      }
+    },
+    {
+      "id": 746,
+      "common_name": "Joseph's coat",
+      "scientific_name": [
+        "Alternanthera dentata"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dentata",
+      "genus": "Alternanthera",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/746_alternanthera_dentata/og/46631152982_619a105c5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c3956c402096a38fb688348462f7f5ca53b1f235ce17b39724550b07b4a1063",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/746_alternanthera_dentata/regular/46631152982_619a105c5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23df9e653d8b8f73d7b02752cc0a28c3d448d89ac2a751298399299c685b0f02",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/746_alternanthera_dentata/medium/46631152982_619a105c5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4189d7156c26ef8654dd333e408f825b78056d9bf8bff56ba18f67a68517c1bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/746_alternanthera_dentata/small/46631152982_619a105c5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb5995d2d8c093cc17222420725af6951a5eb8e76dd2b9783444c6626648d5ab",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/746_alternanthera_dentata/thumbnail/46631152982_619a105c5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd7ee850827a30c09e8c3f055aebe8a192c7c159a784c5aa3ba8fe854484100e"
+      }
+    },
+    {
+      "id": 747,
+      "common_name": "Joseph's coat",
+      "scientific_name": [
+        "Alternanthera ficoidea"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ficoidea",
+      "genus": "Alternanthera",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/747_alternanthera_ficoidea/og/48756446498_fc5901c40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd3caae8d6da4c853b05922d9c08997f0d9fd4fa87d217cbd0138284de3ff98d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/747_alternanthera_ficoidea/regular/48756446498_fc5901c40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aaf84389b55ab81f19f4061ed3df040c53464eb1282c5ecd1d415fc31f1fc374",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/747_alternanthera_ficoidea/medium/48756446498_fc5901c40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=415361d8a4079800211df6ee5f51085dbdc42ca71001b3d88abf96629dcbfa30",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/747_alternanthera_ficoidea/small/48756446498_fc5901c40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42d66c7997f76f38a22e17cf290610e1efb867bf1d59931b3d90ef39f9e7e9f0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/747_alternanthera_ficoidea/thumbnail/48756446498_fc5901c40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1c378a389f6c0598890f7cf4a76fee191610a72b6e5b2c1b736191d7bc9614f"
+      }
+    },
+    {
+      "id": 748,
+      "common_name": "Joseph's coat",
+      "scientific_name": [
+        "Alternanthera ficoidea (yellow form)"
+      ],
+      "other_name": [],
+      "family": "Amaranthaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ficoidea",
+      "genus": "Alternanthera",
+      "default_image": null
+    },
+    {
+      "id": 749,
+      "common_name": "marsh mallow",
+      "scientific_name": [
+        "Althaea officinalis"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Althaea",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/749_althaea_officinalis/og/50126317018_6bc876abe9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87e1fef8f9e14c585485711896911430ff68d384394baea572a915a4f21a4878"
+      }
+    },
+    {
+      "id": 750,
+      "common_name": "yellowtuft",
+      "scientific_name": [
+        "Alyssum murale"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "murale",
+      "genus": "Alyssum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/750_alyssum_murale/og/35098400373_dcdb39285e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=619cac63fb66416536ff11af349a4cce6c2a44ecaa0f2fd06382d84ed26dfb27",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/750_alyssum_murale/regular/35098400373_dcdb39285e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9bbf787b486a1fc854cb66649638ac575f1f13cbfb07b049ca3a6e80f9a96579",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/750_alyssum_murale/medium/35098400373_dcdb39285e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46f75088deea836d643b3a9dfc58065ca0dfcad279454cf8e587e21187c2298c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/750_alyssum_murale/small/35098400373_dcdb39285e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e2113c3ea3f2ae51462b3e0f16c98b75ad02eefddbfdab8e723b13c74836c93",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/750_alyssum_murale/thumbnail/35098400373_dcdb39285e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd06faf0120f14dc5ee0e165b50b640e21d47a0e509b9405237ec667672592b8"
+      }
+    }
+  ],
+  "to": 750,
+  "per_page": 30,
+  "current_page": 25,
+  "from": 721,
+  "last_page": 337,
+  "total": 10102
+}

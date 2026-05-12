@@ -1,0 +1,796 @@
+{
+  "data": [
+    {
+      "id": 2701,
+      "common_name": "small globe thistle",
+      "scientific_name": [
+        "Echinops ritro 'Veitch's Blue'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Veitch",
+      "variety": null,
+      "species_epithet": "ritro",
+      "genus": "Echinops",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2701_echinops_ritro_veitchs_blue/og/14715614414_c35259e033_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=052fe3951ae413908ee71e0bef237e1e1498a0da23b377f58ad3b930bd2c079b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2701_echinops_ritro_veitchs_blue/regular/14715614414_c35259e033_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1614a14be6c9a09bf986c43a1186174d68c9c8f777c5414f885da5264f39b084",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2701_echinops_ritro_veitchs_blue/medium/14715614414_c35259e033_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70fad37217415fe856d1d5b94576a6db1f40cce076275ce0cd5088cc5316c318",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2701_echinops_ritro_veitchs_blue/small/14715614414_c35259e033_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ff857edff58e989733b21921a49093757d4b0886c556097c949120dc9f6461d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2701_echinops_ritro_veitchs_blue/thumbnail/14715614414_c35259e033_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8135a32dfa1836067da3d613e4747ff64da5f0e3c396c0c02436914d3031f4ba"
+      }
+    },
+    {
+      "id": 2702,
+      "common_name": "great globe thistle",
+      "scientific_name": [
+        "Echinops sphaerocephalus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sphaerocephalus",
+      "genus": "Echinops",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2702_echinops_sphaerocephalus/og/50332646458_aa5ab11bbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1420692e694e7befdba757769b5819ef50d4284e7da8f21b61cb91fc2114cfaf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2702_echinops_sphaerocephalus/regular/50332646458_aa5ab11bbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7b87cc981689fe74e23c8a98bf0b8b259ad4204f0e1a531a11cc3973127f967",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2702_echinops_sphaerocephalus/medium/50332646458_aa5ab11bbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a74f125f3003d8524d2148417a01e8cd98658cc2881f96d12bda7b5fa6f6c915",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2702_echinops_sphaerocephalus/small/50332646458_aa5ab11bbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=016d1c02c803b80facb2abbd041bb172b6512a946a89fdef6f3511dcf1872fd6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2702_echinops_sphaerocephalus/thumbnail/50332646458_aa5ab11bbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03682a65a30aaf3bfd46e18619a82661a9c4d13bc2571fa3e377d905157f33d0"
+      }
+    },
+    {
+      "id": 2703,
+      "common_name": "great globe thistle",
+      "scientific_name": [
+        "Echinops sphaerocephalus 'Arctic Glow'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arctic Glow",
+      "variety": null,
+      "species_epithet": "sphaerocephalus",
+      "genus": "Echinops",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2703_echinops_sphaerocephalus_arctic_glow/og/Echinops_sphaerocephalus_2_RF.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d40de4d0878e6791d8238a40af38db697913effe2fc8a271d0b0d769490f4d5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2703_echinops_sphaerocephalus_arctic_glow/regular/Echinops_sphaerocephalus_2_RF.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1673e8d7232f3314dbf10bdadc4d911e2ac89236d0cbc241c0eb06af2b581c70",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2703_echinops_sphaerocephalus_arctic_glow/medium/Echinops_sphaerocephalus_2_RF.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8123c2b50c9996816e83ca801660b934b6378fcc5aea3bf97d6e77ad160af89",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2703_echinops_sphaerocephalus_arctic_glow/small/Echinops_sphaerocephalus_2_RF.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d90ebf7d24a36fc6ddc620bcf29ca8637e5a32ec9e2ed07b931bb5913be40d9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2703_echinops_sphaerocephalus_arctic_glow/thumbnail/Echinops_sphaerocephalus_2_RF.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6c6caacaae95bca4741854c2d77951b5b1d0d09535af57dbee3f41c0f169655"
+      }
+    },
+    {
+      "id": 2704,
+      "common_name": "echium",
+      "scientific_name": [
+        "Echium amoenum 'Red Feathers'"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Feathers",
+      "variety": null,
+      "species_epithet": "amoenum",
+      "genus": "Echium",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2704_echium_amoenum_red_feathers/og/plant-blossom-pollen-grass.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db5a4d7e67e78611a814020fea6d859c4a5f83d096ae5b87486b1f51063a63c1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2704_echium_amoenum_red_feathers/regular/plant-blossom-pollen-grass.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74d16d96ce26f8a62a325cf6944087ce57243c48954649303fb73a09214d910b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2704_echium_amoenum_red_feathers/medium/plant-blossom-pollen-grass.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f596fa56b6515edcfc7f2bd4aadce36401505fafa4ebe6b118e7f750de73be7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2704_echium_amoenum_red_feathers/small/plant-blossom-pollen-grass.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28b448af8b29b891a9e52c816b1907ced3dde2350fb601e9e2029e47be42e219",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2704_echium_amoenum_red_feathers/thumbnail/plant-blossom-pollen-grass.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fc3c0d86a8b4d19ff677521486cad4a596753c935f506a8189f4b0bc03b571b"
+      }
+    },
+    {
+      "id": 2705,
+      "common_name": "pride of Madeira",
+      "scientific_name": [
+        "Echium candicans"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "candicans",
+      "genus": "Echium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2705_echium_candicans/og/46870345224_2bf1eeb9d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=531e5347f19b4cc0869463a407d19533939ccb3c8aededafa4b08b1ad230b605",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2705_echium_candicans/regular/46870345224_2bf1eeb9d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05cfb3897856747d07892ec351cd6376b6409b792fc03f34d10d41f1aecf5f1c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2705_echium_candicans/medium/46870345224_2bf1eeb9d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e17c37f2df1d5d982831a98fe3cfa1ff82860008c9f426c8394d56ecfe7e46b6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2705_echium_candicans/small/46870345224_2bf1eeb9d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=127a7fa87f7c0a66d2b5442ca6b516184313d0c6c11794689ed6ba2e137f852e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2705_echium_candicans/thumbnail/46870345224_2bf1eeb9d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f0332e25657a9a706cac10999ca9e679c8db518b4b880b9e14883424da3c0d9"
+      }
+    },
+    {
+      "id": 2706,
+      "common_name": "echium",
+      "scientific_name": [
+        "Echium maculatum"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maculatum",
+      "genus": "Echium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2706_echium_maculatum/og/52010255279_bf8f32fa27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4dae7e00f98ba9568836bdd34fa9b0a38d40ecb8cd907ade11abfc3e7c03329",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2706_echium_maculatum/regular/52010255279_bf8f32fa27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc73ddf7bd63e6404b0818b955e3e6a34b77e0f82fae6187aa3893be65827d65",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2706_echium_maculatum/medium/52010255279_bf8f32fa27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d60457a37015e86e5d01d68d01dc66a23be0d40e47fdf5ec0672ef53f1f12bd3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2706_echium_maculatum/small/52010255279_bf8f32fa27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aef154ce045633a0403faa6c5df5128a46ef968a6b298c947e09e300b0973be1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2706_echium_maculatum/thumbnail/52010255279_bf8f32fa27_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5010673d9cc8dc985d0bae7594c21b8400c2827672516753d51755db6b338c4"
+      }
+    },
+    {
+      "id": 2707,
+      "common_name": "viper's bugloss",
+      "scientific_name": [
+        "Echium vulgare"
+      ],
+      "other_name": [
+        "viper's bugloss"
+      ],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "vulgare",
+      "genus": "Echium",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2707_echium_vulgare/og/51865819989_9f2091e3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74370b7830db00d5aceae1572911e3cc2e8c112f196db8e20b9a1c328c2d3921",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2707_echium_vulgare/regular/51865819989_9f2091e3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b0c8cc989778795d889ab99b45cf4f1dac3f2462f21d04e7984c8b1a4c7fe21",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2707_echium_vulgare/medium/51865819989_9f2091e3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0313f71e18e57913d86cd4cbe4a94b99d26bfd4507c1659973fca9f9699eb2a9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2707_echium_vulgare/small/51865819989_9f2091e3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=85bfa92823ce8ba044415bd11c52fa628bb544311332fefcc4d88b03e9b14e66",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2707_echium_vulgare/thumbnail/51865819989_9f2091e3ce_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=954f93f9e388ce7b2b283f41cbda44a52c284b1eabcc72c7f5d0b3404bba1f9f"
+      }
+    },
+    {
+      "id": 2708,
+      "common_name": "tower of jewels",
+      "scientific_name": [
+        "Echium wildpretii"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "wildpretii",
+      "genus": "Echium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2708_echium_wildpretii/og/42395477304_7580cbab99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9db7cf4c9676800b513b236335da5888922d16fb2836e735c23102d59cd86337",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2708_echium_wildpretii/regular/42395477304_7580cbab99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6af44617aa640274958df27f1ebf3bd75df3113f5a3dc4cf2e5b03353c42fc79",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2708_echium_wildpretii/medium/42395477304_7580cbab99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76f7935fe9a8e275f8e4bc54393c0ac307719dd512e8555ef7f2a72b87b0f9cb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2708_echium_wildpretii/small/42395477304_7580cbab99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f774288a1db2cf8ccd4b3ac654c807dfea2900eeeadd1a15fd833f80d49e862",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2708_echium_wildpretii/thumbnail/42395477304_7580cbab99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=efff758b0b8329af0a9d48d889147c430aaa8ca219ca695ed50ce7057851b353"
+      }
+    },
+    {
+      "id": 2709,
+      "common_name": "paperbush",
+      "scientific_name": [
+        "Edgeworthia chrysantha"
+      ],
+      "other_name": [],
+      "family": "Thymelaeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "chrysantha",
+      "genus": "Edgeworthia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2709_edgeworthia_chrysantha/og/46704723854_2d26389cdf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb26924b499f4cf8a6c5850c07138001bae71b976bd3e060449ac70914f0d613",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2709_edgeworthia_chrysantha/regular/46704723854_2d26389cdf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c1c5ae5e75a6a55bbce33d79aa30c511ffc7a77161fe872c9b12fd3bddcbc4f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2709_edgeworthia_chrysantha/medium/46704723854_2d26389cdf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6803328ec66a200c0692a4972fd578df9224e69d3ee3cdf7ca5ea6ca8abdd7b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2709_edgeworthia_chrysantha/small/46704723854_2d26389cdf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07b42dc5e97d2951e4b4aa54b094932ca5e0e64b6ecc8fc9edc73974bfebcccf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2709_edgeworthia_chrysantha/thumbnail/46704723854_2d26389cdf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1919eb003e285227a772a19e1fb62c4c558b5e20013e7bf59c7b02fa7a4457e9"
+      }
+    },
+    {
+      "id": 2710,
+      "common_name": "paperbush",
+      "scientific_name": [
+        "Edgeworthia chrysantha 'Snow Cream'"
+      ],
+      "other_name": [],
+      "family": "Thymelaeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Snow Cream",
+      "variety": null,
+      "species_epithet": "chrysantha",
+      "genus": "Edgeworthia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2710_edgeworthia_chrysantha_snow_cream/og/51988817078_d544e444a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6007872856a864f7cba401b12eed1613cbc0f6dd0f84b59d64b77ea0980f0596",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2710_edgeworthia_chrysantha_snow_cream/regular/51988817078_d544e444a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cce1e78404b8c501048f18316f7d24657b887f443ae461a3763637f290c6237",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2710_edgeworthia_chrysantha_snow_cream/medium/51988817078_d544e444a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a04d3a1a49b28ed848ff968f0b6e5342680499ea8806e2faa1d3af7c886725bd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2710_edgeworthia_chrysantha_snow_cream/small/51988817078_d544e444a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8aa8c022b201dd9d735d34161629ef2cd98e6e0649228bf0a616b54f8c93809b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2710_edgeworthia_chrysantha_snow_cream/thumbnail/51988817078_d544e444a2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=663bc85490c8ae07b996eff667bdb221b9192c24798acd65c13b62399346fb28"
+      }
+    },
+    {
+      "id": 2711,
+      "common_name": "common water hyacinth",
+      "scientific_name": [
+        "Eichhornia crassipes"
+      ],
+      "other_name": [
+        "water orchid"
+      ],
+      "family": "Pontederiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "crassipes",
+      "genus": "Eichhornia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2711_eichhornia_crassipes/og/Eichhornia_crassipes_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=405bf026f77157a955272899b2767a28766a68ee83469435bfa1056b5d39687b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2711_eichhornia_crassipes/regular/Eichhornia_crassipes_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9638324ff4538530a4e7fc31c482c55b5aafc7f555e8485d59fe6024d39dea37",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2711_eichhornia_crassipes/medium/Eichhornia_crassipes_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34b879940609092fa781855a07cd87812eca0e04e2c5eea9e3e78073490966fb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2711_eichhornia_crassipes/small/Eichhornia_crassipes_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=315408519e88ec9508173a21357e1558469cc83bff8807d1d23c28a407f8bd2f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2711_eichhornia_crassipes/thumbnail/Eichhornia_crassipes_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36402bbd25fe18f1132f5f4b8d1f9263842b2e4dee7d91dc0a252280e1b39616"
+      }
+    },
+    {
+      "id": 2712,
+      "common_name": "oleaster",
+      "scientific_name": [
+        "Elaeagnus ebbingei"
+      ],
+      "other_name": [],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ebbingei",
+      "genus": "Elaeagnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2712_elaeagnus_ebbingei/og/52122443623_16e5ae9100_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f28e233b508969a793e84c6b6de70b4cc75b13328b1cb423cb66fa8b6aeb9ffa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2712_elaeagnus_ebbingei/regular/52122443623_16e5ae9100_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eef88bd3c44594e06ccbb05b40ce8fb5e8a1d99378ed9190be750be4234c0dad",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2712_elaeagnus_ebbingei/medium/52122443623_16e5ae9100_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=938607026e9d9c41035c869e35aed46c88bef6922684b9fdbe2fc54b74031acd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2712_elaeagnus_ebbingei/small/52122443623_16e5ae9100_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37e35d72fc23d068baf7ba1fbc7f2028893ae128ba616c5d3decf4af1407bf92",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2712_elaeagnus_ebbingei/thumbnail/52122443623_16e5ae9100_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=560c54ecd4e94983b1306f32766563f09385c395ae7077ac3581e0f87a5d7184"
+      }
+    },
+    {
+      "id": 2713,
+      "common_name": "oleaster",
+      "scientific_name": [
+        "Elaeagnus macrophylla"
+      ],
+      "other_name": [],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macrophylla",
+      "genus": "Elaeagnus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2713_elaeagnus_macrophylla/og/Elaeagnus_macrophylla_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a20330e125870415e6f10b91d3e1ea578663dad72ee8779f19250cd6611dbd2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2713_elaeagnus_macrophylla/regular/Elaeagnus_macrophylla_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7fbfaca012373bdedaf7cde4f4a4df0953a3df900173d6fb77276e97b063268",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2713_elaeagnus_macrophylla/medium/Elaeagnus_macrophylla_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31c69f909d8b54ef2b224fea58963a14c1cec23624087995282b3fefb46a2d39",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2713_elaeagnus_macrophylla/small/Elaeagnus_macrophylla_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=825ee48ea4d69cd974d9e8d9201fde2e71780d0326a80cb3d97431e2908bbc2c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2713_elaeagnus_macrophylla/thumbnail/Elaeagnus_macrophylla_-_Flickr_-_peganum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=beb70e3d265c5463173faecb9482e90bddeb05986929ea76f336ee5c409ece1e"
+      }
+    },
+    {
+      "id": 2714,
+      "common_name": "goumi",
+      "scientific_name": [
+        "Elaeagnus multiflora"
+      ],
+      "other_name": [],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "multiflora",
+      "genus": "Elaeagnus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2714_elaeagnus_multiflora/og/8084535880_7cbfc7b4d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4eb72dae986ec1485c178196d84f8351d55d352baa69a8a7108f49c81e9c30a5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2714_elaeagnus_multiflora/regular/8084535880_7cbfc7b4d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1b522741a97529c0927033b6c4e7b4a79f7e9e98033c45615e92b0451fdd9b9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2714_elaeagnus_multiflora/medium/8084535880_7cbfc7b4d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a726a9ad8fca2ac1d17f7f874180abb0ce01c85864e18ad8738e12f2cd93b7f3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2714_elaeagnus_multiflora/small/8084535880_7cbfc7b4d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=989d9ac47603b03c06114d2cf44766b8346425057154e282bae21e395daf69b3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2714_elaeagnus_multiflora/thumbnail/8084535880_7cbfc7b4d9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36f7e577957e8231f3f9a88d058db2b78361f1d75302b8962ef1939d90314878"
+      }
+    },
+    {
+      "id": 2715,
+      "common_name": "thorny olive",
+      "scientific_name": [
+        "Elaeagnus pungens"
+      ],
+      "other_name": [
+        "silverthorn"
+      ],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pungens",
+      "genus": "Elaeagnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2715_elaeagnus_pungens/og/5665620540_e32a6d8929_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f49a7ad8822137cbfa31202f9a0d14ec7c1351e39e13d5b0d16abfa26ca6a608",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2715_elaeagnus_pungens/regular/5665620540_e32a6d8929_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2625e795310bbd364e0cfa2cf4ac613d5b244ac30363e03003590e2206e74a4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2715_elaeagnus_pungens/medium/5665620540_e32a6d8929_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b692af568c2dd719dfc4f75878d529d6f85a4da48717c8e8f5699675a928092",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2715_elaeagnus_pungens/small/5665620540_e32a6d8929_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc1064b48dd85915d649029aaad9e1385d90b385ea53322f0fe40c99d1492a23",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2715_elaeagnus_pungens/thumbnail/5665620540_e32a6d8929_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41489ce8ce479a119f7dcc76323c5b6e727bbd541b841ff13aad6891ddb76617"
+      }
+    },
+    {
+      "id": 2716,
+      "common_name": "autumn olive",
+      "scientific_name": [
+        "Elaeagnus umbellata"
+      ],
+      "other_name": [],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "umbellata",
+      "genus": "Elaeagnus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2716_elaeagnus_umbellata/og/9050746801_8330ddb267_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=025383e9dd7084fd2c5ebf52dd2f8b09e4b2133e0ad05ccaa294b9c2e7a0484c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2716_elaeagnus_umbellata/regular/9050746801_8330ddb267_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4233eca0ec416db748e236c6ad85286c1c85705ee94f1577cef0b041d84b19e4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2716_elaeagnus_umbellata/medium/9050746801_8330ddb267_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=411f4982cb3da197c99f0eb19b708ad1a2274c1988d165e8d441dfc2fadc8589",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2716_elaeagnus_umbellata/small/9050746801_8330ddb267_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37fb28d906d2f24ef773b1891cbd6d4408e74be2077771f48068d2397ea96ae1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2716_elaeagnus_umbellata/thumbnail/9050746801_8330ddb267_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df3e8c582a2cb5f8d78834b2b916a847ea3310673e74212f53479d539d39f308"
+      }
+    },
+    {
+      "id": 2717,
+      "common_name": "Chinese water chestnut",
+      "scientific_name": [
+        "Eleocharis dulcis"
+      ],
+      "other_name": [],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dulcis",
+      "genus": "Eleocharis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2717_eleocharis_dulcis/og/Eleocharis_palustris_Prague_2013_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6319e636ac5a9164098b19c1c3aa7f00a9fbfc47494d4bac626e13667410c73",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2717_eleocharis_dulcis/regular/Eleocharis_palustris_Prague_2013_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=031a939573e46b30d5b5b505b8cca9078cfacc5fa83ab9b170691dbfe0925a2f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2717_eleocharis_dulcis/medium/Eleocharis_palustris_Prague_2013_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2db853a794c001711e96b7276f2edf690c38cf973ca4e52a130ecff4929373d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2717_eleocharis_dulcis/small/Eleocharis_palustris_Prague_2013_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3c66925a0e3900e647cdb189aad359fd9e85fc1047170733c9fbcc33e34e6a6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2717_eleocharis_dulcis/thumbnail/Eleocharis_palustris_Prague_2013_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32419be66081db2324b4b1572480de58ce9fb4b580ca5c3eac3f490335cb33c4"
+      }
+    },
+    {
+      "id": 2718,
+      "common_name": "creeping spike rush",
+      "scientific_name": [
+        "Eleocharis palustris"
+      ],
+      "other_name": [],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "palustris",
+      "genus": "Eleocharis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2718_eleocharis_palustris/og/52289575332_59ab727c08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6068740a1a07778ea3df1cd5ca68762985fb6cac9c4fe34a5c0c01c33f751483",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2718_eleocharis_palustris/regular/52289575332_59ab727c08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96e72051beafa401b6783250397f572478c064b1050dc157ba825728af65e4d7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2718_eleocharis_palustris/medium/52289575332_59ab727c08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f5f73a4377ad4e8f523d1ad72046f69ca4e86a7d02121ccbfb9db19217508db",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2718_eleocharis_palustris/small/52289575332_59ab727c08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fa6173c53391f7ef2a67f56d75ce4b506f3cea4ef847a09593aa9164cade310",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2718_eleocharis_palustris/thumbnail/52289575332_59ab727c08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a71168fe4c5487e4a339a583d7cf2fff840975b690da1e9cb8dcba39d009f6a8"
+      }
+    },
+    {
+      "id": 2719,
+      "common_name": "elephant's foot",
+      "scientific_name": [
+        "Elephantopus carolinianus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "carolinianus",
+      "genus": "Elephantopus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2719_elephantopus_carolinianus/og/9286939262_9e870c574e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a0f1a14947738a4e1b9f239ec7fb04a758ed9e0a43f45c5d8e7b5f5dd821b52",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2719_elephantopus_carolinianus/regular/9286939262_9e870c574e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=049286b0d19ee40a608dde1aede05168d9199ff95a839ed03aa7566772dc929a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2719_elephantopus_carolinianus/medium/9286939262_9e870c574e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3bb2e3b3c42c3eed5361238f4b9cc0b8ecc7a639ac2a55719df30d3351606fe1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2719_elephantopus_carolinianus/small/9286939262_9e870c574e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3919167d1ed78308224e7eb909a54ba5387099c48d75f66a2069034ef96ab3d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2719_elephantopus_carolinianus/thumbnail/9286939262_9e870c574e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68cacd8ff614b1443cd6d5f159c0d9e862a448a24524ef08394ca38dc70aaf53"
+      }
+    },
+    {
+      "id": 2720,
+      "common_name": "cardamom",
+      "scientific_name": [
+        "Elettaria cardamomum"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cardamomum",
+      "genus": "Elettaria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2720_elettaria_cardamomum/og/5598454748_cdec530d45_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bae1d2328a487c4ec20dcc9cb4e862bd9b9b119a9fa234b42fcf828e023a2f6d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2720_elettaria_cardamomum/regular/5598454748_cdec530d45_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fccc750003b9e24d7d55cc5bb6607e3ba9dd7b9345a553bd5c1b37287b052ca",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2720_elettaria_cardamomum/medium/5598454748_cdec530d45_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=903972f9f976a2a48565281d9c0b7ee7cef9c6800dcfae061e0338385e8cd6de",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2720_elettaria_cardamomum/small/5598454748_cdec530d45_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c3a8b9cf0d465f4b38dc6e666464121569c200368adc2d8ca8cda47077c54a2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2720_elettaria_cardamomum/thumbnail/5598454748_cdec530d45_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1986177f373709aa46442e27372c15cb950588f26fbbd531198abf18760ff50"
+      }
+    },
+    {
+      "id": 2721,
+      "common_name": "aralia",
+      "scientific_name": [
+        "Eleutherococcus sieboldianus 'Variegatus'"
+      ],
+      "other_name": [],
+      "family": "Araliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegatus",
+      "variety": null,
+      "species_epithet": "sieboldianus",
+      "genus": "Eleutherococcus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2721_eleutherococcus_sieboldianus_variegatus/og/51595814153_0d567ba1c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cad0b70900c30f85c86cc2138026f2d37b339c3751d71adb986ae7ccb684f14",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2721_eleutherococcus_sieboldianus_variegatus/regular/51595814153_0d567ba1c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3970198d69772c978c4b9edede304745373422157aebf029b5ce7a94f22a9fc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2721_eleutherococcus_sieboldianus_variegatus/medium/51595814153_0d567ba1c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51947d5ec1097fd740345718797edf6f36755bf599d5f83b5f8e2102d682608b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2721_eleutherococcus_sieboldianus_variegatus/small/51595814153_0d567ba1c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d33060bbe821421d7dc2110c643e7da4bc0a1d6764bd3f4e745748bdb4f5dbf0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2721_eleutherococcus_sieboldianus_variegatus/thumbnail/51595814153_0d567ba1c7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f69a64b16e87b027149a1bb5d90ba7834e4daa1c186d3fc73607f0a73788f40d"
+      }
+    },
+    {
+      "id": 2722,
+      "common_name": "ellisiophyllum",
+      "scientific_name": [
+        "Ellisiophyllum pinnatum"
+      ],
+      "other_name": [],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pinnatum",
+      "genus": "Ellisiophyllum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2722_ellisiophyllum_pinnatum/og/7231605092_016f1d3c36_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=319337ca15a209b9ca0a37330d96c8a74a17525801453418ea6ea14e9ced81ec",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2722_ellisiophyllum_pinnatum/regular/7231605092_016f1d3c36_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5eddcaa8bf6b56f4cd1c91be889ad6fe5fb1de3180c36a543837c89e3ea3145c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2722_ellisiophyllum_pinnatum/medium/7231605092_016f1d3c36_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=efcc8cd921d3c5ae2c2ee217a8e1687c55d9c23b7067dc16ab1db68e91eae70f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2722_ellisiophyllum_pinnatum/small/7231605092_016f1d3c36_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=509eaa9b4226c5829960850b6e0860da4a11fde261560f8f426f60f67d6f5470",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2722_ellisiophyllum_pinnatum/thumbnail/7231605092_016f1d3c36_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7b27f53bfc287df91907dfb84e9ae63f1fcb449166f6fa94248b45b526022cb"
+      }
+    },
+    {
+      "id": 2723,
+      "common_name": "Canadian pondweed",
+      "scientific_name": [
+        "Elodea canadensis"
+      ],
+      "other_name": [],
+      "family": "Hydrocharitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "canadensis",
+      "genus": "Elodea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2723_elodea_canadensis/og/50292731596_dd267c4a55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8544f1f8bb489682a578d0ced5c8f17a15990e21b225c91a704098b9aa196c9f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2723_elodea_canadensis/regular/50292731596_dd267c4a55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1abee2418b20586242805e4602fa61b6b2edf83d29a3a4329fd09f6f5a34affb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2723_elodea_canadensis/medium/50292731596_dd267c4a55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=583059be616a0fb706f5d9e5bc0a7b360b03cb5d10e6db7ebbb30c3cb88c3140",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2723_elodea_canadensis/small/50292731596_dd267c4a55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c22e912f87fc45edf5c7eb772e55b5275d035eba079f7ac66fd4eae50e67938",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2723_elodea_canadensis/thumbnail/50292731596_dd267c4a55_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e110a9f2021cc099a752312cbc28935e717776fb6255b53fae81515a95491b7"
+      }
+    },
+    {
+      "id": 2724,
+      "common_name": "mint-shrub",
+      "scientific_name": [
+        "Elsholtzia stauntonii"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "stauntonii",
+      "genus": "Elsholtzia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2724_elsholtzia_stauntonii/og/6265069504_811ffdfdc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c3ada1a05830f8734c80bdaf28e3c0007267a9535e38059cbc7d18cc4f95f4a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2724_elsholtzia_stauntonii/regular/6265069504_811ffdfdc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7aa30b3d4353a9f708e26623d2dbec3a191598443b482043c6db38c1b6f8f40e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2724_elsholtzia_stauntonii/medium/6265069504_811ffdfdc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3adaf25451ae5ed946327f5fa4d0d152d2eecd54bda483d911891f8e6be7a76e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2724_elsholtzia_stauntonii/small/6265069504_811ffdfdc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed59fc4d6d4bde7845424506a7350a771cff57891e7460b37cbadbe0ae27fa82",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2724_elsholtzia_stauntonii/thumbnail/6265069504_811ffdfdc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27e5382ef83e6732eb6b78ca170f47cb65cf110837b22e2e77843094a7da3894"
+      }
+    },
+    {
+      "id": 2725,
+      "common_name": "Canada wild rye",
+      "scientific_name": [
+        "Elymus canadensis"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "canadensis",
+      "genus": "Elymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2725_elymus_canadensis/og/48374199446_003f7c26b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4c4d6c29c609bfdfca7b7222d4188d804efa9a9b5fe1523ebf6763f307e080c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2725_elymus_canadensis/regular/48374199446_003f7c26b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4db27ad137a11cc04faa0073e53dd5b453427abc18de4ba3cf7ff20d46b21940",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2725_elymus_canadensis/medium/48374199446_003f7c26b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=71fabde8d7d73fbd66fd5eb5ec4ac98dd46aebb754525aed62b2c16a74b66f59",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2725_elymus_canadensis/small/48374199446_003f7c26b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e6c10ccf0cb16717e987c36099bc295b9c9a6df19fd81085292f850b5347702",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2725_elymus_canadensis/thumbnail/48374199446_003f7c26b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=802b53a2f0ff347ef3f29645529d4e2affab258c7851b5f640e970c10cdeb66c"
+      }
+    },
+    {
+      "id": 2726,
+      "common_name": "bottlebrush grass",
+      "scientific_name": [
+        "Elymus hystrix"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hystrix",
+      "genus": "Elymus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2726_elymus_hystrix/og/52115104041_c042e155dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17ae7794229b51ce416fc8678fd5f6487a6b63986fa460274dcba9d66b13dcaa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2726_elymus_hystrix/regular/52115104041_c042e155dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4afeedf15b46bd6128c1d757050bd128d5ea3321fdf999919507d054b40fdea1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2726_elymus_hystrix/medium/52115104041_c042e155dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04e91e54f70003c28b0a9ce1575972f1fb7840d8df0a70e452c16dfab04b2012",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2726_elymus_hystrix/small/52115104041_c042e155dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a94c2e5e167a31d0536d53585f596800a61df1f12dd106393c760683f2e5e376",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2726_elymus_hystrix/thumbnail/52115104041_c042e155dc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1158dab6e7f075093132625e9fd213192120b05af658e342da7cc2cbc1f42c03"
+      }
+    },
+    {
+      "id": 2727,
+      "common_name": "wheat grass",
+      "scientific_name": [
+        "Elymus magellanicus 'Blue Tango'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Tango",
+      "variety": null,
+      "species_epithet": "magellanicus",
+      "genus": "Elymus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2727_elymus_magellanicus_blue_tango/og/1371px-Elymus_magellanicus_in_Botanical_garden2C_Minsk.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=911dc89f046eb0c2e68be48f6ca6c486360951bcac0fe868090926a6dc57884f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2727_elymus_magellanicus_blue_tango/regular/1371px-Elymus_magellanicus_in_Botanical_garden2C_Minsk.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc5dbc075a78d8435e892e9a33d0f3d074d2959d57882efdb63bf8f5be4e3154",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2727_elymus_magellanicus_blue_tango/medium/1371px-Elymus_magellanicus_in_Botanical_garden2C_Minsk.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c553369356a22c00f6fc995c26ec82b02cf1c9090e7d75e755899d91aa80143",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2727_elymus_magellanicus_blue_tango/small/1371px-Elymus_magellanicus_in_Botanical_garden2C_Minsk.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7f35bf501fc627a869196dd1ee1f950b291a4d05a81a2b6e764c1323f4c488e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2727_elymus_magellanicus_blue_tango/thumbnail/1371px-Elymus_magellanicus_in_Botanical_garden2C_Minsk.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0f7a98e9fa02e45f37dc4cbb8fe117b03ff1229893db1c3dc42fe6f84f059a3"
+      }
+    },
+    {
+      "id": 2728,
+      "common_name": "Virginia wild rye",
+      "scientific_name": [
+        "Elymus virginicus"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "virginicus",
+      "genus": "Elymus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2728_elymus_virginicus/og/36390262425_031a003333_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf90f8cc548ebe233349659a059611a2be29dbe3c6672ac0cae9814b10379860",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2728_elymus_virginicus/regular/36390262425_031a003333_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c286f943251d3d1cb5c17030e6a6085a422740dfe7600c8aa10363fa13d97d55",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2728_elymus_virginicus/medium/36390262425_031a003333_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4e4cc1e44f54848d14250b353d5fb1f9cdb63b83cf686ba8d0be475d3824a92",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2728_elymus_virginicus/small/36390262425_031a003333_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e4c326bd1d1555d6f793207754f42c099ab918f281e00a1f1a31396ac031a98",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2728_elymus_virginicus/thumbnail/36390262425_031a003333_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a53235fe2a4cf02a71b0d5df4f1a84963555e1e5ecf059efb55108cf05b59f69"
+      }
+    },
+    {
+      "id": 2729,
+      "common_name": "tall wheatgrass",
+      "scientific_name": [
+        "Elytrigia elongata 'Jose Select'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Jose Select",
+      "variety": null,
+      "species_epithet": "elongata",
+      "genus": "Elytrigia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2729_elytrigia_elongata_jose_select/og/52267720656_208d9c5cfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01bc953d4d0f21907085dc4f1007e2dc7f196b214050ca2970699bd71a1226fb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2729_elytrigia_elongata_jose_select/regular/52267720656_208d9c5cfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d350e6a6fe58ce730c1a5fc6220755909b80df114aa83f47acd8ab05a55d9ebd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2729_elytrigia_elongata_jose_select/medium/52267720656_208d9c5cfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cddf0ff7c265d72c84c5ae14c5fb46967bedc32271795cccd73eeff867db224d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2729_elytrigia_elongata_jose_select/small/52267720656_208d9c5cfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bd65f18090fd03950e60c59e2ae56ad5a0c3fff264cbf595c11c15a188982e4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2729_elytrigia_elongata_jose_select/thumbnail/52267720656_208d9c5cfb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82340b15a2602d1163038662b4e95e59b0cf2794acab44e98c12eaf64a889945"
+      }
+    },
+    {
+      "id": 2730,
+      "common_name": "prickly cycad",
+      "scientific_name": [
+        "Encephalartos altensteinii"
+      ],
+      "other_name": [],
+      "family": "Zamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "altensteinii",
+      "genus": "Encephalartos",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2730_encephalartos_altensteinii/og/32943227366_7a5f6c8764_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c335f4d45ef2be84cfcf739d19295d0ca7fc847092d12f7e0cbf7b2eefe9954",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2730_encephalartos_altensteinii/regular/32943227366_7a5f6c8764_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7da0779821805e16c782598817c536944a64cab29e984641482e55fe5e4a281e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2730_encephalartos_altensteinii/medium/32943227366_7a5f6c8764_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba517d02fd462c082e5dbed921a0c628818425910b1a461c8c2da7172b5df2c9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2730_encephalartos_altensteinii/small/32943227366_7a5f6c8764_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d49fecd56bd82dd6c872a2085498a4c49c6942a8ef6d985693326d08119a14a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2730_encephalartos_altensteinii/thumbnail/32943227366_7a5f6c8764_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96f77dbd8f39682704b062fff2d3f13c1f8f499d18f4b1d420e9c923fd011d00"
+      }
+    }
+  ],
+  "to": 2730,
+  "per_page": 30,
+  "current_page": 91,
+  "from": 2701,
+  "last_page": 337,
+  "total": 10102
+}

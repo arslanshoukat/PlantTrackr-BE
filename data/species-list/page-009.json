@@ -1,0 +1,775 @@
+{
+  "data": [
+    {
+      "id": 241,
+      "common_name": "Venus Flowering Dogwood",
+      "scientific_name": [
+        "Cornus 'Venus'"
+      ],
+      "other_name": [
+        "Hybrid Dogwood"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Venus",
+      "variety": null,
+      "species_epithet": "'Venus'",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/241_cornus_venus/og/51206617814_99263a098f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8666506f3dd9b30499d8bd453fb0b30835b12dab201f0bbe2d4bce2fe17b3ff8"
+      }
+    },
+    {
+      "id": 242,
+      "common_name": "Pagoda Dogwood",
+      "scientific_name": [
+        "Cornus alternifolia"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alternifolia",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/242_cornus_alternifolia/og/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d1192b7233ee322ed96d0d8ed68ba78d4fd262bc4a4cbb5cf09de6b87fde76f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/242_cornus_alternifolia/regular/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8016a737a0686d93e073d697a81e4ef1472a28fecdcff218c60c3b2536e9d75",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/242_cornus_alternifolia/medium/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=458de02f09a2e32e683625c64b31171a8ce12b7d02e915cec10a876f44912838",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/242_cornus_alternifolia/small/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f8a581b7aa12f96b637bed3fdf3b7aef1dc88c5e3da42722f5af6a3548e53be",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/242_cornus_alternifolia/thumbnail/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4031d714c161154eaaef02702e4f78af2897bcefc5b62e5d3082026f85f9ce03"
+      }
+    },
+    {
+      "id": 243,
+      "common_name": "Variegated Pagoda Dogwood",
+      "scientific_name": [
+        "Cornus alternifolia 'Argentea'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Argentea",
+      "variety": null,
+      "species_epithet": "alternifolia",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/243_cornus_alternifolia_argentea/og/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77c9a751687a7345f71ade096ef9a520dd5b0cb88b53312ee879b186ca1ebffa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/243_cornus_alternifolia_argentea/regular/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a5562b81c84dcae6a49c3cb7c147ab16c359e6c908e49f470b20dffa376ae92",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/243_cornus_alternifolia_argentea/medium/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd8bd9174c667e4fb569ec451c713bcd754e76e34c38587bb9a94f746743206f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/243_cornus_alternifolia_argentea/small/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abf76d2b1a2a6310fdd25a62822b31e9dbcfbc69c8398333359ebada5a9c2eb7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/243_cornus_alternifolia_argentea/thumbnail/21390477415_d07c2f4558_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84d490c4d9bd668b963016baf1602f65cccc345bcc219d053b435e3f30498957"
+      }
+    },
+    {
+      "id": 244,
+      "common_name": "Variegated Giant Dogwood",
+      "scientific_name": [
+        "Cornus controversa 'Variegata'"
+      ],
+      "other_name": [
+        "Wedding Cake Tree"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegata",
+      "variety": null,
+      "species_epithet": "controversa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/244_cornus_controversa_variegata/og/15744030781_92520e1a0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5593a8add52e7f636688351fc6f843e00fab15302626f1768ab92ada1644002",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/244_cornus_controversa_variegata/regular/15744030781_92520e1a0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10d1279e9c7915da9d7847d54b3947c663bde57643516ce8d8d2c4008792b186",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/244_cornus_controversa_variegata/medium/15744030781_92520e1a0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40acf0bbe60a2558d9d01526a775b44ecc89b11c2fb8ba5f7f32674e404a6ed8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/244_cornus_controversa_variegata/small/15744030781_92520e1a0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=031514e4a3a831a0031ca756e2f51f987b0d7f74073b4465673812163d1b6e66",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/244_cornus_controversa_variegata/thumbnail/15744030781_92520e1a0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1609084e7b59ec1c8068401c1c15acdf321f5caa5eb96d66121e1698adeac552"
+      }
+    },
+    {
+      "id": 245,
+      "common_name": "Cherokee Brave Flowering Dogwood",
+      "scientific_name": [
+        "Cornus florida 'Cherokee Brave'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cherokee Brave",
+      "variety": null,
+      "species_epithet": "florida",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/245_cornus_florida_cherokee_brave/og/2560px-Cornus_florida_var._rubra_Cherokee_Brave_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e3e1014226794f3b6e3eb15c97a70a0a42a2e6b4631d2b9945799ea20001881",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/245_cornus_florida_cherokee_brave/regular/2560px-Cornus_florida_var._rubra_Cherokee_Brave_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83a003df836adb15ac3e81c83ccd60cdbbb64a630761645ec6eb26c95de217cc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/245_cornus_florida_cherokee_brave/medium/2560px-Cornus_florida_var._rubra_Cherokee_Brave_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7888335d76570fbc10a5ad8267e40dc9d3ad74398e9bbe96c99e9d8122df75bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/245_cornus_florida_cherokee_brave/small/2560px-Cornus_florida_var._rubra_Cherokee_Brave_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b4bbd3f812d05f9ea6e6a5ed05857ed3af12d8158cebd76b683b79b802a7d99",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/245_cornus_florida_cherokee_brave/thumbnail/2560px-Cornus_florida_var._rubra_Cherokee_Brave_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c2a13428096c19a2635f449d4f0fe070e032be3318b6b4fbe8de7e57209b9b49"
+      }
+    },
+    {
+      "id": 246,
+      "common_name": "Cherokee Chief Flowering Dogwood",
+      "scientific_name": [
+        "Cornus florida 'Cherokee Chief'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cherokee Chief",
+      "variety": null,
+      "species_epithet": "florida",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/246_cornus_florida_cherokee_chief/og/51275757028_2dd85e696e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3bffc7baf55481974f4d7b8215017f8166cdc7b35a1d02cd31e42eb531e0353",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/246_cornus_florida_cherokee_chief/regular/51275757028_2dd85e696e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af365804da85b4e2b11d3c8b9eecf3dd19d786afef58f0fc2084a121b324fbfa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/246_cornus_florida_cherokee_chief/medium/51275757028_2dd85e696e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3682916d48b704bc29a31b9f857b228a2b0b289d738bf3d7bffc5e23582446ef",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/246_cornus_florida_cherokee_chief/small/51275757028_2dd85e696e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7bbd885bd296ad3dc693887374fc03d2be677228bc0467619368aa643d71f805",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/246_cornus_florida_cherokee_chief/thumbnail/51275757028_2dd85e696e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8cec517bc04e6db8315bc75d4f401884ba1f71c04aaa4d5570d37374b74081b"
+      }
+    },
+    {
+      "id": 247,
+      "common_name": "Cherokee Daybreak Flowering Dogwood",
+      "scientific_name": [
+        "Cornus florida 'Cherokee Daybreak'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cherokee Daybreak",
+      "variety": null,
+      "species_epithet": "florida",
+      "genus": "Cornus",
+      "default_image": null
+    },
+    {
+      "id": 248,
+      "common_name": "Cherokee Princess Flowering Dogwood",
+      "scientific_name": [
+        "Cornus florida 'Cherokee Princess'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cherokee Princess",
+      "variety": null,
+      "species_epithet": "florida",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/248_cornus_florida_cherokee_princess/og/2560px-Cornus_florida_Cherokee_Princess_19zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e52ef9b3074fbadf5f09c6afa4ae1459b0c53df4956ca8eeca12535ee4b3be0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/248_cornus_florida_cherokee_princess/regular/2560px-Cornus_florida_Cherokee_Princess_19zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=177c3bc7e6f4f17ee05701bd3de72dfbda38632813a465aac6654263b6a97bc9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/248_cornus_florida_cherokee_princess/medium/2560px-Cornus_florida_Cherokee_Princess_19zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23553ae5a4d0e5505748c1c748b6c4f42e3a24cb62b7295e8206bab36def8683",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/248_cornus_florida_cherokee_princess/small/2560px-Cornus_florida_Cherokee_Princess_19zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=379d940e970360114b42a0104546925daafa2e464683e83432af780f80d806b8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/248_cornus_florida_cherokee_princess/thumbnail/2560px-Cornus_florida_Cherokee_Princess_19zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e353f1c698cd722ff4a259269489dc24f662cc79516721e133ddd28abfbab47e"
+      }
+    },
+    {
+      "id": 249,
+      "common_name": "Cherokee Sunset Flowering Dogwood",
+      "scientific_name": [
+        "Cornus florida 'Cherokee Sunset'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cherokee Sunset",
+      "variety": null,
+      "species_epithet": "florida",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/249_cornus_florida_cherokee_sunset/og/486533861_a730502cab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fc9397662562815e391ce816d39007f056e11a693998eaf13ac02eba62f6d2d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/249_cornus_florida_cherokee_sunset/regular/486533861_a730502cab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12bfab5cefa9f8a6316225a707cb26cee6053606ac4e2c05a389fa2b28f94e5a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/249_cornus_florida_cherokee_sunset/medium/486533861_a730502cab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=888abb640783dcccaac74a620f9c7bb290de493a3677cb1cc79e4e525e3ded08",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/249_cornus_florida_cherokee_sunset/small/486533861_a730502cab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=940542f7260506336a1b905dcfd97f731af50e49e8a413657960d94dbc39eda3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/249_cornus_florida_cherokee_sunset/thumbnail/486533861_a730502cab_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd82cde2cff6850749dab5b0fe245632ec2abd9a52acef364f653cf6e25705d6"
+      }
+    },
+    {
+      "id": 250,
+      "common_name": "Red Flowering Dogwood",
+      "scientific_name": [
+        "Cornus florida 'var. rubra'"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. rubra",
+      "species_epithet": "florida",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/250_cornus_florida_var_rubra/og/10108500273_70c8821e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdac5c55e6229f0466c26a2f4c04c7d84e470a50a71b8e72fb0ffc45d08bbabc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/250_cornus_florida_var_rubra/regular/10108500273_70c8821e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7957a34cbfa4b62d3ee9e2eb86a1442ba0effed0441371d41926871cf0596b6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/250_cornus_florida_var_rubra/medium/10108500273_70c8821e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40b9e83804ee7a4428f9ea04d18b7c6a422c1dd0c1874594e7cd8b6b89037174",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/250_cornus_florida_var_rubra/small/10108500273_70c8821e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d2736855a514729a8039f80f336be5734b9b0179f822f3784bf74d93cb4f3fd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/250_cornus_florida_var_rubra/thumbnail/10108500273_70c8821e33_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c85cf72e3c97c1736805f4ae81db3abf907c51ea6ee9936ec9977994a9498823"
+      }
+    },
+    {
+      "id": 251,
+      "common_name": "Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/251_cornus_kousa/og/36611026736_02b5067c84_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1ae975677b2fc556583b347f906513d02d90b59a31bb2a40151e71964303a0a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/251_cornus_kousa/regular/36611026736_02b5067c84_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7bf5871e28ef216e788b3ca03500bca980013bc66f834557c2a97d6fce537965",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/251_cornus_kousa/medium/36611026736_02b5067c84_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45a831a1bad15a4d7eea09e37b1a2ba69cb524f9fdc1e687aba2a892e137d1a7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/251_cornus_kousa/small/36611026736_02b5067c84_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=679fd964c42286a979ebfeeb5caa16bb63189db4f54b2797ece5d2c65638d910",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/251_cornus_kousa/thumbnail/36611026736_02b5067c84_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4bd80920f7797b71a81c8f3fcc443a080af07d72d6b08421c07e52cb46232185"
+      }
+    },
+    {
+      "id": 252,
+      "common_name": "Blue Shadow Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Blue Shadow'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Shadow",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/252_cornus_kousa_blue_shadow/og/dogwood_asian_dogwood_blossoms_bush_tree_cornus_kousa_cornus_cornaceae_dogwood_greenhouse-1101826.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ed9904fe2c564a3232049269c0326e3f4fbfd1d0d6bc201ad5928a1cf746de0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/252_cornus_kousa_blue_shadow/regular/dogwood_asian_dogwood_blossoms_bush_tree_cornus_kousa_cornus_cornaceae_dogwood_greenhouse-1101826.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e5f5da34fcc233db1ba9212029a79cdcd64ffaf5c407fddda739dd0d78e45bd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/252_cornus_kousa_blue_shadow/medium/dogwood_asian_dogwood_blossoms_bush_tree_cornus_kousa_cornus_cornaceae_dogwood_greenhouse-1101826.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c274fca9c6d63305c9a6d7e54acc3bab6fd38a9d1e0d6c71c82a50e86750608",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/252_cornus_kousa_blue_shadow/small/dogwood_asian_dogwood_blossoms_bush_tree_cornus_kousa_cornus_cornaceae_dogwood_greenhouse-1101826.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a38b61b325e0406a86186fcd17c0e72e975517f5132c94801683ba2a73aa684",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/252_cornus_kousa_blue_shadow/thumbnail/dogwood_asian_dogwood_blossoms_bush_tree_cornus_kousa_cornus_cornaceae_dogwood_greenhouse-1101826.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f1654c3ba40e180e2f23444b9685c1c7650fbe1062a85bf205e17f89ebc2f5a"
+      }
+    },
+    {
+      "id": 253,
+      "common_name": "China Girl Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'China Girl'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "China Girl",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/253_cornus_kousa_china_girl/og/3024px-Cornus_kousa_27China_Girl27_fruit.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bad48c33eb9c1039935cf00296e63d05f9e66b74760b5ccd5662194fcb4d3740",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/253_cornus_kousa_china_girl/regular/3024px-Cornus_kousa_27China_Girl27_fruit.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e3c4b62de10955d0fe59dc97d719afc27d538af74eb189d496bc7e668cfdb8b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/253_cornus_kousa_china_girl/medium/3024px-Cornus_kousa_27China_Girl27_fruit.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=474fd0915b593216e1f678af7e5dddb5f18eee700ecac7617c81235a11cace03",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/253_cornus_kousa_china_girl/small/3024px-Cornus_kousa_27China_Girl27_fruit.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c543105316cf9d18b41e729c8f6e2d32900b7bb0435288195a6aa217e1287a02",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/253_cornus_kousa_china_girl/thumbnail/3024px-Cornus_kousa_27China_Girl27_fruit.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc9b0fdc4ddcaa9f6647ee22ca1971b37387fea65e4da22111fe774df9c41376"
+      }
+    },
+    {
+      "id": 254,
+      "common_name": "Heart Throb Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Heart Throb'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Heart Throb",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": null
+    },
+    {
+      "id": 255,
+      "common_name": "Milky Way Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Milky Way'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Milky Way",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/255_cornus_kousa_milky_way/og/14148254128_6b3a016d1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5cac0db9bc82e599ca762f641eca6b2a347fed0c5ce38a643d3b7d79dba80c6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/255_cornus_kousa_milky_way/regular/14148254128_6b3a016d1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcf637cd48d56e85db28758553cfcb7483b321b9c652db9de404711b2978e273",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/255_cornus_kousa_milky_way/medium/14148254128_6b3a016d1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=693f0bad0cf70b2d6595fe569ab09356753bfed39204af271d7c653cafe5dd4e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/255_cornus_kousa_milky_way/small/14148254128_6b3a016d1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27b8d5319848e4789f413242633621c148c4b0aca0c2d3bcfd4880b1e6c56aee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/255_cornus_kousa_milky_way/thumbnail/14148254128_6b3a016d1d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7f5687bef44aaa039fead4909d544ef573b142fc2a9911cb44bb8f20ca0d2f4"
+      }
+    },
+    {
+      "id": 256,
+      "common_name": "National Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'National'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "National",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/256_cornus_kousa_national/og/2560px-Cornus_kousa_27National27_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27ac1114ecf55338aae5cc77d83cdf8c5793f8b301756ae11f396489a610445d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/256_cornus_kousa_national/regular/2560px-Cornus_kousa_27National27_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d60ba399d1df533adb1f35f92f1a4e4c446575ca42c41d6f8264d0a29d9661df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/256_cornus_kousa_national/medium/2560px-Cornus_kousa_27National27_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94e031ab8bdfbf609feec8d547c792036e83ddb7b797d0b25a7768d6ef441ef0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/256_cornus_kousa_national/small/2560px-Cornus_kousa_27National27_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6de94ef2bfde554a3441c77f09d76a58bd29914d24233ec5339be0ac69cd82b9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/256_cornus_kousa_national/thumbnail/2560px-Cornus_kousa_27National27_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9f32a650c37558820d2b21dc5a030a01ef5615f96c84060dab16c6624abfc6f"
+      }
+    },
+    {
+      "id": 257,
+      "common_name": "Samaritan Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Samaritan'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Samaritan",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": null
+    },
+    {
+      "id": 258,
+      "common_name": "Satomi Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Satomi'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Satomi",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/258_cornus_kousa_satomi/og/2560px-Cornus_kousa_27Satomi27_-_VanDusen_Botanical_Garden_-_Vancouver2C_BC_-_DSC06750c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2c64492c441c8cae805fccd4489314ad192e32e8b44bd558e77928089730d15",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/258_cornus_kousa_satomi/regular/2560px-Cornus_kousa_27Satomi27_-_VanDusen_Botanical_Garden_-_Vancouver2C_BC_-_DSC06750c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd6b0af8e3eaa38704325f533ef42965db3eaab49a368d9f413ec4c34627e08d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/258_cornus_kousa_satomi/medium/2560px-Cornus_kousa_27Satomi27_-_VanDusen_Botanical_Garden_-_Vancouver2C_BC_-_DSC06750c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07bb5d64907eabff7bbb010e51ac9baaeafda92a396a51234492346fcc56e4a1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/258_cornus_kousa_satomi/small/2560px-Cornus_kousa_27Satomi27_-_VanDusen_Botanical_Garden_-_Vancouver2C_BC_-_DSC06750c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c109e3c92550f17223fee9bf33f18ceec4a74e746893810577aa4e1db28cc31c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/258_cornus_kousa_satomi/thumbnail/2560px-Cornus_kousa_27Satomi27_-_VanDusen_Botanical_Garden_-_Vancouver2C_BC_-_DSC06750c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2da9f02b7ce7b3e70cf2fbe1e6d52c9fcd36e77fdb779456c2f9dd6828b498b2"
+      }
+    },
+    {
+      "id": 259,
+      "common_name": "Starlight Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Starlight'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Starlight",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": null
+    },
+    {
+      "id": 260,
+      "common_name": "Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'var. chinensis'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. chinensis",
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/260_cornus_kousa_var_chinensis/og/36611025476_f0a5c400a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a95e147aafefcd2d0630db79f913fa857842e63188d319701b04dfd0a8d9e0d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/260_cornus_kousa_var_chinensis/regular/36611025476_f0a5c400a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=496efe5fbb4c793245ad4355f077c9e56baac37f63d8a6934c7a0d7e9ffd5513",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/260_cornus_kousa_var_chinensis/medium/36611025476_f0a5c400a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbbaa08139316a912246143b9a2ed822b2a42d3d5ace57645a4de07897b7ad65",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/260_cornus_kousa_var_chinensis/small/36611025476_f0a5c400a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5f551f331e315a185afcaa3573c16ae2af3ce8abd79843246fb3b1297cd4307",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/260_cornus_kousa_var_chinensis/thumbnail/36611025476_f0a5c400a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83b244a2dfc2d8b162d7cb1a559eca4cac066a5cfe5a0e539c786484b30c2ea7"
+      }
+    },
+    {
+      "id": 261,
+      "common_name": "Wolf Eyes Chinese Dogwood",
+      "scientific_name": [
+        "Cornus kousa 'Wolf Eyes'"
+      ],
+      "other_name": [
+        "Kousa Dogwood"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Wolf Eyes",
+      "variety": null,
+      "species_epithet": "kousa",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 10,
+        "license_name": "Public Domain Mark",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/261_cornus_kousa_wolf_eyes/og/29927069071_5cf3ed5bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96a9bcb65f610ffd0e42737536826bde16d6ac910f7ee1997bc613ef55aab9a2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/261_cornus_kousa_wolf_eyes/regular/29927069071_5cf3ed5bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9d815a4277e34f1f64628228d921c5ede917ae4d9e02fb2247946b7bc0c7765",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/261_cornus_kousa_wolf_eyes/medium/29927069071_5cf3ed5bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70c2b7733202ab8537ceefb3a4b41b573c0fe74423e8c25186b46366116ffff2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/261_cornus_kousa_wolf_eyes/small/29927069071_5cf3ed5bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d07c7dde64430b8e293bdfcca1cd0cf3e310bc029ac84524dd82d8c4e9aae1c3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/261_cornus_kousa_wolf_eyes/thumbnail/29927069071_5cf3ed5bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cbba6bcb398a3c5bf9ece4c496708baf09c613113262d789a6e080cb72253a2"
+      }
+    },
+    {
+      "id": 262,
+      "common_name": "Cornelian Cherry Dogwood",
+      "scientific_name": [
+        "Cornus mas"
+      ],
+      "other_name": [
+        "Cornelian cherry"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "mas",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/262_cornus_mas/og/51984552479_dcbda153b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10c4a6a8d71df5854d2665f9490dc8db15380928d2ff001c5241c946d19a7e55",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/262_cornus_mas/regular/51984552479_dcbda153b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6960ad5f90aa51d9a047a8e53724bf5fe23095d116846fedef23e62a5a91142",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/262_cornus_mas/medium/51984552479_dcbda153b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36c4ec6ca6d4cdb35d692cf39fb86f90b3956ae096850a8def8b2750ccb7ca48",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/262_cornus_mas/small/51984552479_dcbda153b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4d5cefae84344e1f7178a623c7b853a51e2772fd9572c83fc20ca1d0f7e8568",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/262_cornus_mas/thumbnail/51984552479_dcbda153b0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=780e1259001a8a0096596042f369b4995f79cf988be425d718242b884d3422fe"
+      }
+    },
+    {
+      "id": 263,
+      "common_name": "Golden Cornelian Cherry Dogwood",
+      "scientific_name": [
+        "Cornus mas 'Aurea'"
+      ],
+      "other_name": [
+        "Cornelian cherry"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "mas",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/263_cornus_mas_aurea/og/29887979954_a6f7864a41_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=030b9c386168281ef39cb3c8507d18add2146917a42e88fe3b66491f96775f22",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/263_cornus_mas_aurea/regular/29887979954_a6f7864a41_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c0c755f868499b85680b8435f613a98f74dae3c3ddaff74c41767df403494a9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/263_cornus_mas_aurea/medium/29887979954_a6f7864a41_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b292ff8aec7370163fc054129c9e326f447901cb528fab834ca4305951d30a2c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/263_cornus_mas_aurea/small/29887979954_a6f7864a41_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61cda9209c3fbd5349f2fd7d17c2ea05356d89f1be5cfc27889668237e376b70",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/263_cornus_mas_aurea/thumbnail/29887979954_a6f7864a41_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d5277353adc77bc441d6248589461b184785e7eaf3d2df0e5e245c563d043a8"
+      }
+    },
+    {
+      "id": 264,
+      "common_name": "Variegated Cornelian Cherry Dogwood",
+      "scientific_name": [
+        "Cornus mas 'Variegata'"
+      ],
+      "other_name": [
+        "Cornelian cherry"
+      ],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegata",
+      "variety": null,
+      "species_epithet": "mas",
+      "genus": "Cornus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/264_cornus_mas_variegata/og/4845666615_ab34c5d815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0974c36daf86d1888272d62a7dfbfec86198ca54b69b052dc6d3fc5fa3f7305",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/264_cornus_mas_variegata/regular/4845666615_ab34c5d815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03dfbef2538e0d7393daa77a348ddf894774c7e3cfddf5f78d093a608872f7a0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/264_cornus_mas_variegata/medium/4845666615_ab34c5d815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=721fc132f7c24bba1d9f089adc1942a5c6f1076a6386c64318e53b0053e946da",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/264_cornus_mas_variegata/small/4845666615_ab34c5d815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ea10fde4d610e600518103fd304f88bb8172f1f86318d5ed028b3eddb98c898",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/264_cornus_mas_variegata/thumbnail/4845666615_ab34c5d815_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f41dcc8ad2165bcb582a5b56ead44300ab1c941e7780ae4f7a34889c99bd3028"
+      }
+    },
+    {
+      "id": 265,
+      "common_name": "Paul's Scarlet English Hawthorn",
+      "scientific_name": [
+        "Crataegus laevigata 'Paul's Scarlet'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Paul",
+      "variety": null,
+      "species_epithet": "laevigata",
+      "genus": "Crataegus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/265_crataegus_laevigata_pauls_scarlet/og/17848776008_0e65097046_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b9a0339fe14d172fc2ffde3297f6b3f753198f131db7352cde2960c8a7646ab8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/265_crataegus_laevigata_pauls_scarlet/regular/17848776008_0e65097046_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17411cfd0da1a50a87fdfe2d4cb8c467f3c079f1eccade43ad7ff3d9be06b947",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/265_crataegus_laevigata_pauls_scarlet/medium/17848776008_0e65097046_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2376d24a6273a746b40dd7e5128dab04c23345a88cdf1b5770e5043ff93c7554",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/265_crataegus_laevigata_pauls_scarlet/small/17848776008_0e65097046_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4da6200796c833261dcc0c4f8342d1fbf3b722d332054e0d4145f45dde0f13b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/265_crataegus_laevigata_pauls_scarlet/thumbnail/17848776008_0e65097046_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9db980f76cb3403a1431712789efc2e6e9ba0cb4b5b0ebb83ff13d583c29cf5"
+      }
+    },
+    {
+      "id": 266,
+      "common_name": "Japanese Cedar",
+      "scientific_name": [
+        "Cryptomeria japonica"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Cryptomeria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/266_cryptomeria_japonica/og/51941933370_9cda81ee96_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e643abe0f993269b8971d170b7ecbaed2a66b7bd570b78579294380ccd8b38a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/266_cryptomeria_japonica/regular/51941933370_9cda81ee96_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4223141497735b8cdd6f4bd1784ead83a53ce8eabd9f19ca6600ff31182fb50f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/266_cryptomeria_japonica/medium/51941933370_9cda81ee96_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50eb7e25453fbea8447c9732c8d34c5c16e5048838f519df122c54710f9e56ec",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/266_cryptomeria_japonica/small/51941933370_9cda81ee96_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e9c0c01c4d81d2b98ca92fbd468a3500fb41cca7bfcc9c1aa416f9ba501d8a4f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/266_cryptomeria_japonica/thumbnail/51941933370_9cda81ee96_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=017f7df463222658aa48c1d9591df9215f11aa89160deab82df1b1ea2818ac68"
+      }
+    },
+    {
+      "id": 267,
+      "common_name": "Yoshino Japanese Cedar",
+      "scientific_name": [
+        "Cryptomeria japonica 'Yoshino'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yoshino",
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Cryptomeria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/267_cryptomeria_japonica_yoshino/og/49367942972_e1ec0a2c2a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f816bc9c23ad22d1d0c29cbbfd3a95b28fd985411e78176e0afa3c8fdcdb6d0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/267_cryptomeria_japonica_yoshino/regular/49367942972_e1ec0a2c2a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=488cd3d6797e87f34d8940fa893d6d793ffe3dfdf34b1c4539488c9af02b92ae",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/267_cryptomeria_japonica_yoshino/medium/49367942972_e1ec0a2c2a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afff122e7456c01f8fd5f53012621b2858df9f507ef4e368346846e6d0e486a4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/267_cryptomeria_japonica_yoshino/small/49367942972_e1ec0a2c2a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b8430213d9bfd66115f910f629ad9433938244d2e9b08874c0bd404ec751b06",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/267_cryptomeria_japonica_yoshino/thumbnail/49367942972_e1ec0a2c2a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=083e7149502a74f2082b0cb2be6b195928c3b68d058e9c8b127da4814e43893a"
+      }
+    },
+    {
+      "id": 268,
+      "common_name": "Leyland Cypress",
+      "scientific_name": [
+        "Cupressocyparis x leylandii"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": "leylandii",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Cupressocyparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/268_cupressocyparis_x_leylandii/og/9630542798_71401c187b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94d5c53a03452616ca403295eede493ced41a5a7299950f549b559624ee8791f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/268_cupressocyparis_x_leylandii/regular/9630542798_71401c187b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=044fa4839c5c39e6d511f76201c58268e16748dd86c128a1e126ac92e3909653",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/268_cupressocyparis_x_leylandii/medium/9630542798_71401c187b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66d37b8787dc63e137102b12842ebc9ccc338d92a3a7aa4685c297874c61b346",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/268_cupressocyparis_x_leylandii/small/9630542798_71401c187b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51b4219043105a450fb74becb82f2e3b552ab13548b50120912f94f377118e99",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/268_cupressocyparis_x_leylandii/thumbnail/9630542798_71401c187b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=078e4f42f6104499ecc6dbd63bc80046b23024019487c7d4582ab52992089366"
+      }
+    },
+    {
+      "id": 269,
+      "common_name": "Castlewellan Leyland Cypress",
+      "scientific_name": [
+        "Cupressocyparis x leylandii 'Castlewellan'"
+      ],
+      "other_name": [
+        "Golden Leyland Cypress"
+      ],
+      "family": null,
+      "hybrid": "leylandii",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Castlewellan",
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Cupressocyparis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/269_cupressocyparis_x_leylandii_castlewellan/og/20098146010_c49a33d49a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7599cacd762e1ac743cf230330de23dc8dcecfbc6ec858d3ffe06f1a70fe0fcc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/269_cupressocyparis_x_leylandii_castlewellan/regular/20098146010_c49a33d49a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3779eaffdb343be15ed6dcb4df338e260e20fa3e11e5eed7471ceb7d2cc8b61d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/269_cupressocyparis_x_leylandii_castlewellan/medium/20098146010_c49a33d49a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcf7e094cd7bc0063052349e3554dbdc162ba7878bceba99fe70d85ecf867a54",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/269_cupressocyparis_x_leylandii_castlewellan/small/20098146010_c49a33d49a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c1f8e2b189f5f96e974ac5a3907f882478943fa72c6f27a601db54edca091a4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/269_cupressocyparis_x_leylandii_castlewellan/thumbnail/20098146010_c49a33d49a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133219Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc7c981b3862f36b68597cd6ec6b8243aa94703303a732d519d28c109476052b"
+      }
+    },
+    {
+      "id": 270,
+      "common_name": "Gold Rider Leyland Cypress",
+      "scientific_name": [
+        "Cupressocyparis x leylandii 'Gold Rider'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": "leylandii",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Rider",
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Cupressocyparis",
+      "default_image": null
+    }
+  ],
+  "to": 270,
+  "per_page": 30,
+  "current_page": 9,
+  "from": 241,
+  "last_page": 337,
+  "total": 10102
+}

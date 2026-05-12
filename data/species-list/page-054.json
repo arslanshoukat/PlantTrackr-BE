@@ -1,0 +1,744 @@
+{
+  "data": [
+    {
+      "id": 1591,
+      "common_name": "canna",
+      "scientific_name": [
+        "Canna 'Striata'"
+      ],
+      "other_name": [],
+      "family": "Cannaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Striata",
+      "variety": null,
+      "species_epithet": "'Striata'",
+      "genus": "Canna",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1591_canna_striata/og/1536px-Canna_27Striata27_Paciorecznik_2019-09-15_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99713752b993ee41db92888fc4391dc9cf4163f6fca5c2a84bd2e5534c48374b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1591_canna_striata/regular/1536px-Canna_27Striata27_Paciorecznik_2019-09-15_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac17b0e63c19b0d1cf2089a16b161f82359bf1a9cb52cea2d1834fb1aade0d99",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1591_canna_striata/medium/1536px-Canna_27Striata27_Paciorecznik_2019-09-15_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad56736b21bef65b8fc5e6ce9b8fbb126dd31a9076a5d04cd5db58c1871ab3dc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1591_canna_striata/small/1536px-Canna_27Striata27_Paciorecznik_2019-09-15_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=58b2ee58237870a6172733a975acb59b8e16706a2a88d7ab6711f365ebdbf3cc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1591_canna_striata/thumbnail/1536px-Canna_27Striata27_Paciorecznik_2019-09-15_03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42fbe50503da9d7ea3bb4ad59d3b34a046e94c11ab677874fb442a9a13394911"
+      }
+    },
+    {
+      "id": 1592,
+      "common_name": "caper",
+      "scientific_name": [
+        "Capparis sandwichiana"
+      ],
+      "other_name": [],
+      "family": "Capparaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sandwichiana",
+      "genus": "Capparis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1592_capparis_sandwichiana/og/32156706087_b5c9f4dfb3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c2233082969f7f4e239656cd6bf70909f91aa16fcfe4480d1db9fe9e2241bbf5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1592_capparis_sandwichiana/regular/32156706087_b5c9f4dfb3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a55f3a53257153feb8636485f1b2b132356562cfb465c5e9de4f3884a9d2fd3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1592_capparis_sandwichiana/medium/32156706087_b5c9f4dfb3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22c37eadf3bfe7a0f95bc0cf447f46705aeec39491b4ffa4d5f70f43cd5ae878",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1592_capparis_sandwichiana/small/32156706087_b5c9f4dfb3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5488cd22b36edeb4184c0eec41a3cc4aada58723986c2b8c791401e88b71eaad",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1592_capparis_sandwichiana/thumbnail/32156706087_b5c9f4dfb3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7832990ec849a8c734ed0c03466e09c488767ff0b986e86eb274f38ce11e3271"
+      }
+    },
+    {
+      "id": 1593,
+      "common_name": "caper",
+      "scientific_name": [
+        "Capparis spinosa"
+      ],
+      "other_name": [],
+      "family": "Capparaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "spinosa",
+      "genus": "Capparis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1593_capparis_spinosa/og/52460679758_6aeaa14f25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=feda65e81f817c49e2a396d5109fb16e3f6dc14824f9aa86bc2f51509efa88f2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1593_capparis_spinosa/regular/52460679758_6aeaa14f25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e753d8a83d9983000a7877b58c053411779d66dc7a7c00d3c3f84286809c2fe3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1593_capparis_spinosa/medium/52460679758_6aeaa14f25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac811b15aa2e17233ce17f8d866c739d4384aa0a5188afb42182a39bf282c7a7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1593_capparis_spinosa/small/52460679758_6aeaa14f25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b99321034889c39163801f91aea87966b580519193542f8cd009fd33492e04c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1593_capparis_spinosa/thumbnail/52460679758_6aeaa14f25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f141e54d8b186ebf1733c57840e7f356c4a60e27f6ee8836585fd0086bc73ed"
+      }
+    },
+    {
+      "id": 1594,
+      "common_name": "caper",
+      "scientific_name": [
+        "Capparis spinosa var. inermis"
+      ],
+      "other_name": [],
+      "family": "Capparaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. inermis",
+      "species_epithet": "spinosa",
+      "genus": "Capparis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1594_capparis_spinosa_var_inermis/og/52073023350_1a1f4fcf5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf2ab263fe8db141bd45360d285c2ba61a3c15c11205d4910ee11afcbb3a4ce4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1594_capparis_spinosa_var_inermis/regular/52073023350_1a1f4fcf5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=081ea40989c08b14b7ae044e5a4232e1face17bcd4f7d3882f1ad3e6117a4fbd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1594_capparis_spinosa_var_inermis/medium/52073023350_1a1f4fcf5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62e120a91f1f12dee16af4851429c5556da732520675dcf863f4caa6bc998c79",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1594_capparis_spinosa_var_inermis/small/52073023350_1a1f4fcf5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c022a44ef4a31ccdf9f216a4186a6ee8eb2ef8520e899bf007ca90e2fc71b88",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1594_capparis_spinosa_var_inermis/thumbnail/52073023350_1a1f4fcf5b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ec28f5165a4a42624fdb1afc11015a9b5e7417eaccb61aa304e8dcb6389ca2b"
+      }
+    },
+    {
+      "id": 1595,
+      "common_name": "cayenne pepper",
+      "scientific_name": [
+        "Capsicum annuum"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1595_capsicum_annuum/og/51677548162_b86511d0e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79eb23b846c99644833f1a397e029628b86041a0f5d72570e1e7d3fbc8df39f0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1595_capsicum_annuum/regular/51677548162_b86511d0e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=285266d57afe6778d2399976e03f9d3bc47d33e30ccd945e91c72b4edb4d1aa9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1595_capsicum_annuum/medium/51677548162_b86511d0e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=180156ab0cbd8a501c8e59b86c220ff8f0ac21deacb9189441ec8959fc0bd23e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1595_capsicum_annuum/small/51677548162_b86511d0e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e410757ccf239bb87584ac787dfd947092bd9a73879c86e815ce2c319cdc9f76",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1595_capsicum_annuum/thumbnail/51677548162_b86511d0e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13b1c6df957a9dd8fae704ac67164709110d90259a9512f89e954d83fd71668f"
+      }
+    },
+    {
+      "id": 1596,
+      "common_name": "sweet pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Bananarama'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bananarama",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1596_capsicum_annuum_bananarama/og/52253428433_0748cd6ff6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b0925ddf9f97e10abbd44069d901f09a010b2e4d0b66c6e192477518a6a23ab",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1596_capsicum_annuum_bananarama/regular/52253428433_0748cd6ff6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6228092d092ebc58c1310db831b782d883c64b5bf20bd94cacf7de96095852ef",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1596_capsicum_annuum_bananarama/medium/52253428433_0748cd6ff6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57f29bad5b335b35fdc53225b1919444a8614ad6d54fc2604a3bd0e07ed4ebe1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1596_capsicum_annuum_bananarama/small/52253428433_0748cd6ff6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a4f0e3897e859dbf3ebd0b8f9640913e0dc813a9efdafe93b6011177101461b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1596_capsicum_annuum_bananarama/thumbnail/52253428433_0748cd6ff6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a939cc79bdd143cdb7d4773f722d576b4c8a64ebff4480fb9f826117a867b711"
+      }
+    },
+    {
+      "id": 1597,
+      "common_name": "ornamental pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Black Pearl'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Black Pearl",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": null
+    },
+    {
+      "id": 1598,
+      "common_name": "ornamental pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Chinese Five Color'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chinese Five Color",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": null
+    },
+    {
+      "id": 1599,
+      "common_name": "hot pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Holy Mole'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Holy Mole",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": null
+    },
+    {
+      "id": 1600,
+      "common_name": "pepper",
+      "scientific_name": [
+        "Capsicum annuum (Hot Pepper Group)"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1600_capsicum_annuum_hot_pepper_group/og/4783962793_3faa4051c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00af50c9833997559a3a00b299afef8b816b4a5b087ac0a37e711546ad076ac7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1600_capsicum_annuum_hot_pepper_group/regular/4783962793_3faa4051c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20e609cd11350ed6f0a9b83b8ae427c01625f69ecbe17f5cacd7b9212ec7e30b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1600_capsicum_annuum_hot_pepper_group/medium/4783962793_3faa4051c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10eaa418f0c037aa66204b3222bc133bfbe3b0a365032b4d36d0d4d4da9104aa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1600_capsicum_annuum_hot_pepper_group/small/4783962793_3faa4051c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94b1b7509c9989af34f576e6ac64ebf115e334c668a95f2dbf30a0248d043aef",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1600_capsicum_annuum_hot_pepper_group/thumbnail/4783962793_3faa4051c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91f6f138e5ce0cab2b1bd6f3a1438623fc7e936833467c33d7b560b50cc24ce2"
+      }
+    },
+    {
+      "id": 1601,
+      "common_name": "ornamental pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Onyx Red'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Onyx Red",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": null
+    },
+    {
+      "id": 1602,
+      "common_name": "sweet bell pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Park's Early Thickset'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Park",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1602_capsicum_annuum_parks_early_thickset/og/bell-pepper-plant-pepper-shrub-paprika-pepper-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=430674ee8a0dcbbfe579fd2c3d4778af3d7457e198a43ca1fef8c0d22910ced0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1602_capsicum_annuum_parks_early_thickset/regular/bell-pepper-plant-pepper-shrub-paprika-pepper-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47ea13d6af592e4160392b4d1e389bff75339ea8654391b266232c0927eca0ec",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1602_capsicum_annuum_parks_early_thickset/medium/bell-pepper-plant-pepper-shrub-paprika-pepper-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=216f02534008ed204637a6ab16b884d2cdb9801772d0436b94bb073c4c105390",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1602_capsicum_annuum_parks_early_thickset/small/bell-pepper-plant-pepper-shrub-paprika-pepper-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c807d8e7e3751d006789c7702e869405c72014000b736d68a2323628f8c707b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1602_capsicum_annuum_parks_early_thickset/thumbnail/bell-pepper-plant-pepper-shrub-paprika-pepper-harvest.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=324c3e5886862029da9b5f1493d8743b7e145742bf3c1f354c00a1a50c184f20"
+      }
+    },
+    {
+      "id": 1603,
+      "common_name": "ornamental pepper",
+      "scientific_name": [
+        "Capsicum annuum 'Purple Flash'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Flash",
+      "variety": null,
+      "species_epithet": "annuum",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1603_capsicum_annuum_purple_flash/og/1536px-Capsicum_annuum_27Peruvian_Purple27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=963ec0d8a11f34a1bf957f127eda597951f0c716b0024630d77648f7144081d7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1603_capsicum_annuum_purple_flash/regular/1536px-Capsicum_annuum_27Peruvian_Purple27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bd16dff5fc83cfe7b26dc0769ef7b8d7a30044abfa59987436ded5e9e61a6b6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1603_capsicum_annuum_purple_flash/medium/1536px-Capsicum_annuum_27Peruvian_Purple27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ddbf8e4137d097b875cc246ff0b04b0062b50b95e248bc744855236edeebfd0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1603_capsicum_annuum_purple_flash/small/1536px-Capsicum_annuum_27Peruvian_Purple27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a79ee3ede5874e396dd81927e5a5e986190b4e18b4b387c1fd10f61da0db3078",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1603_capsicum_annuum_purple_flash/thumbnail/1536px-Capsicum_annuum_27Peruvian_Purple27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb13862b04fb70bb53b7226570917813a7b2013c8acff8adfe7b65bf6ebd89dd"
+      }
+    },
+    {
+      "id": 1604,
+      "common_name": "pepper",
+      "scientific_name": [
+        "Capsicum chinense"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "chinense",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1604_capsicum_chinense/og/23921637290_889e0bb5a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81518bfb87193ae077935fc71b765c60b1455e49aca9a7855191d2abab5b4579",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1604_capsicum_chinense/regular/23921637290_889e0bb5a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b773b025e9725d47a61d1abaf87c50b1ce36a300887b048c8e1c6bac101264e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1604_capsicum_chinense/medium/23921637290_889e0bb5a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa02a58c650154a8d7962a38afab97dd922c3f232f032b170b3c6fe4d79e6be5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1604_capsicum_chinense/small/23921637290_889e0bb5a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=346244b35b6b94936e7fa7c2358b21bc07d9b9ca67ba11ba79ca4040b99fc1a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1604_capsicum_chinense/thumbnail/23921637290_889e0bb5a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37418e2a68d4d7a482452d6309e445c4b8e900bb0b90ccd01fd949fbccefb33f"
+      }
+    },
+    {
+      "id": 1605,
+      "common_name": "habanero pepper",
+      "scientific_name": [
+        "Capsicum chinense 'Roulette'"
+      ],
+      "other_name": [],
+      "family": "Solanaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Roulette",
+      "variety": null,
+      "species_epithet": "chinense",
+      "genus": "Capsicum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1605_capsicum_chinense_roulette/og/51050016636_03ee376ee8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67ea8960d77f9a900039593bbe789e3b0225a9721b7a8bf752e4e2cc084b81b7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1605_capsicum_chinense_roulette/regular/51050016636_03ee376ee8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be030b1e30a9dd6107e8480c1d6c3b1cfe999cc1614161c6ef196ed2683936cd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1605_capsicum_chinense_roulette/medium/51050016636_03ee376ee8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e533a343e609343b81b41e69626f92669f80c291c77da4e3173c1a15901bb820",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1605_capsicum_chinense_roulette/small/51050016636_03ee376ee8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4ef589cb6221e4db4c4c95c5f64b6d83959da33bef992494e2aaac237ebecdb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1605_capsicum_chinense_roulette/thumbnail/51050016636_03ee376ee8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d94edfd3424c179d852442aaf0ef48facd8eada63868a325f4d0213efe6616ca"
+      }
+    },
+    {
+      "id": 1606,
+      "common_name": "Siberian peashrub",
+      "scientific_name": [
+        "Caragana arborescens"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arborescens",
+      "genus": "Caragana",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1606_caragana_arborescens/og/36200941416_a244616720_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d583e79e874609b0690f0d460eb4cb0fa22a11657159d4c7b24340ba18966d8b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1606_caragana_arborescens/regular/36200941416_a244616720_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b8896a6e9f0766eda5620d62a3c3495879c72f10b7c5f9e31446e10766b3c29",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1606_caragana_arborescens/medium/36200941416_a244616720_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8e3fddd3f2ce66cd41ff3f62175fb3b7a1b2630e5ff7ac711548d3a144e9873",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1606_caragana_arborescens/small/36200941416_a244616720_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef33dd2903fad99db64e2d85b1a4ca5038de668fb54f4b6750d8a2c8d1aa8de8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1606_caragana_arborescens/thumbnail/36200941416_a244616720_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc401c3405a26be8a660ac410aed13b6579e29e5cdb83eb0a606dd009e9bf6d7"
+      }
+    },
+    {
+      "id": 1607,
+      "common_name": "rose peashrub",
+      "scientific_name": [
+        "Caragana rosea"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rosea",
+      "genus": "Caragana",
+      "default_image": {
+        "license": 5,
+        "license_name": null,
+        "license_url": null,
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1607_caragana_rosea/og/9216111658_14dbc2a85c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ac0ed546c674a21f478e31fc4d1fcc9a92c7da5c49853b2430d4bf2cb76fe18",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1607_caragana_rosea/regular/9216111658_14dbc2a85c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1166ad168e83c95e283b779d01302fde31a0216fd59382bf7d25ff3df0c316f1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1607_caragana_rosea/medium/9216111658_14dbc2a85c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e98f0e70ae8f398b05a6c58a3b72245aaf10d59a6bd24901792d8e184767ba5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1607_caragana_rosea/small/9216111658_14dbc2a85c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1d35fe67750869a9b04f83cbc6d307d9c39c46c5180c14c71119ae6216f2c84",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1607_caragana_rosea/thumbnail/9216111658_14dbc2a85c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2771326c348ca8b178255c6418a8200bb776ddce9e7f053d71a6b25ebf63d52a"
+      }
+    },
+    {
+      "id": 1608,
+      "common_name": "cutleaf toothwort",
+      "scientific_name": [
+        "Cardamine concatenata"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "concatenata",
+      "genus": "Cardamine",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1608_cardamine_concatenata/og/51972744827_9ab3bf0ba7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4945d5be4c55d162d2d75c97debefe6e6797916465aafe0d61e9e0e81b11f3e2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1608_cardamine_concatenata/regular/51972744827_9ab3bf0ba7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52d10fe1fb0620fa0d8d273b20f60d9501bc7c9c1d424a565b8f733ec45cac2a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1608_cardamine_concatenata/medium/51972744827_9ab3bf0ba7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3d7330988f3af5c8c363b976938be7e99f5428b312c7ce9cdc4f14d8c34af01",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1608_cardamine_concatenata/small/51972744827_9ab3bf0ba7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87bd1980559d6f40539bef12a10dde0323469c9a3458f315dba896d05d1ebd9e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1608_cardamine_concatenata/thumbnail/51972744827_9ab3bf0ba7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d8c84206ab7d5777428910011f64f02f7ccd47d3484b8762b5d472855c7eaac"
+      }
+    },
+    {
+      "id": 1609,
+      "common_name": "bitter cress",
+      "scientific_name": [
+        "Cardamine pratensis"
+      ],
+      "other_name": [
+        "Cuckoo Bittercress",
+        "Lady's Smock",
+        "Lady's Smock"
+      ],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pratensis",
+      "genus": "Cardamine",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1609_cardamine_pratensis/og/49762212497_7458a6b5bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b8d3e66ed012dc43943449f7c71b00872aab9cc05febc26b9314c72578fa8bb"
+      }
+    },
+    {
+      "id": 1610,
+      "common_name": "trifoliate bittercress",
+      "scientific_name": [
+        "Cardamine trifolia"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "trifolia",
+      "genus": "Cardamine",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1610_cardamine_trifolia/og/CardamineTrifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03e3240b4303dab52d34f76692f3dabf137659b6dd7b43439e5f15455383362a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1610_cardamine_trifolia/regular/CardamineTrifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0e716cc6fe11d897f99b52b4f20e215796406391e7cd9baa251da6ec407bf78",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1610_cardamine_trifolia/medium/CardamineTrifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45f44a4b7814fa7babb100424ad5bd02bd7c8f35d553d44d8461d0b7ec57c706",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1610_cardamine_trifolia/small/CardamineTrifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1aa7f9de9dc917c044e93fb28c8fdf21c0a4e93694fc88c44b95f48f72a28d60",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1610_cardamine_trifolia/thumbnail/CardamineTrifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4b689bdf575638ebcb22da0bcf2a126eadbe2a7a0604325f41debfd6e47f007"
+      }
+    },
+    {
+      "id": 1611,
+      "common_name": "Cardiandra",
+      "scientific_name": [
+        "Cardiandra alternifolia"
+      ],
+      "other_name": [],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alternifolia",
+      "genus": "Cardiandra",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1611_cardiandra_alternifolia/og/Cardiandra_alternifolia_kusaazsi03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=406c188ef7e38148ce1f4d9974075aff98f772530cb08b5cf480a6b73e47ebd5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1611_cardiandra_alternifolia/regular/Cardiandra_alternifolia_kusaazsi03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5181c4c7f01f424c4753c0ff2b4294cc70f7b58d4d0611293159b76ad6ad93c2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1611_cardiandra_alternifolia/medium/Cardiandra_alternifolia_kusaazsi03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b370e74f6a8093513cecf6679753efa0131b12024c75fb28e3634730c5c3b76",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1611_cardiandra_alternifolia/small/Cardiandra_alternifolia_kusaazsi03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37af21b3b56a0ddb784ce00dd1f18a82afe195f45c47c839ac35ece9e9ccc8f2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1611_cardiandra_alternifolia/thumbnail/Cardiandra_alternifolia_kusaazsi03.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a3b4b5b2716cbc72b9515b31c3711374bdd4b25714c774e5ba0637b188b225d"
+      }
+    },
+    {
+      "id": 1612,
+      "common_name": "giant lily",
+      "scientific_name": [
+        "Cardiocrinum giganteum"
+      ],
+      "other_name": [],
+      "family": "Liliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "giganteum",
+      "genus": "Cardiocrinum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1612_cardiocrinum_giganteum/og/9096639732_43a0cdfbd4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e73b97981cf2d9bab073557debb09ae09d07497ae1e88c92df5684ff14f3d13f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1612_cardiocrinum_giganteum/regular/9096639732_43a0cdfbd4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24729bafcbe0bbd7bea97225fe36e3e3980a3f22267bb230ac4072e96b38aa34",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1612_cardiocrinum_giganteum/medium/9096639732_43a0cdfbd4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23d0c70dcd9984bc2c36d1c69121e18351f9a9b53275288b608f7be8d8962914",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1612_cardiocrinum_giganteum/small/9096639732_43a0cdfbd4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f73f7a06a36fa8ad86cf545e56fbea62c1d2e6e12698642a24185d9332f41455",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1612_cardiocrinum_giganteum/thumbnail/9096639732_43a0cdfbd4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acfefecca35905884005dc719c70400d312710a85eddd94a74a03bfdd3e86563"
+      }
+    },
+    {
+      "id": 1613,
+      "common_name": "giant lily",
+      "scientific_name": [
+        "Cardiocrinum giganteum var. yunnanense"
+      ],
+      "other_name": [],
+      "family": "Liliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. yunnanense",
+      "species_epithet": "giganteum",
+      "genus": "Cardiocrinum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1613_cardiocrinum_giganteum_var_yunnanense/og/51498623574_67c4f06230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2afcde71ea8600bdeeb3f9019ed3c229481398e5de2848d83fc09487daf72103",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1613_cardiocrinum_giganteum_var_yunnanense/regular/51498623574_67c4f06230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae3868f08785a64c08b248a3abfb4a70de2a6e665a92ce1717b81ef74c78fedb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1613_cardiocrinum_giganteum_var_yunnanense/medium/51498623574_67c4f06230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c433450769ac22cc60ef41ae0d341fdceeacb405e01fbf08314a51a5a4165f59",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1613_cardiocrinum_giganteum_var_yunnanense/small/51498623574_67c4f06230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef1aa49463a18664e7071050e27185866eb9bc53a9a6d93c79a730c92db9c30f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1613_cardiocrinum_giganteum_var_yunnanense/thumbnail/51498623574_67c4f06230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77a19a96cedb6fa8d6b83752d057fca94259d194815fd11b01d402224ddaffd8"
+      }
+    },
+    {
+      "id": 1614,
+      "common_name": "broadwing sedge",
+      "scientific_name": [
+        "Carex alata"
+      ],
+      "other_name": [
+        "Broadwing Sedge"
+      ],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alata",
+      "genus": "Carex",
+      "default_image": null
+    },
+    {
+      "id": 1615,
+      "common_name": "white-tinged sedge",
+      "scientific_name": [
+        "Carex albicans"
+      ],
+      "other_name": [
+        "White Tinge Sedge"
+      ],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "albicans",
+      "genus": "Carex",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1615_carex_albicans/og/41217983275_125d4e9e3d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=666aa27f88966c4999d476c1a493627cd57e03f89b7c5291c55d311a83591d98",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1615_carex_albicans/regular/41217983275_125d4e9e3d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3c29b2fe66266154736336745e411d5426ccee9b7a4c1aa77ef19943daf0cc3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1615_carex_albicans/medium/41217983275_125d4e9e3d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b324fd2cd4154bed4563055288c4c4e7be311a050e7702e8909ff331e9ee5c59",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1615_carex_albicans/small/41217983275_125d4e9e3d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54fa57d63bda913ba276240cd1ea5a464d1366fd09b7e1a19444295c2bc478e4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1615_carex_albicans/thumbnail/41217983275_125d4e9e3d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13d5d388daf6d1fb3e7191c2325aebe507cd59ffd346c343fb75ce127c332ed8"
+      }
+    },
+    {
+      "id": 1616,
+      "common_name": "sedge",
+      "scientific_name": [
+        "Carex annectens"
+      ],
+      "other_name": [
+        "Yellow Fruit Sedge"
+      ],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "annectens",
+      "genus": "Carex",
+      "default_image": null
+    },
+    {
+      "id": 1617,
+      "common_name": "prairie sedge",
+      "scientific_name": [
+        "Carex bicknellii"
+      ],
+      "other_name": [
+        "Copper Shouldered Oval Sedge"
+      ],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bicknellii",
+      "genus": "Carex",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1617_carex_bicknellii/og/6467477919_0cd519e1e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3f64ca2f969f442bbd0dab72419bd30d18cd294d40dc3c2fd69fbef7059ba3c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1617_carex_bicknellii/regular/6467477919_0cd519e1e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba7ba70c9708ef65a7a4a4c08537fa7b7e327723beea23c4b1eb198737150c56",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1617_carex_bicknellii/medium/6467477919_0cd519e1e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=396df198f552800bf26ec054e36988eaabc359c465e8f6f4363e238cc731585c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1617_carex_bicknellii/small/6467477919_0cd519e1e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee8f63fc7230254c8825fc2af7e5c90443507a3f8c9a62b01ba7ef3780acf88a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1617_carex_bicknellii/thumbnail/6467477919_0cd519e1e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fe2ed7d977efee9090344eb1c4a32dbc04875e848f558065a48be9a30eed3b4"
+      }
+    },
+    {
+      "id": 1618,
+      "common_name": "brome-like sedge",
+      "scientific_name": [
+        "Carex bromoides"
+      ],
+      "other_name": [],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "bromoides",
+      "genus": "Carex",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1618_carex_bromoides/og/2560px-Carex_remota_kz07.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2aa81286af662ce8c8a02f5095b08ec211c04b5b94cc874845ad3ea9e01697de",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1618_carex_bromoides/regular/2560px-Carex_remota_kz07.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a960717013c5e28dc769a37f892572ff37ea71e54b8728e83e00d31a4765b35",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1618_carex_bromoides/medium/2560px-Carex_remota_kz07.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dfbedce8467f467995bc9d9c42f183e5085182a73deb3bb7bc913cf42b0f7a50",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1618_carex_bromoides/small/2560px-Carex_remota_kz07.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba92c4524c61c19819023d22e605e9e58030227ad99af454f6b5ba9fc4e7e86e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1618_carex_bromoides/thumbnail/2560px-Carex_remota_kz07.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=964b0266b46671623e45729434fd0a0acd809a043c01d056b6b9f6f9ef2d5175"
+      }
+    },
+    {
+      "id": 1619,
+      "common_name": "leatherleaf sedge",
+      "scientific_name": [
+        "Carex buchananii"
+      ],
+      "other_name": [],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "buchananii",
+      "genus": "Carex",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1619_carex_buchananii/og/369731358_7bc6e3f67d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e4e8ba04f54f7db1ede4b70fb9b9ec93e65cafbd2dfb539b3a007952560ac04",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1619_carex_buchananii/regular/369731358_7bc6e3f67d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e95b85abbf431d5a93570027aab8fe2e0f81ae179818c678f6f9b9bf8fc5d9d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1619_carex_buchananii/medium/369731358_7bc6e3f67d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a654cc01a6f1b8922536a3b93cc40344e8a50fdc61fd9e73b3af6b0fa8029328",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1619_carex_buchananii/small/369731358_7bc6e3f67d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e9d1789ffaac7f71ca34fd0e70c94aef0b90720570fd2849f9bd4e326ab84af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1619_carex_buchananii/thumbnail/369731358_7bc6e3f67d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0869736df8e3aa3bcfe30b72d9d6fba1df420385de8f076fa594cad41fbbe9db"
+      }
+    },
+    {
+      "id": 1620,
+      "common_name": "leatherleaf sedge",
+      "scientific_name": [
+        "Carex buchananii 'Red Rooster'"
+      ],
+      "other_name": [],
+      "family": "Cyperaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Rooster",
+      "variety": null,
+      "species_epithet": "buchananii",
+      "genus": "Carex",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1620_carex_buchananii_red_rooster/og/25027206262_b6361b5dc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74038b748895e1c97a0b71bef480ad6f7230df4dfb12369302a76bd2dcb65ebb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1620_carex_buchananii_red_rooster/regular/25027206262_b6361b5dc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd3aa00deea5a114b1c18df132e9713470f619a284ccd23998bd851c6ac35f0e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1620_carex_buchananii_red_rooster/medium/25027206262_b6361b5dc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2fdd3e643e4e90b9f2aaa88ab0079eeba8803880df3051257c08251d416f1a8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1620_carex_buchananii_red_rooster/small/25027206262_b6361b5dc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59b36dcf68f66747b68cd217a990c5c9e09f463083918a43e4c303e13dfe80d7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1620_carex_buchananii_red_rooster/thumbnail/25027206262_b6361b5dc9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=49822c0080cfa2f72783d99a56589d6aad700e0bc067629501843fbc10f16f1d"
+      }
+    }
+  ],
+  "to": 1620,
+  "per_page": 30,
+  "current_page": 54,
+  "from": 1591,
+  "last_page": 337,
+  "total": 10102
+}

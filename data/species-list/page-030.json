@@ -1,0 +1,780 @@
+{
+  "data": [
+    {
+      "id": 871,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia canadensis"
+      ],
+      "other_name": [
+        "Eastern Red Columbine",
+        "Wild Columbine",
+        "Wild Columbine"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "canadensis",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/871_aquilegia_canadensis/og/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=deff13f9c9340dd5351c9f73f8cb82a9f4afc49c045bcffe7562fa6cbb869889",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/871_aquilegia_canadensis/regular/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7feb9242ade8b9cac3e3301575b8966f2a727ad0bdac26e161704c45dbfe8b7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/871_aquilegia_canadensis/medium/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=816fd592259d7ff853c05f1583851fe78e0f837a072d44c3b327667164cb7b34",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/871_aquilegia_canadensis/small/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acc8b7703f433ade4d5d6031d812ad225ce6d60f4d788a4ad741a3f715afddd9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/871_aquilegia_canadensis/thumbnail/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=252e5a244e2c9516ee9640040e4b14716e8de141d8dcedbdd2981027a9a3a9cf"
+      }
+    },
+    {
+      "id": 872,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia canadensis 'Corbett'"
+      ],
+      "other_name": [
+        "Eastern Red Columbine",
+        "Wild Columbine",
+        "Wild Columbine"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Corbett",
+      "variety": null,
+      "species_epithet": "canadensis",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/872_aquilegia_canadensis_corbett/og/52323758534_7e55261b4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbd147dc52f64c2f293379653d58e2020023cbc17875879ac7c98b1b9740273b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/872_aquilegia_canadensis_corbett/regular/52323758534_7e55261b4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4308f7fd62f67bc22cb480fff55ed21731b0098e6f1f9536505a7d82a921d517",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/872_aquilegia_canadensis_corbett/medium/52323758534_7e55261b4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=494b271067c110fe9213696db6b162c47340d43f0e004c53a3a0e510b32b7339",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/872_aquilegia_canadensis_corbett/small/52323758534_7e55261b4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d74e25e4874b0960365aa59c4adef76ce78c3267813f2de29b0b839a6fbcf2fd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/872_aquilegia_canadensis_corbett/thumbnail/52323758534_7e55261b4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b11cc1c2ea8ff76dbf6dd6d36ad9768df62e8c10c3a04029c408dd5cf6bacdc"
+      }
+    },
+    {
+      "id": 873,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia canadensis 'Little Lanterns'"
+      ],
+      "other_name": [
+        "Eastern Red Columbine",
+        "Wild Columbine",
+        "Wild Columbine"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Little Lanterns",
+      "variety": null,
+      "species_epithet": "canadensis",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/873_aquilegia_canadensis_little_lanterns/og/Aquilegia_canadensis_Little_Lanterns_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56038db3eb3b7429d151aeb1409171f4e122240835b08a08cfd8096f921ab2cd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/873_aquilegia_canadensis_little_lanterns/regular/Aquilegia_canadensis_Little_Lanterns_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c9604b1f94f8b8e1663f8de1ef1f38af6d6a21acfea942b7d117a31a8e7ef1c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/873_aquilegia_canadensis_little_lanterns/medium/Aquilegia_canadensis_Little_Lanterns_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81b75ad9aac13e742cf300422ddbc2856a94200c1ef714357131892f4e71b8fe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/873_aquilegia_canadensis_little_lanterns/small/Aquilegia_canadensis_Little_Lanterns_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b36b218d95f2efe4b8a0d836a5d99544ba42681352b0ed8930a1340778fbd674",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/873_aquilegia_canadensis_little_lanterns/thumbnail/Aquilegia_canadensis_Little_Lanterns_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c017402de3d7aecb39cb33a199fb575d0c60e2ebc6c608f679f4c7e2050d48c4"
+      }
+    },
+    {
+      "id": 874,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia chrysantha var. hinckleyana"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. hinckleyana",
+      "species_epithet": "chrysantha",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/874_aquilegia_chrysantha_var_hinckleyana/og/5587548512_8aef77680f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea1cee58bbb920fc420895f97fec63459441251be497e062aca403e161609ca9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/874_aquilegia_chrysantha_var_hinckleyana/regular/5587548512_8aef77680f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fef3543ec9286e4d47018fc630ebf6246e622ca9a18f70a6e83da1c15e0a8a63",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/874_aquilegia_chrysantha_var_hinckleyana/medium/5587548512_8aef77680f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e49333d3c78674bf357c07ce8c23ab6a8f62b4c61724f8bba2d2deff97f100af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/874_aquilegia_chrysantha_var_hinckleyana/small/5587548512_8aef77680f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c57193153d8c25b8638154c8872a6151a2edd7021d82914fa88b725e4f2e62bf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/874_aquilegia_chrysantha_var_hinckleyana/thumbnail/5587548512_8aef77680f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cefad6abf4e53fcfac6dbf0455f41223d5a108ee5992fa4b5d9fad8916baef8"
+      }
+    },
+    {
+      "id": 875,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia chrysantha 'Yellow Queen'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Yellow Queen",
+      "variety": null,
+      "species_epithet": "chrysantha",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/875_aquilegia_chrysantha_yellow_queen/og/2560px-Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=594b2804d0904e4f41ccd8f0b321f3010e4a8d6068ff4e4b3aea6985455bdc6a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/875_aquilegia_chrysantha_yellow_queen/regular/2560px-Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c38c144aa05b09ee804abedba49df3f9c75d703d53aefbf58aa95a8127c91364",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/875_aquilegia_chrysantha_yellow_queen/medium/2560px-Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00c75c1d8956893ce6301f8dd8b2a0b7fc87cbe9ff4196cda81a5df8d0fb9c8d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/875_aquilegia_chrysantha_yellow_queen/small/2560px-Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2db57e7305e10c627d0f2643c9eee3c5ce12dbb5dbf33aebdf9a33361e841dd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/875_aquilegia_chrysantha_yellow_queen/thumbnail/2560px-Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb370bd80a923d0ef9d8f9e83ffe6472122811912e91d4bc8a05c0c09eaae3a8"
+      }
+    },
+    {
+      "id": 876,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Dove'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dove",
+      "variety": null,
+      "species_epithet": "'Dove'",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/876_aquilegia_dove/og/2560px-Flowers_March_2008-13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90d83a5f7df7c258ec0b6f175b1145a402f2b84aa6a6a305fd68db00788163d4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/876_aquilegia_dove/regular/2560px-Flowers_March_2008-13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0a479e1c844261e15df5ae155649cffad930c6ee5afebc7468b9e6c9f6ab93a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/876_aquilegia_dove/medium/2560px-Flowers_March_2008-13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fa0dd8abe0b5f766e3e9fa4c35774c664edd233cd09a7dec8778dbf631f231f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/876_aquilegia_dove/small/2560px-Flowers_March_2008-13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f34a6f36ed92088b3aa7acc155a8de707046145675501e1e19ba7ce1703aa746",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/876_aquilegia_dove/thumbnail/2560px-Flowers_March_2008-13.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bbb568b1b9c1c92b1417df8083b447e66bef060cf0ca9f33ece46003f84a8eb"
+      }
+    },
+    {
+      "id": 877,
+      "common_name": "fan columbine",
+      "scientific_name": [
+        "Aquilegia flabellata"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "flabellata",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/877_aquilegia_flabellata/og/14017669737_5e92c2ea46_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7a9126cbf77a1125f517a0a671eed810dc79ec4f5b62863d1fbddda9b7b43a3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/877_aquilegia_flabellata/regular/14017669737_5e92c2ea46_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd917d96c35bb3a23f242c17b5cdeacce534d57c3639345f168bb5e1018b8d1c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/877_aquilegia_flabellata/medium/14017669737_5e92c2ea46_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9110abe9609f8179f4637ec118ffd6172f0b77591a012aa8d651c402d6c65d61",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/877_aquilegia_flabellata/small/14017669737_5e92c2ea46_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=459ca1db99cef4c5a96add2be36c5b370399717e0648dd4c7d5538ad70313921",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/877_aquilegia_flabellata/thumbnail/14017669737_5e92c2ea46_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b27971bedbfccb0eb201d1f5fefc7c9732ebcf3981efd91a4aa975bdc921956a"
+      }
+    },
+    {
+      "id": 878,
+      "common_name": "fan columbine",
+      "scientific_name": [
+        "Aquilegia flabellata 'Ministar'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ministar",
+      "variety": null,
+      "species_epithet": "flabellata",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/878_aquilegia_flabellata_ministar/og/Aquilegia_flabellata_-_HonningsvC3A5g_2013_06_09_3511_281031936209629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f9d2d6b9b963f5a02f6f1b9238757c6f29552a16fcd8875c38ad7eb77c615f5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/878_aquilegia_flabellata_ministar/regular/Aquilegia_flabellata_-_HonningsvC3A5g_2013_06_09_3511_281031936209629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76f22461ddb63810b8a3c629ab34bec561256fdfcbf93b23046070d2aba83822",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/878_aquilegia_flabellata_ministar/medium/Aquilegia_flabellata_-_HonningsvC3A5g_2013_06_09_3511_281031936209629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77e2a55f9442c8877d19efa500cc8318fad1c8c17e7768f9d2a28fb510c53e7f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/878_aquilegia_flabellata_ministar/small/Aquilegia_flabellata_-_HonningsvC3A5g_2013_06_09_3511_281031936209629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af2ba7221941e0fcfd68a1843a8c0c2c65b1bad1c85fcc3db961d7cc42a69642",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/878_aquilegia_flabellata_ministar/thumbnail/Aquilegia_flabellata_-_HonningsvC3A5g_2013_06_09_3511_281031936209629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=debfc91018c39173fff6e52bda88a089c31ab14cf209ddefc2dd3c9739c00661"
+      }
+    },
+    {
+      "id": 879,
+      "common_name": "fan columbine",
+      "scientific_name": [
+        "Aquilegia flabellata var. pumila"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. pumila",
+      "species_epithet": "flabellata",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/879_aquilegia_flabellata_var_pumila/og/Aquilegia_flabellata_var._pumila_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e978a1c04f7c27b56e3c2618b9692868ee2daceb0c7bf930800bb880b3fc80c3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/879_aquilegia_flabellata_var_pumila/regular/Aquilegia_flabellata_var._pumila_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa304d34021644f8c1f2e0b2cf79b4dcafb8b0f000d6991d459a856a9e3d2a23",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/879_aquilegia_flabellata_var_pumila/medium/Aquilegia_flabellata_var._pumila_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79895d0d90abd53ce53ba4ab45d822c94793132115b4e2bd1069d3d5dbff80f7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/879_aquilegia_flabellata_var_pumila/small/Aquilegia_flabellata_var._pumila_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9403c75029eaa74428d779b8441918f937fb9f5422c13db2ec8a08bf4f9a198f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/879_aquilegia_flabellata_var_pumila/thumbnail/Aquilegia_flabellata_var._pumila_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fece0247527c71fcc26b851b6eecb5fc3ade4ac4cac2af10d665f13e942d934"
+      }
+    },
+    {
+      "id": 880,
+      "common_name": "fan columbine",
+      "scientific_name": [
+        "Aquilegia flabellata var. pumila 'Alba'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Alba",
+      "variety": "var. pumila ",
+      "species_epithet": "flabellata",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/880_aquilegia_flabellata_var_pumila_alba/og/Gemeine_Akelei_28Aquilegia_vulgaris29_6176.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f03ee16e50c36431ecea23893948af5b0afc6ad034c169ec09166efe4affaf48",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/880_aquilegia_flabellata_var_pumila_alba/regular/Gemeine_Akelei_28Aquilegia_vulgaris29_6176.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0031c784d0ae2095f3d88f87ac7ec2fb23183731c10fb24c168a665ee55851c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/880_aquilegia_flabellata_var_pumila_alba/medium/Gemeine_Akelei_28Aquilegia_vulgaris29_6176.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52be5b4e9cf5e5494dd64897940a9af63e400af8983bbdc24cc9130d7f5425af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/880_aquilegia_flabellata_var_pumila_alba/small/Gemeine_Akelei_28Aquilegia_vulgaris29_6176.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8ea2e8f05dd536eb76c3ba962ae356725f61f8f9a8b61557b605f326f74bb27",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/880_aquilegia_flabellata_var_pumila_alba/thumbnail/Gemeine_Akelei_28Aquilegia_vulgaris29_6176.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfb85bccc6b703e6c71e8e2fb18359c83fb35f263eaf35da93045bedf770047d"
+      }
+    },
+    {
+      "id": 881,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia flabellata var. pumila 'Rosea'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rosea",
+      "variety": "var. pumila ",
+      "species_epithet": "flabellata",
+      "genus": "Aquilegia",
+      "default_image": null
+    },
+    {
+      "id": 882,
+      "common_name": "fan columbine",
+      "scientific_name": [
+        "Aquilegia flabellata var. pumila 'Silver Edge'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver Edge",
+      "variety": "var. pumila ",
+      "species_epithet": "flabellata",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/882_aquilegia_flabellata_var_pumila_silver_edge/og/21555860683_da50853c9a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72bf797ec9998bf09105d10ddab8c87ba229aa84d49d2bb584879d6a4e925251",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/882_aquilegia_flabellata_var_pumila_silver_edge/regular/21555860683_da50853c9a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f004ec58837d07eb210e892be3378d10da40f260904b0ffc634b8355f607ff2c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/882_aquilegia_flabellata_var_pumila_silver_edge/medium/21555860683_da50853c9a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9812d199b788cf9b4d63190fdf6b04d3af53fbca77672ac516322a78a325c61",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/882_aquilegia_flabellata_var_pumila_silver_edge/small/21555860683_da50853c9a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e22826df7df771ab160754d9a9cd8e59b351de31e4813d150ae789450fc228c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/882_aquilegia_flabellata_var_pumila_silver_edge/thumbnail/21555860683_da50853c9a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61245d6f15387f54206846571a2cd24657ff1e1e9e8874b14eec0ab12d5861b3"
+      }
+    },
+    {
+      "id": 883,
+      "common_name": "sweet-scented columbine",
+      "scientific_name": [
+        "Aquilegia fragrans"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fragrans",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/883_aquilegia_fragrans/og/3976118459_cb8e055024_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c82c827e144dd7a7413a0e3c588f3736abcda0e146b617a73a83fcf6d638c935",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/883_aquilegia_fragrans/regular/3976118459_cb8e055024_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79f8b65492ca0c00c94f9bd28f60b7626a2081e388bab60cfc235d0af228db6e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/883_aquilegia_fragrans/medium/3976118459_cb8e055024_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=912c97d0638e43e978ceb73e81d8cd7eefb8379dd0a5dea51adb70329a7a8d10",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/883_aquilegia_fragrans/small/3976118459_cb8e055024_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=affc0dbeedf179bebc2577ebd311fcb6d7cb6e5b702040baa99bee2e67d723ca",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/883_aquilegia_fragrans/thumbnail/3976118459_cb8e055024_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4dd87626f9c379c43d5229fa314a84f2b135695596b183abbdc24a831e7c651b"
+      }
+    },
+    {
+      "id": 884,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia glandulosa"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glandulosa",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/884_aquilegia_glandulosa/og/51193625802_b98222629d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75f5f76bab9ea3bb85a5c5555ebaf15cdf332f02e6a1d114f9eebb5f1717ad1e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/884_aquilegia_glandulosa/regular/51193625802_b98222629d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0c1b86b2689c13835a019a78f85be8598d969711eb21cc0970923d6d16e650a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/884_aquilegia_glandulosa/medium/51193625802_b98222629d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86e314b4d5a6a09c93e28c01e000e18b4948000c8a01508417de0d7dee32891e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/884_aquilegia_glandulosa/small/51193625802_b98222629d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b303bcba78430e3845cd7a6569ca6bb45a7ca42237e3f3511a7d86c399630f3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/884_aquilegia_glandulosa/thumbnail/51193625802_b98222629d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=363aa4e9e6edd9f6f431283954ca5a81680f1ffc66678103ddf2b9fd86dd4ef1"
+      }
+    },
+    {
+      "id": 885,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia (McKana Group)"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(McKana",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/885_aquilegia_mckana_group/og/3560499320_9dfa057cf6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3fd18ddd1d94a716a4dcf0a3a8d331439f4448bedab0a863ee5aa2decf2fb3b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/885_aquilegia_mckana_group/regular/3560499320_9dfa057cf6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07ce6bef0799e949ff0fcc8ec1c34bf5f8eb8a73e68a052fa717b957c2a07166",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/885_aquilegia_mckana_group/medium/3560499320_9dfa057cf6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=094160fb957b14b5f27e56ce1175486cce4b1bcaa08ce8a7b04324ed008f593b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/885_aquilegia_mckana_group/small/3560499320_9dfa057cf6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92a394fa3656c663395172737979b9fa8094c35090f44e1cf76bd15561d433ee",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/885_aquilegia_mckana_group/thumbnail/3560499320_9dfa057cf6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9416b0cd6e75618a1bc31a251b80a4301e16100ef1bd39de943bd49873e9045f"
+      }
+    },
+    {
+      "id": 886,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Music Mix'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Music Mix",
+      "variety": null,
+      "species_epithet": "'Music",
+      "genus": "Aquilegia",
+      "default_image": null
+    },
+    {
+      "id": 887,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia olympica"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "olympica",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/887_aquilegia_olympica/og/9200908994_59cd6ee644_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f4d190cf01666a37d0f9e6402a912b062ca44be816a9ca5df740c407c7bfa75",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/887_aquilegia_olympica/regular/9200908994_59cd6ee644_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a30b42bd11c6c658db851ea0869df02bcb7f438339fbfe033aba0c6727944161",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/887_aquilegia_olympica/medium/9200908994_59cd6ee644_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4670d72a4e15f4df984ee2280de75d058fd308467b51120d31a22dc34b043f1f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/887_aquilegia_olympica/small/9200908994_59cd6ee644_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2c77f434ac3f3bb7d6e34bd233d91878b14f5a66447c9152b600007b9cb1edf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/887_aquilegia_olympica/thumbnail/9200908994_59cd6ee644_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c5c2df91d16c142df0bbd63323ea8f98cdd27f929aa738d810101bae2c5e6cc"
+      }
+    },
+    {
+      "id": 888,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Pagoda Blue and White'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pagoda Blue and White",
+      "variety": null,
+      "species_epithet": "'Pagoda",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/888_aquilegia_pagoda_blue_and_white/og/fl11657001246-image-ku2ggsci.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09ae08cd8733b5c15c5ddd8616ceaac11532dcc2909e729b7dc8ab553158f620",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/888_aquilegia_pagoda_blue_and_white/regular/fl11657001246-image-ku2ggsci.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4778a445efa3d4c3bcb40c357bea9b1285845626d22aeb91094a2250e5786edc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/888_aquilegia_pagoda_blue_and_white/medium/fl11657001246-image-ku2ggsci.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bae35c6a90bd6a34b92a0a617fd20d8b6ddbe00768edf917f8ab89895134eabf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/888_aquilegia_pagoda_blue_and_white/small/fl11657001246-image-ku2ggsci.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1dc9ae3833c7c629be14e21be682e7d5a976132db3b59586b8da439eb2bc0c2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/888_aquilegia_pagoda_blue_and_white/thumbnail/fl11657001246-image-ku2ggsci.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98d1db282ee704f025d784027ebe21d99f24f98027761705ce8ec3c86706b24d"
+      }
+    },
+    {
+      "id": 889,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Red Hobbit'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Hobbit",
+      "variety": null,
+      "species_epithet": "'Red",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/889_aquilegia_red_hobbit/og/Aquilegia_Red_Hobbit_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=589075eebc0ac4f2ded8c41e313b8dd1ae05b840d8fba05f21c8725f335ee0d7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/889_aquilegia_red_hobbit/regular/Aquilegia_Red_Hobbit_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=482d1e29a2dbb97e2faf7caf62bfd145c246060b71d1ae40d9e9fa5a41d558e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/889_aquilegia_red_hobbit/medium/Aquilegia_Red_Hobbit_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=834aa0cb474a6335761d9e5d580cc9d20a3d0b560bc0d1e52db4c89b61ac19d3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/889_aquilegia_red_hobbit/small/Aquilegia_Red_Hobbit_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f86aebdd346421f792eec608021a83ebbe9536ab54eec6df1a1516d822bc01f0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/889_aquilegia_red_hobbit/thumbnail/Aquilegia_Red_Hobbit_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf2d717a9dd477a0924614db24c28d4122aef662592f078df3f72952bf54b31a"
+      }
+    },
+    {
+      "id": 890,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Remembrance'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Remembrance",
+      "variety": null,
+      "species_epithet": "'Remembrance'",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/890_aquilegia_remembrance/og/fl8181093783-image-ktwp62lj.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc71e3851f891499a66fdd48883e11eea2ddff2784f68353a284b60cf49ac02d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/890_aquilegia_remembrance/regular/fl8181093783-image-ktwp62lj.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b48810319248952da9ac58a40267d05e86242f4df459b9e503f6180ba403869",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/890_aquilegia_remembrance/medium/fl8181093783-image-ktwp62lj.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3b473da7197c71a4e73b93dbc95069d696736be44abefd73399f8acc5296602",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/890_aquilegia_remembrance/small/fl8181093783-image-ktwp62lj.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e13fe39a5bed92039086b98110df5823dd060f63a60bd70216f89a2021f04a8b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/890_aquilegia_remembrance/thumbnail/fl8181093783-image-ktwp62lj.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4cb9aac250764a8efe1e3fc5bd82e568b4005ec2f1b894b396d72c06656d6155"
+      }
+    },
+    {
+      "id": 891,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia (Songbird Series) 'Cardinal'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cardinal",
+      "variety": null,
+      "species_epithet": "(Songbird",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/891_aquilegia_songbird_series_cardinal/og/2560px-Aquilegia_27Songbird_Cardinal27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0663ac931c2c4671f4561fb203d8f4fe639920a1019c50c741414e96d55085f8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/891_aquilegia_songbird_series_cardinal/regular/2560px-Aquilegia_27Songbird_Cardinal27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=921af515d6eda9ad975e3e6e47cc3a0ecba29126b971462adbba55cbb1bea82e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/891_aquilegia_songbird_series_cardinal/medium/2560px-Aquilegia_27Songbird_Cardinal27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15615a7b5fb04c66a6163e33b8a79e3cea29cd436ce2560d841c8ef82411a9a7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/891_aquilegia_songbird_series_cardinal/small/2560px-Aquilegia_27Songbird_Cardinal27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47c9d2302ad192d1302c83ec8605670b42c08a52dc98c6aabe3f5d63bf55fecd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/891_aquilegia_songbird_series_cardinal/thumbnail/2560px-Aquilegia_27Songbird_Cardinal27_J1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48843afb9b44cd541a2765f9671e710e2835af2beb957db82f2a318a6c1ff319"
+      }
+    },
+    {
+      "id": 892,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Spezialrasse'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Spezialrasse",
+      "variety": null,
+      "species_epithet": "'Spezialrasse'",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/892_aquilegia_spezialrasse/og/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e68cdf680cfe760dc2375b9c6c1242a2f68d25cf951ada5874aad061fd3a192",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/892_aquilegia_spezialrasse/regular/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbd787387c5fbff2448c25b6e4257ea4e321ddc5897e7493508a8f0b95459bac",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/892_aquilegia_spezialrasse/medium/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2cc7f175220a3873190b3758b4f9dbaeb13ab892a2a5dc72688c0e6016a6756",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/892_aquilegia_spezialrasse/small/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd1953ac312fac80dbeaa09da08d6e74a5fbee2512f8b014836a6e7ad075a2e1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/892_aquilegia_spezialrasse/thumbnail/52178317178_05de321273_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ddede233a1b00a780d41506bc28563c78fb117759888e6c73630631dde256720"
+      }
+    },
+    {
+      "id": 893,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia 'Swallowtail'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Swallowtail",
+      "variety": null,
+      "species_epithet": "'Swallowtail'",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/893_aquilegia_swallowtail/og/Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0febc20646d01005cc77257e319942fcb07ac2744f45cb99b035e8ec50e4d8d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/893_aquilegia_swallowtail/regular/Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee59de1f8298333112e738ef1e50c6d357fa924d96af64d0931a3a4146b5ffd6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/893_aquilegia_swallowtail/medium/Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72858a7e3868c15d363896ffdf7e1cc3cc0bedea852adb5f242333cedc2bf24a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/893_aquilegia_swallowtail/small/Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17672697395897e9de04e3a2e6f9377e0d8ba4365fa436ed891a199e715682db",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/893_aquilegia_swallowtail/thumbnail/Aquilegia_chrysantha_27yellow_star27_2007-06-02_28flower29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3722db347daa44338aa3103d36a78f9118014603cb329631fcb7f0102f89237"
+      }
+    },
+    {
+      "id": 894,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia viridiflora"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "viridiflora",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/894_aquilegia_viridiflora/og/33408447014_1474ca008e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57229c2d72bc7e414fb762b10e6b6b2f2156df05caa110a64f9af3a79b3d590f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/894_aquilegia_viridiflora/regular/33408447014_1474ca008e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b61419e6adccd9d45800a7a9c807763ce258b9d45b3c0b017e1e245732bf71e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/894_aquilegia_viridiflora/medium/33408447014_1474ca008e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06f17681e4f94e0aae5eaad603247ee49497229739b66e143966a68e5666b3c6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/894_aquilegia_viridiflora/small/33408447014_1474ca008e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e352092256bd9bb8d0af7f19d4630a0d0c7d5de1ae228d22ec01f9cacaf109d7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/894_aquilegia_viridiflora/thumbnail/33408447014_1474ca008e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3587105bdd7f5fc8a1dae206c98444b84f0e69141794bbc29572a24e884cbd8"
+      }
+    },
+    {
+      "id": 895,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia viridiflora 'Chocolate Soldier'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chocolate Soldier",
+      "variety": null,
+      "species_epithet": "viridiflora",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/895_aquilegia_viridiflora_chocolate_soldier/og/Aquilegia_viridiflora_Orlik_zielonawy_2019-05-05_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7eb8674485919f8de43ab7eaa27ec12e16fc9455dde60ae5ac14db1df8230790",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/895_aquilegia_viridiflora_chocolate_soldier/regular/Aquilegia_viridiflora_Orlik_zielonawy_2019-05-05_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9a4ce5b1517f4d5344ba2fd0916510cd163faeb0569362343974d8b92dfc23e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/895_aquilegia_viridiflora_chocolate_soldier/medium/Aquilegia_viridiflora_Orlik_zielonawy_2019-05-05_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d23367fcfb8f61eff57af7b4c6c5ff6a706dbc91feac6242b2cabb764142ed81",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/895_aquilegia_viridiflora_chocolate_soldier/small/Aquilegia_viridiflora_Orlik_zielonawy_2019-05-05_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2969c7ce0e344e7913a178b8b117622fe3d1e9654e96998e424df169afb789fe",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/895_aquilegia_viridiflora_chocolate_soldier/thumbnail/Aquilegia_viridiflora_Orlik_zielonawy_2019-05-05_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f89b069dcfd2ecbb1460467c1263e7821b43dde829b77de26104f8f7d28148f8"
+      }
+    },
+    {
+      "id": 896,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia vulgaris"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "vulgaris",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/896_aquilegia_vulgaris/og/52077684183_0fc8c23369_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b348522e5c5d09372a39468d63a863168b8047690e7f3c8f2c699253e49ae2c"
+      }
+    },
+    {
+      "id": 897,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia vulgaris (Grandmother's Garden Group)"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "vulgaris",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/897_aquilegia_vulgaris_grandmothers_garden_group/og/3222de33ac56c14aca1fc52a4c9a8b7cf2eacbe1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=019532c061e66373ed0d646ac1fc6e2c8c9623367858875860cda3ba8015c817",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/897_aquilegia_vulgaris_grandmothers_garden_group/regular/3222de33ac56c14aca1fc52a4c9a8b7cf2eacbe1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff42c160c6ee417bed0345c06aa2bfe6b90e70a567277248358ed1338d0c2827",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/897_aquilegia_vulgaris_grandmothers_garden_group/medium/3222de33ac56c14aca1fc52a4c9a8b7cf2eacbe1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee4380e951ff77542cef750c2c4da1d35ec7c9af394dffc3be89521926a02783",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/897_aquilegia_vulgaris_grandmothers_garden_group/small/3222de33ac56c14aca1fc52a4c9a8b7cf2eacbe1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=883242228cd1a0c0afef6013a8bf83383aca570ce4bd0e19d9483ab1ea097243",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/897_aquilegia_vulgaris_grandmothers_garden_group/thumbnail/3222de33ac56c14aca1fc52a4c9a8b7cf2eacbe1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c47d7175c3caf8bda0d77bb0a1e0a5df9ac0aaaf923d4e86160b17803f83a029"
+      }
+    },
+    {
+      "id": 898,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia vulgaris 'Plena'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Plena",
+      "variety": null,
+      "species_epithet": "vulgaris",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/898_aquilegia_vulgaris_plena/og/columbine-flower-pink-white.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3530d03fe207fea8dfa34415be13a05bac43c1727e9c2844652ca267f1de838f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/898_aquilegia_vulgaris_plena/regular/columbine-flower-pink-white.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98a296b8bc05f35cf99ac2d68f3fd7c7ba5d5293941614879ca45906f0c9beee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/898_aquilegia_vulgaris_plena/medium/columbine-flower-pink-white.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59729c23a15c1f7cf964ec8735b4e1efa97bc1bd787826bad563742ecb3a38b6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/898_aquilegia_vulgaris_plena/small/columbine-flower-pink-white.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12b32d97cfe5b360737b0f4296eff5b8a5161854c486e2162c552eecbdbc3c97",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/898_aquilegia_vulgaris_plena/thumbnail/columbine-flower-pink-white.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e998bec9a029ed6be346869856fd3ac7a21e07373d915263b3f7c1f92a1b5aec"
+      }
+    },
+    {
+      "id": 899,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia vulgaris var. flore-pleno 'Blue Bonnet'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Bonnet",
+      "variety": "var. flore",
+      "species_epithet": "vulgaris",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/899_aquilegia_vulgaris_var_flore-pleno_blue_bonnet/og/common-akelei-blossom-bloom-flower-68545.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe01f3ecd3455e48a1bcc100f6447ebd4b23ac5adfc8f018d97845590ac2f26b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/899_aquilegia_vulgaris_var_flore-pleno_blue_bonnet/regular/common-akelei-blossom-bloom-flower-68545.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66139208eef31a1d430848fcec34b0e63b25b312a27eed38b642c2a741cb6163",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/899_aquilegia_vulgaris_var_flore-pleno_blue_bonnet/medium/common-akelei-blossom-bloom-flower-68545.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc03fb1b82f8ac75de460e386b445818f59b45e72209f76e3a1f434d2457caaa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/899_aquilegia_vulgaris_var_flore-pleno_blue_bonnet/small/common-akelei-blossom-bloom-flower-68545.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b2023e7bf435b8d52f794ba3a72661413d3c39ac256aef0c7ff735e29165c1e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/899_aquilegia_vulgaris_var_flore-pleno_blue_bonnet/thumbnail/common-akelei-blossom-bloom-flower-68545.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5d04e3479d8b0b916c756784eb775e40e39908350d92bc578bb9bbc3c8cafdc"
+      }
+    },
+    {
+      "id": 900,
+      "common_name": "columbine",
+      "scientific_name": [
+        "Aquilegia vulgaris var. flore-pleno 'Tower White'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Tower White",
+      "variety": "var. flore",
+      "species_epithet": "vulgaris",
+      "genus": "Aquilegia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/900_aquilegia_vulgaris_var_flore-pleno_tower_white/og/51873376478_df55ec0b9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b99dbc3a8b424cc4c5b7b30f59d4066871803072f273393564b6b52b00d8356",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/900_aquilegia_vulgaris_var_flore-pleno_tower_white/regular/51873376478_df55ec0b9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7979b79ce43366c55fc079288e1cda31fba94a0670369e166d9ea9f2fb7aabe5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/900_aquilegia_vulgaris_var_flore-pleno_tower_white/medium/51873376478_df55ec0b9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=687328dccce56d5cb58c92e4a8f02cebda92307d1fea4b155dfd2f10627ae96d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/900_aquilegia_vulgaris_var_flore-pleno_tower_white/small/51873376478_df55ec0b9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5020dd450988dc9abd0c5f6323d4a5d68ba6367b60abeda18723e725eae0af90",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/900_aquilegia_vulgaris_var_flore-pleno_tower_white/thumbnail/51873376478_df55ec0b9e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133319Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4dbdb636c990b8f415e0cd94760214b99e493e7fb2a4223f39772efd2bc4af4"
+      }
+    }
+  ],
+  "to": 900,
+  "per_page": 30,
+  "current_page": 30,
+  "from": 871,
+  "last_page": 337,
+  "total": 10102
+}

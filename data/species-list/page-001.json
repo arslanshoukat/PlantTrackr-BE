@@ -1,0 +1,820 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "common_name": "European Silver Fir",
+      "scientific_name": [
+        "Abies alba"
+      ],
+      "other_name": [
+        "Common Silver Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "alba",
+      "genus": "Abies",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1_abies_alba/og/1536px-Abies_alba_SkalitC3A9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22486700a468993e80c0e10f5723bdaa4f8b491b61064dd295da688a9e7766da",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1_abies_alba/regular/1536px-Abies_alba_SkalitC3A9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=edb3e223d96754a4752a06e428f7357dbf8b6220857714ba74293d8b52def940",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1_abies_alba/medium/1536px-Abies_alba_SkalitC3A9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fcb04f05c702dd9e365c78fa7ab70c8a00a5a7f94c01d725914a7f38066e1199",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1_abies_alba/small/1536px-Abies_alba_SkalitC3A9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60090d7b31c672634af9d9f408ccf34da516344a74f75ac07a644b50ef76b7f8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1_abies_alba/thumbnail/1536px-Abies_alba_SkalitC3A9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=073edf47333e56ae8e47cc9501c01060c120d89d43342fc431c3fbc774faff7d"
+      }
+    },
+    {
+      "id": 2,
+      "common_name": "Pyramidalis Silver Fir",
+      "scientific_name": [
+        "Abies alba 'Pyramidalis'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pyramidalis",
+      "variety": null,
+      "species_epithet": "alba",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2_abies_alba_pyramidalis/og/49255769768_df55596553_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43b8a6eb431730f0deb63286eb7ca9852222ae1a7533dc047606ded12d04a77f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2_abies_alba_pyramidalis/regular/49255769768_df55596553_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a5b20e5b2514b483ce8ac389deff262ebe182102d30243b83e6b670b73260da",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2_abies_alba_pyramidalis/medium/49255769768_df55596553_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=69360c6206fa4c39b8c72716b45290200fd43235199ec1a79dbf58fd0967e4d4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2_abies_alba_pyramidalis/small/49255769768_df55596553_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63aeb51a7ff883bdb83dfa24e69d68ee820424bdb9ba4bd2dcd7c7090a1f8035",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2_abies_alba_pyramidalis/thumbnail/49255769768_df55596553_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e927faedc091090d85c0ce3f63f0c79997a51d8b449634f948099c4547ae122a"
+      }
+    },
+    {
+      "id": 3,
+      "common_name": "White Fir",
+      "scientific_name": [
+        "Abies concolor"
+      ],
+      "other_name": [
+        "Silver Fir",
+        "Concolor Fir",
+        "Colorado Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "concolor",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3_abies_concolor/og/52292935430_f4f3b22614_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5464619f36803cd0844c394cef89027d865d3cadd2f62ed7a0364acbb57de1c7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3_abies_concolor/regular/52292935430_f4f3b22614_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acf6994edf58123ac21bb6971f395d2a7352e917d151bdddfa6a26ab1e29cb02",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3_abies_concolor/medium/52292935430_f4f3b22614_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef4f74a7d11a2195f0365c323880b6c7c43e66db1ef2e66b5845230ba979c1af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3_abies_concolor/small/52292935430_f4f3b22614_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4257a5cfc2bd2faa89ac9cb96b056344576d77317d9b9e84e2d7e45b7e204c6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/3_abies_concolor/thumbnail/52292935430_f4f3b22614_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e86c7455c11ced2fb738f3c454d6106cb8fc287fcf2e1d74146861c08779a44f"
+      }
+    },
+    {
+      "id": 4,
+      "common_name": "Candicans White Fir",
+      "scientific_name": [
+        "Abies concolor 'Candicans'"
+      ],
+      "other_name": [
+        "Silver Fir",
+        "Concolor Fir",
+        "Colorado Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Candicans",
+      "variety": null,
+      "species_epithet": "concolor",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/4_abies_concolor_candicans/og/49283844888_332c9e46f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5247cff2f36a715dab03526961d00418b5cb6649cdf79f8c1fd5c1f010cf3183",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/4_abies_concolor_candicans/regular/49283844888_332c9e46f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d00d6464135fbd2d7814a3065a595af15827840e17dd113578007d31d7a13032",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/4_abies_concolor_candicans/medium/49283844888_332c9e46f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3358032e98eab895907fddce7b10130a7a9e046336713327b11eeed173d27353",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/4_abies_concolor_candicans/small/49283844888_332c9e46f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41325b63de4467300ce89b4c3b6c75c36aaf132f6e07977724fa851dda996249",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/4_abies_concolor_candicans/thumbnail/49283844888_332c9e46f2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b3287c0c53e90e5768f7dec6ab7498a52e7ad5e61d8886c31ad8ed054a6e6fa"
+      }
+    },
+    {
+      "id": 5,
+      "common_name": "Fraser Fir",
+      "scientific_name": [
+        "Abies fraseri"
+      ],
+      "other_name": [
+        "Southern Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fraseri",
+      "genus": "Abies",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/5_abies_fraseri/og/36843539702_e80fc436e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c055565853ad7fd6b91814f0b5526c9758343162ce34ed0051988fb78699d2c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/5_abies_fraseri/regular/36843539702_e80fc436e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48089a3a8d318d227686abb5d817fada6e44e2023e7b36515f3609d3c958163d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/5_abies_fraseri/medium/36843539702_e80fc436e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7915ca3e85586ea344cfa7576401156b087c0dd34747565c55e20dfc02fd0fa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/5_abies_fraseri/small/36843539702_e80fc436e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=732c4b9984bd23cdc18d4b1a9c4659ffd54451744f68e147b66dc9eaa2a9890f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/5_abies_fraseri/thumbnail/36843539702_e80fc436e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d464075b67a806b819567e3122bcb10c0b842bf1de4087f817c25e3b91ecabb"
+      }
+    },
+    {
+      "id": 6,
+      "common_name": "Golden Korean Fir",
+      "scientific_name": [
+        "Abies koreana 'Aurea'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "koreana",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/6_abies_koreana_aurea/og/49235570926_99ec10781d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=caa14952f930cf6373ce3816342fc1084872af1ef50c0949a962951b525fd297",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/6_abies_koreana_aurea/regular/49235570926_99ec10781d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e662cb6acebf64de3631e0a601010cb65109f33df4521de808905bc56bac7d5d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/6_abies_koreana_aurea/medium/49235570926_99ec10781d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a49843b9d59f4bd9724912ab0c204b8b47800e35303875c4767189072917e5d1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/6_abies_koreana_aurea/small/49235570926_99ec10781d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bd9109e37d4736cad5cf8adb13d6f62f7792ba46ebf42e5202b202a7758e079",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/6_abies_koreana_aurea/thumbnail/49235570926_99ec10781d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74cae026ec7510626a63059e67fa3f2d8329fff8e4bcccdd802fcf55fd7ead33"
+      }
+    },
+    {
+      "id": 7,
+      "common_name": "Alpine Fir",
+      "scientific_name": [
+        "Abies lasiocarpa"
+      ],
+      "other_name": [
+        "Subalpine Fir",
+        "Rocky Mountain Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lasiocarpa",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/7_abies_lasiocarpa/og/51002756843_74fae3c2fa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a26f9dfb5aedac22f1a0067703a89dff1925de2d1c06728995a48731e9f94bb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/7_abies_lasiocarpa/regular/51002756843_74fae3c2fa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c5ef87ec3e422dda754e12432d362c6910ee0466a62aadfadf77af19a08fdb4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/7_abies_lasiocarpa/medium/51002756843_74fae3c2fa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73e53c73dea0a79dbde363ba67b9964b6eacad7a871fad5d5958b159dbcd92c6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/7_abies_lasiocarpa/small/51002756843_74fae3c2fa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3101f920febd858d6f9298f97869e7384d11e4d82a7fc2b6080b97116fb1711e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/7_abies_lasiocarpa/thumbnail/51002756843_74fae3c2fa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a24fce1fb5e6258f51b053e0dc7edebe847f773a71279cde26ce89a95a37ae03"
+      }
+    },
+    {
+      "id": 8,
+      "common_name": "Blue Spanish Fir",
+      "scientific_name": [
+        "Abies pinsapo 'Glauca'"
+      ],
+      "other_name": [
+        "Glaucous Spanish Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Glauca",
+      "variety": null,
+      "species_epithet": "pinsapo",
+      "genus": "Abies",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/8_abies_pinsapo_glauca/og/21657514018_c0d9fed9f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e7d9c27ff8bdbc018685644fd770931ac489a5d9e2f332854af9d6ad03eee70",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/8_abies_pinsapo_glauca/regular/21657514018_c0d9fed9f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c45b3a58d27facdc4b8736061071770d44d437b64a54c2ccb5a5cdb8c4d1a5de",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/8_abies_pinsapo_glauca/medium/21657514018_c0d9fed9f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e7fb692ed851cfb8987cc93d9b475671581eaa8994bf39f3f4fee7dd405cf6b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/8_abies_pinsapo_glauca/small/21657514018_c0d9fed9f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=053893e658704499ccc744d90eb156ae99e5cd7d2d527e4676e0d81588d689fe",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/8_abies_pinsapo_glauca/thumbnail/21657514018_c0d9fed9f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1b131e5102570d84208404da3c969d6c06a8c21a367669876ba1901b5f111ee"
+      }
+    },
+    {
+      "id": 9,
+      "common_name": "Noble Fir",
+      "scientific_name": [
+        "Abies procera"
+      ],
+      "other_name": [
+        "Red Fir",
+        "White Fir"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "procera",
+      "genus": "Abies",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/9_abies_procera/og/49107504112_6bd7effb8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9dffde0d43e433d490b91b4abd2aae7e275f809c804d7a28d612b7fae1d40ab6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/9_abies_procera/regular/49107504112_6bd7effb8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a9b9b571fe62c1d47ff9f6dad4e1d81bd2a3c4d7a16b82ae5d9bc345018cc85",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/9_abies_procera/medium/49107504112_6bd7effb8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f9284e57719ad5473d7807842f5b92e1726f41a3a556d3754f591b16d7b1a8a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/9_abies_procera/small/49107504112_6bd7effb8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14394a96ac14e715acc798c8014daf5de912dc9666265d3cd7984879d44c5998",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/9_abies_procera/thumbnail/49107504112_6bd7effb8b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fc354cb4511965b7475b27e75a0b658b3767d54dbad6983fa2838cdc6b7cf4b"
+      }
+    },
+    {
+      "id": 10,
+      "common_name": "Johin Japanese Maple",
+      "scientific_name": [
+        "Acer 'Johin'"
+      ],
+      "other_name": [
+        "Red Full Moon Maple"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Johin",
+      "variety": null,
+      "species_epithet": "'Johin'",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/10_acer_johin/og/pexels-photo-2183508.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70a8055579b55e9b9988e1a4903ae3f350e9b3483a33370458282c455f9335d0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/10_acer_johin/regular/pexels-photo-2183508.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f04c412c2b7eeeebdfe9076f8f83849adaeceea8beb8153d5190d51b32a9f222",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/10_acer_johin/medium/pexels-photo-2183508.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95079dc86a3b0485780ffa3ee1064d87740540eb898b386b6586b9be13d745d7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/10_acer_johin/small/pexels-photo-2183508.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=944e98f49b48b31c73b4be6cd415ad814fa3648436cd3953252bff789d4bcbd6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/10_acer_johin/thumbnail/pexels-photo-2183508.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a57a8e397a9f7b4233b64c9aa59c6cfd0da690bfb1e12861de953b770117bf1"
+      }
+    },
+    {
+      "id": 11,
+      "common_name": "Snakebark Maple",
+      "scientific_name": [
+        "Acer davidii"
+      ],
+      "other_name": [
+        "Father David's Maple",
+        "Pere David's Maple"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "davidii",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/11_acer_davidii/og/6868591754_f4ac5b0510_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79207392c6eaacf39fcdb1fc5968dc8edc55bb9f27c4f3095686df7c35fe804e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/11_acer_davidii/regular/6868591754_f4ac5b0510_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae86d4e684d8208629ce231b8ce4dffb1d1d9793f60ab258cd09a33262fb6210",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/11_acer_davidii/medium/6868591754_f4ac5b0510_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2aad3b44d76cd9b4ae8e67ded305e39589d9b96ece367be0a2fbb76d458aa190",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/11_acer_davidii/small/6868591754_f4ac5b0510_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0c1c98419c6a361af24b649f5ad8a7bc644a4662f24d694b0b2b4a2b7ff8d14",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/11_acer_davidii/thumbnail/6868591754_f4ac5b0510_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2caf3fdea651a6973fcac5e159b65c55a7b7786a4f6664eb143f9cf01fed6fcf"
+      }
+    },
+    {
+      "id": 12,
+      "common_name": "Amur Maple",
+      "scientific_name": [
+        "Acer ginnala"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ginnala",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/12_acer_ginnala/og/10476032513_76ca899bc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7d32d21ab9a60fb70c9c225ca33fc861379679c4fa5d3d80208ab8178875d9c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/12_acer_ginnala/regular/10476032513_76ca899bc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abd6fbedf2f9ed96719b0ec46eef62bb8bf19645272f0f8f5489e7c33d368fd2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/12_acer_ginnala/medium/10476032513_76ca899bc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=031b92a0407f5bda87c88bf31ab62ebb04cf8ce09168c51650c356f4ddaa7e7a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/12_acer_ginnala/small/10476032513_76ca899bc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd0f105f6c8875c7584f33887cce7702c84ccc62705f55bf888c78e2d4324704",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/12_acer_ginnala/thumbnail/10476032513_76ca899bc4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6a3d9646998c764fdf885a7e242a1552a9afa4a51938c07dbbb8b7afde52068"
+      }
+    },
+    {
+      "id": 13,
+      "common_name": "Flame Amur Maple",
+      "scientific_name": [
+        "Acer ginnala 'Flame'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Flame",
+      "variety": null,
+      "species_epithet": "ginnala",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/13_acer_ginnala_flame/og/pexels-photo-1649190.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8b5345998088d295dbbf9a50792c37bb0243e6ef3208605f4b3c65455eca78f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/13_acer_ginnala_flame/regular/pexels-photo-1649190.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6110b0836bd73a763e92ab7482c54f9764c92588095f06a30f0f58fa0b5df398",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/13_acer_ginnala_flame/medium/pexels-photo-1649190.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffa82f4b108e0ba7a743cab2ce447867d82e1b71561a979fdf0ee979e361d342",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/13_acer_ginnala_flame/small/pexels-photo-1649190.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ab09c303a796ec0ed0b4d69647fadc386119cd44cf5245074c47fd6d72eadfd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/13_acer_ginnala_flame/thumbnail/pexels-photo-1649190.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f811bc3462a1fb5c9e0010732832f8a4aee250f592fa70e5d30c2a56597fcb7"
+      }
+    },
+    {
+      "id": 14,
+      "common_name": "Red Rhapsody Amur Maple",
+      "scientific_name": [
+        "Acer ginnala 'Mondy'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mondy",
+      "variety": null,
+      "species_epithet": "ginnala",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/14_acer_ginnala_mondy/og/pexels-photo-1789879.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e562477b9f9bb2fa46580cc6a9e996d57405334b2c4a245657f0a4c3c2d27cd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/14_acer_ginnala_mondy/regular/pexels-photo-1789879.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9030fb96dbf2fcf200ff96710975e924baad507e48a141e2ef13be64cec6004a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/14_acer_ginnala_mondy/medium/pexels-photo-1789879.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fad8139a0f783e43e9d0891d786e39f654e5d6408d1b653ae2223285602bd436",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/14_acer_ginnala_mondy/small/pexels-photo-1789879.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29e0ec4252a3261eca1128b0ecd8b9b1f0a70807f571ed99b6e3d8195fc92143",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/14_acer_ginnala_mondy/thumbnail/pexels-photo-1789879.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86399&X-Amz-Signature=297471f626b40a95e41896c693eef55d997b8084d002a92f5d6de2d73465da62"
+      }
+    },
+    {
+      "id": 15,
+      "common_name": "Ruby Slippers Amur Maple",
+      "scientific_name": [
+        "Acer ginnala 'Ruby Slippers'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ruby Slippers",
+      "variety": null,
+      "species_epithet": "ginnala",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/15_acer_ginnala_ruby_slippers/og/pexels-photo-1640820.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1bcfa04907328e4b4c23155d75a5e8251dd1a665e2e0dfe60c0060d27c1c1916",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/15_acer_ginnala_ruby_slippers/regular/pexels-photo-1640820.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5bfeec4c2a8b15f52a6144fd732a51dfddf316ecc5fe93a125ce8b366f0e988",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/15_acer_ginnala_ruby_slippers/medium/pexels-photo-1640820.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9012eac5d2f32b82f4ea53b8e9245a8ed9462762120521e271a7dc3efee0ea7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/15_acer_ginnala_ruby_slippers/small/pexels-photo-1640820.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9bc6ca3350a998635dc02d81a249f0a2b8925d7718d65bfc5e560eb8ca76706d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/15_acer_ginnala_ruby_slippers/thumbnail/pexels-photo-1640820.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a6d34214158678c8d39e15ec3fdb2cb66561185266596b3123dd232f2fcf49a0"
+      }
+    },
+    {
+      "id": 16,
+      "common_name": "Paperbark Maple",
+      "scientific_name": [
+        "Acer griseum"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "griseum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/16_acer_griseum/og/5158906371_ed08a86876_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a143e83a96fb8ff810ce116d78e1dec5fed6f2fba8de0f8ea9cc25e0739d1113",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/16_acer_griseum/regular/5158906371_ed08a86876_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a97d993097eb482dcbe8e733a0dcbc9e540d65cddb4163ddbf4f881b838e2f8f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/16_acer_griseum/medium/5158906371_ed08a86876_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f33311f1b2688829d58789e1929cecc81a878f15c3faf733f65789e8cc6f6f1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/16_acer_griseum/small/5158906371_ed08a86876_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=552ed13a756173f00367aef5abc5c47f456d9aa14c676c8aaaa6fb5aff8b1cac",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/16_acer_griseum/thumbnail/5158906371_ed08a86876_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecbee2ee2d7a7cd5ef38e74a4125503d5cb94176841a2523746c3b55ea9f33a3"
+      }
+    },
+    {
+      "id": 17,
+      "common_name": "Fullmoon Maple",
+      "scientific_name": [
+        "Acer japonicum"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/17_acer_japonicum/og/7175475239_52543c51b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c305be3322a46ffc878501f966fff54653626db975ed1484280c85e664e8a42",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/17_acer_japonicum/regular/7175475239_52543c51b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f833ce4e73b76a3f7fa0898653a94ec872d6b872d32b21af0a5a081b89d37e3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/17_acer_japonicum/medium/7175475239_52543c51b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54f84b1bd4e03f92f05bd9740f38aa67f43a518b2c53ee03732a71e9ba5100da",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/17_acer_japonicum/small/7175475239_52543c51b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=775ba29bf1fcfbfdd9355c9c269769a998467865d6d8f47ef31aa2fa7fd87bd0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/17_acer_japonicum/thumbnail/7175475239_52543c51b3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0dad72bec31ed1d168fd475f321427bd8f660e9da43116550303986127cc5f07"
+      }
+    },
+    {
+      "id": 18,
+      "common_name": "Cutleaf Fullmoon Maple",
+      "scientific_name": [
+        "Acer japonicum 'Aconitifolium'"
+      ],
+      "other_name": [
+        "fernleaf full moon maple"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aconitifolium",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/18_acer_japonicum_aconitifolium/og/23528789198_c419363323_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05f62fdd319f5fbb49beacf64d96add55e19cb1f81d960154688d5bbb992cf7c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/18_acer_japonicum_aconitifolium/regular/23528789198_c419363323_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1282db40aa0a8a14b44be8858799945ccf11366b930cc18a79d3d7350c88a444",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/18_acer_japonicum_aconitifolium/medium/23528789198_c419363323_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1725c85631acb08bd9c0ba62b3f55ea6aad9863a12553d9a48e2559f9586fea",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/18_acer_japonicum_aconitifolium/small/23528789198_c419363323_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8be14c00dd7b16f572dd151c42931908c7af18f67eda3bd4b8c10809de44d083",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/18_acer_japonicum_aconitifolium/thumbnail/23528789198_c419363323_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=446edf360344c965bb1ddee79e01f9e3b03453bf10eaf338d9d7a0b840fb7dfd"
+      }
+    },
+    {
+      "id": 19,
+      "common_name": "Attaryi Fullmoon Maple*",
+      "scientific_name": [
+        "Acer japonicum 'Attaryi'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Attaryi",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/19_acer_japonicum_attaryi/og/pexels-photo-669323.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb4e9632d30c5cd398d61e6b21f0c0a08a49e95a142a347a070ee36b058614b0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/19_acer_japonicum_attaryi/regular/pexels-photo-669323.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1f2e200e3bcd23fca788b33c5b98331ea9eb1f3ce728e8e27582baec43eb9bd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/19_acer_japonicum_attaryi/medium/pexels-photo-669323.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=677adc46e01f7416524ab7f942bc2a597471e3f1dd8802c930a89ef134fe2d08",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/19_acer_japonicum_attaryi/small/pexels-photo-669323.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdd572b83945048120cb518bda6740ebfd3f80331ed7be6b2922f9785e4eb3ed",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/19_acer_japonicum_attaryi/thumbnail/pexels-photo-669323.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99637d1c3053ff37c8b8e71b0e0a5742389a41d134257b7ffa8cb1756ca799ec"
+      }
+    },
+    {
+      "id": 20,
+      "common_name": "Golden Fullmoon Maple",
+      "scientific_name": [
+        "Acer japonicum 'Aureum'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aureum",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/20_acer_japonicum_aureum/og/2560px-Acer_shirasawanum_27Aureum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fb44db021f4729d7c68cb2fa627183dc268272eb1ebd4f041e8633da5a9c717",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/20_acer_japonicum_aureum/regular/2560px-Acer_shirasawanum_27Aureum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fae8976ba64b4619f0d930e615bb1beb9b9db5e61c540d9052d58b8149c05fd9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/20_acer_japonicum_aureum/medium/2560px-Acer_shirasawanum_27Aureum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb681caf35fc6c3571db2b5bae29411e269fadcb2beb0b131c89f25ca7af353c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/20_acer_japonicum_aureum/small/2560px-Acer_shirasawanum_27Aureum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac0d516b53d34941d8c3b1b299db32764551f9f29aba2557ab7fe72c2f51d59e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/20_acer_japonicum_aureum/thumbnail/2560px-Acer_shirasawanum_27Aureum27.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3ce7e975e39ba0d116d081e3b7dd051929cec877c43a6a543ab4db5b15b1178"
+      }
+    },
+    {
+      "id": 21,
+      "common_name": "Emmett's Pumpkin Fullmoon Maple",
+      "scientific_name": [
+        "Acer japonicum 'Emmett's Pumpkin'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Emmett",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/21_acer_japonicum_emmetts_pumpkin/og/Acer_shirasawanum_28golden_fullmoon_maple29_2_284633285838129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d84619e6de06369782e682bb0541a7566bd207b41d4a2276523a3a97aeb3b3b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/21_acer_japonicum_emmetts_pumpkin/regular/Acer_shirasawanum_28golden_fullmoon_maple29_2_284633285838129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab0b66cc30ad7a110e0e96e000594552a1a941ba3c58cded00a808ce2f9552a4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/21_acer_japonicum_emmetts_pumpkin/medium/Acer_shirasawanum_28golden_fullmoon_maple29_2_284633285838129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d74ed2f34814681bc4d8bc5d181545fc222f80fa3a048cd14516bd72afb07546",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/21_acer_japonicum_emmetts_pumpkin/small/Acer_shirasawanum_28golden_fullmoon_maple29_2_284633285838129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d18db0eb4e8849e51f71d09785cf7f5088d053bca10c286194639e4bc40b4fc4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/21_acer_japonicum_emmetts_pumpkin/thumbnail/Acer_shirasawanum_28golden_fullmoon_maple29_2_284633285838129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3948355f07083c93144461f510d9d01efa0c4c7b3ead9f4b4fa09a96fa69896e"
+      }
+    },
+    {
+      "id": 22,
+      "common_name": "Green Cascade Maple",
+      "scientific_name": [
+        "Acer japonicum 'Green Cascade'"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Cascade",
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/22_acer_japonicum_green_cascade/og/4847225395_2509ee2bfe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0352e0f65e8aa6f4ac02d96d3791cf459d2871415a96641eb12dd71d3915857",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/22_acer_japonicum_green_cascade/regular/4847225395_2509ee2bfe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dfad35b8f13a8b8393105bab43389440c072abd8183bc6f0a8261e7d24725482",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/22_acer_japonicum_green_cascade/medium/4847225395_2509ee2bfe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c2d12e8d642f5eaf8e4df71b9aa7a3cec2d8fc7c67136e5c1687a1e6b19b44e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/22_acer_japonicum_green_cascade/small/4847225395_2509ee2bfe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3ce7e73dfa60d7b93474a9a1d0736a19c51390f21438334cc18e60d1634cba2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/22_acer_japonicum_green_cascade/thumbnail/4847225395_2509ee2bfe_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5471f8167273cafa4f27f2529dd6dcdb6105e8227f5c2fe21db481a01246f1ca"
+      }
+    },
+    {
+      "id": 23,
+      "common_name": "Big Leaf Maple",
+      "scientific_name": [
+        "Acer macrophyllum"
+      ],
+      "other_name": [
+        "Oregon Maple"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macrophyllum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/23_acer_macrophyllum/og/52135137216_8a124b5188_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5d853a457a3aaf0255d251f17b190f1a5aed5420ee8769d1f738fddad5b97aa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/23_acer_macrophyllum/regular/52135137216_8a124b5188_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9a1047ef18f6b3b0f0b4aeb3d59a064a9d264b553290eb46b50455484cdf5df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/23_acer_macrophyllum/medium/52135137216_8a124b5188_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad2f7f59cbe8ba058597428d2c00a0717a736f885f4bd310b9aa2917aebf9730",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/23_acer_macrophyllum/small/52135137216_8a124b5188_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1711cf0c20ccfd92613aef705f61461492c74ec5d82d31a418be63afb0665e53",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/23_acer_macrophyllum/thumbnail/52135137216_8a124b5188_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b17a20e899a8d17f6291f97bbfa24ced81278f260a36fa903ec40269e699c155"
+      }
+    },
+    {
+      "id": 24,
+      "common_name": "Mocha Rose Big Leaf Maple",
+      "scientific_name": [
+        "Acer macrophyllum 'Mocha Rose'"
+      ],
+      "other_name": [
+        "Oregon Maple"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mocha Rose",
+      "variety": null,
+      "species_epithet": "macrophyllum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/24_acer_macrophyllum_mocha_rose/og/4715169892_220a9d39f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68324eda1ab8c6f27c215ec97d2821c45e14366dace1b729bd744e17b0ea288a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/24_acer_macrophyllum_mocha_rose/regular/4715169892_220a9d39f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b597db6922ce0dab757b9dd6cdefe161fdd78b2df1a6182c814a3cdb18084086",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/24_acer_macrophyllum_mocha_rose/medium/4715169892_220a9d39f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5e7cedeab0ef5517a8f0b05914a96d7fcf7245b795aeaff2e8219d84b692968",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/24_acer_macrophyllum_mocha_rose/small/4715169892_220a9d39f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a82d6c4d1784d056edabcbe19a8d0129e66efb9be7590013a3ebe0a9e68f980",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/24_acer_macrophyllum_mocha_rose/thumbnail/4715169892_220a9d39f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ede27e1922318d313e1da8a8579fee2bdd94259dc13ca90b82d72414eada6cb"
+      }
+    },
+    {
+      "id": 25,
+      "common_name": "Flamingo Boxelder",
+      "scientific_name": [
+        "Acer negundo 'Flamingo'"
+      ],
+      "other_name": [
+        "Manitoba Maple",
+        "box elder"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Flamingo",
+      "variety": null,
+      "species_epithet": "negundo",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/25_acer_negundo_flamingo/og/5867345385_a9dff5bee7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62987f0dee9f7d6448a52f3cfa9f85a0a63603a9cbf61870a4917fd9e3c3a441",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/25_acer_negundo_flamingo/regular/5867345385_a9dff5bee7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea0b50e1cb2b08d93f43eacff6125afb2e1dac00b9b0556e0c1d4277de5c8ec9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/25_acer_negundo_flamingo/medium/5867345385_a9dff5bee7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2342c4cc5fbab6a032fb8246f26f5ce8939159d2fd69a40ad4aa452529456e11",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/25_acer_negundo_flamingo/small/5867345385_a9dff5bee7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea86a1ef576e0f44c38386808df7aa2d8968069d27d06200be45bba3c0e350e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/25_acer_negundo_flamingo/thumbnail/5867345385_a9dff5bee7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88726123431539544cdbd96cd94731a0322906d36e9c80eece4b1b365e41376c"
+      }
+    },
+    {
+      "id": 26,
+      "common_name": "Kelly's Gold Boxelder",
+      "scientific_name": [
+        "Acer negundo 'Kelly's Gold'"
+      ],
+      "other_name": [
+        "Manitoba Maple",
+        "box elder"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kelly",
+      "variety": null,
+      "species_epithet": "negundo",
+      "genus": "Acer",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/26_acer_negundo_kellys_gold/og/28819730054_e2a2b797c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e90a78bfe1bed8083e8d2f539f8e42aa8be365dbe463ec630e414a54313b1dc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/26_acer_negundo_kellys_gold/regular/28819730054_e2a2b797c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a38bc0ae411fd1bfcd6ca47f893c80e0b75517f07d643308040d60050fab79f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/26_acer_negundo_kellys_gold/medium/28819730054_e2a2b797c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=363b9f1d02eaa65609f10fb892e88242df92e208426b84459c898c972f68ad73",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/26_acer_negundo_kellys_gold/small/28819730054_e2a2b797c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75a9d3a7e7281558f7273017c95e9a588b733604ec0964815387fba57c5bbfab",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/26_acer_negundo_kellys_gold/thumbnail/28819730054_e2a2b797c9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a96ea9ccf3cf056861d83c03604d6647fd49f515333ae3db839d02bbc960c88e"
+      }
+    },
+    {
+      "id": 27,
+      "common_name": "Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/27_acer_palmatum/og/2560px-Acer_palmatum_27Bloodgood27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53103086b5952793c0b6138a47aa7074070dea13f6100196d5b1d783ae832d12",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/27_acer_palmatum/regular/2560px-Acer_palmatum_27Bloodgood27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5506d8733d78d4f419cb616cef2aa3e382d7098d3e67e04b976c91f666fd58a4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/27_acer_palmatum/medium/2560px-Acer_palmatum_27Bloodgood27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9029a797177b7a5713422ac3e07eb7575e3c1e3ad63b9ded3ef3c41096c9b4ae",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/27_acer_palmatum/small/2560px-Acer_palmatum_27Bloodgood27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=124a9b25b4f6ce66faf3773d6605bc4ac32f78e80162a6e6e0e5e726305e9968",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/27_acer_palmatum/thumbnail/2560px-Acer_palmatum_27Bloodgood27_kz01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b57457c653a2a565df3bcd30cf07b1020bb6ae984180b1d646b3ca53a2000dae"
+      }
+    },
+    {
+      "id": 28,
+      "common_name": "Aka Shigitatsu Sawa Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Aka Shigitatsu Sawa'"
+      ],
+      "other_name": [
+        "Samurai"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aka Shigitatsu Sawa",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/28_acer_palmatum_aka_shigitatsu_sawa/og/Acer_palmatum_Aka_shigitatsu_sawa_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abd2bbcea29d4e641fd34d3cd2ede206fa5ed6694905686da76347c6a42490d0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/28_acer_palmatum_aka_shigitatsu_sawa/regular/Acer_palmatum_Aka_shigitatsu_sawa_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4308922c4095ed930695482286351c9f44f0684f368700510236915b9478f70",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/28_acer_palmatum_aka_shigitatsu_sawa/medium/Acer_palmatum_Aka_shigitatsu_sawa_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5065ea3fcf073d72d850776d88a56633a99181f932b8baf1e7686d87d4c58557",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/28_acer_palmatum_aka_shigitatsu_sawa/small/Acer_palmatum_Aka_shigitatsu_sawa_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e604383723d89ce0d0a8ec726a53b256bfd35550fddf8713e47d5da339df468b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/28_acer_palmatum_aka_shigitatsu_sawa/thumbnail/Acer_palmatum_Aka_shigitatsu_sawa_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8631900de80aefdc95a5f33b3c9455fe09d691c6dd651af2f064683ce2660912"
+      }
+    },
+    {
+      "id": 29,
+      "common_name": "Alpenweiss Variegated Dwarf Japanese Maple*",
+      "scientific_name": [
+        "Acer palmatum 'Alpenweiss'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Alpenweiss",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": null
+    },
+    {
+      "id": 30,
+      "common_name": "Ao Shime No Uchi Japanese Maple",
+      "scientific_name": [
+        "Acer palmatum 'Ao Shime No Uchi'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ao Shime No Uchi",
+      "variety": null,
+      "species_epithet": "palmatum",
+      "genus": "Acer",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/30_acer_palmatum_ao_shime_no_uchi/og/Acer_palmatum_Ao_shime_no_uchi_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb937a769973a8c1cf2c66a9f68e59f75b3b7d71eda52fa890503da4c9b0dfcb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/30_acer_palmatum_ao_shime_no_uchi/regular/Acer_palmatum_Ao_shime_no_uchi_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e33803c3c93bbc50f3728e689c3d38321cd59de0b5f8e4b78c4897eb281277c1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/30_acer_palmatum_ao_shime_no_uchi/medium/Acer_palmatum_Ao_shime_no_uchi_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b050628c965e0d2c1003b7a80a086214823e573368e308fa95d750c17826581",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/30_acer_palmatum_ao_shime_no_uchi/small/Acer_palmatum_Ao_shime_no_uchi_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8ddf6474472f50e35b603f4836ebd861d66422a3aae7adc2cbfa277ef1bb848",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/30_acer_palmatum_ao_shime_no_uchi/thumbnail/Acer_palmatum_Ao_shime_no_uchi_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T132911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b16fc687a6031299f66282660ccd5b283b8d31fd921b79873cee7f2599216a7c"
+      }
+    }
+  ],
+  "to": 30,
+  "per_page": 30,
+  "current_page": 1,
+  "from": 1,
+  "last_page": 337,
+  "total": 10102
+}

@@ -1,0 +1,731 @@
+{
+  "data": [
+    {
+      "id": 1411,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus microphylla 'Apple Green'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Apple Green",
+      "variety": null,
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1411_buxus_microphylla_apple_green/og/1536px-Buxus_microphylla_27Korean_Compact27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df19bfd264af5a59b201920579c8b3a92ca963eb80e885d0df6d0cb721909ca8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1411_buxus_microphylla_apple_green/regular/1536px-Buxus_microphylla_27Korean_Compact27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7e1d8cbb8e026181e1bb7f618a735e2b064fc0332af7b4cf475d37fed24bb4c7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1411_buxus_microphylla_apple_green/medium/1536px-Buxus_microphylla_27Korean_Compact27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c45ef1cc1944f542edb2652b59c68db69a5be0601653c7ac6f0fd22cfeb97bc3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1411_buxus_microphylla_apple_green/small/1536px-Buxus_microphylla_27Korean_Compact27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=101ed72cb0e640b4e1777ffc8844fcd93ab49121394bf90aa9ca8bc1f1603300",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1411_buxus_microphylla_apple_green/thumbnail/1536px-Buxus_microphylla_27Korean_Compact27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=224c547352bed165d4c29ae4f7b4b557cbf33b961970db55ba35955e28936381"
+      }
+    },
+    {
+      "id": 1412,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus microphylla 'Compacta'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Compacta",
+      "variety": null,
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1412_buxus_microphylla_compacta/og/2560px-Buxus_microphylla_Compacta_2018-07-09_4592.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16438346cc7b2d22075f253d00d6d14a05e82ed826867b9637ded7f6ed0c5935",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1412_buxus_microphylla_compacta/regular/2560px-Buxus_microphylla_Compacta_2018-07-09_4592.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1c19151442a01e49beaf14361362ab28469fb5865d336eee80c92df43bffa51",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1412_buxus_microphylla_compacta/medium/2560px-Buxus_microphylla_Compacta_2018-07-09_4592.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccc58c2be89b52d1b4a521fc97c65b32bf02cecb71eabd05f2eafd96c8fad720",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1412_buxus_microphylla_compacta/small/2560px-Buxus_microphylla_Compacta_2018-07-09_4592.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c04024353b2b271ad80b2b38fdd8cb5297071abc9b3ebe790438339e299d825",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1412_buxus_microphylla_compacta/thumbnail/2560px-Buxus_microphylla_Compacta_2018-07-09_4592.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51f51774b0cda2d445c9fe13381d2ba80ae9f4f6c6e500facd5bb01b5aa66e9f"
+      }
+    },
+    {
+      "id": 1413,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus microphylla 'Curly Locks'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Curly Locks",
+      "variety": null,
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1413_buxus_microphylla_curly_locks/og/37946702376_456d65b6c5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d33dcba7f2eb8ba5d1cf6bd11627aa7a9db1a2a33d10bc035aa781d743d3b6b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1413_buxus_microphylla_curly_locks/regular/37946702376_456d65b6c5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b816afb2c9f40d104ddc4e00d1f0ac410e4d3528f354762d794639d03c84ca2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1413_buxus_microphylla_curly_locks/medium/37946702376_456d65b6c5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29f48418f0afcf465b630e4f2ebf00e4e7a6c2428d21ea5c3182e0cb54456716",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1413_buxus_microphylla_curly_locks/small/37946702376_456d65b6c5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef707bd4a7895d32ec15441131f955f7ca3d930fa6248cfdcf098c49d654bb19",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1413_buxus_microphylla_curly_locks/thumbnail/37946702376_456d65b6c5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=101bec318ca5f93cd700c4dfad3c66762616edb40d36248a34a8d1276fcde32a"
+      }
+    },
+    {
+      "id": 1414,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus microphylla 'Green Pillow'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Pillow",
+      "variety": null,
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1414_buxus_microphylla_green_pillow/og/30482829286_2ccd5afb81_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee3a86681602de5d5a348930090a12d3e48d08b6413dcbc40e8b7a889e7838b3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1414_buxus_microphylla_green_pillow/regular/30482829286_2ccd5afb81_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a4ec7c808d5040056a4a93e212b997a434fce812777657e6c8efbb46c2301f3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1414_buxus_microphylla_green_pillow/medium/30482829286_2ccd5afb81_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fdd199e2ba88ebe873dc2b35e3b4e2fbf060b3f93c578d6cd9b32e0c29fd419",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1414_buxus_microphylla_green_pillow/small/30482829286_2ccd5afb81_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8550b22b43fc202841657f21a1709756dd6a66234a3ea287fec5b17fb6db182",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1414_buxus_microphylla_green_pillow/thumbnail/30482829286_2ccd5afb81_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9d7ea95c408a867892f4d0171466b922a9d9db61d9502e47db20eaee7f374a7"
+      }
+    },
+    {
+      "id": 1415,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus microphylla 'John Baldwin'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "John Baldwin",
+      "variety": null,
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1416,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus microphylla 'Peergold' GOLDEN DREAM"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Peergold",
+      "variety": null,
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1417,
+      "common_name": "Japanese boxwood",
+      "scientific_name": [
+        "Buxus microphylla var. japonica"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. japonica",
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1417_buxus_microphylla_var_japonica/og/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b081ae8c87f7bf3a1ed1c361fb676f4335659e1f0d5c5ef41177315c3f58b655",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1417_buxus_microphylla_var_japonica/regular/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=127b547facff26dab22c6cf341b33a08eb5b5024290a38cf4c0a751e475765ad",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1417_buxus_microphylla_var_japonica/medium/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1e82a03e453001a0ee3b2893d5aa352b1950c7506f79357e55932a9210e2ba3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1417_buxus_microphylla_var_japonica/small/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a67eb5983ba5e99b5f344aa11e5da8760e4e183f529ff5669aa4299b9c13424",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1417_buxus_microphylla_var_japonica/thumbnail/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f7c7b98323c0baa0d24b45bdff264a3e084e0ef49a6d6f0b27919ae9bcbaa7d"
+      }
+    },
+    {
+      "id": 1418,
+      "common_name": "Japanese boxwood",
+      "scientific_name": [
+        "Buxus microphylla var. japonica 'Green Beauty'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Beauty",
+      "variety": "var. japonica ",
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1418_buxus_microphylla_var_japonica_green_beauty/og/51924140638_bbc40bb151_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd22c7ae7074907902e28949f80b2a350817c8bd263baee616d10a608e6326b5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1418_buxus_microphylla_var_japonica_green_beauty/regular/51924140638_bbc40bb151_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf803c2b03fdf7a0b6fc6185cba83f1465c4d0203e5f0012a73dd5e9d8a7958a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1418_buxus_microphylla_var_japonica_green_beauty/medium/51924140638_bbc40bb151_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fca43526bdd9591f88ea4fecdf417f4f202dc787da3204aa6cfc442c2c1d191",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1418_buxus_microphylla_var_japonica_green_beauty/small/51924140638_bbc40bb151_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0cebeb42f04b151e1221c32224ce2584c0edee35d2e1351877da28cd73f61ab",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1418_buxus_microphylla_var_japonica_green_beauty/thumbnail/51924140638_bbc40bb151_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=940478e721a25699d17eb5e79a7ce9cc461ae90603633bfb7dde4641d0a5a3ae"
+      }
+    },
+    {
+      "id": 1419,
+      "common_name": "Japanese boxwood",
+      "scientific_name": [
+        "Buxus microphylla var. japonica 'Morris Midget'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Morris Midget",
+      "variety": "var. japonica ",
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1419_buxus_microphylla_var_japonica_morris_midget/og/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d6cf080e58b98e3219a03ba5589cc1d90f2c99a44c8fee1ba1cd95ddcb18870",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1419_buxus_microphylla_var_japonica_morris_midget/regular/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f7aaa847b14c08639063362ec563296c45a22a361ad52260c7062ca557ea1a8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1419_buxus_microphylla_var_japonica_morris_midget/medium/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2a68f07df6e79487a5c837802e3843221987ebec587bf235ba7dfa4a3ffd26d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1419_buxus_microphylla_var_japonica_morris_midget/small/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e044b4eece933c1e6f4b7671e63f20ecebacc97229abc9053bdefdf108ffd122",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1419_buxus_microphylla_var_japonica_morris_midget/thumbnail/24808513161_a90519f40d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e205f2c0bfb6456b0291fa6960e7f6dee5f967ddd09f428f81bb5b02fced60c6"
+      }
+    },
+    {
+      "id": 1420,
+      "common_name": "Japanese boxwood",
+      "scientific_name": [
+        "Buxus microphylla var. japonica 'National'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "National",
+      "variety": "var. japonica ",
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1420_buxus_microphylla_var_japonica_national/og/24534276389_6c64bdee08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de0b9feb77fda4ad1150c9b2c87ca8bc6144efe4e9f54d34c12f74d49ce4f5ba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1420_buxus_microphylla_var_japonica_national/regular/24534276389_6c64bdee08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4baaf394130f4997fa2c2b68869fa8fa5cb7722114b60e5ba848d8e59c909bb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1420_buxus_microphylla_var_japonica_national/medium/24534276389_6c64bdee08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2205626f80834fdf5af193697158352ebe278ac12605bc9cafea5353e828ac3a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1420_buxus_microphylla_var_japonica_national/small/24534276389_6c64bdee08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=166c352933e712708ff60a695c5075eb0352fe288dd3fd58f84e9dd4c5b0ddf1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1420_buxus_microphylla_var_japonica_national/thumbnail/24534276389_6c64bdee08_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cdcff215241eeb4eeb0d034b1542725780af312a42f8b230a77dc1d9e27dba9"
+      }
+    },
+    {
+      "id": 1421,
+      "common_name": "Japanese boxwood",
+      "scientific_name": [
+        "Buxus microphylla var. japonica 'Winter Gem'"
+      ],
+      "other_name": [
+        "Korean boxwood"
+      ],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Winter Gem",
+      "variety": "var. japonica ",
+      "species_epithet": "microphylla",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1421_buxus_microphylla_var_japonica_winter_gem/og/24273252824_eb65abca60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebe8d5f18ef00bec8ddee57bfae69b080dec1e5b242520536ee614317a46cf79",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1421_buxus_microphylla_var_japonica_winter_gem/regular/24273252824_eb65abca60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5db16267fe0c5dec914c8f1d97942704cff2b5fc6bab14f1503ca958284ef51",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1421_buxus_microphylla_var_japonica_winter_gem/medium/24273252824_eb65abca60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cde749620bfaa641b5cef4029acf7cb828744fad42d8af0aa21083d1d593a60e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1421_buxus_microphylla_var_japonica_winter_gem/small/24273252824_eb65abca60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c8ed0d35105f43e436956808ab8f4fbc455e000573528fcb5da82dd8336f09f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1421_buxus_microphylla_var_japonica_winter_gem/thumbnail/24273252824_eb65abca60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6569d70deed63d9fb7e71ce64f59dff7cb5879c43b96ddbfb0ddd5191922e83"
+      }
+    },
+    {
+      "id": 1422,
+      "common_name": "common box",
+      "scientific_name": [
+        "Buxus sempervirens"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1422_buxus_sempervirens/og/51944088906_7a93dc559c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffd3c169435ccad507b38803a83793470542fa611330734153d1b05dea8bf019",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1422_buxus_sempervirens/regular/51944088906_7a93dc559c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24943151eec5797dd237a8873497ddfdeb4f408876ee0525960fe0ff275861ab",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1422_buxus_sempervirens/medium/51944088906_7a93dc559c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7e094a54cab35d142831370667c7b7885a9e266095e33fac76737bd80c5c2602",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1422_buxus_sempervirens/small/51944088906_7a93dc559c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=649f7b5b9bbf5cab7593052f2ed1d90d0ec50f1ddf74a8b0959243d39fdbd6a0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1422_buxus_sempervirens/thumbnail/51944088906_7a93dc559c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4c39bc57e0b367a8ec12429743b9c79663e90b2f79e14114eef578286305a88"
+      }
+    },
+    {
+      "id": 1423,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Appalachian Pyramid'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Appalachian Pyramid",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1424,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Aurea Pendula'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea Pendula",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1424_buxus_sempervirens_aurea_pendula/og/26602310275_287748b917_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=774b7317606192673adb55e8caf9c9a7c33431ca5cc93a29bfde06a04f79ff4b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1424_buxus_sempervirens_aurea_pendula/regular/26602310275_287748b917_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59f6186783f2f09202f21e7ba3a1dfafbe5cf7daebb631a380273cc8b2745021",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1424_buxus_sempervirens_aurea_pendula/medium/26602310275_287748b917_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=febd2610a7c6f34351f5faf3ddafa0ed2d40a1b5ba7518759f8bcd4d6ba7f79c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1424_buxus_sempervirens_aurea_pendula/small/26602310275_287748b917_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c5818845188c26d35542524ab96f44071b449adf1f56fc825103a80113a5823",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1424_buxus_sempervirens_aurea_pendula/thumbnail/26602310275_287748b917_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8fefea27b0d6fc6e86f7cb3ae0b3ad77ac9623c82bb3c016e2ee70e7c7f5dd17"
+      }
+    },
+    {
+      "id": 1425,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Chloe'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chloe",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1425_buxus_sempervirens_chloe/og/2560px-Buxus_sempervirens_foliage_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22416edbe8f5c826aa35d3990c29872699bc5933a40bba5df1a98c545d78e0e3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1425_buxus_sempervirens_chloe/regular/2560px-Buxus_sempervirens_foliage_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c787827e9ab9b05ed41915117a32f1ec6b88114f5859bb738c30eee6993da827",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1425_buxus_sempervirens_chloe/medium/2560px-Buxus_sempervirens_foliage_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc595f3a50b78ae8e02d512ad460b8aadfef03365d59bcf0dbc9c08cf75bd300",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1425_buxus_sempervirens_chloe/small/2560px-Buxus_sempervirens_foliage_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a187a4df0794d2d79e549a951fa087b3fc4a481d25b7f4524b85a4bc8861720",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1425_buxus_sempervirens_chloe/thumbnail/2560px-Buxus_sempervirens_foliage_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=387d4a3ac2ee1640409ee0723ab401de2f7176238078d52b414a7e344ecfd850"
+      }
+    },
+    {
+      "id": 1426,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Dee Runk'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dee Runk",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1427,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Edgar Anderson'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Edgar Anderson",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1428,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Elegantissima'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Elegantissima",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1428_buxus_sempervirens_elegantissima/og/27690975111_3265c36283_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8cb1aff4f6c0fd78525605ff25aef638b76ba9190513bbadfb7f114425daf15d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1428_buxus_sempervirens_elegantissima/regular/27690975111_3265c36283_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42761e35b0f33d6015fd7ce0382df49d51b1ff1179377432874463b228d6d7c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1428_buxus_sempervirens_elegantissima/medium/27690975111_3265c36283_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8c77f141092b732e6a191f871e1e43fa490cd069b6310c2344b918fd8a5338c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1428_buxus_sempervirens_elegantissima/small/27690975111_3265c36283_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4892fbf33a323a9d96e792fca10d9341ac7a94543cb681e49301c7e1c903f93",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1428_buxus_sempervirens_elegantissima/thumbnail/27690975111_3265c36283_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5de7b157cc5d8bf0a2e02c187fb826e935779cf193de71d1ee9b84d1f6e2c51e"
+      }
+    },
+    {
+      "id": 1429,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Fastigiata'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fastigiata",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1429_buxus_sempervirens_fastigiata/og/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c96028e62e54eb960d77ed1a0e49f4b2aca1ae72ef7ffd03305d2c51118ada47",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1429_buxus_sempervirens_fastigiata/regular/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25d980aef7f71ee31a6b2aefee79e6baf3d5c0081527336982521ff55787bbba",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1429_buxus_sempervirens_fastigiata/medium/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80bd557698022ea1d364d3d7622a99f4d69a1db4530ef8c025929a701435607c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1429_buxus_sempervirens_fastigiata/small/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ed88535ebd0f3cd0c60a8bf22724614e362c1ff0f9e346a1e0405fbfdfae41a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1429_buxus_sempervirens_fastigiata/thumbnail/Buxus_sempervirens_Fastigiata_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=718b92c4aef48e2cd84bfa14cca9956bea59f9810946e8f46326be09e84c44d3"
+      }
+    },
+    {
+      "id": 1430,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Flora Place'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Flora Place",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1430_buxus_sempervirens_flora_place/og/1280px-Buxus_sempervirens_C.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a00ce4ccf9b82ab3cafb5f5c365946df7d4e2efe9591a3c58004cce0c14aa5d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1430_buxus_sempervirens_flora_place/regular/1280px-Buxus_sempervirens_C.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fae559c53240e6f6380e1cfe1b1d168c071375831f6ab7a41978a0f76665802",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1430_buxus_sempervirens_flora_place/medium/1280px-Buxus_sempervirens_C.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f8bc472c43c1164078a8a9dc849ceb7d5ec50ad80551c8b18f0eed7c706f0d0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1430_buxus_sempervirens_flora_place/small/1280px-Buxus_sempervirens_C.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc4ab8b9328e9136ffae8a3f3b50b1d2a98e2c955a57abb737c859f297f63922",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1430_buxus_sempervirens_flora_place/thumbnail/1280px-Buxus_sempervirens_C.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01e30c12aac7528aae3f80689445163230d570b2a4216d3f6567c9281043d181"
+      }
+    },
+    {
+      "id": 1431,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Furore' Jade Pillar"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Furore",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1431_buxus_sempervirens_furore_jade_pillar/og/2560px-Buxus_sempervirens_27Pyramidalis27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ea0ac43dde04de50f897e3dc31eb3dc505940b27f07c772f19c09e7f062654a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1431_buxus_sempervirens_furore_jade_pillar/regular/2560px-Buxus_sempervirens_27Pyramidalis27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3e223469faf276a045b1622085ebe410035b50625c2de8cb4a4917b7ac6332e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1431_buxus_sempervirens_furore_jade_pillar/medium/2560px-Buxus_sempervirens_27Pyramidalis27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29ace90bc1af7034502d80c896e8731b890b7ff591c3c118f5e4cc95b975a3d0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1431_buxus_sempervirens_furore_jade_pillar/small/2560px-Buxus_sempervirens_27Pyramidalis27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0185401ac2e01fe95a76c20610cb5ca84c3c50a013088b34658584f308f4c3d4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1431_buxus_sempervirens_furore_jade_pillar/thumbnail/2560px-Buxus_sempervirens_27Pyramidalis27_2019-06-01_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa14c718c071d1b0f1d2e8a2d74e24e34d02ea6e1a5ef021c52799d1e13a5777"
+      }
+    },
+    {
+      "id": 1432,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Graham Blandy'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Graham Blandy",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1432_buxus_sempervirens_graham_blandy/og/27848874906_ebbd1b0e6b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f007441df35436b7c696a016c8799f6415acbf8820f3c674afaa61c811e8bc7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1432_buxus_sempervirens_graham_blandy/regular/27848874906_ebbd1b0e6b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63109eab3de67da7647ec01bd38079bfaa514404bd411d6510bb770bd2ed3f37",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1432_buxus_sempervirens_graham_blandy/medium/27848874906_ebbd1b0e6b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ed0ff47a8581b40230472a5c0d8bd5fe7058d2244690be24604dd7c399076c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1432_buxus_sempervirens_graham_blandy/small/27848874906_ebbd1b0e6b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7af79177a750627c93b733442d64a7c6f339466a5085baebad393f295716348",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1432_buxus_sempervirens_graham_blandy/thumbnail/27848874906_ebbd1b0e6b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0181bbeeefa1799ad90380ea38b9d0cac6239a7be00e0f06736299dfe0d9758f"
+      }
+    },
+    {
+      "id": 1433,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Henry Shaw'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Henry Shaw",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1434,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Inglis'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Inglis",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1435,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Joy'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Joy",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1435_buxus_sempervirens_joy/og/1536px-Buxus_sempervirens_27Aureovariegata27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a25e898b04828b8012349472754a21334f5ff5b357e93a773b70234abdbc801",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1435_buxus_sempervirens_joy/regular/1536px-Buxus_sempervirens_27Aureovariegata27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=986045bfd130f0476493756ace1fa5ef335bf6573a7acf9fc64eb8ce6142f5c3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1435_buxus_sempervirens_joy/medium/1536px-Buxus_sempervirens_27Aureovariegata27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2f92f0d0a5a9f2b1d9fe65734dc95158041bfeaa3f6918737562eb4b4f27bfe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1435_buxus_sempervirens_joy/small/1536px-Buxus_sempervirens_27Aureovariegata27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72af96c2115e8d8c0ff198d67c93e2fd5fd8f9200eb8d3db16b259648ae3e550",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1435_buxus_sempervirens_joy/thumbnail/1536px-Buxus_sempervirens_27Aureovariegata27_2019-06-01_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d085cbd01fd1a9995e78ef753b6a07a3e9d557def06bfc6c15b76681cd0a6cfd"
+      }
+    },
+    {
+      "id": 1436,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Mary Gamble'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mary Gamble",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    },
+    {
+      "id": 1437,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Memorial'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Memorial",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1437_buxus_sempervirens_memorial/og/29888354994_aa5a284e57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99136212c842db26fe3cbccb438d52a37a93c90da16e72f0ad1b96410ae76cd4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1437_buxus_sempervirens_memorial/regular/29888354994_aa5a284e57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d8a54fd5cbdd2950b7531c7cebd2fd6dc5760510c41e59017a6784b61ebabd4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1437_buxus_sempervirens_memorial/medium/29888354994_aa5a284e57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=26d4907d039cacdc6fb797cf9a11b22f589ba0010c6e429eb7cfe312adf66e4e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1437_buxus_sempervirens_memorial/small/29888354994_aa5a284e57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34d86ee7c6a662395d5318c978d9f5e6f398c7417b2806a2c61f60030a08ac98",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1437_buxus_sempervirens_memorial/thumbnail/29888354994_aa5a284e57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e36b8571d4b69f8f18e131b2ddfee8cc25f6665a243e5d0c93bab467a292a01"
+      }
+    },
+    {
+      "id": 1438,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Myrtifolia'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Myrtifolia",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1438_buxus_sempervirens_myrtifolia/og/2560px-Buxus_sempervirens_Myrtifolia_2018-11-07_4256.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=447d8868e5aaad64e0d64b99e092d22b1d2251f2d765ebf59e2819f7a1854668",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1438_buxus_sempervirens_myrtifolia/regular/2560px-Buxus_sempervirens_Myrtifolia_2018-11-07_4256.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac966e8fd967c6337f795919b3ffd43e68aba536d91493d3622d0398c34c4ba1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1438_buxus_sempervirens_myrtifolia/medium/2560px-Buxus_sempervirens_Myrtifolia_2018-11-07_4256.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23c0ad675be6961b6ca1204f01b563769cc890cd0976c1cddabba241e66ba7b7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1438_buxus_sempervirens_myrtifolia/small/2560px-Buxus_sempervirens_Myrtifolia_2018-11-07_4256.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad96cd8736e53ce3937a8b572177fbe6938259950421d8f0dc06e447bf95dfba",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1438_buxus_sempervirens_myrtifolia/thumbnail/2560px-Buxus_sempervirens_Myrtifolia_2018-11-07_4256.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=26eadf42bbd7a500f56e0a13a65a7a03d7e5423cc21ba54cd1a02c2f1b1b91dd"
+      }
+    },
+    {
+      "id": 1439,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Natchez'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Natchez",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1439_buxus_sempervirens_natchez/og/Buxus_sempervirens_Suffruticosa_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e516980a6a5b77ad4588e37fa4da587a5c426274884bbcf0926fcc04488df38",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1439_buxus_sempervirens_natchez/regular/Buxus_sempervirens_Suffruticosa_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b62a25f6c803fcc1e93fbd38a4755e824641154a7008fa08b634ae3e534428cc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1439_buxus_sempervirens_natchez/medium/Buxus_sempervirens_Suffruticosa_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=913ff7f39218bd0fb537fdef258956a257eaab596ebb89b270798d9639fa646d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1439_buxus_sempervirens_natchez/small/Buxus_sempervirens_Suffruticosa_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afc4bb151f82a441918ce19c01d42cdd9180a0c6f8ad6561a29dd20df690218f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1439_buxus_sempervirens_natchez/thumbnail/Buxus_sempervirens_Suffruticosa_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f5549a9a5e10e5f0193d56a136f0761384f538c49eca674072f266a5ac887b7"
+      }
+    },
+    {
+      "id": 1440,
+      "common_name": "boxwood",
+      "scientific_name": [
+        "Buxus sempervirens 'Nish'"
+      ],
+      "other_name": [],
+      "family": "Buxaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nish",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Buxus",
+      "default_image": null
+    }
+  ],
+  "to": 1440,
+  "per_page": 30,
+  "current_page": 48,
+  "from": 1411,
+  "last_page": 337,
+  "total": 10102
+}

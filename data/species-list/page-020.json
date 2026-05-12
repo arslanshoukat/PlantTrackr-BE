@@ -1,0 +1,781 @@
+{
+  "data": [
+    {
+      "id": 571,
+      "common_name": "slenderleaf false foxglove",
+      "scientific_name": [
+        "Agalinis tenuifolia"
+      ],
+      "other_name": [
+        "Slenderleaf False Foxglove",
+        "Slender Gerardia",
+        "Slender Gerardia"
+      ],
+      "family": "Orobanchaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tenuifolia",
+      "genus": "Agalinis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/571_agalinis_tenuifolia/og/51729887719_21b2944da8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e1cc58976c4c956729243fe8bba7cb3ffb11a2e2eacd72494fda8457c09d318",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/571_agalinis_tenuifolia/regular/51729887719_21b2944da8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87bf96ffc0072033bd5d83093f0734a7ccf4c6054ffededf1eb49932ba9d51c8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/571_agalinis_tenuifolia/medium/51729887719_21b2944da8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f0a6d9b3000a152b736f61fe06b9b1182ba4782f2f21719fd55b6d1af9b870f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/571_agalinis_tenuifolia/small/51729887719_21b2944da8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f89e7956cf8429d26d56ebe1e41aa71bac1ec89fe23bbff1ceaad1edddbfb658",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/571_agalinis_tenuifolia/thumbnail/51729887719_21b2944da8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae0a85508473de81d4ff6add86133a9fd21555820604054cc77304d8c8a4fcc0"
+      }
+    },
+    {
+      "id": 572,
+      "common_name": "African lily",
+      "scientific_name": [
+        "Agapanthus africanus"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "africanus",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/572_agapanthus_africanus/og/agapanthus-flower-blue-violet.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=122e46a240e5f556e098bc8b6ab135e01a52bbf71433fe28c2f6d797dcda74b3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/572_agapanthus_africanus/regular/agapanthus-flower-blue-violet.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bedf164a3ac5812a0416128804348501eba6d055da2ca7ce008d8383347d4c5b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/572_agapanthus_africanus/medium/agapanthus-flower-blue-violet.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee6cb0eec249f0c134a94801b2ec8cff2bd8a67518ec6d5116ed9a8b7863b8a6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/572_agapanthus_africanus/small/agapanthus-flower-blue-violet.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=497d027a25af11aad7aa8a005f7fb4bcf01bb4c9f7ece2740ebcf95bd9bc7338",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/572_agapanthus_africanus/thumbnail/agapanthus-flower-blue-violet.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=872369357393b0c123d9d6b5c4dc4a89f6d35510f30e9390e4c33b80f84c4f92"
+      }
+    },
+    {
+      "id": 573,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus 'Blue Yonder'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Yonder",
+      "variety": null,
+      "species_epithet": "'Blue",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/573_agapanthus_blue_yonder/og/51684919053_42bb4f4d37_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ae28791459ade60727b812a5493c4014a1bb83033bc12d6db0eea607224ca19",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/573_agapanthus_blue_yonder/regular/51684919053_42bb4f4d37_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=038c6a69ac02921fa36a452cc77a1c26f8b338288717765f57fd470cbb6bbf6a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/573_agapanthus_blue_yonder/medium/51684919053_42bb4f4d37_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb0b37e58c18926e4fdd96511916ff9e348c95f9e40e2e7f4f782e8c00eeb1ac",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/573_agapanthus_blue_yonder/small/51684919053_42bb4f4d37_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=681f74520d229d00b5f91d6510c58c311fee06334dc48da45953f623cf224d59",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/573_agapanthus_blue_yonder/thumbnail/51684919053_42bb4f4d37_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65c15cc60dc130ac6c9895574de03013b461dd2a6cbca256e31774068ed19ef8"
+      }
+    },
+    {
+      "id": 574,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus 'Cold Hardy White'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cold Hardy White",
+      "variety": null,
+      "species_epithet": "'Cold",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/574_agapanthus_cold_hardy_white/og/43927844454_7676af386f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4297c34981981f8fb4a19ae51a1567cfc76a3e17ade60e788843aeb1b0da092",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/574_agapanthus_cold_hardy_white/regular/43927844454_7676af386f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e83be981b1f154890ad7443a7e5cf11cbbc250db10888d9adc1901d652042da1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/574_agapanthus_cold_hardy_white/medium/43927844454_7676af386f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f91430ae846a0d819e5c6a170ffa2776440a8856881547d9916bdc8b2d4234d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/574_agapanthus_cold_hardy_white/small/43927844454_7676af386f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11cc481d8fbf9e85a9766b213973ba84c66e221910da29ca93ffb7b8f66f969a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/574_agapanthus_cold_hardy_white/thumbnail/43927844454_7676af386f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2ea5d3d1bc4cba175a929fa392e596fb1bad96f4556925efa55996f789b5755"
+      }
+    },
+    {
+      "id": 575,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus (group)"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/575_agapanthus_group/og/2742717111_04f3b1bee3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64196227b21786ad2ce733bd634ad27fd1f992d88ea0ce13c4dd41900d7d21fd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/575_agapanthus_group/regular/2742717111_04f3b1bee3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3c251f716d5014ccdb501b06ba58830c5c072be2fc688a7a77a66795161b3ab",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/575_agapanthus_group/medium/2742717111_04f3b1bee3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4253df00105d5ab0b45fc41fd98f25a1cdb1005e51f5ec84ba2be4174c0ee15e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/575_agapanthus_group/small/2742717111_04f3b1bee3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=317bc4f7c0e0dc9dfd6b3c4667aa7b6b35b99d617f124f22be9898e729ba1c0b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/575_agapanthus_group/thumbnail/2742717111_04f3b1bee3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8cec80923fd02be24149a2633d3b50914803f9d40e76f11a70dc1f272c53a72"
+      }
+    },
+    {
+      "id": 576,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus 'Headbourne Hybrids'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Headbourne Hybrids",
+      "variety": null,
+      "species_epithet": "'Headbourne",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/576_agapanthus_headbourne_hybrids/og/51684917243_f9d47c765e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfee0ec5ed2b281dd978733f11038d0dd2b662f53da6b7fe710ffcb19dfc6183",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/576_agapanthus_headbourne_hybrids/regular/51684917243_f9d47c765e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17193abff30fcdc81f2133f67d8780e2bd0559963e0ee2c40fbd96dc885c7882",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/576_agapanthus_headbourne_hybrids/medium/51684917243_f9d47c765e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0beb3622167153a03aa94f97a3e525fe05cb4a5a3a1446af43f419ea113d66d7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/576_agapanthus_headbourne_hybrids/small/51684917243_f9d47c765e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e631e968616f36dfec913dc5449968d5ff3ba176ac1ac2f5fbc5aa3f5749961f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/576_agapanthus_headbourne_hybrids/thumbnail/51684917243_f9d47c765e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=966b61fa970dadf54e645b3d385a82d220232bc65806a6bfc993869fbffd5551"
+      }
+    },
+    {
+      "id": 577,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus 'Kingston Blue'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kingston Blue",
+      "variety": null,
+      "species_epithet": "'Kingston",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/577_agapanthus_kingston_blue/og/37273129136_c039e92f7b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ef5f3c1129e06e805112fd01f2c942dbba27bf4b53f9ec5b4fed0dd44d97d98",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/577_agapanthus_kingston_blue/regular/37273129136_c039e92f7b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc8729594ac21ad0f62ce671030973166da28d92785f5a955651f4f1f41b2e10",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/577_agapanthus_kingston_blue/medium/37273129136_c039e92f7b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e4b7da7aea0539018ac3caac1a493a0e7eab827d97e13942e480cf14f9493e3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/577_agapanthus_kingston_blue/small/37273129136_c039e92f7b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7fb920c4e754a87aa6016e2bd83c3aabe1d202dca4a69be0d9935b5437fedec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/577_agapanthus_kingston_blue/thumbnail/37273129136_c039e92f7b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d62815dda60044986c21a7bff58fca7339e966336358b324792310b16e773585"
+      }
+    },
+    {
+      "id": 578,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus 'Rfdd' DOUBLE DIAMOND"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rfdd",
+      "variety": null,
+      "species_epithet": "'Rfdd'",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/578_agapanthus_rfdd_double_diamond/og/51685545730_a49c37d107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f2c2710948e2322437bfb10c949493f6431fde96c1672b6e812ad34c9126149",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/578_agapanthus_rfdd_double_diamond/regular/51685545730_a49c37d107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82a485a7aa1ff41afab30b5f49e07e80752ccd0b41367f3cd4c3b183010826f6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/578_agapanthus_rfdd_double_diamond/medium/51685545730_a49c37d107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c95cb154be23121dbf853b8b5bea418f1fbc3ebae0c7457824c5900d30aa97c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/578_agapanthus_rfdd_double_diamond/small/51685545730_a49c37d107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed1f92e3569b2be5e358deb8535a8c60cece1a8cadf37ae5a8d7d76ebc4358e7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/578_agapanthus_rfdd_double_diamond/thumbnail/51685545730_a49c37d107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3f96fd39f63ab15f1bd9b487a5451a45c551f2628c8f7da17a7f91f0e28df01"
+      }
+    },
+    {
+      "id": 579,
+      "common_name": "lily of the Nile",
+      "scientific_name": [
+        "Agapanthus 'Summer Skies'"
+      ],
+      "other_name": [],
+      "family": "Amaryllidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summer Skies",
+      "variety": null,
+      "species_epithet": "'Summer",
+      "genus": "Agapanthus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/579_agapanthus_summer_skies/og/agapanthus-jewelry-lilies-greenhouse-agapanthoideae-lily.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa53d1a167dedb1390d013d3f272805d5015bb2a5579aaa560bf584785cfd010",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/579_agapanthus_summer_skies/regular/agapanthus-jewelry-lilies-greenhouse-agapanthoideae-lily.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa39528c92ce28eaa3783cda2084bc4e352609826dec6aea6fa5fcec04fa159a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/579_agapanthus_summer_skies/medium/agapanthus-jewelry-lilies-greenhouse-agapanthoideae-lily.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2220cdf40e70f271739997d58df46467dbd77a6f9c3cea5f706fac2a2399b3fc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/579_agapanthus_summer_skies/small/agapanthus-jewelry-lilies-greenhouse-agapanthoideae-lily.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b95761fe52a0de4ffc0a2a962d65ffe29883cc512aa0a74a9e94150dcf9643c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/579_agapanthus_summer_skies/thumbnail/agapanthus-jewelry-lilies-greenhouse-agapanthoideae-lily.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2522a290785a909746d3d8e1fb8584733c2a875c078f754d5b326a963564092"
+      }
+    },
+    {
+      "id": 580,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Apricot Sunrise'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Apricot Sunrise",
+      "variety": null,
+      "species_epithet": "'Apricot",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/580_agastache_apricot_sunrise/og/Agastache_Arizona_Sandstone_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64ef3d7cb20a44bd547362ee478bff5770537b79d735df5da16a85c561f2159e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/580_agastache_apricot_sunrise/regular/Agastache_Arizona_Sandstone_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39d6d99c955200b96db7de2e8d890fff99f39ff6d3c765ee62332c90fd5343f0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/580_agastache_apricot_sunrise/medium/Agastache_Arizona_Sandstone_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a91dfbea7804b4209fadfbc9dd6e3e0f36edc0ce91a1ca5dd0669ef3e34eb22",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/580_agastache_apricot_sunrise/small/Agastache_Arizona_Sandstone_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1abc2de2167428cc3849dda9bcc6c4c22982bd54158f8f88f8a82ee5435db9b7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/580_agastache_apricot_sunrise/thumbnail/Agastache_Arizona_Sandstone_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecf49c22ce537832b5a18ed3c54aadff9818f756d976ef01469c113a76183409"
+      }
+    },
+    {
+      "id": 581,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Ava'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ava",
+      "variety": null,
+      "species_epithet": "'Ava'",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/581_agastache_ava/og/lemonade-plant-violet-close-up-bokeh-purple-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cff718782e1e0b73b7eec1a661cc05c33d4ca7c04e34cb92ab8fae97365fb139",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/581_agastache_ava/regular/lemonade-plant-violet-close-up-bokeh-purple-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fde6d43ba18c47b3aae873d0cb0a735147915804503712de5ac7e7f105d8c64",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/581_agastache_ava/medium/lemonade-plant-violet-close-up-bokeh-purple-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44385ef3a1dd4ff4b50fb036dbaea5175dc3e612c8acb4b2184923ddf4126bbd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/581_agastache_ava/small/lemonade-plant-violet-close-up-bokeh-purple-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=34a5fd58ffb2ff222b1648d3365f8081ad44de07ff11eaa1be96b404f38bb943",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/581_agastache_ava/thumbnail/lemonade-plant-violet-close-up-bokeh-purple-flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eaebde97fe931ab07946ae53c9a9db1b374c6d6ee75834fa73e5d86357536be6"
+      }
+    },
+    {
+      "id": 582,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Black Adder'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Black Adder",
+      "variety": null,
+      "species_epithet": "'Black",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/582_agastache_black_adder/og/20222503530_c6fa0ff0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=183c0dfd3535f44fcf634708855730f3eb6355770ee53d7c93245f58b0b6c96a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/582_agastache_black_adder/regular/20222503530_c6fa0ff0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45184bd8428fef739d525f98f2700e8564eec1e9e618446ca4a81fb7b0e729a3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/582_agastache_black_adder/medium/20222503530_c6fa0ff0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56165c07355ce5895b40468e62afee967ee3814541bb699b878ca3d35885a68f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/582_agastache_black_adder/small/20222503530_c6fa0ff0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a6cf0a08eb75fc3221a53b77373a67a800483dbf6e944dd50ae9ec8798957ec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/582_agastache_black_adder/thumbnail/20222503530_c6fa0ff0f0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecde2d4f630e9325ed931a4c8124410973961825f320307a481c96863629a387"
+      }
+    },
+    {
+      "id": 583,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Blue Boa'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Boa",
+      "variety": null,
+      "species_epithet": "'Blue",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/583_agastache_blue_boa/og/28152423034_117ba83daa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79089ef28149290712eed7db68b077032f9da240bec4bf7865440efd7e956a91",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/583_agastache_blue_boa/regular/28152423034_117ba83daa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c2316f1a59589a069b00396aa2f9efd824e727aa48027b8d9c6f2538cc51eb5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/583_agastache_blue_boa/medium/28152423034_117ba83daa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3dd665f317dc4b5cdbb767fac0c43c9b61e8521b60a9e5f4298a1bda4c799f3d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/583_agastache_blue_boa/small/28152423034_117ba83daa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ceafd20d7b76f4ba7af2dbd7dc96bebd7f56fa65fa1a141289e28434fc89186",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/583_agastache_blue_boa/thumbnail/28152423034_117ba83daa_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cb372b2facc8cdae7308ecc8b61ec544cdb0940da06c128838c03c7cfc8d5a6"
+      }
+    },
+    {
+      "id": 584,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Blue Fortune'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Fortune",
+      "variety": null,
+      "species_epithet": "'Blue",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/584_agastache_blue_fortune/og/30399338908_18d1fb2068_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=151f0853be97abad5a3b5a95fec527e9113af4b9c60a257e5579b98da1863239",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/584_agastache_blue_fortune/regular/30399338908_18d1fb2068_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61ebb63cf0d832bc22ee5623970ae9f8433da9ab15d862216edcb4d25985f4af",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/584_agastache_blue_fortune/medium/30399338908_18d1fb2068_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=853a2b67e482e0abf15bd272b4c3221d68fb4dbad0c769a66a92276df668651d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/584_agastache_blue_fortune/small/30399338908_18d1fb2068_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eca3b0b0509c4d239055746227bedd962a4243c63be0aadbb0d74601baa8ceab",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/584_agastache_blue_fortune/thumbnail/30399338908_18d1fb2068_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75d04eecd6d8187d9592f42962c9fd6ddd8669e51328fb3cd408c400b4e36641"
+      }
+    },
+    {
+      "id": 585,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Bolero'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bolero",
+      "variety": null,
+      "species_epithet": "'Bolero'",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/585_agastache_bolero/og/Agastache_barberi_Tutti_Frutti_6zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2c7ab4b140069f03683bea8f328f4570dfc0329091664a360e7644f1faf5345",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/585_agastache_bolero/regular/Agastache_barberi_Tutti_Frutti_6zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a582fec763ec0f7ccc5589ab6373b2ec8ec57ab16ce640964d6692dca354b94",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/585_agastache_bolero/medium/Agastache_barberi_Tutti_Frutti_6zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fdf10b1ae439dd57ec38bb3b59e8c27ffeac2f7021610e106839d60eb8404a1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/585_agastache_bolero/small/Agastache_barberi_Tutti_Frutti_6zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e0cd3a64e2d4a213a7b01302cd7c5aedb15c9c90280a0ac057a04029c1c2ec4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/585_agastache_bolero/thumbnail/Agastache_barberi_Tutti_Frutti_6zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ed57e2b83a3bfd5d396d22c4c9b27854bba6d4dae0f3c3427a0de558c834851"
+      }
+    },
+    {
+      "id": 586,
+      "common_name": "hummingbird's mint",
+      "scientific_name": [
+        "Agastache cana"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cana",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/586_agastache_cana/og/11015031016_3ae0e8b4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4265acadb7c947dfc163292a8d29ac00859d8516590e397d61a44c6662ac4b4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/586_agastache_cana/regular/11015031016_3ae0e8b4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e262d962560f410d55f5a0269355e90e242d6c1f7cd2b8c4383df82baaad288",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/586_agastache_cana/medium/11015031016_3ae0e8b4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=449f82f3dd4cd2dfa7089a7f5ee2fd6ca1b36548dd6e2e47f4b1aa4c59a85f82",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/586_agastache_cana/small/11015031016_3ae0e8b4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=034387cec09bb8344c3a44049698a95685cb46a7fa0598bfd8fe2cb4140f88c2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/586_agastache_cana/thumbnail/11015031016_3ae0e8b4a6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d2f662af3b047e39727c171aa802f7e0c3a5fa8378d054d289135cabc6d4f74"
+      }
+    },
+    {
+      "id": 587,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache cana 'Sinning' SONORAN SUNSET"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sinning",
+      "variety": null,
+      "species_epithet": "cana",
+      "genus": "Agastache",
+      "default_image": null
+    },
+    {
+      "id": 588,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Firebird'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Firebird",
+      "variety": null,
+      "species_epithet": "'Firebird'",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/588_agastache_firebird/og/Agastache_aurantiaca_281049894473329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0509e6f0088d09dbe9c36714e68ea2e33b4675481d674f4e376f950f294afcc9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/588_agastache_firebird/regular/Agastache_aurantiaca_281049894473329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c80046366ce704b3e38ea6822c58bb04a665564fd5ffbd619c24555e4c20b478",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/588_agastache_firebird/medium/Agastache_aurantiaca_281049894473329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88e766e456048c8f6232f8758493a28e56a327234dc10e2d908d9c4b106e4f0c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/588_agastache_firebird/small/Agastache_aurantiaca_281049894473329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=900f78344a23453e0b9c5b85132c48c5e9c5cdc47f0fa789401f99183c0bfc88",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/588_agastache_firebird/thumbnail/Agastache_aurantiaca_281049894473329.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d023d606d25be3204c5c8b0291fdf85081155bebda3b9f1c09024b306ab5fb7"
+      }
+    },
+    {
+      "id": 589,
+      "common_name": "anise hyssop",
+      "scientific_name": [
+        "Agastache foeniculum"
+      ],
+      "other_name": [
+        "giant hyssop",
+        "Giant Hyssop",
+        "Fragrant Giant Hyssop",
+        "Blue Giant Hyssop"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "foeniculum",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/589_agastache_foeniculum/og/9497142760_cc4468f21d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b9854b6d61d67bfff90b2eeb012599ac3ca99411b616264fa15049664a9969c4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/589_agastache_foeniculum/regular/9497142760_cc4468f21d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9183e1b7532aa5db813b9da54cae409329d08564165a4b48574318572db04dba",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/589_agastache_foeniculum/medium/9497142760_cc4468f21d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c2f5e86868192f063a8df095c64803e1355a821bd66994d95704c6a391d6f171",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/589_agastache_foeniculum/small/9497142760_cc4468f21d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b944782e01b82c66d786b79df8518ae522aaa2f20fe5c1a1100f7ca7d188793b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/589_agastache_foeniculum/thumbnail/9497142760_cc4468f21d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2968eb8cc136e2ad0c666e4ae702712d5df276ddbbc137084add08df83282f4"
+      }
+    },
+    {
+      "id": 590,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Garden Leader Blue'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Garden Leader Blue",
+      "variety": null,
+      "species_epithet": "'Garden",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/590_agastache_garden_leader_blue/og/44192793362_a437852187_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4941afcdde31e65f6414b86091377ee0f5e6020dfcc91988f822e5de01aedb53",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/590_agastache_garden_leader_blue/regular/44192793362_a437852187_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a00429becf7a4ea517ebb787982949a45b3a3f9139bda004c9facb7bda8a76c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/590_agastache_garden_leader_blue/medium/44192793362_a437852187_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ba25dce468d9ff621b0a30c5581122bd01bb1567d632028bdbc56c5c23579b2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/590_agastache_garden_leader_blue/small/44192793362_a437852187_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=016a3669f2d8ec88a3725a9d9eb228501fad94a7ee2cbdfc7ae518c59efab4e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/590_agastache_garden_leader_blue/thumbnail/44192793362_a437852187_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e21bac2b1075a636ee80769e83d42669fc43759e69634014050617b1c7cd636"
+      }
+    },
+    {
+      "id": 591,
+      "common_name": "dwarf hybrid hyssop",
+      "scientific_name": [
+        "Agastache KUDOS RED"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "KUDOS",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/591_agastache_kudos_red/og/1365px-Agastache_27Kudos_Mandarin27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0abfab4443849f40903434f63094bee365d5118e5c194c4d90610d25cf8271d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/591_agastache_kudos_red/regular/1365px-Agastache_27Kudos_Mandarin27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7089862a46ffe9a3fe6e798b1025cf3624c6486f2ecedad7bf9cd82f8e32b211",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/591_agastache_kudos_red/medium/1365px-Agastache_27Kudos_Mandarin27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65deb397f0eda731ebfc9603841b64f4b4b809ebf14b39c32802e4fa44c2f3f8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/591_agastache_kudos_red/small/1365px-Agastache_27Kudos_Mandarin27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11f8764f9002aa0c5821561627c30b30926b9289424f86da1c6175403f9b8bb6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/591_agastache_kudos_red/thumbnail/1365px-Agastache_27Kudos_Mandarin27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adb1b6e660ff40198504180a47644e8848e80a44d8154b234eacc9280de4df4d"
+      }
+    },
+    {
+      "id": 592,
+      "common_name": "yellow giant hyssop",
+      "scientific_name": [
+        "Agastache nepetoides"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nepetoides",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/592_agastache_nepetoides/og/Agastache_nepetoides_-_Catnip_giant_hyssop.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4aaa95a8412daeff096a4256315360161321ca5b294d6b4180cb951c39512d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/592_agastache_nepetoides/regular/Agastache_nepetoides_-_Catnip_giant_hyssop.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08d19a3d0f80562a4af0c529636cabcb3e648fa7c9b48bed57118c5322ff84a7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/592_agastache_nepetoides/medium/Agastache_nepetoides_-_Catnip_giant_hyssop.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=830b309451d39ba0534ca096c4f24cddd3b712524679a6327b2eb40ab732ffb8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/592_agastache_nepetoides/small/Agastache_nepetoides_-_Catnip_giant_hyssop.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d043396fa1c9ee78e1d84c9d057d29f9ff3b202faa9b59487493faf5bdc0fb6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/592_agastache_nepetoides/thumbnail/Agastache_nepetoides_-_Catnip_giant_hyssop.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0af310790c2229beb8cee158d5493c88b2d565eb4b5e4b24e3ab5434197d3d00"
+      }
+    },
+    {
+      "id": 593,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Pink Pop'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Pop",
+      "variety": null,
+      "species_epithet": "'Pink",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/593_agastache_pink_pop/og/2560788063_19e3db9e4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a229f1fe30ec9718136f367e1701aff949bf0570281b2777c545833b33df956d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/593_agastache_pink_pop/regular/2560788063_19e3db9e4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed60fbe2a1d19418364499fe5b9bccf400c62e00fe1335b7866c1bda68d91f20",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/593_agastache_pink_pop/medium/2560788063_19e3db9e4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=126881c639a0b1e1786a285642c2aefdd67c6844a5444b44cc4d1f94bd1dcd5e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/593_agastache_pink_pop/small/2560788063_19e3db9e4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b0579dfe0e288c7b4db17351da3169f6e9955578a4f54e80706a1edbab8b249",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/593_agastache_pink_pop/thumbnail/2560788063_19e3db9e4b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bccb72b99ecdd28d8a42c781f199141e05361c3ed9c71f1dc95c48f3b8cb915d"
+      }
+    },
+    {
+      "id": 594,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Purple Haze'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Haze",
+      "variety": null,
+      "species_epithet": "'Purple",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/594_agastache_purple_haze/og/52439843123_04567ac0cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=242669cfad07a0be0f3e9035375eff6dba1edbefdda2da0ea2a0df2f5397b2bd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/594_agastache_purple_haze/regular/52439843123_04567ac0cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6ef5f6a97d33b83f2a0a0f02a05c2bb3ee6f41045a8801833d884a35da3c08a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/594_agastache_purple_haze/medium/52439843123_04567ac0cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=caca1a8e24f18a0aa2e8fec99987df321bee0b95bb2fe4bf7beaaf6dd93f2c92",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/594_agastache_purple_haze/small/52439843123_04567ac0cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a8a238bea2c2e018ab78ec44575a0327bd296990f6eb0b6dcc3b48732e79179",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/594_agastache_purple_haze/thumbnail/52439843123_04567ac0cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84f0292a6fa1933fdd7088d81d43cdbeece9bcf7dcb2e3a4cf4f555a1d5f8813"
+      }
+    },
+    {
+      "id": 595,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Raspberry Summer'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Raspberry Summer",
+      "variety": null,
+      "species_epithet": "'Raspberry",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/595_agastache_raspberry_summer/og/Hyssop_-_Raspberry_Summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1c607e8c8deae797c9f99ba46ce97c7a24e79186349334179691669b46835cc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/595_agastache_raspberry_summer/regular/Hyssop_-_Raspberry_Summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=441fed5453927d62fab5478dd3a0decdcb7e6a864ac121d8eb9a224b1ded61c1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/595_agastache_raspberry_summer/medium/Hyssop_-_Raspberry_Summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d7b59cc30fd73c9b278e7a38c4048a1fefe142594cd8b85d8b5542173ed5eb7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/595_agastache_raspberry_summer/small/Hyssop_-_Raspberry_Summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27515b23cc88c1ce01bbfa36a4b782e49db20b105fa75e7c6c3c93a202bcaf3d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/595_agastache_raspberry_summer/thumbnail/Hyssop_-_Raspberry_Summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a198b4437d5a203d5f020201c5366463671a86ff044975212e65c54a50d5a6c"
+      }
+    },
+    {
+      "id": 596,
+      "common_name": "purple giant hyssop",
+      "scientific_name": [
+        "Agastache rugosa 'Golden Jubilee'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Golden Jubilee",
+      "variety": null,
+      "species_epithet": "rugosa",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/596_agastache_rugosa_golden_jubilee/og/Agastache_rugosa_Golden_Jubilee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d50e1f26ab4381db2a5290afd62b5a7e067875cc588c5f8520f1756936a751c6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/596_agastache_rugosa_golden_jubilee/regular/Agastache_rugosa_Golden_Jubilee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=14fd2b735671cde1b2543f2d5248712b6b30088046a1226428a1ae5ef8c3adaa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/596_agastache_rugosa_golden_jubilee/medium/Agastache_rugosa_Golden_Jubilee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=51e16be0b7584e003d209ef9e7c43b62b5f6899b16ddafb10bf2ceb8b9d61883",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/596_agastache_rugosa_golden_jubilee/small/Agastache_rugosa_Golden_Jubilee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d85b4eb068ff587941e02d5cf3d904fdef0ba9fca80983551aa2be213fd7e0e7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/596_agastache_rugosa_golden_jubilee/thumbnail/Agastache_rugosa_Golden_Jubilee_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3961847a8ec8d6c0a6d821e1b12c5952eefce2284ed916306c278f8dc30d5bf"
+      }
+    },
+    {
+      "id": 597,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache rugosa 'Honey Bee Blue'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Honey Bee Blue",
+      "variety": null,
+      "species_epithet": "rugosa",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/597_agastache_rugosa_honey_bee_blue/og/51318682563_98b71628e7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00eaa81317fee931530efc3dd61e6df607d733ddd99cf21d646b7e5e237959ee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/597_agastache_rugosa_honey_bee_blue/regular/51318682563_98b71628e7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55feabe4f632910ec1f4f2d317fceed55ddeea0b6f5ef1891de695172845bd95",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/597_agastache_rugosa_honey_bee_blue/medium/51318682563_98b71628e7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=26b7b119abb157d32a6b55264757ec91253951fb66eab415dc129e819ff9391b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/597_agastache_rugosa_honey_bee_blue/small/51318682563_98b71628e7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cafe9bf31d6ea6d8c9e8eead41d374e81c6c1359fdb7f5d71d8250621f2bc5a7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/597_agastache_rugosa_honey_bee_blue/thumbnail/51318682563_98b71628e7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ac0adf78d674eea0e0c349d513fa22d4b16594554dd83194c13d50cf7f19b67"
+      }
+    },
+    {
+      "id": 598,
+      "common_name": "threadleaf giant hyssop",
+      "scientific_name": [
+        "Agastache rupestris"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rupestris",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/598_agastache_rupestris/og/3da7f780caf2716e45e285679faadd78cb13a902.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a4cd121aa1ba954e8b9df5236f007d58046713c52d7ad2104fbcfd0b8753c2e9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/598_agastache_rupestris/regular/3da7f780caf2716e45e285679faadd78cb13a902.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13440634714c8416ccf74c9e70e409989989a9567d681faba9a6b678142aaba1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/598_agastache_rupestris/medium/3da7f780caf2716e45e285679faadd78cb13a902.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3148b5be6bb6fea2c0bb7e1250342bf804b035aadd7fabb0a1de5aa614948b51",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/598_agastache_rupestris/small/3da7f780caf2716e45e285679faadd78cb13a902.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3afe72e2aeb822baf24e3d4ae9d7467da37611e5641daa1e5e505888b669881e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/598_agastache_rupestris/thumbnail/3da7f780caf2716e45e285679faadd78cb13a902.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=747d45cc56f5880139f6a394b6b122c31206ddf1967ebc930c2484e59e76cf9b"
+      }
+    },
+    {
+      "id": 599,
+      "common_name": "threadleaf giant hyssop",
+      "scientific_name": [
+        "Agastache rupestris 'Apache Sunset'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Apache Sunset",
+      "variety": null,
+      "species_epithet": "rupestris",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/599_agastache_rupestris_apache_sunset/og/400px-Agastache_27Kudos_Mandarin27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bc09c662181db8bcedeae1e67dd9f2ca10f04bdcf2f071839cae27f745f0826",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/599_agastache_rupestris_apache_sunset/regular/400px-Agastache_27Kudos_Mandarin27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=665de4c44d3c1d08bdbc81b508f137a60dffbca0f7e8b976a4d73debea8af2e1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/599_agastache_rupestris_apache_sunset/medium/400px-Agastache_27Kudos_Mandarin27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22209f52716d5d0b15e8ff515983a2c3bd1b357af51929656a90ee51888ee2fa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/599_agastache_rupestris_apache_sunset/small/400px-Agastache_27Kudos_Mandarin27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7093178900a03bb37dc775d25312d6bfff7197bc45694643336d6e9b1caf1694",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/599_agastache_rupestris_apache_sunset/thumbnail/400px-Agastache_27Kudos_Mandarin27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6348a59ec1912a3fb204cdeaec048bf9cdefe0f8a683933c2c2e21e23020625"
+      }
+    },
+    {
+      "id": 600,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Summer Breeze'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summer Breeze",
+      "variety": null,
+      "species_epithet": "'Summer",
+      "genus": "Agastache",
+      "default_image": null
+    }
+  ],
+  "to": 600,
+  "per_page": 30,
+  "current_page": 20,
+  "from": 571,
+  "last_page": 337,
+  "total": 10102
+}

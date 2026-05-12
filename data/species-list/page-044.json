@@ -1,0 +1,795 @@
+{
+  "data": [
+    {
+      "id": 1291,
+      "common_name": "Japanese white birch",
+      "scientific_name": [
+        "Betula platyphylla 'Fargo' DAKOTA PINNACLE"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fargo",
+      "variety": null,
+      "species_epithet": "platyphylla",
+      "genus": "Betula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1291_betula_platyphylla_fargo_dakota_pinnacle/og/51331524326_dd8a397b17_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53a5c788dc190e507c7d82884f0ecfab360c79b36ece117e551ae22cbb5c1d90",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1291_betula_platyphylla_fargo_dakota_pinnacle/regular/51331524326_dd8a397b17_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c51dce261abd675212a657defd9a429461941241392d8fd78835605436f4599",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1291_betula_platyphylla_fargo_dakota_pinnacle/medium/51331524326_dd8a397b17_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73a8240c2ca5193135582c9588582b80f5b5ae0addea1f0f2872da90fb0218fc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1291_betula_platyphylla_fargo_dakota_pinnacle/small/51331524326_dd8a397b17_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aae14d142eefd5a022b6785462fc7741fa16b2fb97d05dbebc570021e392a933",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1291_betula_platyphylla_fargo_dakota_pinnacle/thumbnail/51331524326_dd8a397b17_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a8324c48c9b987e37a959ebcb57a8703cd855085ad9984cc3c74e39754d767d"
+      }
+    },
+    {
+      "id": 1292,
+      "common_name": "birch",
+      "scientific_name": [
+        "Betula 'Royal Frost'"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Royal Frost",
+      "variety": null,
+      "species_epithet": "'Royal",
+      "genus": "Betula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1292_betula_royal_frost/og/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6fea513bdac96be13c62b2afb0c77dcf277eabf54bc3e4c5728a328443099291",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1292_betula_royal_frost/regular/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74873d772590297e59bf332cf73f6eafd66b8d2112c4a2fb546e3f8698993f68",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1292_betula_royal_frost/medium/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f393da248a6d6a9123ca14efdf6c3f8d0ccafb804e1f482c3c9bb24bda0f2462",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1292_betula_royal_frost/small/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c7fa8e4accb045719ebc63c0be504145bcd8a37e8a237839388ecf2e8df2720",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1292_betula_royal_frost/thumbnail/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffaba08363a96c3ab2384fd0952b5427b43c3bac42d2a5f8f6d266c33049c658"
+      }
+    },
+    {
+      "id": 1293,
+      "common_name": "Himalayan birch",
+      "scientific_name": [
+        "Betula utilis var. jacquemontii"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. jacquemontii",
+      "species_epithet": "utilis",
+      "genus": "Betula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1293_betula_utilis_var_jacquemontii/og/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b980a8f5908111c3f1776d7ab1c28086d22e64f687bc898f898488c2ae08001d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1293_betula_utilis_var_jacquemontii/regular/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fae37dbac2b1f1e55fdabb3f29c7acb4c22f6c6642e5deaa2399c00f3e343c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1293_betula_utilis_var_jacquemontii/medium/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7a51fa659f72fbc935497919409dc216441158818eb2c5973ec70982812efd7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1293_betula_utilis_var_jacquemontii/small/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cedc2cecedf86f968e8b114de64a25407da9830d58c0ae38aaba98ab9ce80b4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1293_betula_utilis_var_jacquemontii/thumbnail/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bffc551714401c6d10be4f69d43228a4f8a421f3d1204d852933887b4ff69aad"
+      }
+    },
+    {
+      "id": 1294,
+      "common_name": "Arizona beggarstick",
+      "scientific_name": [
+        "Bidens aurea"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "aurea",
+      "genus": "Bidens",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1294_bidens_aurea/og/51602760037_8e24af0c9d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e63fda655c5cfe08b3fd2e0acff554fe7f496987e85b2c30dd15da2808a1bd51",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1294_bidens_aurea/regular/51602760037_8e24af0c9d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb759917aac24c5af2e3d76307154f27536732b3ac979c4ee20e4f3f5dd96834",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1294_bidens_aurea/medium/51602760037_8e24af0c9d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7af584c1303343bf35322e20a6a1300b4d3a0b099b98420fb9293f104cec23d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1294_bidens_aurea/small/51602760037_8e24af0c9d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=285a4a0ae07800a5c8a859785fa975b9b1a088cbd3554186aeaec5d0cf973c15",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1294_bidens_aurea/thumbnail/51602760037_8e24af0c9d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0331f47777404568f8406a81b16ef8ef3965d73e72f0bffdb196818229a9e595"
+      }
+    },
+    {
+      "id": 1295,
+      "common_name": "cross vine",
+      "scientific_name": [
+        "Bignonia capreolata 'Atrosanguinea'"
+      ],
+      "other_name": [],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Atrosanguinea",
+      "variety": null,
+      "species_epithet": "capreolata",
+      "genus": "Bignonia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1295_bignonia_capreolata_atrosanguinea/og/Bignonia_capreolata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d5cb5bd56ca075fcbd7fa3f9f90ce60c8667274b35699a63a1cb199e184990e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1295_bignonia_capreolata_atrosanguinea/regular/Bignonia_capreolata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93a11fe93b46f2822b1acc710435381fe650238218ba1ac5c2b01ee3b66b0baa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1295_bignonia_capreolata_atrosanguinea/medium/Bignonia_capreolata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b514f5a3055c379f9ae41d23a00284a30a8bb943211f7b4953a8d0f0e6bbe223",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1295_bignonia_capreolata_atrosanguinea/small/Bignonia_capreolata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=080a15bb94d17480b9aa1ccf0d2fea2fd35121833de90450640cecfc6f89e361",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1295_bignonia_capreolata_atrosanguinea/thumbnail/Bignonia_capreolata.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d93d4671711cc9fa91bf7d9623046a85c5f3da51b39ff7c5e27cb5683ba9b261"
+      }
+    },
+    {
+      "id": 1296,
+      "common_name": "Bismarck palm",
+      "scientific_name": [
+        "Bismarckia nobilis"
+      ],
+      "other_name": [],
+      "family": "Arecaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nobilis",
+      "genus": "Bismarckia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1296_bismarckia_nobilis/og/25025773182_e4c2abce86_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=075fbb104357f3c64c763b682a85eda220620361e17045062c98f7fe36369bb8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1296_bismarckia_nobilis/regular/25025773182_e4c2abce86_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37ecf1970c46d0a231ff05e9ce738ca30db4b6481b38cb7fa1116f671b2fb1a9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1296_bismarckia_nobilis/medium/25025773182_e4c2abce86_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=082a569b4bf4e9d71d6d15e001b64ab143ebe07fa736394b9159737fcd6b4a92",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1296_bismarckia_nobilis/small/25025773182_e4c2abce86_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcbd506795d42ee6b018e7d6d3bb1784db1ccbdb3f56c84d24cd64f81020622d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1296_bismarckia_nobilis/thumbnail/25025773182_e4c2abce86_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ba29b68177309969c9e860a42bb93f0e560ae26e02f36a34ba863d61f20c5bb"
+      }
+    },
+    {
+      "id": 1297,
+      "common_name": "meadow bistort",
+      "scientific_name": [
+        "Bistorta officinalis"
+      ],
+      "other_name": [],
+      "family": "Polygonaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Bistorta",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1297_bistorta_officinalis/og/14275743484_796a6b64cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7cee47dedc0c34b8572cc8689f72039b8ca9db70b514c9e7df30c654465b1600",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1297_bistorta_officinalis/regular/14275743484_796a6b64cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ccc3fa1f760636868a825426d4434b71b1ac4c24f0a9ce103047665ed287dae",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1297_bistorta_officinalis/medium/14275743484_796a6b64cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5eea466ff658f022e28511028ae2a3d72f38d494f993cc3b1db78c553e91a6fa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1297_bistorta_officinalis/small/14275743484_796a6b64cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=645ebe35df3f4f599cf587bbf6ec66b3f26903a5187d9699c3b777a91e5f4345",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1297_bistorta_officinalis/thumbnail/14275743484_796a6b64cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20a22efb982b2455f42c3c91bf552c1c13073cd50e5e867e6afca19058614b38"
+      }
+    },
+    {
+      "id": 1298,
+      "common_name": "deer fern",
+      "scientific_name": [
+        "Blechnum spicant"
+      ],
+      "other_name": [],
+      "family": "Blechnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "spicant",
+      "genus": "Blechnum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1298_blechnum_spicant/og/19037882166_f4147f7171_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8054935864e88f45435bef60af9df3ac6b531587905c618ec153b2c08d829b81",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1298_blechnum_spicant/regular/19037882166_f4147f7171_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b326088d709d4a61c21e2d70565974a52ba8d8e776b0afdd2e480d6227c2be43",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1298_blechnum_spicant/medium/19037882166_f4147f7171_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ff7965f5fc6c2b3c3adeedbf78a5561452e56601b9bc73a34f53531e0d82b96",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1298_blechnum_spicant/small/19037882166_f4147f7171_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b672b7873f50db045d71abf1b64935c40cd789073081f8c5a75731a41f34b446",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1298_blechnum_spicant/thumbnail/19037882166_f4147f7171_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd5807fd50c81509b3aeb7fc13d2fbce5db7d8e2017b64d7ede39bf7a90b6644"
+      }
+    },
+    {
+      "id": 1299,
+      "common_name": "Chinese ground orchid",
+      "scientific_name": [
+        "Bletilla striata"
+      ],
+      "other_name": [
+        "Chinese ground orchid"
+      ],
+      "family": "Orchidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "striata",
+      "genus": "Bletilla",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1299_bletilla_striata/og/46779845065_57a4c9f61d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bd6a9f64293603476b4b216aef0bbdcbe2b1e85a50121ccfe013abb6b67b4fdd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1299_bletilla_striata/regular/46779845065_57a4c9f61d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=58ced69f6b3cad9fc8e3b6069fd1d0ba9f5929bf6234ceafc8e23c0198d65ce7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1299_bletilla_striata/medium/46779845065_57a4c9f61d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de88461c95045dfcb352716eeb4354c54ce49fa8a2993f9c8f0a62cbe2cb5826",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1299_bletilla_striata/small/46779845065_57a4c9f61d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a9c301b8b902d6d380e901abe898641bae0de99095c3a563ab18635ce092e59",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1299_bletilla_striata/thumbnail/46779845065_57a4c9f61d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=602d9d7258a77ca866cd90223336c060769db062642989b2cd56d289deb15a2f"
+      }
+    },
+    {
+      "id": 1300,
+      "common_name": "Chinese ground orchid",
+      "scientific_name": [
+        "Bletilla striata 'Albostriata'"
+      ],
+      "other_name": [],
+      "family": "Orchidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Albostriata",
+      "variety": null,
+      "species_epithet": "striata",
+      "genus": "Bletilla",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1300_bletilla_striata_albostriata/og/1536px-Bletilla_striata_27Chinese_ground_orchid27_28Orchidaceae29_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6429b6488ef6b6a326f7e55583af7cb7dba2d315afde7140badf7b36b524cd43",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1300_bletilla_striata_albostriata/regular/1536px-Bletilla_striata_27Chinese_ground_orchid27_28Orchidaceae29_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f2d7f4cfde0de40ba6f09f280e78e64a48ecfeabeb4bd957ad1249edf53f350",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1300_bletilla_striata_albostriata/medium/1536px-Bletilla_striata_27Chinese_ground_orchid27_28Orchidaceae29_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a19bb62012611ba3bcc2945577c26a22f0828ef6297a2b361f5237c41cf00a3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1300_bletilla_striata_albostriata/small/1536px-Bletilla_striata_27Chinese_ground_orchid27_28Orchidaceae29_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8087cd57392b93b4e58a7dc19bc01c76043bfc024ce03647391882f7f76d426",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1300_bletilla_striata_albostriata/thumbnail/1536px-Bletilla_striata_27Chinese_ground_orchid27_28Orchidaceae29_flower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11232cfa1722a868b9c42493a22cf11c122ec2ba13ef545b2a50e5c6e1aa5032"
+      }
+    },
+    {
+      "id": 1301,
+      "common_name": "Chinese ground orchid",
+      "scientific_name": [
+        "Bletilla striata f. gebina"
+      ],
+      "other_name": [],
+      "family": "Orchidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "striata",
+      "genus": "Bletilla",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1301_bletilla_striata_f_gebina/og/50068016736_541acf3459_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c60b623d261f91a63fe86ca44980434779665970be442b69557644bb3e65f603",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1301_bletilla_striata_f_gebina/regular/50068016736_541acf3459_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3edc030364ddf73bfae136de1c1552eafdf7312d77a94d92a7edacfed9ef49f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1301_bletilla_striata_f_gebina/medium/50068016736_541acf3459_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc9ca2034f3f521fac52fbe6f1d78e7c4dff590186503dfd1d599825251178c5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1301_bletilla_striata_f_gebina/small/50068016736_541acf3459_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b2f8fc56e061dc0134de1e9d3d7b93b92feac32028691f11f355f05df1c65a6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1301_bletilla_striata_f_gebina/thumbnail/50068016736_541acf3459_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02e3764f82b8f4283bf1131675b80100b11be7baa7c23f28ad530f7f6035306d"
+      }
+    },
+    {
+      "id": 1302,
+      "common_name": "akee",
+      "scientific_name": [
+        "Blighia sapida"
+      ],
+      "other_name": [],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sapida",
+      "genus": "Blighia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1302_blighia_sapida/og/Blighia_sapida_in_Colombia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b7e8647573140710f91c2af2b0341a227cf11ffbabc186829818db30d09a01f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1302_blighia_sapida/regular/Blighia_sapida_in_Colombia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0443ae66ed15a8c3b07d5c46ee88356086418078bff9484c68944bc451b0fdf7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1302_blighia_sapida/medium/Blighia_sapida_in_Colombia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc513e7e86a375cbbb1297fcf1c8e357ee72dd04ade7a62563c8da988313fc3a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1302_blighia_sapida/small/Blighia_sapida_in_Colombia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=652cdd858850223453ffd440ffaa2303e2b562f03ed7a56b25c0c468eb830a41",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1302_blighia_sapida/thumbnail/Blighia_sapida_in_Colombia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b6fb8fd1b16f27e50d340101671e652e6fc834c94fc74d165aa2d2ea7490cc3"
+      }
+    },
+    {
+      "id": 1303,
+      "common_name": "false aster",
+      "scientific_name": [
+        "Boltonia asteroides"
+      ],
+      "other_name": [
+        "Snowbank aster",
+        "White Doll's Daisy"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "asteroides",
+      "genus": "Boltonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1303_boltonia_asteroides/og/36561669334_923d643fe2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5270fcdeda54447254c7975041ec53f259985d1e330121fdc1a6d8d7acde179d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1303_boltonia_asteroides/regular/36561669334_923d643fe2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=762a2144e71f2a1c08ffe9b4af019a98433f363d47b920db8f0011304ab1edcb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1303_boltonia_asteroides/medium/36561669334_923d643fe2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54ce942454791db5cbab2221280fd48ac158ef4bbc8517de5abe0fd11d163759",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1303_boltonia_asteroides/small/36561669334_923d643fe2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42288903962d091fdd39507621b953e43c51738147de41c948f8b91a7855edff",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1303_boltonia_asteroides/thumbnail/36561669334_923d643fe2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e4cef8649851080f7ada33d6a57608af9b949006ff19a121a36f8f4e12d8ad1"
+      }
+    },
+    {
+      "id": 1304,
+      "common_name": "false aster",
+      "scientific_name": [
+        "Boltonia asteroides 'Pink Beauty'"
+      ],
+      "other_name": [
+        "Snowbank aster",
+        "White Doll's Daisy"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Beauty",
+      "variety": null,
+      "species_epithet": "asteroides",
+      "genus": "Boltonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1304_boltonia_asteroides_pink_beauty/og/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=85ba347dbf6d58637d6a55ec7c64cbcdb98a3239402ca97361547ea06286f9b5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1304_boltonia_asteroides_pink_beauty/regular/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d177180e3028b820dcc866959dc7a035d258211816e52b9ca664f56dcaa973cf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1304_boltonia_asteroides_pink_beauty/medium/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c982abe616eaf190e2c18b2cdb23656daee8cfaeaae6277c74b04f0c73f028d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1304_boltonia_asteroides_pink_beauty/small/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=409c69c2420f7509410ed32989c8aa3f87b1b39998ad646fa151c023042a5bc9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1304_boltonia_asteroides_pink_beauty/thumbnail/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae5289f587831da4873ec38b2c75d4c01bb2349b902e89af03def48aca52dc8d"
+      }
+    },
+    {
+      "id": 1305,
+      "common_name": "false chamomile",
+      "scientific_name": [
+        "Boltonia asteroides var. latisquama"
+      ],
+      "other_name": [
+        "Snowbank aster",
+        "White Doll's Daisy"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. latisquama",
+      "species_epithet": "asteroides",
+      "genus": "Boltonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1305_boltonia_asteroides_var_latisquama/og/19783967908_b7f81b2f69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=da53b23f513d9045d7d9100b823aadd87c9e36ff7bf1c6db8e0fda8444c8b50e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1305_boltonia_asteroides_var_latisquama/regular/19783967908_b7f81b2f69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52082c686091ea8a9576f52e68e5f61e315edac7019c8aca78498f1e565859cc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1305_boltonia_asteroides_var_latisquama/medium/19783967908_b7f81b2f69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c4f3baea5f80a654dbe68d1ca85806060546ce3750be8a8b41f23d473b18306",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1305_boltonia_asteroides_var_latisquama/small/19783967908_b7f81b2f69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e37e58b584e040f4e5f60463dd8a8995cd8da9448374a2f2891e691796db18f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1305_boltonia_asteroides_var_latisquama/thumbnail/19783967908_b7f81b2f69_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8434c28b5be7faa075a555985609a9c0788071da812ba96da8a7f4fcbf83ae72"
+      }
+    },
+    {
+      "id": 1306,
+      "common_name": "false aster",
+      "scientific_name": [
+        "Boltonia asteroides var. latisquama 'Snowbank'"
+      ],
+      "other_name": [
+        "Snowbank aster",
+        "White Doll's Daisy"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Snowbank",
+      "variety": "var. latisquama ",
+      "species_epithet": "asteroides",
+      "genus": "Boltonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1306_boltonia_asteroides_var_latisquama_snowbank/og/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f4b03221f28d148c07f319be60b2f4831b2748c8f24e7a04667d42087138d8a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1306_boltonia_asteroides_var_latisquama_snowbank/regular/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48f0ff4b5f0dc749efdcf5d41f0b2118a7263ae15a2910533d921c3d445c8a22",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1306_boltonia_asteroides_var_latisquama_snowbank/medium/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9859f6b5328c928b4bce9bb56aeed66088902521598ee7eb1c56efa87458b7e3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1306_boltonia_asteroides_var_latisquama_snowbank/small/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a40e2a1d5f6b04d9375a3284176a8b62d0b56fa91a377ec99954cd8cd4b7e894",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1306_boltonia_asteroides_var_latisquama_snowbank/thumbnail/52583401176_4dab1f4031_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f886912f387aff831fa02be17b6c9954c2229a2b3fb67a73f1f82fed769e8524"
+      }
+    },
+    {
+      "id": 1307,
+      "common_name": "red silk cottontree",
+      "scientific_name": [
+        "Bombax ceiba"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ceiba",
+      "genus": "Bombax",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1307_bombax_ceiba/og/51043004606_f71bc2cde4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b42ac8b2745471324fbfcc45cb9674c837776364e97232fe37625d5d9627dbdd"
+      }
+    },
+    {
+      "id": 1308,
+      "common_name": "borage",
+      "scientific_name": [
+        "Borago officinalis"
+      ],
+      "other_name": [],
+      "family": "Boraginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "officinalis",
+      "genus": "Borago",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1308_borago_officinalis/og/51426550443_6ec1f1869d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a9e1a782a83caa222fb1148b56678769dad570612180ae68fff0cfcd09796a1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1308_borago_officinalis/regular/51426550443_6ec1f1869d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4e7b62a768caa10751bbd7f7b1664ef368a0bb043dd4ccb49b4f5f41e4311b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1308_borago_officinalis/medium/51426550443_6ec1f1869d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1aa82737f2bb6fea1b6ba99ed53e7760c0452f3a00620d3995699a0bf02490d0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1308_borago_officinalis/small/51426550443_6ec1f1869d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29993f1c28699e5639bc8f46322cd7ecfe4003462df9481a0685d204d017b258",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1308_borago_officinalis/thumbnail/51426550443_6ec1f1869d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ca6d1d778c803873cae40a8e0663a1f6727defebbf4b920a90ccc618c77973f"
+      }
+    },
+    {
+      "id": 1309,
+      "common_name": "sideoats grass",
+      "scientific_name": [
+        "Bouteloua curtipendula"
+      ],
+      "other_name": [
+        "Side Oats Grama"
+      ],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "curtipendula",
+      "genus": "Bouteloua",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1309_bouteloua_curtipendula/og/20481812753_c93285f109_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb3d918e862046b3922b7485db7718a0ed6d4f4313b90703eb1b661e5ad21ea3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1309_bouteloua_curtipendula/regular/20481812753_c93285f109_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f753531f76d40256d1691e5c4b54508b634d797380a815164deef4c1f0e0dc0f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1309_bouteloua_curtipendula/medium/20481812753_c93285f109_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eba9cece46f3ca1adaef31c26281739110721273a35a55b34eed934a04904a12",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1309_bouteloua_curtipendula/small/20481812753_c93285f109_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3adb9b275f5dec0aa84038cdbff9aba78b531668989c6eb4e3911d41e5e2bf3d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1309_bouteloua_curtipendula/thumbnail/20481812753_c93285f109_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f8d440bdf264c2b29bdbab58225b025c11591ffc0538312ea29b5c578a8b347d"
+      }
+    },
+    {
+      "id": 1310,
+      "common_name": "blue grama",
+      "scientific_name": [
+        "Bouteloua gracilis"
+      ],
+      "other_name": [
+        "Blue Grama"
+      ],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gracilis",
+      "genus": "Bouteloua",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1310_bouteloua_gracilis/og/36425390021_7acde0c75b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d90b0ea56c9ce667e202809f2d7a1e99ef748eea114c6ac7fd31d54314d5f194",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1310_bouteloua_gracilis/regular/36425390021_7acde0c75b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdcf3716e954da672e7db925fc13470c1487394e8b6ae293ee897eeb0339e03c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1310_bouteloua_gracilis/medium/36425390021_7acde0c75b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2338523ce41e0829d72a59535d9e376c6e2cbb38d41a46ce6645d9069790002",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1310_bouteloua_gracilis/small/36425390021_7acde0c75b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1805d41da9242e9fdd8d3bbb3b4fa3f73546d88dd9bf69f9ae314aa97a46de74",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1310_bouteloua_gracilis/thumbnail/36425390021_7acde0c75b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01fe5d94638f25d541e545a78215e3a29f589811f9abf6683f713b52e73deb6c"
+      }
+    },
+    {
+      "id": 1311,
+      "common_name": "blue grama",
+      "scientific_name": [
+        "Bouteloua gracilis 'Blonde Ambition'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blonde Ambition",
+      "variety": null,
+      "species_epithet": "gracilis",
+      "genus": "Bouteloua",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1311_bouteloua_gracilis_blonde_ambition/og/Bouteloua_gracilis_27Blonde_Ambition27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41d3e3606d01e3e9a97a94c758f24f63d6949684468fd9828feb05db7ce609af",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1311_bouteloua_gracilis_blonde_ambition/regular/Bouteloua_gracilis_27Blonde_Ambition27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cabc3228f6441640d3de2f207a7124e3783bf40e5911d88ca54864e1c4cd7b64",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1311_bouteloua_gracilis_blonde_ambition/medium/Bouteloua_gracilis_27Blonde_Ambition27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02de2a61b9e969daaaba8479168b628fb1df8498a53d9931965c8de5bc4cc806",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1311_bouteloua_gracilis_blonde_ambition/small/Bouteloua_gracilis_27Blonde_Ambition27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b2edc0d5f3ebcc697a43bd634389dc7d3d6cda57ebb9e47ee6e74a08a72c7cb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1311_bouteloua_gracilis_blonde_ambition/thumbnail/Bouteloua_gracilis_27Blonde_Ambition27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1bfc75b881af63bf2d7e7aa3b966e6902271651fac4155b86766e24c649639b"
+      }
+    },
+    {
+      "id": 1312,
+      "common_name": "blue grama",
+      "scientific_name": [
+        "Bouteloua gracilis 'Hachita'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hachita",
+      "variety": null,
+      "species_epithet": "gracilis",
+      "genus": "Bouteloua",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1312_bouteloua_gracilis_hachita/og/52322871030_b671173a7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9886bf40eebc60977ceb3a87478fb18c044880c1b0b8f9b2ef7e8b713af01e6a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1312_bouteloua_gracilis_hachita/regular/52322871030_b671173a7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18942f56f791cdbf53a31f6ea1602c0606f591b6b9059d6f3fc32008d44bfc80",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1312_bouteloua_gracilis_hachita/medium/52322871030_b671173a7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47b46c4d53b3d03d8e3a7c31499fd072fbb7a9033a81805d75ff76663ed2cf8c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1312_bouteloua_gracilis_hachita/small/52322871030_b671173a7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c93ac95c0a5ec6811777308dce7242d04fe0828757a0b623ed76ea0f6dbc22b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1312_bouteloua_gracilis_hachita/thumbnail/52322871030_b671173a7a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40483df715145c517dd71993db12c2e7f1d3a1fc31ad518f5555e9cb310deda6"
+      }
+    },
+    {
+      "id": 1313,
+      "common_name": "Swan River daisy",
+      "scientific_name": [
+        "Brachyscome (group)"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Brachyscome",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1313_brachyscome_group/og/e6004de10c22250b916cb1fd448fbdc562c3f1cd.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b80c94c30f3069b097a1894e9d5419a4fe1d7c9a2f10bb738d131e8108946e4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1313_brachyscome_group/regular/e6004de10c22250b916cb1fd448fbdc562c3f1cd.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fe2da0fdeaba25722c8f00899eb3fa72d50bd4ffe8402bbac07144752a3e205",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1313_brachyscome_group/medium/e6004de10c22250b916cb1fd448fbdc562c3f1cd.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03f1c452e1b36ae29fbb5739e85d9e2f36457d48c44af69d8dbb34dfbcca62c6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1313_brachyscome_group/small/e6004de10c22250b916cb1fd448fbdc562c3f1cd.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=789ac57b20bce856fac9baad3ac4da4d8fbc50c417c01c07ce0db136ec09afa7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1313_brachyscome_group/thumbnail/e6004de10c22250b916cb1fd448fbdc562c3f1cd.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c8c4583617fb5b758dfee1378d94f60c5f442537d96a16147d6f81964d29680"
+      }
+    },
+    {
+      "id": 1314,
+      "common_name": "Swan River daisy",
+      "scientific_name": [
+        "Brachyscome iberidifolia"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "iberidifolia",
+      "genus": "Brachyscome",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1314_brachyscome_iberidifolia/og/2560px-Brachyscome_iberidifolia_after_rain.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afc78fb39f694b662bd70574f7ef9d234623ea06d5dd7793d9ca47a1c7f12525",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1314_brachyscome_iberidifolia/regular/2560px-Brachyscome_iberidifolia_after_rain.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbed851ec1fce0e41f67185b1125dd68eaccf1b22af03bba4497d7746c655be6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1314_brachyscome_iberidifolia/medium/2560px-Brachyscome_iberidifolia_after_rain.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=45b701240e68bd2d39936f30d494129a7465faf096514e5d635e150aa8052f0c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1314_brachyscome_iberidifolia/small/2560px-Brachyscome_iberidifolia_after_rain.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7b6f0f8012fc4b07c40b8d65b7aa93266dbfa748ca5ec27ca98e60b1e825f64",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1314_brachyscome_iberidifolia/thumbnail/2560px-Brachyscome_iberidifolia_after_rain.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47233f09b9dca7e8dbe210ad794bc6f54f437d8eca8cb9b0db26f6f931abbc5e"
+      }
+    },
+    {
+      "id": 1315,
+      "common_name": "Chinese mustard",
+      "scientific_name": [
+        "Brassica juncea"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "juncea",
+      "genus": "Brassica",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1315_brassica_juncea/og/48139869301_b604032873_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87d0d1a40b7ea266c23401ed5dfaf12a843a90cdc47849fa0440a276a7aa3896",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1315_brassica_juncea/regular/48139869301_b604032873_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ee60edc0ca0463effc790cdc9f8616e0a580992e48bd274f6c22e351acb5575",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1315_brassica_juncea/medium/48139869301_b604032873_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afd2a17323de56c53e0db5e7f5fac24e0777a9a10d6790862d72b98619ca6e2c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1315_brassica_juncea/small/48139869301_b604032873_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8141c6048a43c0bdd71b5554e0d7209942f85f90419cd1ab318c0dfd2e5d8a4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1315_brassica_juncea/thumbnail/48139869301_b604032873_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=440c44343ef3152d11847640f2c7ced15aee27db7ceeb60bdfe0c7225ee19c7a"
+      }
+    },
+    {
+      "id": 1316,
+      "common_name": "mustard greens",
+      "scientific_name": [
+        "Brassica juncea 'Japanese Giant Red'"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Japanese Giant Red",
+      "variety": null,
+      "species_epithet": "juncea",
+      "genus": "Brassica",
+      "default_image": null
+    },
+    {
+      "id": 1317,
+      "common_name": "rutabaga",
+      "scientific_name": [
+        "Brassica napus (Napobrassica Group)"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "napus",
+      "genus": "Brassica",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1317_brassica_napus_napobrassica_group/og/51997317516_789eafcc91_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e4aca7ed4db2350b2696c51f025ac397af0ac7e909b402c1643c8b38afc851a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1317_brassica_napus_napobrassica_group/regular/51997317516_789eafcc91_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fe7d730d75212c9e9f0f1422278f749b347778bbf43c82f0498c9bd5d196fdf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1317_brassica_napus_napobrassica_group/medium/51997317516_789eafcc91_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ee8387467238b40398cc25e1574829d84b14cc14388bafe228908b12c7e9c86",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1317_brassica_napus_napobrassica_group/small/51997317516_789eafcc91_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7cba8b215cfcc74f1e4fa039ed490cd925c71af10aea765dc1793deaa76d622",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1317_brassica_napus_napobrassica_group/thumbnail/51997317516_789eafcc91_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59150179cf9022971645c05b29813c71b238173b23ca5ff8226d4ca715b087c3"
+      }
+    },
+    {
+      "id": 1318,
+      "common_name": "rapeseed",
+      "scientific_name": [
+        "Brassica napus (Oleifera Group)"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "napus",
+      "genus": "Brassica",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1318_brassica_napus_oleifera_group/og/52176476596_b973b8482f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78bb3953c718587df8a88aeaafcb3bf6aa0c165f245054aef277f84869de5fb1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1318_brassica_napus_oleifera_group/regular/52176476596_b973b8482f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d57ac6eb1eb2a70f814af4dad1fa17de47187bc374b3e87d63c78887af2fcb1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1318_brassica_napus_oleifera_group/medium/52176476596_b973b8482f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c626fbae906d34e4d22db7002efb0e23bf536d54dd88d9ec4284d0c8d1ee835",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1318_brassica_napus_oleifera_group/small/52176476596_b973b8482f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8d097d393929ea76e8c2e7e29a5f719c9b9f67b258c5e93e129d97f6e233dfe",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1318_brassica_napus_oleifera_group/thumbnail/52176476596_b973b8482f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd496de4fe4b7dd3d5effdd1a5cec003c9934a4c20e7e6fccecba7a30c87ec40"
+      }
+    },
+    {
+      "id": 1319,
+      "common_name": "Siberian kale",
+      "scientific_name": [
+        "Brassica napus (Pabularia Group)"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "napus",
+      "genus": "Brassica",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1319_brassica_napus_pabularia_group/og/1365px-Brassica_napus_plant2C_koolzaad_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09389a21cee57cc6e01104251e892ee8cdd2216fc048d79ffe36aef2a76bb4f6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1319_brassica_napus_pabularia_group/regular/1365px-Brassica_napus_plant2C_koolzaad_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25747c32ac3eed3ea1490351a40f8c776b302ccaaa927dbdde7f180cdc725920",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1319_brassica_napus_pabularia_group/medium/1365px-Brassica_napus_plant2C_koolzaad_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa99e466d44a8787a6ea6fb4961b8c0c28f862b3df3a32a50932dc6a5c4c70aa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1319_brassica_napus_pabularia_group/small/1365px-Brassica_napus_plant2C_koolzaad_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5dbc193bca33a13152ed06920b292e589e1729a24dadbcb7d64c7c7129e4455a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1319_brassica_napus_pabularia_group/thumbnail/1365px-Brassica_napus_plant2C_koolzaad_28129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fc5ce76699d31b1381de0193a0fea82e4a21159a45f373ab87f4abfd8b1aaf1"
+      }
+    },
+    {
+      "id": 1320,
+      "common_name": "kale",
+      "scientific_name": [
+        "Brassica oleracea (Acephala Group) 'Redbor'"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Redbor",
+      "variety": null,
+      "species_epithet": "oleracea",
+      "genus": "Brassica",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1320_brassica_oleracea_acephala_group_redbor/og/kohl-kale-red-green-cabbage-redbor.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a295498e216835f8c93ab9119d9177a2d4bc2579b5a799f8759e4aeded1edb0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1320_brassica_oleracea_acephala_group_redbor/regular/kohl-kale-red-green-cabbage-redbor.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17e0c7053356aaca32fe8ef85cf1ce117f0278049185fa96361e5d6c4272e79f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1320_brassica_oleracea_acephala_group_redbor/medium/kohl-kale-red-green-cabbage-redbor.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1fee82a23401328c14734c331b912d514d374cd55ba343c37ce24c11d8532d4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1320_brassica_oleracea_acephala_group_redbor/small/kohl-kale-red-green-cabbage-redbor.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=820f6f33ad050565e1e50f171331d7d5b4571bcd3fc8d703519a3be3a1f85969",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/1320_brassica_oleracea_acephala_group_redbor/thumbnail/kohl-kale-red-green-cabbage-redbor.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4eb87c290aa3d4cbeb2ee4c60e9dd1c576cca621da51147251900e9edfb589c"
+      }
+    }
+  ],
+  "to": 1320,
+  "per_page": 30,
+  "current_page": 44,
+  "from": 1291,
+  "last_page": 337,
+  "total": 10102
+}

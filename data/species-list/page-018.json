@@ -1,0 +1,790 @@
+{
+  "data": [
+    {
+      "id": 511,
+      "common_name": "monkshood",
+      "scientific_name": [
+        "Aconitum 'Spark's Variety'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Spark",
+      "variety": null,
+      "species_epithet": "'Spark's",
+      "genus": "Aconitum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/511_aconitum_sparks_variety/og/3764812235_21736901e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ccf8922720cd3da9892b9f68a10b9717e6fb0aea178eb9bbae48153e3bdacfb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/511_aconitum_sparks_variety/regular/3764812235_21736901e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61f03d2856e11744b1a168a32fd056ad8c9386e6984bfc1fb2371a573300ed06",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/511_aconitum_sparks_variety/medium/3764812235_21736901e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f00df79d733b2f84adac41264436e0bcef40025dd005277dbf8b88d0e086eea0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/511_aconitum_sparks_variety/small/3764812235_21736901e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=596f0b7217eb381c358094c68aa55fafb255278723da532f0c56da67fcbc1394",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/511_aconitum_sparks_variety/thumbnail/3764812235_21736901e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b7e8b83e9c8ea891059ad97ccd0e11e9543b2ac4d52b1a734d8d18f8624d256"
+      }
+    },
+    {
+      "id": 512,
+      "common_name": "monkshood",
+      "scientific_name": [
+        "Aconitum volubile"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "volubile",
+      "genus": "Aconitum",
+      "default_image": {
+        "license": 9,
+        "license_name": "Public Domain Dedication (CC0)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/512_aconitum_volubile/og/52502643860_0a8b2422fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2a4b9fb8034c8254111c92d9f2207bc5e18ebbfcf29d29a44686c7be54e87f6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/512_aconitum_volubile/regular/52502643860_0a8b2422fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7bf64d75a69b358ea2f61590c9a56303f007ae52552b18c088f6f314203d9d6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/512_aconitum_volubile/medium/52502643860_0a8b2422fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f50e9b9f74e8be2dd22b24c7d968df9f9fbae4ce5b74b5cb285c13600863904c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/512_aconitum_volubile/small/52502643860_0a8b2422fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3cedc1c22620f021e05c3c407b933dd1bff8f98eb64aae854f2a8f2bee288c0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/512_aconitum_volubile/thumbnail/52502643860_0a8b2422fb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f386be93f867f1583f25ef78f37c9a8e4cc1eb16f86f0e1d4ac701b21d29952d"
+      }
+    },
+    {
+      "id": 513,
+      "common_name": "sweet flag",
+      "scientific_name": [
+        "Acorus calamus"
+      ],
+      "other_name": [
+        "Single Vein Sweet Flag"
+      ],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "calamus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/513_acorus_calamus/og/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab5451c582c1a6ac5ce162ea87fdc86a012a91b2bc6a310ee6bf5046f195d8b8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/513_acorus_calamus/regular/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27566d92ff22d1b0c5962ad85f9a9f6c3a2e0ed072e55c5cb272bc10235756b8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/513_acorus_calamus/medium/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20ccdd688335306fd474bf1ace80cea425e92ced45dada784d360d760788dd02",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/513_acorus_calamus/small/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=49c2cc797fbe33591c20019901d28182ddd25f4e7fa9098ac8bdb066e505b2b9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/513_acorus_calamus/thumbnail/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10667ce9815a74c2f84b97f10d038b03ca67b4584fb13b61123ec1df54deaab0"
+      }
+    },
+    {
+      "id": 514,
+      "common_name": "sweet flag",
+      "scientific_name": [
+        "Acorus calamus 'Variegatus'"
+      ],
+      "other_name": [],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegatus",
+      "variety": null,
+      "species_epithet": "calamus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/514_acorus_calamus_variegatus/og/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a80025808082ecb871c4e11319080d3a7bb75dc9808eb3cb09014a9fe57d6985",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/514_acorus_calamus_variegatus/regular/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=436e92b7368a95296a85fdfbd5ffdd235275f85c2b6551cd1ed1b5f1a738763c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/514_acorus_calamus_variegatus/medium/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4350eb52342802bf1ea44577f95d41c4c8c35941ba867b4e909329c841c0f4c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/514_acorus_calamus_variegatus/small/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4642b5cd0838a231ec9e381832da085283b56c7b904415bec6de51feed07b8c5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/514_acorus_calamus_variegatus/thumbnail/5023687658_c7e24a88ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88d99c4cd26b47e60e006d9cb9b510d92fb86baac34a654483e5f48b87a839c6"
+      }
+    },
+    {
+      "id": 515,
+      "common_name": "grassy-leaved sweet flag",
+      "scientific_name": [
+        "Acorus gramineus"
+      ],
+      "other_name": [],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gramineus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/515_acorus_gramineus/og/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1cb1608ce8386219bfc8b1d438733a079ec5ff3df1400f6324161fe5f5349e46",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/515_acorus_gramineus/regular/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a2c391f210a100f62553dd02cfd3c3215205aca614e35f18f3b987ba0441529",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/515_acorus_gramineus/medium/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb527528036247551fd6bf6f3e18716e39237268dfe9129b0ec646a898dc492f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/515_acorus_gramineus/small/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47771a882f95ff9feadc16c498504aff994f8cf89a85a0bcdbeadcb860c47042",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/515_acorus_gramineus/thumbnail/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b073ae5b3af72b89ebfb2bcbb96d86a9c70be39ce35d85c685bd483a7a1fe25"
+      }
+    },
+    {
+      "id": 516,
+      "common_name": "grassy-leaved sweet flag",
+      "scientific_name": [
+        "Acorus gramineus 'Minimus Aureus'"
+      ],
+      "other_name": [],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Minimus Aureus",
+      "variety": null,
+      "species_epithet": "gramineus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/516_acorus_gramineus_minimus_aureus/og/13938856244_ed0b08dc04_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=98b8c2721d60c66583d2f657c404adc6c9a5d4f28c33ca95ea0d9595723a9e52",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/516_acorus_gramineus_minimus_aureus/regular/13938856244_ed0b08dc04_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecc3ddede0adc9a602450878911a0972c4e3fa12e5cabc1844e4ef44a877a988",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/516_acorus_gramineus_minimus_aureus/medium/13938856244_ed0b08dc04_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a40ce7d1564689d9a0b72a06e620ec7532ff31bd77a20f21b355e9b19c30e75",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/516_acorus_gramineus_minimus_aureus/small/13938856244_ed0b08dc04_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3ac3191d0c993fce737f417b0ca0d9496b113d188527c04439af5766ad17cb3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/516_acorus_gramineus_minimus_aureus/thumbnail/13938856244_ed0b08dc04_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=356fe02c109ac5efa002bcc209ef46c1f3c73302c91f1502ae346639e3e926d4"
+      }
+    },
+    {
+      "id": 517,
+      "common_name": "grassy-leaved sweet flag",
+      "scientific_name": [
+        "Acorus gramineus 'Oborozuki'"
+      ],
+      "other_name": [],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Oborozuki",
+      "variety": null,
+      "species_epithet": "gramineus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/517_acorus_gramineus_oborozuki/og/Acorus_gramineus_Oborozuki_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1081fb33c5a668b037fc70d4b4908201f25d8b51dc1a91f9a684d4411a10387e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/517_acorus_gramineus_oborozuki/regular/Acorus_gramineus_Oborozuki_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3654960a7d9cc2cf149c60689cca1e2bfe4db75d254c31da0c0c20005ee3bf7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/517_acorus_gramineus_oborozuki/medium/Acorus_gramineus_Oborozuki_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fea7ed0a7604ecc60978c915ff158c9dfbdde11956ff998b4f7b647c505b6aef",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/517_acorus_gramineus_oborozuki/small/Acorus_gramineus_Oborozuki_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=daf28981b6c764c959c5193b947b2156de4e0e447eea93382e2d8f5c68eaf614",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/517_acorus_gramineus_oborozuki/thumbnail/Acorus_gramineus_Oborozuki_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce6767dde0fd996fddd9e9ecedade52cac68c5217b5890009356b598ec623997"
+      }
+    },
+    {
+      "id": 518,
+      "common_name": "grassy-leaved sweet flag",
+      "scientific_name": [
+        "Acorus gramineus 'Ogon'"
+      ],
+      "other_name": [],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ogon",
+      "variety": null,
+      "species_epithet": "gramineus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/518_acorus_gramineus_ogon/og/19541613170_d0dbdeee66_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=161de7fb6280cf1fc35f5602052517512c18c73343ce5b68171c855e8ad659d5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/518_acorus_gramineus_ogon/regular/19541613170_d0dbdeee66_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3ba6924cb75885075f92f52c7ee63ca7943d07cfc24f46811f4ae9dd1117135",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/518_acorus_gramineus_ogon/medium/19541613170_d0dbdeee66_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=225d9a8b9569052816bbf31ef6ff261f31dd68fa4e7367dfbbe4a68faec94114",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/518_acorus_gramineus_ogon/small/19541613170_d0dbdeee66_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5d9ea14ce2858fbe9a9125964e44c7fc1b62b292f5fb897de28d64b4c67e839",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/518_acorus_gramineus_ogon/thumbnail/19541613170_d0dbdeee66_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc07055eec578adbf2cddf00fded00afac4673c5c0d407da4b3a278fa1a0eaba"
+      }
+    },
+    {
+      "id": 519,
+      "common_name": "grassy-leaved sweet flag",
+      "scientific_name": [
+        "Acorus gramineus 'Pusillus Minimus Aureus'"
+      ],
+      "other_name": [],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pusillus Minimus Aureus",
+      "variety": null,
+      "species_epithet": "gramineus",
+      "genus": "Acorus",
+      "default_image": null
+    },
+    {
+      "id": 520,
+      "common_name": "grassy-leaved sweet flag",
+      "scientific_name": [
+        "Acorus gramineus 'Variegatus'"
+      ],
+      "other_name": [
+        "variegated Japanese flag"
+      ],
+      "family": "Acoraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegatus",
+      "variety": null,
+      "species_epithet": "gramineus",
+      "genus": "Acorus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/520_acorus_gramineus_variegatus/og/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a3f91cd61ac6a463f2234ddcca914b8345427dd1c051bc5a6c16474fa3c3830",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/520_acorus_gramineus_variegatus/regular/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=947221be64cf5d9b23cea299384ce4b00d2379fd21e9065809491b641d966383",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/520_acorus_gramineus_variegatus/medium/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f2ae78609d9a9340fb7f1a821e67d212f2182b24da5a811561a7acaeb7abd95",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/520_acorus_gramineus_variegatus/small/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=340a865d964b762d89363b09ec73ee35234fb7caf55c67502ebb34b1c2a954e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/520_acorus_gramineus_variegatus/thumbnail/43357997720_ae5f9d1fe6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=818950f1ef1421765a8864e7c8db995ae1a68d1e16af922ae382e4d5c75bce0f"
+      }
+    },
+    {
+      "id": 521,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea 'Chocoholic'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chocoholic",
+      "variety": null,
+      "species_epithet": "'Chocoholic'",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/521_actaea_chocoholic/og/6190356394_73a2ed90f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa71f19b2579b63b375df4764ec8e6739f0660aaaee00f914edc6242ad2b39da",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/521_actaea_chocoholic/regular/6190356394_73a2ed90f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb7beeef7eb2dfe9696953c26340e2e5b620c488996c08420d78487dc37565c8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/521_actaea_chocoholic/medium/6190356394_73a2ed90f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3657a7c8c3ba4ca768215ed6faa34976c5ed2bcb0bbddd601dac180786b4ec66",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/521_actaea_chocoholic/small/6190356394_73a2ed90f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c4c31819689abd97728dd570df49b5b782a5edf763d49c08df1fa2441903bb42",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/521_actaea_chocoholic/thumbnail/6190356394_73a2ed90f9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8ed8d09e95f0342ed027b85c42cb6cf5c6c215a9f6531255b9ac77bca7e2d84"
+      }
+    },
+    {
+      "id": 522,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea dahurica"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "dahurica",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/522_actaea_dahurica/og/52172229098_b25b21206d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=803a95e8dbd621e1d08f99670ffc1609f63526d770dfcf29f45d86d9172e22a2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/522_actaea_dahurica/regular/52172229098_b25b21206d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca554b12b832318e3b489cd03366d28c2039d2719baf74dbbe19eb5b467a8fab",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/522_actaea_dahurica/medium/52172229098_b25b21206d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a52d0d48bebc0814c075ff4aacbd483a36ae2ad5506dbb7e4b9ad0fa98779db",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/522_actaea_dahurica/small/52172229098_b25b21206d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37e046e9b5c9c2ab1a61fa37d1627c9198e544f80fb10cc4b89790e0084b47a1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/522_actaea_dahurica/thumbnail/52172229098_b25b21206d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09ea487f2dad0ef6d100fe122997feb988d5177992f6f8d4bc3fa3d40f9217f9"
+      }
+    },
+    {
+      "id": 523,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea matsumurae 'White Pearl'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "White Pearl",
+      "variety": null,
+      "species_epithet": "matsumurae",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/523_actaea_matsumurae_white_pearl/og/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bea92d1f6cc2442715fa460f22bc815032864d0e9341a2af948fe275e30b92ca",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/523_actaea_matsumurae_white_pearl/regular/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f230a5d1b5ed48ce9fc66cc7af56fbcde9ac24a051ec40eca295501dedf7318",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/523_actaea_matsumurae_white_pearl/medium/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a388c4c152b3b4727713932f36595ed0590e9a8cdefdb8ad5f78976d830b2364",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/523_actaea_matsumurae_white_pearl/small/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=984be7b5732d1d814d46459e31d5042e8ca9959f02580f0e32d18310b4e02793",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/523_actaea_matsumurae_white_pearl/thumbnail/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3009bb7529f07be69fe3958e75b1f69cca8f999a72210f60ebfa2f81fc9a4ff7"
+      }
+    },
+    {
+      "id": 524,
+      "common_name": "white baneberry",
+      "scientific_name": [
+        "Actaea pachypoda"
+      ],
+      "other_name": [
+        "doll's eyes",
+        "White Baneberry",
+        "Doll's Eyes",
+        "White Cohosh"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pachypoda",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/524_actaea_pachypoda/og/25484939465_d30c5fac03_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12ebe76b566b8a95991d7abb9c63737fc38204b69d7ba3b477885812eff64a8b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/524_actaea_pachypoda/regular/25484939465_d30c5fac03_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=139148976a05fdfe88a0be513316d42f2047302a52d0d5b98ce06a6e5af50b93",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/524_actaea_pachypoda/medium/25484939465_d30c5fac03_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=443a77fd8064d625bb1bb2c1108a9f15e88aa748c41cd64e6e46c144ad8a6583",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/524_actaea_pachypoda/small/25484939465_d30c5fac03_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e6253242ca4d1a952304d6030242d636bac40f1dc79ad21dd38c9ccdae3f64dd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/524_actaea_pachypoda/thumbnail/25484939465_d30c5fac03_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e6199e99c33ac4e3e09a013c8cf9283ed2c061094a13ae07391860f133f7330"
+      }
+    },
+    {
+      "id": 525,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea 'Pink Spire'"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Spire",
+      "variety": null,
+      "species_epithet": "'Pink",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/525_actaea_pink_spire/og/2000px-Actaea_Brunette_cohosh_September_2014_U.K.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fd4da5dc8d64968db450520875cf2fc786835bdbd49cd2a805a33a28f4347e2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/525_actaea_pink_spire/regular/2000px-Actaea_Brunette_cohosh_September_2014_U.K.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d349e1717c4cf911ce1ba0c1dad4bcc2e48b3e1136a06f9e229812155a0b7434",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/525_actaea_pink_spire/medium/2000px-Actaea_Brunette_cohosh_September_2014_U.K.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=201cf444170c89973c186686dd8a5e2654b720b408d8a8b2069239fb1b994f25",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/525_actaea_pink_spire/small/2000px-Actaea_Brunette_cohosh_September_2014_U.K.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3422b474733b814b05d43f3d1e5047f45d2a37f3c2cc27dabc434b18e356394c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/525_actaea_pink_spire/thumbnail/2000px-Actaea_Brunette_cohosh_September_2014_U.K.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f87918ec7c3a861b7c10bb754314a1922eb3a9a1d9d5a66bf69cbdbd32a1d99"
+      }
+    },
+    {
+      "id": 526,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea podocarpa"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "podocarpa",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/526_actaea_podocarpa/og/Aruncus_dioicus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=383e974825ad895b146dbc78695fe559f9b7262912369dd666e97b21d2d60463",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/526_actaea_podocarpa/regular/Aruncus_dioicus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ecd0b4460c2d8c649661fe626cb8532034f10caad1486ed6db5c16592abd819",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/526_actaea_podocarpa/medium/Aruncus_dioicus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a0e9ffebeffe3712bdb06ba37d7b0459b0b79d416a19e8a0828bdc904f87fd3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/526_actaea_podocarpa/small/Aruncus_dioicus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=744797ce9909fc0bbe0c218b252529063347e4ca5e2aaa2bb45cc0e42dee3598",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/526_actaea_podocarpa/thumbnail/Aruncus_dioicus_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a60f9fec3dfbfeca80467a50d8858afd807014e237280691d8c196765e105a3"
+      }
+    },
+    {
+      "id": 527,
+      "common_name": "black cohosh",
+      "scientific_name": [
+        "Actaea racemosa"
+      ],
+      "other_name": [
+        "Bugbane",
+        "Black Snakeroot",
+        "Fairy Candles",
+        "Black Bugbane",
+        "Black Snakeroot",
+        "Fairy Candles",
+        "Black Bugbane"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "racemosa",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/527_actaea_racemosa/og/28204469216_e9680ed0a4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8408885fedd31ed173b318f9a59e066d932b424e06574a1c1e1cc195107f01bb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/527_actaea_racemosa/regular/28204469216_e9680ed0a4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cefcff1d4e711babd6e4cc2f8d44160997ab566c579bc35d698d63df4254e3f7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/527_actaea_racemosa/medium/28204469216_e9680ed0a4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=65be1a83ab2c47910ae938afc416ae3f6e72c5f107e87f7d6c0af0342608b113",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/527_actaea_racemosa/small/28204469216_e9680ed0a4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b2224e4d13067cc5d2f949e4204ffecfaa3f0a58094ca5325a2f7e3561b3ea6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/527_actaea_racemosa/thumbnail/28204469216_e9680ed0a4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6bed55d21080716fd4127d05d34644e2c14a7de93e2a6c44639d0ed05dd499ae"
+      }
+    },
+    {
+      "id": 528,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea simplex"
+      ],
+      "other_name": [],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "simplex",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/528_actaea_simplex/og/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01b261bd33fab01299ab0200001975c56bf2c664fb894cbe5de929d279acca98",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/528_actaea_simplex/regular/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7db1bb2b88444ac45acda5ff98534354fa0e3fb62816cfbdf87a3c1e3b0b568",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/528_actaea_simplex/medium/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b35b41b755d06b76352e4ea388fd6c1924f447e6963c3986d80d05f7ed00a748",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/528_actaea_simplex/small/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f6268ef367fd489d524bf573d5a31ef6418a89458ef368bec093197f6ec69d3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/528_actaea_simplex/thumbnail/51618506667_d2af922035_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54843f7dcb7ced11fbf6c3cbbd92b17d0c3fee3ccb7e4a72b0df77c77bd2a33c"
+      }
+    },
+    {
+      "id": 529,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea simplex (Atropurpurea Group)"
+      ],
+      "other_name": [
+        "cimicifuga"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "simplex",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/529_actaea_simplex_atropurpurea_group/og/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b1568dd401c5199b7d13224caf4eb7a31c1fdbb36114f1f849220817a49fba2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/529_actaea_simplex_atropurpurea_group/regular/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=081abff21d374fb27da1e0ff77c872b492457310bb8cb5e0f7dae52731b57d1a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/529_actaea_simplex_atropurpurea_group/medium/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=439e2b9b0655c018339e55d2a161195224422920d6556c70b3bfe6ed2d456f9c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/529_actaea_simplex_atropurpurea_group/small/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f348a3eca37fdc0cfe6bee6437c341853c9e0374ce92f61be191b50e639662a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/529_actaea_simplex_atropurpurea_group/thumbnail/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6675d4aa55e48d65fc3937a89870081001f397ab6ca9850ce453398534156443"
+      }
+    },
+    {
+      "id": 530,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea simplex (Atropurpurea Group) 'Black Negligee'"
+      ],
+      "other_name": [
+        "cimicifuga"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Black Negligee",
+      "variety": null,
+      "species_epithet": "simplex",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/530_actaea_simplex_atropurpurea_group_black_negligee/og/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0ba6b97bc9c3b437e9293af5c4bf937e72e005133295830ea585f16313f380f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/530_actaea_simplex_atropurpurea_group_black_negligee/regular/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e5c6f531e9f18dc9eb7ed6d8820023f7c4474e736f29bc3fe45a0f6dde75094",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/530_actaea_simplex_atropurpurea_group_black_negligee/medium/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=58df584c016e07e2fa62a8a62491f6135bd7023ee9b8f013958938e62ad01c77",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/530_actaea_simplex_atropurpurea_group_black_negligee/small/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c27c386e21f77d05375b7029b9ab1949e5b25db10ab9ee0ab2ecf646ada06df7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/530_actaea_simplex_atropurpurea_group_black_negligee/thumbnail/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba8e74ed48d00c721bdecde91c114a9ed5c8da6891c00796ed2ff43877703042"
+      }
+    },
+    {
+      "id": 531,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea simplex (Atropurpurea Group) 'Brunette'"
+      ],
+      "other_name": [
+        "cimicifuga"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Brunette",
+      "variety": null,
+      "species_epithet": "simplex",
+      "genus": "Actaea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/531_actaea_simplex_atropurpurea_group_brunette/og/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a71b273a55a120943ff9adea6ae106238569f4608e436af5b5e69caaf3729c4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/531_actaea_simplex_atropurpurea_group_brunette/regular/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1aac736eb471a75160da009f69cbbdbbecdf8a24ee0dfa63cf2321fe9e8b422c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/531_actaea_simplex_atropurpurea_group_brunette/medium/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba1dc37723858e4bf09a2ed667974bde5bb94be447a86732dc2d78d05eb9034c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/531_actaea_simplex_atropurpurea_group_brunette/small/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec957fe5048529e1691e43bd4594c0bde063bdb6b2251a4d0dacaa4b1035ba3a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/531_actaea_simplex_atropurpurea_group_brunette/thumbnail/6195900163_28e83a7771_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ee937502a2861ecb3a7be867b9789b80d0921be516b4199e031d466beb217e3"
+      }
+    },
+    {
+      "id": 532,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea simplex (Atropurpurea Group) 'Hillside Black Beauty'"
+      ],
+      "other_name": [
+        "cimicifuga"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hillside Black Beauty",
+      "variety": null,
+      "species_epithet": "simplex",
+      "genus": "Actaea",
+      "default_image": null
+    },
+    {
+      "id": 533,
+      "common_name": "bugbane",
+      "scientific_name": [
+        "Actaea simplex (Atropurpurea Group) 'James Compton'"
+      ],
+      "other_name": [
+        "cimicifuga"
+      ],
+      "family": "Ranunculaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "James Compton",
+      "variety": null,
+      "species_epithet": "simplex",
+      "genus": "Actaea",
+      "default_image": null
+    },
+    {
+      "id": 534,
+      "common_name": "hardy kiwi",
+      "scientific_name": [
+        "Actinidia arguta"
+      ],
+      "other_name": [],
+      "family": "Actinidiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arguta",
+      "genus": "Actinidia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/534_actinidia_arguta/og/8054888032_690ac1e6ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8108e3496c7011e6ff7eeba0d2425abe9cd2f0a59f20138ec460a26921014883",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/534_actinidia_arguta/regular/8054888032_690ac1e6ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b2700eda44acba2f5155acd07e3cdeeb29e3cecdcada0453170e218374b9634",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/534_actinidia_arguta/medium/8054888032_690ac1e6ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=246c012f1c2e3f4a2b2e145523bc04ff0c50457458a7e52d14a161ca98a5a7a1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/534_actinidia_arguta/small/8054888032_690ac1e6ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89e51c9d05e072f74d49cbb6731ac0cb6118fa285686a1867f6d39a37b608626",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/534_actinidia_arguta/thumbnail/8054888032_690ac1e6ae_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0267125c9334841e9c2bce6983cd5c24e90effec25726c74deadb5324ae9a43"
+      }
+    },
+    {
+      "id": 535,
+      "common_name": "hardy kiwi vine",
+      "scientific_name": [
+        "Actinidia arguta 'Issai'"
+      ],
+      "other_name": [],
+      "family": "Actinidiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Issai",
+      "variety": null,
+      "species_epithet": "arguta",
+      "genus": "Actinidia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/535_actinidia_arguta_issai/og/34451388751_202d8a0677_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c974d31123b415501a172124a07f78d7ed18042305f5f10a6bd3c2c147811735",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/535_actinidia_arguta_issai/regular/34451388751_202d8a0677_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9611e5caf2c2c2ef2728e849465685d1a30a11be1822b153b38cd5825ca1d15a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/535_actinidia_arguta_issai/medium/34451388751_202d8a0677_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a97769a14d4f03a7c6f055a76517b7f7fc6e6d7a2682aab05fa0ccbd68f1d95f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/535_actinidia_arguta_issai/small/34451388751_202d8a0677_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e00d925dcdc6bf486b4df1350a77883157a02f7f47e8a79e67765ec3ce837903",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/535_actinidia_arguta_issai/thumbnail/34451388751_202d8a0677_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5917744e219a75bd4c6a552882eb27f458625d8c4b5d0a37ede133f6826142d7"
+      }
+    },
+    {
+      "id": 536,
+      "common_name": "kiwifruit",
+      "scientific_name": [
+        "Actinidia deliciosa"
+      ],
+      "other_name": [],
+      "family": "Actinidiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "deliciosa",
+      "genus": "Actinidia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/536_actinidia_deliciosa/og/25119432356_f10218d971_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d63ae55e8ade4b4bee598722186a8765f0d5a144e7d157efa4616aaf7e4ee8cd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/536_actinidia_deliciosa/regular/25119432356_f10218d971_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=544596891bdf1d5bab22de53221603a74319c5c948692bf61c7f21817345ffe3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/536_actinidia_deliciosa/medium/25119432356_f10218d971_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f1e6f4aff357b1ed706ee5a4e6a13726e0e538686b7186eca070b4820709646",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/536_actinidia_deliciosa/small/25119432356_f10218d971_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91302276748e5267d3bae90cd428bf275837a62ad197d1d06284349703f10fd3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/536_actinidia_deliciosa/thumbnail/25119432356_f10218d971_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=effa27c0230910911c762b794e0cc4c110f308ac6cf0d444f46880b9d50242e2"
+      }
+    },
+    {
+      "id": 537,
+      "common_name": "variegated kiwi vine",
+      "scientific_name": [
+        "Actinidia kolomikta"
+      ],
+      "other_name": [],
+      "family": "Actinidiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "kolomikta",
+      "genus": "Actinidia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/537_actinidia_kolomikta/og/51490517809_fc47df43b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=db371f24fae86b8f828c99d88528ac021c7da40360b3e349c4b2b4f14d88eab6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/537_actinidia_kolomikta/regular/51490517809_fc47df43b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01b5f4482c399179a83bb20f72ead9c5034a4d50a3ebb75073d3fae9eccade68",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/537_actinidia_kolomikta/medium/51490517809_fc47df43b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a49d4c2cf2bf63901c02f13e07abf70fff5c4e0f6ef5ae8a915a6f1a82c83010",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/537_actinidia_kolomikta/small/51490517809_fc47df43b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ed5611b7c69da96a6d0b252ee866d5c19af49f28b2bd66b006515aa5c4f5e89",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/537_actinidia_kolomikta/thumbnail/51490517809_fc47df43b2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a2fc3ed3b3c90e58f0f3c424ddb81587900241442ce6d42ea0400870a54394e6"
+      }
+    },
+    {
+      "id": 538,
+      "common_name": "variegated kiwi vine",
+      "scientific_name": [
+        "Actinidia kolomikta 'Arctic Beauty'"
+      ],
+      "other_name": [],
+      "family": "Actinidiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arctic Beauty",
+      "variety": null,
+      "species_epithet": "kolomikta",
+      "genus": "Actinidia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/538_actinidia_kolomikta_arctic_beauty/og/Actinidia_kolomikta.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ab5bd0eea17de438b7baa5e745d49faaaa4552b9b2b29d877e6e854bc43505a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/538_actinidia_kolomikta_arctic_beauty/regular/Actinidia_kolomikta.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b96e82b743cadffa93166da058747f6ca0be39b2479bcd3b0d2f4a8dc0d7e24",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/538_actinidia_kolomikta_arctic_beauty/medium/Actinidia_kolomikta.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7002fe65d913cf55f9dbaae50f450bba49fb6e5833cb71569a0dad294ad2dc22",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/538_actinidia_kolomikta_arctic_beauty/small/Actinidia_kolomikta.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a41efc995be1315024dab1096ee76bbfa8a49e4d381e09abe94ab3a36f342d96",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/538_actinidia_kolomikta_arctic_beauty/thumbnail/Actinidia_kolomikta.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f92a0172dcddbfef27f8770b15cb9b840ff08848fe5347bf90742dcc53d90d7b"
+      }
+    },
+    {
+      "id": 539,
+      "common_name": "baobab",
+      "scientific_name": [
+        "Adansonia digitata"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "digitata",
+      "genus": "Adansonia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/539_adansonia_digitata/og/52185616677_5e7ccc0374_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff1a8619ce584182aab75280d5ea10da7dedb3f6d79bea4b97f754fef03b5668",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/539_adansonia_digitata/regular/52185616677_5e7ccc0374_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78fd92e6e97fdb653d5e9af8b5c0d7623eb006fc89836e60a1311110128426ca",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/539_adansonia_digitata/medium/52185616677_5e7ccc0374_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32ffc6ad05bf17818f2f1ea1486ece10dccfcf76a6f38ab2217ee11f50f70d5a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/539_adansonia_digitata/small/52185616677_5e7ccc0374_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=766ed2e0f69547bd2efb44f164f9b7df66387c149b8b32332a56be6f449101f9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/539_adansonia_digitata/thumbnail/52185616677_5e7ccc0374_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e31c9904e1649740c42a0e3a2e5e4d8037fbb93a34935a0a2e39f1b3b19bbe97"
+      }
+    },
+    {
+      "id": 540,
+      "common_name": "desert rose",
+      "scientific_name": [
+        "Adenium obesum"
+      ],
+      "other_name": [],
+      "family": "Apocynaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "obesum",
+      "genus": "Adenium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/540_adenium_obesum/og/9244335137_6d662ed77c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba547009e22ec1e30ed07cc3e97491f92c29c5dfff7f0a5ccd1f915e14c3d817",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/540_adenium_obesum/regular/9244335137_6d662ed77c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b939a445c5e1e1109d6876de0a871d55d0ba5a7e641f0fe3b5b6aeabf9366472",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/540_adenium_obesum/medium/9244335137_6d662ed77c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b67a72755ea17b5b39e352dd7f01c09afb3b85b0f1bc295d5695e9d795a99b1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/540_adenium_obesum/small/9244335137_6d662ed77c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fb63ce6d319312d7af4348c6c56896095d543bd7f530395d6a61c0d51018068",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/540_adenium_obesum/thumbnail/9244335137_6d662ed77c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133245Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23cc4cb33a2250158c34061ba40ea3aa0b50f7daae15bafcabf0ebaf0299e0c2"
+      }
+    }
+  ],
+  "to": 540,
+  "per_page": 30,
+  "current_page": 18,
+  "from": 511,
+  "last_page": 337,
+  "total": 10102
+}

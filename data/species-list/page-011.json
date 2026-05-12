@@ -1,0 +1,843 @@
+{
+  "data": [
+    {
+      "id": 301,
+      "common_name": "Sunburst Honeylocust",
+      "scientific_name": [
+        "Gleditsia triacanthos 'Suncole'"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Suncole",
+      "variety": null,
+      "species_epithet": "triacanthos",
+      "genus": "Gleditsia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/301_gleditsia_triacanthos_suncole/og/Gleditsia_triacanthos_in_Donetsk_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03d635362bf503a2737c174dd999032c62b8e4efc3ed8d6caadcc6454e89321d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/301_gleditsia_triacanthos_suncole/regular/Gleditsia_triacanthos_in_Donetsk_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=491a9bac6e6a432a8520ae5379cd3504eb460b3bb5b84cfc6dc8f361ba7b308f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/301_gleditsia_triacanthos_suncole/medium/Gleditsia_triacanthos_in_Donetsk_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13d43c64b4e21e5c0692e58cc40757d546ce0454cc65d154d217b964d259c627",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/301_gleditsia_triacanthos_suncole/small/Gleditsia_triacanthos_in_Donetsk_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1f809453ab314f06641a7a3e6527172af99d85eb747199fa23d8f458ea3b62e3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/301_gleditsia_triacanthos_suncole/thumbnail/Gleditsia_triacanthos_in_Donetsk_3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c01351a95b9b8725c72fc75a0a47791e1fc6e3055132967ef4056436efe497a"
+      }
+    },
+    {
+      "id": 302,
+      "common_name": "Sea Buckthorn",
+      "scientific_name": [
+        "Hippophae rhamnoides"
+      ],
+      "other_name": [
+        "Russian Sandthorn"
+      ],
+      "family": "Elaeagnaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rhamnoides",
+      "genus": "Hippophae",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/302_hippophae_rhamnoides/og/52351803927_d0e7a40c57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc360c1f24bf3f994e8c5954cb687f0fb7e0182a017d3adefc34ebd9eb239fee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/302_hippophae_rhamnoides/regular/52351803927_d0e7a40c57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fbaa4811a60e8429ae5957450d8715983f2b1c42fc4edf4a596a9a1dfe5e9992",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/302_hippophae_rhamnoides/medium/52351803927_d0e7a40c57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23458154d8519631fbaa141b6148b79f779ea40344089204fbe4f7b25d78c3dc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/302_hippophae_rhamnoides/small/52351803927_d0e7a40c57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf0d7c911142974508941e9b7320c1bbbc666063a343b4a3e8fbd9b6fe28191d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/302_hippophae_rhamnoides/thumbnail/52351803927_d0e7a40c57_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b9e26bbf242bcbb8a86af43d993a895414525a5baea1384d2dfe84352916f26"
+      }
+    },
+    {
+      "id": 303,
+      "common_name": "Tree Form Pee Gee Hydrangea",
+      "scientific_name": [
+        "Hydrangea paniculata 'Grandiflora (tree form)'"
+      ],
+      "other_name": [
+        "P.G. Hydrangea"
+      ],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Grandiflora (tree form)",
+      "variety": null,
+      "species_epithet": "paniculata",
+      "genus": "Hydrangea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/303_hydrangea_paniculata_grandiflora_tree_form/og/Hydrangea_paniculata_27Grandiflora27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75e7317b2ddbd80a3bcc68046c405e9715115beff03380c06632157d20d43b6d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/303_hydrangea_paniculata_grandiflora_tree_form/regular/Hydrangea_paniculata_27Grandiflora27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=72eee8f0032e9b635f754073258a4bcba1281fdaa8cbf47fb8c04f448ac382d3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/303_hydrangea_paniculata_grandiflora_tree_form/medium/Hydrangea_paniculata_27Grandiflora27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab4ce9070b56da509644c06b61826d61396be4f17dc6c7f02c538287a4520efb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/303_hydrangea_paniculata_grandiflora_tree_form/small/Hydrangea_paniculata_27Grandiflora27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9098cf774de8cc303a7b5e0b33ce1e0362091e9523a6fdea944c0ec5aab8332",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/303_hydrangea_paniculata_grandiflora_tree_form/thumbnail/Hydrangea_paniculata_27Grandiflora27_kz3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e50feef1f039b5bd1ea23affbd16607a1a9c3f2bb16fb325fabefd32bffe1537"
+      }
+    },
+    {
+      "id": 304,
+      "common_name": "Limelight Hydrangea (tree form)",
+      "scientific_name": [
+        "Hydrangea paniculata 'Limelight (tree form)'"
+      ],
+      "other_name": [
+        "P.G. Hydrangea"
+      ],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Limelight (tree form)",
+      "variety": null,
+      "species_epithet": "paniculata",
+      "genus": "Hydrangea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/304_hydrangea_paniculata_limelight_tree_form/og/Hydrangea_paniculata_03_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fcee36e05965bf28eea6bedcea8af27845cce40fb6e74e26882489fc86cb37eb",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/304_hydrangea_paniculata_limelight_tree_form/regular/Hydrangea_paniculata_03_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7b49e89c8c33f859879619c8a4d50afc7accaa35e2e31326bdce3898475d7b0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/304_hydrangea_paniculata_limelight_tree_form/medium/Hydrangea_paniculata_03_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac4cacbaf3464e763ec4d525883bd591d2b6663410957fa0b26f866b179e1e47",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/304_hydrangea_paniculata_limelight_tree_form/small/Hydrangea_paniculata_03_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=deceaea635742b914df22b44b117efeeeb70a5bd8a0b64081027701a91c49f8b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/304_hydrangea_paniculata_limelight_tree_form/thumbnail/Hydrangea_paniculata_03_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2188b9952ed76518821acab583b8b3115a4e2344d673a83933fd67af217ebb4"
+      }
+    },
+    {
+      "id": 305,
+      "common_name": "Pink Diamond Hydrangea (tree form)",
+      "scientific_name": [
+        "Hydrangea paniculata 'Pink Diamond (tree form)'"
+      ],
+      "other_name": [
+        "P.G. Hydrangea"
+      ],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Diamond (tree form)",
+      "variety": null,
+      "species_epithet": "paniculata",
+      "genus": "Hydrangea",
+      "default_image": null
+    },
+    {
+      "id": 306,
+      "common_name": "Tardiva Hydrangea (tree form)",
+      "scientific_name": [
+        "Hydrangea paniculata 'Tardiva (tree form)'"
+      ],
+      "other_name": [
+        "P.G. Hydrangea"
+      ],
+      "family": "Hydrangeaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Tardiva (tree form)",
+      "variety": null,
+      "species_epithet": "paniculata",
+      "genus": "Hydrangea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/306_hydrangea_paniculata_tardiva_tree_form/og/2560px-Hydrangea_paniculata_IMG_6629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ba2e44bd5c9f6fe256407878358d110cdff056334675a3ab3fcca13d6ec1adf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/306_hydrangea_paniculata_tardiva_tree_form/regular/2560px-Hydrangea_paniculata_IMG_6629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e71e425d0334c2cca9e40fa0ae1aaf3a7a3e5d78cb741448a1e86e6c3bdf784b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/306_hydrangea_paniculata_tardiva_tree_form/medium/2560px-Hydrangea_paniculata_IMG_6629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53ac7fa58b02c71580cefbb9547121266bf62f0abc035505e2de09b22c62c6b5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/306_hydrangea_paniculata_tardiva_tree_form/small/2560px-Hydrangea_paniculata_IMG_6629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9375ee589117057c2a679a31a515deda9a5b9413c7c322b8d975a162bccb33e2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/306_hydrangea_paniculata_tardiva_tree_form/thumbnail/2560px-Hydrangea_paniculata_IMG_6629.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d637fd191c5c7ec04d4fe8a2991a0c7943e5d280363004cb5ca17d5ced8dd49"
+      }
+    },
+    {
+      "id": 307,
+      "common_name": "Carpathian English Walnut",
+      "scientific_name": [
+        "Juglans regia 'Carpathian'"
+      ],
+      "other_name": [
+        "Common Walnut",
+        "Persian Walnut"
+      ],
+      "family": "Juglandaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Carpathian",
+      "variety": null,
+      "species_epithet": "regia",
+      "genus": "Juglans",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/307_juglans_regia_carpathian/og/nut-walnut-walnut-tree-tree.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2327473274b5a6b6aeaf481b4ed8510173a1cfcfbe6e72af97660d00e92a422",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/307_juglans_regia_carpathian/regular/nut-walnut-walnut-tree-tree.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c8ae5787e4f0ea86072ec8279ed6b42e8e3f7a08899464a195760c1c2e04d88",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/307_juglans_regia_carpathian/medium/nut-walnut-walnut-tree-tree.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f8e740eebc8658ec964d10e209d9920b98ca29f18f3c4d49169ad01f83622e71",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/307_juglans_regia_carpathian/small/nut-walnut-walnut-tree-tree.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1672d6c5b1d84cc15ebfa4823e2634716ef979b2840837a55e9a43143eb9d1f3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/307_juglans_regia_carpathian/thumbnail/nut-walnut-walnut-tree-tree.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=702c0c22b8a08a5831847a52d7dc4e8ddee39237f1112dee17c4fac7c74911af"
+      }
+    },
+    {
+      "id": 308,
+      "common_name": "Blue Chip Juniper (tree form)",
+      "scientific_name": [
+        "Juniperus horizontalis 'Blue Chip (tree form)'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Chip (tree form)",
+      "variety": null,
+      "species_epithet": "horizontalis",
+      "genus": "Juniperus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/308_juniperus_horizontalis_blue_chip_tree_form/og/Dwarf_juniper_tree_in_Yenicekale_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=435be87ab08a7dfa20fad2157b57013d36d5707401e801d7cb6d65c4fd627ff5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/308_juniperus_horizontalis_blue_chip_tree_form/regular/Dwarf_juniper_tree_in_Yenicekale_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=312f26c38c1dc9f8109749bc0b2dc8989d0c91b079e0a947c5035dd5900e595e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/308_juniperus_horizontalis_blue_chip_tree_form/medium/Dwarf_juniper_tree_in_Yenicekale_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50a2658c53b93e39a1b3fb358490dfc4d3df5267b532dae452a7602c5856ea2d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/308_juniperus_horizontalis_blue_chip_tree_form/small/Dwarf_juniper_tree_in_Yenicekale_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=adaf11948711fea2943b05830a0d4a46c75eac07b9c7dda1ce3764494af149b6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/308_juniperus_horizontalis_blue_chip_tree_form/thumbnail/Dwarf_juniper_tree_in_Yenicekale_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e113e5b0e2ef1df4c7168407c16110c23c854f6620cd596f013ba6217663bca"
+      }
+    },
+    {
+      "id": 309,
+      "common_name": "Dwarf Japanese garden Juniper (tree form)",
+      "scientific_name": [
+        "Juniperus procumbens 'Nana (tree form)'"
+      ],
+      "other_name": [
+        "Japgarden Juniper"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nana (tree form)",
+      "variety": null,
+      "species_epithet": "procumbens",
+      "genus": "Juniperus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/309_juniperus_procumbens_nana_tree_form/og/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b31df5d7a6867f3e3757710c9986f6e1a51bee111bc12a433ed58f7e4a136cd7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/309_juniperus_procumbens_nana_tree_form/regular/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e18aa1077075b4bdda57db3c9da961b6df64aea033a31efa649209b561b5aa52",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/309_juniperus_procumbens_nana_tree_form/medium/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0c460d0ae1313c717ce799348fea44803c37c71c46060e96df52d5ff4251bca",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/309_juniperus_procumbens_nana_tree_form/small/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb4345602eaf16f134a1de41bbe17b273cb421dfcb7eae18a9ea387561789a9a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/309_juniperus_procumbens_nana_tree_form/thumbnail/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41c5043555a5245302083b3dc69b3ad70c79eb507502cc306c52626dca9f1ae9"
+      }
+    },
+    {
+      "id": 310,
+      "common_name": "Rocky Mountain Juniper",
+      "scientific_name": [
+        "Juniperus scopulorum"
+      ],
+      "other_name": [
+        "Colorado Redcedar"
+      ],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "scopulorum",
+      "genus": "Juniperus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/310_juniperus_scopulorum/og/52150927411_90eb160ee5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=579171e455f8fc8c165bd5697877e156c462c336ec6b8ce601f12f43d78930b9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/310_juniperus_scopulorum/regular/52150927411_90eb160ee5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0c82b27614c7faadb39480414f62f35166a2b88165637ad224ae44e707f7758",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/310_juniperus_scopulorum/medium/52150927411_90eb160ee5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=691bb77dcc2c4097312afb8edc830599f9ba975346b7c64509ee7be130b5cbd7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/310_juniperus_scopulorum/small/52150927411_90eb160ee5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e8b6271bddd44818b5840eaa9775989fbee0238a00a9a0c67f858834d22f5fc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/310_juniperus_scopulorum/thumbnail/52150927411_90eb160ee5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f06faf852d199d678f7f866bda15e6d255dc628adf6a4488fdc53c8bcd1f290a"
+      }
+    },
+    {
+      "id": 311,
+      "common_name": "Blue Star Juniper",
+      "scientific_name": [
+        "Juniperus squamata 'Blue Star (tree form)'"
+      ],
+      "other_name": [
+        "Singleseed Juniper",
+        "Blue Star juniper"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Star (tree form)",
+      "variety": null,
+      "species_epithet": "squamata",
+      "genus": "Juniperus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/311_juniperus_squamata_blue_star_tree_form/og/52579851871_5ee59e67dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0cfbf5b2c24833fa5bab5566886a8c822f21f3c43c77514187b1b1efc189ef1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/311_juniperus_squamata_blue_star_tree_form/regular/52579851871_5ee59e67dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4361390d948f38299ae23e072657434525ef59b8dc6c0f12cac0e291ac06ec34",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/311_juniperus_squamata_blue_star_tree_form/medium/52579851871_5ee59e67dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcc513872aac99d1707bb14c3b9f36a3b8ef239e15ad8bcc6bb63263b7964004",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/311_juniperus_squamata_blue_star_tree_form/small/52579851871_5ee59e67dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fa5cd9276099f48f91fd4908f34b0f750b1372a191a03fe28f35840531818cf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/311_juniperus_squamata_blue_star_tree_form/thumbnail/52579851871_5ee59e67dd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27a6ae3afe983e0400690a8dd5d36f270d19935d78b3b6c0f5b1d6899dc8b01b"
+      }
+    },
+    {
+      "id": 312,
+      "common_name": "Daub's Frosted Juniper (tree form)",
+      "scientific_name": [
+        "Juniperus x media 'Daub's Frosted (tree form)'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": "media",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Daub",
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Juniperus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/312_juniperus_x_media_daubs_frosted_tree_form/og/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f641e6bc9fb9799f987597649e9546fd9fcd94871a9ac50aa35659f087cba05",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/312_juniperus_x_media_daubs_frosted_tree_form/regular/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a14e7c3a1d91c21f94735deec2c36cf86ecb138be5563bb00701375d7864f3b9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/312_juniperus_x_media_daubs_frosted_tree_form/medium/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a56fbbba71c1b5205ad9231c6a3ad3e518f2e04d2a5e17278f36d08622b52b60",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/312_juniperus_x_media_daubs_frosted_tree_form/small/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1108acc5547b894f33d41adbbf2d8ff9933021a383421493fe7df56f76b6d3dc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/312_juniperus_x_media_daubs_frosted_tree_form/thumbnail/46569652812_99306626ca_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d6f27c0bb7c7e5e0701a3e5b4445149443754ab3bbe359d5b0cde50008e7ebf"
+      }
+    },
+    {
+      "id": 313,
+      "common_name": "Golden Rain Tree",
+      "scientific_name": [
+        "Koelreuteria paniculata"
+      ],
+      "other_name": [
+        "Varnish Tree",
+        "Pride of India"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "paniculata",
+      "genus": "Koelreuteria",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/313_koelreuteria_paniculata/og/52179969539_3f1e4e5d9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37f5536ce4816f200409849f48ef305ac11ad81541ebf6eb4efafbba3d59206c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/313_koelreuteria_paniculata/regular/52179969539_3f1e4e5d9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e0f1c1dfd4c0d8381bd10b4fbc80592e6bace29f69600cef4131f20cc17928a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/313_koelreuteria_paniculata/medium/52179969539_3f1e4e5d9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d15dfffacf9baa8c9bc6b2a8730a33ef304280cac88f8bb14412e394b7f0d12e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/313_koelreuteria_paniculata/small/52179969539_3f1e4e5d9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c44d6222513e66ab136d80bfd670dda6a31b2b167972bf9e9512d87378b33daf",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/313_koelreuteria_paniculata/thumbnail/52179969539_3f1e4e5d9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cdcfe7c15e340c93f2badbd1d391c9eaa365a0d599ec0b8a1283ca11359e153"
+      }
+    },
+    {
+      "id": 314,
+      "common_name": "Coral Sun Golden Rain Tree",
+      "scientific_name": [
+        "Koelreuteria paniculata 'Coral Sun'"
+      ],
+      "other_name": [
+        "Varnish Tree",
+        "Pride of India"
+      ],
+      "family": "Sapindaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Coral Sun",
+      "variety": null,
+      "species_epithet": "paniculata",
+      "genus": "Koelreuteria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/314_koelreuteria_paniculata_coral_sun/og/800px-Koelreuteria_paniculata_JPG1H.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ed4208edfc3392ed014e5fe464f99f04523a971998745cb153d73ca061e8d12",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/314_koelreuteria_paniculata_coral_sun/regular/800px-Koelreuteria_paniculata_JPG1H.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aaf9b20463bf57bbe4ad49d2602e988cad661744f8fa307c70f83008691744ff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/314_koelreuteria_paniculata_coral_sun/medium/800px-Koelreuteria_paniculata_JPG1H.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2402ed5e75c25e0c2436251f79909c08d8dbf406c227e4ac2d8edec1218a9444",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/314_koelreuteria_paniculata_coral_sun/small/800px-Koelreuteria_paniculata_JPG1H.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d89f03b310cc595e48e042c6b88d5e84deed2f045413d698f7d0b6ded314dc5d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/314_koelreuteria_paniculata_coral_sun/thumbnail/800px-Koelreuteria_paniculata_JPG1H.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb3700a685ae13aacffc033ed3ae96aa6d4ee7fba42e115dc2bc69e27610205a"
+      }
+    },
+    {
+      "id": 315,
+      "common_name": "Weeping Laburnum",
+      "scientific_name": [
+        "Laburnum x watereri 'Pendulum'"
+      ],
+      "other_name": [
+        "Golden Chain Tree"
+      ],
+      "family": null,
+      "hybrid": "watereri",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pendulum",
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Laburnum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/315_laburnum_x_watereri_pendulum/og/Laburnum_x_watereri_Vossii_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28eacbbd167684026ba8e3d1d3e5724af4139982628e6ffc72aee8c204025097",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/315_laburnum_x_watereri_pendulum/regular/Laburnum_x_watereri_Vossii_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e4bf62dd0b874d45099d36e1cda16ad442f8498ffa853dd2eff9f52e4aad552",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/315_laburnum_x_watereri_pendulum/medium/Laburnum_x_watereri_Vossii_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c304b004711203051b38a5865fbbc142ae377a6e64c5982dae5fb83b11e1cf4c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/315_laburnum_x_watereri_pendulum/small/Laburnum_x_watereri_Vossii_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09eadc3b2b171a9cc88f4b274c6a11cb57077e741d4e80ead996fc8a67669117",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/315_laburnum_x_watereri_pendulum/thumbnail/Laburnum_x_watereri_Vossii_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d0b34953a25ebfdb1d7ab8c64498a83fd8a34e40d8d3aad28a8ac33e90ba6f6"
+      }
+    },
+    {
+      "id": 316,
+      "common_name": "Vossii Laburnum",
+      "scientific_name": [
+        "Laburnum x watereri 'Vossii'"
+      ],
+      "other_name": [
+        "Golden Chain Tree"
+      ],
+      "family": null,
+      "hybrid": "watereri",
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Vossii",
+      "variety": null,
+      "species_epithet": null,
+      "genus": "Laburnum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/316_laburnum_x_watereri_vossii/og/3518869127_6f86c8e26e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5867b46bc4447d1247f38200041b874800456cd4903fd6c2ed4cf4c6740f1156",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/316_laburnum_x_watereri_vossii/regular/3518869127_6f86c8e26e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa22bcfb8856f0c97585df3628a1ef2673d29e4b408b83ce9158ec42e4f84a60",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/316_laburnum_x_watereri_vossii/medium/3518869127_6f86c8e26e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1945a2b38fb2c3f1b9d71c55cfdea7c3bd96e04d00782048d8dba3a20d934fb0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/316_laburnum_x_watereri_vossii/small/3518869127_6f86c8e26e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ae86f158138bcd430ba5679151aff1e265c581bd38a6ca0fb0c5f35a7bf9aa6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/316_laburnum_x_watereri_vossii/thumbnail/3518869127_6f86c8e26e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=feb267cd5955678f9357b77fefb2419416e0f4c03b44f12b1b6f30eb5228d06c"
+      }
+    },
+    {
+      "id": 317,
+      "common_name": "Near East Crapemyrtle",
+      "scientific_name": [
+        "Lagerstroemia indica 'Near East'"
+      ],
+      "other_name": [
+        "Crape Myrtle",
+        "Crepe Myrtle"
+      ],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Near East",
+      "variety": null,
+      "species_epithet": "indica",
+      "genus": "Lagerstroemia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/317_lagerstroemia_indica_near_east/og/3584863665_1fc057a714_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c355485c68b212003eedaed715f8920c991e158dbd8de3601f62d2adf6653b76",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/317_lagerstroemia_indica_near_east/regular/3584863665_1fc057a714_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17906a8c40d8a7fc366c9460cea8a880ef3fa13d9d524adabd26c9c7a5ddb05b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/317_lagerstroemia_indica_near_east/medium/3584863665_1fc057a714_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9e02d29fec0b3773ead8dde202b6746d57993e9eb2daaaa4d60f2768bf75fa9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/317_lagerstroemia_indica_near_east/small/3584863665_1fc057a714_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ea62fc2bac52739e108e01f81c883e2a154b9c4b962b33a3d010b8e33529b36",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/317_lagerstroemia_indica_near_east/thumbnail/3584863665_1fc057a714_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70153032a0c514edff5e855c4580eb9092331bac2820e5266a4d3b127cc2942f"
+      }
+    },
+    {
+      "id": 318,
+      "common_name": "Bay Laurel",
+      "scientific_name": [
+        "Laurus nobilis"
+      ],
+      "other_name": [
+        "Sweet Bay",
+        "Bay Leaf"
+      ],
+      "family": "Lauraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nobilis",
+      "genus": "Laurus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/318_laurus_nobilis/og/24776239912_a8a8ce8368_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fcc46289fbb1c1da620c0ef622a7081f7428f86ec711a2ec5954381234a641b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/318_laurus_nobilis/regular/24776239912_a8a8ce8368_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a6856d5409a59d9b5fdc9e8cee570f84de6e558060085c6f6f60fc52713e0bf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/318_laurus_nobilis/medium/24776239912_a8a8ce8368_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c379771eb4f3414218cea3dccd49e340956ee0acf21e1c1c4656b3df252d0f17",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/318_laurus_nobilis/small/24776239912_a8a8ce8368_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29c64a7a94a194212f598a8839d4a3cd64e185a11a0a8cd38984f2e96854456c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/318_laurus_nobilis/thumbnail/24776239912_a8a8ce8368_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce393c06901fe54e586f0b39cbb974c94d5fbb1695877e6c8aaef31f9f7e3e4b"
+      }
+    },
+    {
+      "id": 319,
+      "common_name": "Sweet Gum",
+      "scientific_name": [
+        "Liquidambar styraciflua"
+      ],
+      "other_name": [
+        "American Sweet Gum"
+      ],
+      "family": "Altingiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "styraciflua",
+      "genus": "Liquidambar",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/319_liquidambar_styraciflua/og/52423149590_da255cc041_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56a2e4bd0359bdc2f1a4a334cc27495c4e231c7cf3fd15df968d3415b494a69d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/319_liquidambar_styraciflua/regular/52423149590_da255cc041_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04f5c5bbd2e1cbaf7af248c4c01121c2bfab9f4b0bea7a000b4f24e8adda5206",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/319_liquidambar_styraciflua/medium/52423149590_da255cc041_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abe09ad476ce68ca67cd9631b9aaaa4f6f86301dc0de67c0476e4f7f8368fac2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/319_liquidambar_styraciflua/small/52423149590_da255cc041_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8f8c91b438cbeeb598f58f7a1ea3a58ba6b9c508e8e197f6101613b7f1eaba5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/319_liquidambar_styraciflua/thumbnail/52423149590_da255cc041_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42d13b188928338b57a98c53dacb0f840b8b49fb9a27b4858cf67ba5a4982ee7"
+      }
+    },
+    {
+      "id": 320,
+      "common_name": "Round Leaf Sweet Gum",
+      "scientific_name": [
+        "Liquidambar styraciflua 'Rotundiloba'"
+      ],
+      "other_name": [
+        "American Sweet Gum"
+      ],
+      "family": "Altingiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rotundiloba",
+      "variety": null,
+      "species_epithet": "styraciflua",
+      "genus": "Liquidambar",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/320_liquidambar_styraciflua_rotundiloba/og/2560px-Liquidambar_styraciflua_Rotundiloba_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8975acb300a246841459b990bba985fbd1237ce3cbaf1f0e5a4c98ca48c35a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/320_liquidambar_styraciflua_rotundiloba/regular/2560px-Liquidambar_styraciflua_Rotundiloba_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b999b2a24da72dc3d183b0b4287edf20a54f1b798fae5c7265426d287c810e7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/320_liquidambar_styraciflua_rotundiloba/medium/2560px-Liquidambar_styraciflua_Rotundiloba_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05ab02c8830eb17d0bf11d903d3ef21bb6bfe76a01b467c1d0d84fb56e90919d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/320_liquidambar_styraciflua_rotundiloba/small/2560px-Liquidambar_styraciflua_Rotundiloba_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8aae3fb4e65b8786774c0ac209b5965232bb33136dcfd7fca9d81b397500c5a3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/320_liquidambar_styraciflua_rotundiloba/thumbnail/2560px-Liquidambar_styraciflua_Rotundiloba_3zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b352898dbe6ed032c0abfcc735bcba817246ef59f3042360eaa72b1cfb828ae3"
+      }
+    },
+    {
+      "id": 321,
+      "common_name": "Silver King Sweet Gum",
+      "scientific_name": [
+        "Liquidambar styraciflua 'Silver King'"
+      ],
+      "other_name": [
+        "American Sweet Gum"
+      ],
+      "family": "Altingiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver King",
+      "variety": null,
+      "species_epithet": "styraciflua",
+      "genus": "Liquidambar",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/321_liquidambar_styraciflua_silver_king/og/Liquidambar_styraciflua_Silver_King_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff2c8ac7582af0beed00bc9e6cbb2b4766eeecb3c5ac84eab243e4294902b4f7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/321_liquidambar_styraciflua_silver_king/regular/Liquidambar_styraciflua_Silver_King_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb601eee7ae97381ab6a7593dcb11daa5f57415adb35ed53f9cabac390c71d37",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/321_liquidambar_styraciflua_silver_king/medium/Liquidambar_styraciflua_Silver_King_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22cc11cad90390cb5536714ebdc637b109ca45f455a44641a21e9f4ba063dcdf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/321_liquidambar_styraciflua_silver_king/small/Liquidambar_styraciflua_Silver_King_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1b182d24eab326f33616de26527886155b73e42b56449db8804f5d096e88b87",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/321_liquidambar_styraciflua_silver_king/thumbnail/Liquidambar_styraciflua_Silver_King_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e14d10c47de91dfe9979037c9549fb958ebe10f53b8550e1f7fcf8eb90e0b90f"
+      }
+    },
+    {
+      "id": 322,
+      "common_name": "Slender Silhouette Sweet Gum",
+      "scientific_name": [
+        "Liquidambar styraciflua 'Slender Silhouette'"
+      ],
+      "other_name": [
+        "American Sweet Gum"
+      ],
+      "family": "Altingiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Slender Silhouette",
+      "variety": null,
+      "species_epithet": "styraciflua",
+      "genus": "Liquidambar",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/322_liquidambar_styraciflua_slender_silhouette/og/Liquidambar_styraciflua_Slender_Silhouette_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=80bbf3e030887c3696d29bd01ee4188c6fa1ec8b42b6fb9b4f714cf6ca1b0eba",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/322_liquidambar_styraciflua_slender_silhouette/regular/Liquidambar_styraciflua_Slender_Silhouette_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c619c3d10636b97a146fe1332ebfa70906be0735320bcb5509b8af099a05f7b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/322_liquidambar_styraciflua_slender_silhouette/medium/Liquidambar_styraciflua_Slender_Silhouette_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba6a44ee8c7220ba076813229947d235d99543674c98dc7f27a65b65283e572c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/322_liquidambar_styraciflua_slender_silhouette/small/Liquidambar_styraciflua_Slender_Silhouette_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3239c1ea704a9e544d52c19d5eadd3b9edc83a2229d8199ae0803151a30cd102",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/322_liquidambar_styraciflua_slender_silhouette/thumbnail/Liquidambar_styraciflua_Slender_Silhouette_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a78f70669af52c8a22d9084ca4812453f400205726b82052ad972e33173f7e80"
+      }
+    },
+    {
+      "id": 323,
+      "common_name": "Worplesdon Sweet Gum",
+      "scientific_name": [
+        "Liquidambar styraciflua 'Worplesdon'"
+      ],
+      "other_name": [
+        "American Sweet Gum"
+      ],
+      "family": "Altingiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Worplesdon",
+      "variety": null,
+      "species_epithet": "styraciflua",
+      "genus": "Liquidambar",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/323_liquidambar_styraciflua_worplesdon/og/2560px-Baden-Baden-Liquidambar_styraciflua-48-Amberbaum-Frucht-Laub-2013-gje.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ec5d7feae449b4f08b29c3456887ca4340a8abcf303be68dbd4be9898db21ce",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/323_liquidambar_styraciflua_worplesdon/regular/2560px-Baden-Baden-Liquidambar_styraciflua-48-Amberbaum-Frucht-Laub-2013-gje.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2a6715182dfe78fc9768efe6e55621bb1cb34f8e0a06c92087c6008554f870f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/323_liquidambar_styraciflua_worplesdon/medium/2560px-Baden-Baden-Liquidambar_styraciflua-48-Amberbaum-Frucht-Laub-2013-gje.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=13218a0b67b93cd363799342ee12c7bf54d7342a26b3504da996f1a587518cb4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/323_liquidambar_styraciflua_worplesdon/small/2560px-Baden-Baden-Liquidambar_styraciflua-48-Amberbaum-Frucht-Laub-2013-gje.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67cd29cc63738ffb2cffd208c488079410459b66cf1a75c80a93556be5518ebc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/323_liquidambar_styraciflua_worplesdon/thumbnail/2560px-Baden-Baden-Liquidambar_styraciflua-48-Amberbaum-Frucht-Laub-2013-gje.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62cfe51a855f0e12ba8a709a45b899a2a06f2230793523d19457356dc3b84083"
+      }
+    },
+    {
+      "id": 324,
+      "common_name": "Tuliptree",
+      "scientific_name": [
+        "Liriodendron tulipifera"
+      ],
+      "other_name": [
+        "Tulip Magnolia",
+        "Yellow Poplar",
+        "Whitewood"
+      ],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tulipifera",
+      "genus": "Liriodendron",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/324_liriodendron_tulipifera/og/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1add53b7e2be591482200f694b91c67e34992c6d962fbfece08579665ed8c81e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/324_liriodendron_tulipifera/regular/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c910be3e9a9bf975d07af46823d0790f1b452f35bc292d8ae86d3748df77ffea",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/324_liriodendron_tulipifera/medium/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2ff09df5ca1601b2dc28e5d1107fe1eeed798e74ed649a88d94337b7597138c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/324_liriodendron_tulipifera/small/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc707a159dee8d2c0a5f198a07a6cccf0f62c8947af33569ff0c8ced51678e71",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/324_liriodendron_tulipifera/thumbnail/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ebf9e1fc0f8085a24b406b21f512d42f1eb8d11deedb21e1dd7a5b732db0c51"
+      }
+    },
+    {
+      "id": 325,
+      "common_name": "Arnold Tuliptree",
+      "scientific_name": [
+        "Liriodendron tulipifera 'Arnold'"
+      ],
+      "other_name": [
+        "Tulip Magnolia",
+        "Yellow Poplar",
+        "Whitewood"
+      ],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arnold",
+      "variety": null,
+      "species_epithet": "tulipifera",
+      "genus": "Liriodendron",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/325_liriodendron_tulipifera_arnold/og/37501584912_34ff5d863e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e40be6c9e42ee7529b3aa819b280da79c7a4ab5aeab8dbba9eaf12dcd3e17542",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/325_liriodendron_tulipifera_arnold/regular/37501584912_34ff5d863e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05cb72074b1bb109d3924c976e815e19933c5f8f2c1ad0eabc9e61d020d3e61d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/325_liriodendron_tulipifera_arnold/medium/37501584912_34ff5d863e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6cb840861e812bbb66ba5325c7e046f3533c1225ad0449ba8376e770b4f47dce",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/325_liriodendron_tulipifera_arnold/small/37501584912_34ff5d863e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=231ef19b108c3d90b8b9e2177c0f036f361c18e7138c18c4a6129d06cf86a511",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/325_liriodendron_tulipifera_arnold/thumbnail/37501584912_34ff5d863e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0bdd1d52608a223837a5d26b0ab0164a1676f25ddd35aca8558af8187250c3e"
+      }
+    },
+    {
+      "id": 326,
+      "common_name": "Yellow Variegated Tuliptree",
+      "scientific_name": [
+        "Liriodendron tulipifera 'Aureomarginatum'"
+      ],
+      "other_name": [
+        "Tulip Magnolia",
+        "Yellow Poplar",
+        "Whitewood"
+      ],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aureomarginatum",
+      "variety": null,
+      "species_epithet": "tulipifera",
+      "genus": "Liriodendron",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/326_liriodendron_tulipifera_aureomarginatum/og/5868813038_0c152d9e15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee8d17c440903677b578c2013e80f0d4a050de720149f249b7c55270c6d2d1a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/326_liriodendron_tulipifera_aureomarginatum/regular/5868813038_0c152d9e15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a5606a779735ee61255cdd029106763ae659e110a78ae84cdd98d68bb1a03ce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/326_liriodendron_tulipifera_aureomarginatum/medium/5868813038_0c152d9e15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a5a7256cde03892d35aa9e3dd2e8a14f7d073481dc1023e03ad6fe85af5df53b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/326_liriodendron_tulipifera_aureomarginatum/small/5868813038_0c152d9e15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bdc6e30c6bf4959ac0b75925a84441a36e228aafc135614529b6afdfccab7974",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/326_liriodendron_tulipifera_aureomarginatum/thumbnail/5868813038_0c152d9e15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e19c3188a6eb5ed4897d077b0df2fd7889d5971fbe1082ff18e42621ecf59198"
+      }
+    },
+    {
+      "id": 327,
+      "common_name": "Fastigiatum Tuliptree",
+      "scientific_name": [
+        "Liriodendron tulipifera 'Fastigiatum'"
+      ],
+      "other_name": [
+        "Tulip Magnolia",
+        "Yellow Poplar",
+        "Whitewood"
+      ],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fastigiatum",
+      "variety": null,
+      "species_epithet": "tulipifera",
+      "genus": "Liriodendron",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/327_liriodendron_tulipifera_fastigiatum/og/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e71f0ba6507c2c3556b4cc22f048fb9a2c20ee569b171f7aea165b1a07e94df",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/327_liriodendron_tulipifera_fastigiatum/regular/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fb954ec1a08906a9fdb715c039cacbda31961a3fac55065c40bbcb9ba250860",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/327_liriodendron_tulipifera_fastigiatum/medium/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=071b1105fbd9db478ca74778c022df8331416a4a55fc0a2777bf5a8b880a7273",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/327_liriodendron_tulipifera_fastigiatum/small/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=670234308dbe744cdacf1b1b5faa81fee0d23b2b8a54a744c632a3d749326357",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/327_liriodendron_tulipifera_fastigiatum/thumbnail/2048px-Liriodendron_tulipifera_tulip_close.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9bb4fd9770c09f1bc9425a0716ec48986a7ca8593d66246de2df9521a4b106a6"
+      }
+    },
+    {
+      "id": 328,
+      "common_name": "Butterflies Magnolia",
+      "scientific_name": [
+        "Magnolia 'Butterflies'"
+      ],
+      "other_name": [],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Butterflies",
+      "variety": null,
+      "species_epithet": "'Butterflies'",
+      "genus": "Magnolia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/328_magnolia_butterflies/og/magnolia-yellow-blossom-magnolia-acuminata-butterflies-magnoliengewaechs-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=504e98abe5b8a1d89c8679f1b56d50c65da5879a4f92fdccf6203d3f35e1e1e2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/328_magnolia_butterflies/regular/magnolia-yellow-blossom-magnolia-acuminata-butterflies-magnoliengewaechs-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2a76a2acb4db25e3486e3b678399404134916e5a66a82cd9bc04373ef8aa9c0c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/328_magnolia_butterflies/medium/magnolia-yellow-blossom-magnolia-acuminata-butterflies-magnoliengewaechs-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86b1d6dfe4f578c6f77e352515a1116e5c932e2e958430cabc27329b63259f0e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/328_magnolia_butterflies/small/magnolia-yellow-blossom-magnolia-acuminata-butterflies-magnoliengewaechs-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a377ea6747a76444875bcdf471396890142ac75a3244e9a8746d709494bd767",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/328_magnolia_butterflies/thumbnail/magnolia-yellow-blossom-magnolia-acuminata-butterflies-magnoliengewaechs-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f254dfac09e9ddcd8d27d339025ef1a156777e61b34c129864d9c0987a8b8d64"
+      }
+    },
+    {
+      "id": 329,
+      "common_name": "Daybreak Magnolia",
+      "scientific_name": [
+        "Magnolia 'Daybreak'"
+      ],
+      "other_name": [],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Daybreak",
+      "variety": null,
+      "species_epithet": "'Daybreak'",
+      "genus": "Magnolia",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/329_magnolia_daybreak/og/magnolia-blue-skies-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a14ca7235d197b094da95701edb385648b836e5541641eab2f6700f53e5512a8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/329_magnolia_daybreak/regular/magnolia-blue-skies-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e5f0d37cb43e6fb431e30f3eba8ab76bc80ae2164bc250288c3d50a0e40a336",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/329_magnolia_daybreak/medium/magnolia-blue-skies-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7077e9dd6c5dc21935e18455f0cdbea7968aef928005718604282d588a608a1a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/329_magnolia_daybreak/small/magnolia-blue-skies-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=39248ecf189df4967f2aef148f11f08c188dd0fe8aa89c61a6eb5a435d96df03",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/329_magnolia_daybreak/thumbnail/magnolia-blue-skies-spring.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=09e103a5a1eaefa31a99645cc63e1f7f9978fe75d64886d91d77b23b9a1fd663"
+      }
+    },
+    {
+      "id": 330,
+      "common_name": "Elizabeth Magnolia",
+      "scientific_name": [
+        "Magnolia 'Elizabeth'"
+      ],
+      "other_name": [],
+      "family": "Magnoliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Elizabeth",
+      "variety": null,
+      "species_epithet": "'Elizabeth'",
+      "genus": "Magnolia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/330_magnolia_elizabeth/og/47030569101_8ff0b0310a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa521418b2a1944138ccf01d797cfb02c6e835fe1206f4d13b76401a93c69efe",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/330_magnolia_elizabeth/regular/47030569101_8ff0b0310a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=406ef4b21a17036ed0215359d7869a637d4f633f7f2121fa2f18ac7020df5a6b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/330_magnolia_elizabeth/medium/47030569101_8ff0b0310a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc2d9f8fb4285220d39363419b44716dadcf939af6decf2b401bcd9cd79a48bf",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/330_magnolia_elizabeth/small/47030569101_8ff0b0310a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7745adc22ae37830c6d23b05ba0b457736a003caf1095bde6549fc973c00bcf8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/330_magnolia_elizabeth/thumbnail/47030569101_8ff0b0310a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=552d6fb0ead5f35763023573f7b245274ee01f6b9c092d326a3cf11571ab492e"
+      }
+    }
+  ],
+  "to": 330,
+  "per_page": 30,
+  "current_page": 11,
+  "from": 301,
+  "last_page": 337,
+  "total": 10102
+}

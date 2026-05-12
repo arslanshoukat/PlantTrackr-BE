@@ -1,0 +1,865 @@
+{
+  "data": [
+    {
+      "id": 2611,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2611_echinacea_purpurea/og/52225148346_d8f85db773_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cfd1eb03e7c025bf989a30b997f1b343e84c659a67ccd716e4f8ec443772ef47",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2611_echinacea_purpurea/regular/52225148346_d8f85db773_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=85e39ff4ad289de9235133681445f20b90f41f4bd56275627a63c2c4bc649d4f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2611_echinacea_purpurea/medium/52225148346_d8f85db773_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a892bb480825a0da61a91fa9079adf38e71a7ef86f8bfe3a233267234d92dc41",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2611_echinacea_purpurea/small/52225148346_d8f85db773_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4963ec729009a025626f52dd2d4fecd26141117bbd74bfc70d6ba0b0d2aebb6d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2611_echinacea_purpurea/thumbnail/52225148346_d8f85db773_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3afa48131312a97eccb8cf90470de67f93170825a9b6263f103d1e29628276a5"
+      }
+    },
+    {
+      "id": 2612,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Amado'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Amado",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2612_echinacea_purpurea_amado/og/E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_-E9A699E6B8AFE59889E98193E79086E8BEB2E5A0B4_Kadoorie_Farm2C_Hong_Kong-_28923744451929.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d35498b8af4dc1f071c3d934d5c65d258ad9aa6d8fa7e0574af1602b32cbf3d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2612_echinacea_purpurea_amado/regular/E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_-E9A699E6B8AFE59889E98193E79086E8BEB2E5A0B4_Kadoorie_Farm2C_Hong_Kong-_28923744451929.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ee106406b88c64a4ccba74c37d5a77d7826413454ba4838e10ef951262a3c4b5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2612_echinacea_purpurea_amado/medium/E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_-E9A699E6B8AFE59889E98193E79086E8BEB2E5A0B4_Kadoorie_Farm2C_Hong_Kong-_28923744451929.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27fa94da646779c101cbce18a0b167a72a5a589ce153bf6dc33dcc7024743cea",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2612_echinacea_purpurea_amado/small/E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_-E9A699E6B8AFE59889E98193E79086E8BEB2E5A0B4_Kadoorie_Farm2C_Hong_Kong-_28923744451929.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=493b9e99aaf8b2003898252c252058c9ae4f748b5df5e22ce48d9c9e79cc7592",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2612_echinacea_purpurea_amado/thumbnail/E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_-E9A699E6B8AFE59889E98193E79086E8BEB2E5A0B4_Kadoorie_Farm2C_Hong_Kong-_28923744451929.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d4e42e877ee8800457a3775b1189dff21c75284a2fa9190d7be9938229576c5"
+      }
+    },
+    {
+      "id": 2613,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Avalanche'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Avalanche",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": null
+    },
+    {
+      "id": 2614,
+      "common_name": "coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Balsomsed' SOMBRERO SALSA RED"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Balsomsed",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2614_echinacea_purpurea_balsomsed_sombrero_salsa_red/og/garden-bee-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68d0f569c7f1ff50c491d32fb0162410ab256e9a4329e918cc32ff73cb73ee4c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2614_echinacea_purpurea_balsomsed_sombrero_salsa_red/regular/garden-bee-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1d80f00556d696ca1477de527d03e4e43d3ed22a7dcea98ee23c0b10897a36e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2614_echinacea_purpurea_balsomsed_sombrero_salsa_red/medium/garden-bee-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=17021a97bb6d691510fd29640497414da382cd59bf26f5d4ebbd942be4af7dd8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2614_echinacea_purpurea_balsomsed_sombrero_salsa_red/small/garden-bee-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=020cc8d320256394dc5b0e777ebf06859221bce2d4cacd52a9810b65dbfae802",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2614_echinacea_purpurea_balsomsed_sombrero_salsa_red/thumbnail/garden-bee-nature.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8c7b20a44f65a5d7b851f81a6ba32dd556979f76ccf299d66d67791b75ca1e6"
+      }
+    },
+    {
+      "id": 2615,
+      "common_name": "coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Balsomselo' SOMBRERO SANDY YELLOW"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Balsomselo",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": null
+    },
+    {
+      "id": 2616,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Butterfly Kisses'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Butterfly Kisses",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2616_echinacea_purpurea_butterfly_kisses/og/echinacea-purpurea-pink-double-delight-coneflower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29b5ec8b4674e5948d9686b62e7d9a31deec70ed977856c71631b950efcfaa4b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2616_echinacea_purpurea_butterfly_kisses/regular/echinacea-purpurea-pink-double-delight-coneflower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fc3d6a02f7b61ca95acd28142242190d6eb0db8c2f1fd4c281276b759a4c8a7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2616_echinacea_purpurea_butterfly_kisses/medium/echinacea-purpurea-pink-double-delight-coneflower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ada8d7014171545e832b4e245848abc0331a4563c93d24746801f593dfd7e00",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2616_echinacea_purpurea_butterfly_kisses/small/echinacea-purpurea-pink-double-delight-coneflower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6bac7c76a91597c56b748566249f8f6370bd0c15786ae567e9b7d1af1e43f9d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2616_echinacea_purpurea_butterfly_kisses/thumbnail/echinacea-purpurea-pink-double-delight-coneflower.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9bf17b82b9c730d6dd8d6fbd1f8f19f971349426d2f68e039e922902360b9e1e"
+      }
+    },
+    {
+      "id": 2617,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Coconut Lime'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Coconut Lime",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2617_echinacea_purpurea_coconut_lime/og/1714px-E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_27Green_Jewel27_-E696B0E58AA0E59DA1E6BFB1E6B5B7E781A3E88AB1E59C92_Gardens_by_the_Bay2C_Singapore-_281553079302129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c615fdd6b725c673196fe25c1d6b41b5a9cd826c75f2eca9467fe9379cc87016",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2617_echinacea_purpurea_coconut_lime/regular/1714px-E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_27Green_Jewel27_-E696B0E58AA0E59DA1E6BFB1E6B5B7E781A3E88AB1E59C92_Gardens_by_the_Bay2C_Singapore-_281553079302129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9a88b7f45a985a32154571465d65b5875f8bbdacd7766494669654e00307e07",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2617_echinacea_purpurea_coconut_lime/medium/1714px-E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_27Green_Jewel27_-E696B0E58AA0E59DA1E6BFB1E6B5B7E781A3E88AB1E59C92_Gardens_by_the_Bay2C_Singapore-_281553079302129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=208702db13eed2ea1f9189873f82b8a171bc2d61e3dc56bbcc87c12dc6d5ea1c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2617_echinacea_purpurea_coconut_lime/small/1714px-E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_27Green_Jewel27_-E696B0E58AA0E59DA1E6BFB1E6B5B7E781A3E88AB1E59C92_Gardens_by_the_Bay2C_Singapore-_281553079302129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fbad3ae119b0f975aa424ae96dedd45e41a0fa12f91f3ccfa63b4d27a37baf7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2617_echinacea_purpurea_coconut_lime/thumbnail/1714px-E7B4ABE98C90E88F8A28E69DBEE69E9CE88F8A29_Echinacea_purpurea_27Green_Jewel27_-E696B0E58AA0E59DA1E6BFB1E6B5B7E781A3E88AB1E59C92_Gardens_by_the_Bay2C_Singapore-_281553079302129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b2eef909c33944ad2bd0741ab644adf55ac035c4e0311ee951342e679051a95"
+      }
+    },
+    {
+      "id": 2618,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Cranberry Cupcake'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cranberry Cupcake",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": null
+    },
+    {
+      "id": 2619,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Cygnet White'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cygnet White",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2619_echinacea_purpurea_cygnet_white/og/Echinacea_purpurea_Cygnet_White_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c704e4527e0aa426a3874f9a2dcd7aa452aedb7199ca31d7a500ad096ed4ae88",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2619_echinacea_purpurea_cygnet_white/regular/Echinacea_purpurea_Cygnet_White_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cafb357e8ece99dfbe17598e80905aa669d80d09459d7867825ea9205391880",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2619_echinacea_purpurea_cygnet_white/medium/Echinacea_purpurea_Cygnet_White_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=370492b50e90d3e4967fa6c5c0b168d3e57251e4bd47464d0201c483a38aade3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2619_echinacea_purpurea_cygnet_white/small/Echinacea_purpurea_Cygnet_White_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82ee7433d21bc90ec6be2d1f0698d784ee1b581d31f7e89162353a768ab1c2e5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2619_echinacea_purpurea_cygnet_white/thumbnail/Echinacea_purpurea_Cygnet_White_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53af0544ddd80bb6bde2bc302bd0fca00b37f0bd570c003b2716debef1f8f08c"
+      }
+    },
+    {
+      "id": 2620,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Doubledecker'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Doubledecker",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2620_echinacea_purpurea_doubledecker/og/81ed56a138722b81ae6d874cc6f07fea0b6d5a2f.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f54c740e7643dc695fe1d8c777830c765f94b4cf8f7745c738b0b4b3757d7b1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2620_echinacea_purpurea_doubledecker/regular/81ed56a138722b81ae6d874cc6f07fea0b6d5a2f.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d7de729621ea7a663ae517fbf4db9ea9cec3fbeb6ab35da591be4a99cafb9aa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2620_echinacea_purpurea_doubledecker/medium/81ed56a138722b81ae6d874cc6f07fea0b6d5a2f.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c9a9cc178359e7abe00a80497cc2642571f41e4f7b040b20725f5ab0c424a6a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2620_echinacea_purpurea_doubledecker/small/81ed56a138722b81ae6d874cc6f07fea0b6d5a2f.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0759f28db93b8008a1de290910c003879819f5e3da00d23ae3232fe659f53044",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2620_echinacea_purpurea_doubledecker/thumbnail/81ed56a138722b81ae6d874cc6f07fea0b6d5a2f.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5998d74019caa0b2f49a366ae85d20634df315cc2b3d50e67d7ae9f82d92c5d9"
+      }
+    },
+    {
+      "id": 2621,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Elbrook' ELTON KNIGHT"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Elbrook",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2621_echinacea_purpurea_elbrook_elton_knight/og/2560px-Purple_Coneflowers_28Echinacea_purpurea29_281942175565029.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec40c91d26f4ba4bb51e2616b2e1064e41d066b2a13f7aa617cc2998a0b9fd00",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2621_echinacea_purpurea_elbrook_elton_knight/regular/2560px-Purple_Coneflowers_28Echinacea_purpurea29_281942175565029.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6c0afc78af09108358d6ecd5692ab4f04fc11537c57786500f102528672492d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2621_echinacea_purpurea_elbrook_elton_knight/medium/2560px-Purple_Coneflowers_28Echinacea_purpurea29_281942175565029.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22d0350358b399582e98d954e809f6e72edca01d99ad4e560516e0700cf99611",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2621_echinacea_purpurea_elbrook_elton_knight/small/2560px-Purple_Coneflowers_28Echinacea_purpurea29_281942175565029.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15118e3855e0a66169e56e91a0af14c046b1f26c535ed4a8314877155b21530d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2621_echinacea_purpurea_elbrook_elton_knight/thumbnail/2560px-Purple_Coneflowers_28Echinacea_purpurea29_281942175565029.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52748da7570f3e68d726b6ad367279d4f2fc3ee6c0bfa1fba103016d3ffbe7a2"
+      }
+    },
+    {
+      "id": 2622,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Fatal Attraction'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fatal Attraction",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2622_echinacea_purpurea_fatal_attraction/og/7522902316_c104e065f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=077ffb66b58bbdda8e0ba61602b53a24ba65e1b57409bc3cd45bb4825254441e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2622_echinacea_purpurea_fatal_attraction/regular/7522902316_c104e065f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37a9dfdeecc65afcd2f8317e2b5baafff694da5c01f71a99a8911c35ed1ff2ba",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2622_echinacea_purpurea_fatal_attraction/medium/7522902316_c104e065f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca937a24b54b373663dc936e2b8b99ccdcaf08b95a5eb789bc920087a8dd2b20",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2622_echinacea_purpurea_fatal_attraction/small/7522902316_c104e065f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf98cc9fe21baf6c8fd821934f0ef5331aa475ed409dcbc79ef8e31547856733",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2622_echinacea_purpurea_fatal_attraction/thumbnail/7522902316_c104e065f6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3316428de847a9c12ca04351b3deb1c38a04463dd77997e35a7f052fe62968e"
+      }
+    },
+    {
+      "id": 2623,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Finale White'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Finale White",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2623_echinacea_purpurea_finale_white/og/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fdf49ee9b7dc32a7603cdc98c31255d1d61bfb6d3278c22e7dccd2703ef34705",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2623_echinacea_purpurea_finale_white/regular/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b06935edeb385b68d5f9ed490b539fe711d7ff573332e63f61e3416ddc8b581",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2623_echinacea_purpurea_finale_white/medium/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59077b93af5e786b6e13df561e465ee5b55149c01817439728e65014f4573f1b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2623_echinacea_purpurea_finale_white/small/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a82647e9dc2ea5e646aa250bd83f9c09cdcee3f86a49b03a903eda440ca2a2ea",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2623_echinacea_purpurea_finale_white/thumbnail/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59dc1bfec26056b375de773baa51b9411d142a4c4c35fd72d5d46c1f50ef357b"
+      }
+    },
+    {
+      "id": 2624,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Fragrant Angel'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fragrant Angel",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2624_echinacea_purpurea_fragrant_angel/og/Echinacea_purpurea_White_Swan_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f03e08ebb3f3174d9f0574dbd43a3da3dc661cb70ae704bc3fa2f1442aa42249",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2624_echinacea_purpurea_fragrant_angel/regular/Echinacea_purpurea_White_Swan_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a54faca1a09285bd213a46e79c6a21d77433bc1ef411b357fb62527238e9305c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2624_echinacea_purpurea_fragrant_angel/medium/Echinacea_purpurea_White_Swan_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d90eb3759e534eaa3c79689c06d796cc383f72c1faf372cb4a8be4c261e3df2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2624_echinacea_purpurea_fragrant_angel/small/Echinacea_purpurea_White_Swan_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e5ef27fc4635c7be8b8ce7ccc11e3da04c2c76189ed240c2dd2bddb634333590",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2624_echinacea_purpurea_fragrant_angel/thumbnail/Echinacea_purpurea_White_Swan_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0fbd486afdde4b135b0f599ebf6c735e8f3edc472c95747a4e2b1bd7bf1d7fad"
+      }
+    },
+    {
+      "id": 2625,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Green Envy'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Envy",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2625_echinacea_purpurea_green_envy/og/echinacea-flower-garden-summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=000003350169eb6c20cb0a9e0c1dc4046addb8660dc95cd63a7323945df77523",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2625_echinacea_purpurea_green_envy/regular/echinacea-flower-garden-summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebe91a0b9226d793d944a0e51bebfc14a518d76234a7df4201f9c4a4594e24aa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2625_echinacea_purpurea_green_envy/medium/echinacea-flower-garden-summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e86a2bc230b8e30734c9fb77296a8b18e1c6eefa13e61bdf6cce4b1a1dd452db",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2625_echinacea_purpurea_green_envy/small/echinacea-flower-garden-summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47ade1b953caccd0a4b51cebb89e7a2817600f8050b02c60e129d8ad9cc674b0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2625_echinacea_purpurea_green_envy/thumbnail/echinacea-flower-garden-summer.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c1069d6bfb091d1c070b0e0239f9039a9e94d35883d539f3a42a8f5564f10906"
+      }
+    },
+    {
+      "id": 2626,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Green Eyes'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Eyes",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2626_echinacea_purpurea_green_eyes/og/2560px-Echinacea_purpurea_Green_Eyes_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3341d54688e0ab2db851f0867242773f0ad491d3bb78b800784027648989adcd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2626_echinacea_purpurea_green_eyes/regular/2560px-Echinacea_purpurea_Green_Eyes_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84b7d43d3cca0d4435d4f6cf01b5f7401e8b36533d78768172e744d6ba7c2ebe",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2626_echinacea_purpurea_green_eyes/medium/2560px-Echinacea_purpurea_Green_Eyes_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe19bf2a9540364bfa8a27190749ca4046d71a1f517912cfacf1ee82146a8b2c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2626_echinacea_purpurea_green_eyes/small/2560px-Echinacea_purpurea_Green_Eyes_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ff394faef2022c79cd3a07079ad8fa1359e383048c604ec523317adf02f7c93",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2626_echinacea_purpurea_green_eyes/thumbnail/2560px-Echinacea_purpurea_Green_Eyes_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9eefeab81063cf188307c6484eef974e5f1df4ee381d70443778cc4d38058e45"
+      }
+    },
+    {
+      "id": 2627,
+      "common_name": "coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Green Jewel'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Jewel",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2627_echinacea_purpurea_green_jewel/og/15530793021_8ac5da23d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35376d68b643b9effe2f6116a726ed44d7cfa9c9ec451eb27fcecb5b0753aaf1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2627_echinacea_purpurea_green_jewel/regular/15530793021_8ac5da23d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15ec45685084e3c9de0b86fc6972663202077e38462bda9b1a0150139d22a374",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2627_echinacea_purpurea_green_jewel/medium/15530793021_8ac5da23d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=739276f32d870a6dd1e873422a5438984031d64fd07239d4435433f68aaf9039",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2627_echinacea_purpurea_green_jewel/small/15530793021_8ac5da23d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1018cc0258ecba6c763c51fde8ce9e9c0489be2346ab58ffb7eef25448226db7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2627_echinacea_purpurea_green_jewel/thumbnail/15530793021_8ac5da23d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=feb6c051c021c5048e09f78ae2df27487fa7996ac15fb9dc4c9bd5fd7426adb0"
+      }
+    },
+    {
+      "id": 2628,
+      "common_name": "coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Greenline'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Greenline",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": null
+    },
+    {
+      "id": 2629,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Happy Star'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Happy Star",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2629_echinacea_purpurea_happy_star/og/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7266a96a84276f0ce3089e6fdd44fa35045f4691a1a3e19b44bdd642eaa83c72",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2629_echinacea_purpurea_happy_star/regular/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a9372369f505ca68d046b9b9478a0a468932fc916ec6d925ed603904fba6edd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2629_echinacea_purpurea_happy_star/medium/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f27973e311ebabfe2a3669f32ef96b6b095df3626dc10cd6f58f8f982ccbddcb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2629_echinacea_purpurea_happy_star/small/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88e683d7c57c67bb479e3c5fd3925e26e16bc845ce6a558f44881c000eff18f3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2629_echinacea_purpurea_happy_star/thumbnail/52193811998_a75d9617c4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=467de65d8808b105c8ca787a26df6e168c07fa47fe45ee4aab9f22bcfd49bd18"
+      }
+    },
+    {
+      "id": 2630,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Hope'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Hope",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2630_echinacea_purpurea_hope/og/45437187001_16906f1bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f740fdf531a66179e475428d6904470f300597b594b1940d73e4990c67a2661",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2630_echinacea_purpurea_hope/regular/45437187001_16906f1bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a6e96a0e9b672992b9bdb6f986ffe9f762d5a07cbaa5611008de1d92a3dcae1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2630_echinacea_purpurea_hope/medium/45437187001_16906f1bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef3fdf87692c10986d55197442a15df94a1f1fbde22023df90c6b179bb993f3d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2630_echinacea_purpurea_hope/small/45437187001_16906f1bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a51a3ea488f1058ec5d3f3cb946f956e0d6aec8295f8a864685de4f31792f07",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2630_echinacea_purpurea_hope/thumbnail/45437187001_16906f1bb6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=990cac1048ac3a777472969d2f8400de55e81724955d17a82f188487b38ff992"
+      }
+    },
+    {
+      "id": 2631,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Kim's Knee High'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kim",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2631_echinacea_purpurea_kims_knee_high/og/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=44f718ddd5dfb2b1a0bcaaf75ec9962717f23f18d6426e81659d11faf1933b4c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2631_echinacea_purpurea_kims_knee_high/regular/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eab9aea5791c6aef8ba4e2805874410ef1126fbccdd52a5f7872c4b173ebd4ff",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2631_echinacea_purpurea_kims_knee_high/medium/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8eab8045320d05f2a7967d602e50e85346393005e9976d0ceb0a4ee4837e77c5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2631_echinacea_purpurea_kims_knee_high/small/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e00e4ae26c762a0c2d21ba6bf9a6c4e91a09e5a0ea181585e4f0c853562d40c1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2631_echinacea_purpurea_kims_knee_high/thumbnail/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1e26f72289546d5e123bdaa575d48cf32198310356269070e203ac04aba7bb0"
+      }
+    },
+    {
+      "id": 2632,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Kim's Mop Head'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kim",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2632_echinacea_purpurea_kims_mop_head/og/echinacea-white-plant-garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12787a035c68f333a98631c84dec4ba1b94651352ac68ace030744ca8bf282f1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2632_echinacea_purpurea_kims_mop_head/regular/echinacea-white-plant-garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3ae7eca7cfa9cf7768bf5f41d20ac34d9336b18793c63d3b3c24192ed26efbd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2632_echinacea_purpurea_kims_mop_head/medium/echinacea-white-plant-garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c26c675102267a8fef9765eb54a130adc0b04c69797860fcd2ccade66d6aa85",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2632_echinacea_purpurea_kims_mop_head/small/echinacea-white-plant-garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0318435adefc75a512e079920c487475670328f70d79860ddb57730a0bd3ab42",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2632_echinacea_purpurea_kims_mop_head/thumbnail/echinacea-white-plant-garden.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6aa3c9528eb98571b80ce8ddb1a0b0be7d883674ad5e70e7037436b81895a4e1"
+      }
+    },
+    {
+      "id": 2633,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Leuchtstern' BRIGHT STAR"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Leuchtstern",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2633_echinacea_purpurea_leuchtstern_bright_star/og/38736910614_505d7e7a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e900a6a2c070e86d3a7c8de92b872a276e1521c87ed4fa21c0949637daab87f7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2633_echinacea_purpurea_leuchtstern_bright_star/regular/38736910614_505d7e7a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e02eff114647c292516a66b74f73cda6d2cd7342f3a25fee112f93ab6da2f62",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2633_echinacea_purpurea_leuchtstern_bright_star/medium/38736910614_505d7e7a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=938d6fbc3054967fbf0a1463cfa57c0d5102a8ce15ee007c4d7bc849db8614be",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2633_echinacea_purpurea_leuchtstern_bright_star/small/38736910614_505d7e7a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3ed882c6d528b7034f35e6d8ac46040a1c614e0a322d0889fc481ecec5d655f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2633_echinacea_purpurea_leuchtstern_bright_star/thumbnail/38736910614_505d7e7a2f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d86655d029835e7237984792b5b89ebf6f63d57a33a2b97ffe69e1ded40dba0"
+      }
+    },
+    {
+      "id": 2634,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Lilliput'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lilliput",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2634_echinacea_purpurea_lilliput/og/1280px-Echinacea_purpurea_28purple_coneflowers29_3_283856647215529.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e9c22cbcc3db708e883d7e80f4a3a690bd83c8156231fb17c27d1c79944487f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2634_echinacea_purpurea_lilliput/regular/1280px-Echinacea_purpurea_28purple_coneflowers29_3_283856647215529.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f88d48966d5c097aabeec56b41d17fe7a29aec4f5dc019eb1e889580f0fba21c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2634_echinacea_purpurea_lilliput/medium/1280px-Echinacea_purpurea_28purple_coneflowers29_3_283856647215529.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40502447fbd2cb2dde1428db9dfba2f6da9b8c5870588fffebe61f31feda550c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2634_echinacea_purpurea_lilliput/small/1280px-Echinacea_purpurea_28purple_coneflowers29_3_283856647215529.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0866e52b6779fe0896d755e1450066279d44a45a7b074f1054110a2c3d3e130",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2634_echinacea_purpurea_lilliput/thumbnail/1280px-Echinacea_purpurea_28purple_coneflowers29_3_283856647215529.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7811c12b8e5e165233cf65575e564345ccbbf69d919661029a4394101fa852ed"
+      }
+    },
+    {
+      "id": 2635,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Little Annie'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Little Annie",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2635_echinacea_purpurea_little_annie/og/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5814ebdc74e915de154f191b6f100245893068b78acd04d99160c19a44730316",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2635_echinacea_purpurea_little_annie/regular/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=47430a5185fe541003fda7f1bbc636f38cdc1b6fc55f869f1eda460cb1bd3dc3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2635_echinacea_purpurea_little_annie/medium/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec5857662a64eab450b73330855e49df23ad4eb085ddc136dbdc8cbf9b3dc768",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2635_echinacea_purpurea_little_annie/small/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8b2dfd5d7bfc118461affea8d71a52b5415af9cca706a4cb503a94e64eea454",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2635_echinacea_purpurea_little_annie/thumbnail/1638px-Echinacea_purpurea_Grandview_Prairie.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=597bad5dd52aea3a92c387437172a9ccee6ab4693158e36a80ec3fa4f4fd3d16"
+      }
+    },
+    {
+      "id": 2636,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Little Giant'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Little Giant",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2636_echinacea_purpurea_little_giant/og/echinacea-purpurea-flower-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1f220d6a080e3f733d6d4d42e04c50716618f530971b6bf3a25bc40d9adc45c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2636_echinacea_purpurea_little_giant/regular/echinacea-purpurea-flower-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9de0c74a7db4d70fbab427e216d186d25ae8408aefa18afe1b157efc524cb7b2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2636_echinacea_purpurea_little_giant/medium/echinacea-purpurea-flower-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e2385c4e1edbfe7b87ea541f6b0c9063648a79fd4ab8368dcbef4c542ac5f06",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2636_echinacea_purpurea_little_giant/small/echinacea-purpurea-flower-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=391a725d7ce93126b6c329561eeae2d939caa52048053c2fb530084c0e9396e0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2636_echinacea_purpurea_little_giant/thumbnail/echinacea-purpurea-flower-bloom.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa545a517758b332fe7a73831d56fa0171147cd7fe2eaa193427c5689c9efe07"
+      }
+    },
+    {
+      "id": 2637,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Lucky Star'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Lucky Star",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2637_echinacea_purpurea_lucky_star/og/2560px-Echinacea_purpurea_White_Swan_2020-07-30_1673.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=372bdf61b3b329305f405312d42a04128e08cb70c8e1db9843c235c0030e6355",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2637_echinacea_purpurea_lucky_star/regular/2560px-Echinacea_purpurea_White_Swan_2020-07-30_1673.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e84e2a80719d996f1f8dce0946e15f798f40a053a35a367487f665a58f9036fa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2637_echinacea_purpurea_lucky_star/medium/2560px-Echinacea_purpurea_White_Swan_2020-07-30_1673.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebcd6f13934e973ef0fb750b2bcc32160519f5309b3f1f714a56d8af0713ac40",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2637_echinacea_purpurea_lucky_star/small/2560px-Echinacea_purpurea_White_Swan_2020-07-30_1673.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6b205b49a850fcfbefb34b5fffeaf84dfc1fa47b9aeff5598375b21cfa52438",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2637_echinacea_purpurea_lucky_star/thumbnail/2560px-Echinacea_purpurea_White_Swan_2020-07-30_1673.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fbc98fb2f6f83a95e2bbdf342d35755d904c8b7294fc1727e9b591b38b000cf"
+      }
+    },
+    {
+      "id": 2638,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Magnus'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Magnus",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2638_echinacea_purpurea_magnus/og/3894212059_b288f48a25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c65d6c32ec7d97ac248add62860417dea99ed578a394e2dd603a92b1c88f85b2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2638_echinacea_purpurea_magnus/regular/3894212059_b288f48a25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8205812237101587ecb5fe51b8fb9cce6a2814ff8dab3ebfbea5bc6a98130f91",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2638_echinacea_purpurea_magnus/medium/3894212059_b288f48a25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37bb76bb07d8d4db5b04281dc408700533045782df3ae9f072f305f29bc740ba",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2638_echinacea_purpurea_magnus/small/3894212059_b288f48a25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=012aea72222ecceb8ca329bbe045419df7e2a7bd627385997ba257a47bd81937",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2638_echinacea_purpurea_magnus/thumbnail/3894212059_b288f48a25_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77733275f8a5bd08cbe8715c8bd74c130363772697f4b5513df06d46763916fc"
+      }
+    },
+    {
+      "id": 2639,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Magnus Superior'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Magnus Superior",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2639_echinacea_purpurea_magnus_superior/og/coneflower-with-bee-flower-bee-blossom-plant-echinacea.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95a9d5b9a2be45a419e98f17973e3610324ac571412aa88b823d18a37222991e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2639_echinacea_purpurea_magnus_superior/regular/coneflower-with-bee-flower-bee-blossom-plant-echinacea.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ff3f75eec8892740c57dbbed4d1b8b27a73a2bee28002833dbbd4894cd4351e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2639_echinacea_purpurea_magnus_superior/medium/coneflower-with-bee-flower-bee-blossom-plant-echinacea.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1474bbc96cba7ecbaf33f620fa18596bf96631257d0005751c79054e84803e16",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2639_echinacea_purpurea_magnus_superior/small/coneflower-with-bee-flower-bee-blossom-plant-echinacea.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=400385a67147e6d61a1b8a4b9fff67710f40918d62d5c7d414799d65afc3cbc5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2639_echinacea_purpurea_magnus_superior/thumbnail/coneflower-with-bee-flower-bee-blossom-plant-echinacea.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133603Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6abb7adcaf7252daaf1f34644e27c2a4866307d8b3d46d8f0edfee92b7ff629d"
+      }
+    },
+    {
+      "id": 2640,
+      "common_name": "purple coneflower",
+      "scientific_name": [
+        "Echinacea purpurea 'Meringue'"
+      ],
+      "other_name": [
+        "echinacea",
+        "purple coneflower",
+        "purple coneflower"
+      ],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Meringue",
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Echinacea",
+      "default_image": null
+    }
+  ],
+  "to": 2640,
+  "per_page": 30,
+  "current_page": 88,
+  "from": 2611,
+  "last_page": 337,
+  "total": 10102
+}

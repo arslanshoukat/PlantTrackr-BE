@@ -1,0 +1,112 @@
+{
+  "id": 60,
+  "common_name": "Higasa Yama Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Higasa Yama'"
+  ],
+  "other_name": [
+    "Higasayama"
+  ],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Higasa Yama",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 15,
+      "max_value": 15,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "7",
+    "max": "7"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=60&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=60&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "part sun/part shade",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "March",
+    "April",
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=60&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Higasa Yama Japanese Maple is a wonderful choice for any garden due to its hardiness and beauty. This small, but strong, tree has a wide range of colors that cover its leaves and stems, ranging from light green, to yellow, and even deep burgundy red. It can tolerate both sunny and shady areas and is easy to care for. This unique tree is sure to turn any garden into a sight to behold, given its breathtakingly vibrant colors and foliage shapes. It's a great choice for any enthusiastic gardener, or someone looking to add a touch of beauty to their garden.",
+  "default_image": {
+    "license": 4,
+    "license_name": "Attribution License",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/60_acer_palmatum_higasa_yama/og/51522802351_37623328e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144237Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78ba6c17a2fe830c02c9cd7d09a54cd4b7c2bd74acad3f66a8e7c5f8acca4476",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/60_acer_palmatum_higasa_yama/regular/51522802351_37623328e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144237Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ccf6d8eb2f68af27f4063dea328fed0e4487449643e0bdb6444243dfddfac47",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/60_acer_palmatum_higasa_yama/medium/51522802351_37623328e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144237Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ddbee46fc1823714af14ca5a8656a46baefe8e54cc84de5949d465badc73b1d0",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/60_acer_palmatum_higasa_yama/small/51522802351_37623328e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144237Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01aa468a4f036ee53fa860a675ffa7609155978b4d22f20741b2c445690440d7",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/60_acer_palmatum_higasa_yama/thumbnail/51522802351_37623328e0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260506%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260506T144237Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48e1fd55e38c4fe82b06723de0e70ae60e389ab73d5e0179231d25da67fabaef"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

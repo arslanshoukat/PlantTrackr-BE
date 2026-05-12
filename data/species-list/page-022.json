@@ -1,0 +1,800 @@
+{
+  "data": [
+    {
+      "id": 631,
+      "common_name": "tree of Heaven",
+      "scientific_name": [
+        "Ailanthus altissima"
+      ],
+      "other_name": [
+        "Chinese Sumac",
+        "Stinking Sumac",
+        "Stinking Sumac"
+      ],
+      "family": "Simaroubaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "altissima",
+      "genus": "Ailanthus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/631_ailanthus_altissima/og/48991100806_d53cf134e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f74aad3cbf3499159dc91b0fcc8b42042472ccbbdd669ba0dbe3c3fcf2057229",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/631_ailanthus_altissima/regular/48991100806_d53cf134e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28fe8437d437b1f0863b3a7ef08059b52f9af95e93f67318da08edba3fb3825d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/631_ailanthus_altissima/medium/48991100806_d53cf134e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1eb315ab708c38e0b79eac6cd40775d222561365d81b1cc7260cd0348d14d471",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/631_ailanthus_altissima/small/48991100806_d53cf134e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc4b6d33e56b93fa133f7c5a38f48ae558cea0aa5e363ba77348cbf88a24bfeb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/631_ailanthus_altissima/thumbnail/48991100806_d53cf134e8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f12cb9661b70e853673f2c40c393f5f76d5af686deda8710067aa5310b1d722"
+      }
+    },
+    {
+      "id": 632,
+      "common_name": "ajania",
+      "scientific_name": [
+        "Ajania pacifica"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pacifica",
+      "genus": "Ajania",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/632_ajania_pacifica/og/24828121799_f4d4f35043_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06f6a77e8b20fbe0babf310940c0192ef81293f04c8b3ba171120003dd6bb81f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/632_ajania_pacifica/regular/24828121799_f4d4f35043_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0ceeeaf9945bef2b56efe09bfe7b9c2dea2d3d973f307b7d2bb01fa5fa0dc02",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/632_ajania_pacifica/medium/24828121799_f4d4f35043_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74c50e132f68ed44ecdbb09cfbcc8634e1dc11781bdad0946f4a91d0a23e1cea",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/632_ajania_pacifica/small/24828121799_f4d4f35043_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a76962d0bf79df973e0d41a0abfabb657a7fb60a36d7e2c55851aaf7d89184ff",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/632_ajania_pacifica/thumbnail/24828121799_f4d4f35043_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a32f475ff3ce23c68d806eeef51a51df4ef78a9ba145b1994019dc796d7981bf"
+      }
+    },
+    {
+      "id": 633,
+      "common_name": "ajania",
+      "scientific_name": [
+        "Ajania pacifica 'Pink Ice'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink Ice",
+      "variety": null,
+      "species_epithet": "pacifica",
+      "genus": "Ajania",
+      "default_image": null
+    },
+    {
+      "id": 634,
+      "common_name": "common bugle",
+      "scientific_name": [
+        "Ajuga reptans"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/634_ajuga_reptans/og/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f164603bbf0166758446b0cc4ae899c96c6467aac5132a6861f32d1acb094c2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/634_ajuga_reptans/regular/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1e72b7f7ff6488003a4fef3245196a8e5c9bbf4bde0849abd7e590a94af9f30",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/634_ajuga_reptans/medium/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=455a8d8e6e155c3a2492b7ccd7c02be7af01f79f8350c9446d922a80ef40d442",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/634_ajuga_reptans/small/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46f0ccb47401b9776a14c66579bbfca207d1fc45bf201bb0e667d64be3478fc4",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/634_ajuga_reptans/thumbnail/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4939e9a27194ffb08b0d800a60cd8a55e777756d62cbb8f33bd96f70012aefc"
+      }
+    },
+    {
+      "id": 635,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Arctic Fox'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Arctic Fox",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": null
+    },
+    {
+      "id": 636,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Atropurpurea'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Atropurpurea",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/636_ajuga_reptans_atropurpurea/og/549px-Ajuga_reptans_atropurpurea_02_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c72d7f1ff4ae243e824f31277a421eabd856dea3f5f3426ee7b082313217220c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/636_ajuga_reptans_atropurpurea/regular/549px-Ajuga_reptans_atropurpurea_02_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9db73e3af5cc3f51fffb5d928135fd64ca1c7fa5e174dd7291e89ae4b035b6e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/636_ajuga_reptans_atropurpurea/medium/549px-Ajuga_reptans_atropurpurea_02_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d9be995a6dd4ca589727ab606f65becf9aa235edcf15001bd917cba3a76ce36",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/636_ajuga_reptans_atropurpurea/small/549px-Ajuga_reptans_atropurpurea_02_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=36ebe836015e00b3f8a1a3e0b6703cc52dcebdf6672771b4a320a082507887ad",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/636_ajuga_reptans_atropurpurea/thumbnail/549px-Ajuga_reptans_atropurpurea_02_ies.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d73893680420127142f1b265b8d7b61bcb4f21a6279d03427fcb609c8f484e9"
+      }
+    },
+    {
+      "id": 637,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Binblasca' BLACK SCALLOP"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Binblasca",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/637_ajuga_reptans_binblasca_black_scallop/og/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ffaabf6bac6b101f1d1973f41f34b4397597227d53a74bc66c36855213c009fc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/637_ajuga_reptans_binblasca_black_scallop/regular/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16f5d57803668d90f3c11f2df81054cbb70396bff2df90dfc94e2a33c58ab264",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/637_ajuga_reptans_binblasca_black_scallop/medium/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8083d4fd001694cad0f013d4a08155a37dfb90b99089420b910ba0c11f7a2e3c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/637_ajuga_reptans_binblasca_black_scallop/small/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38db161eb3895a6c8e190283f27f4264f00d882a4731f466d931ff01019ecee0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/637_ajuga_reptans_binblasca_black_scallop/thumbnail/52105985298_bef92726b8_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7b1635a6338bc3d041f5a52b613106710310a467314bb0b90593fc2ef496a8a"
+      }
+    },
+    {
+      "id": 638,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Braunherz'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Braunherz",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/638_ajuga_reptans_braunherz/og/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7624976e8ee60270f07d260d07b065105358f2f55e59fbcb262a7970a94a9cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/638_ajuga_reptans_braunherz/regular/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0437967f63fceae9df843fd619a532835f75872b1f092d1326b0ff8ad2c17c2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/638_ajuga_reptans_braunherz/medium/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0542536d668e411af1d6e18bf29027ab2c8ac02c02ea01006b618d9173c7cb51",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/638_ajuga_reptans_braunherz/small/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f074c434085f4bd1353ac0c1234bb579afe3becc64d9e6cff82213a85b7b6ca0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/638_ajuga_reptans_braunherz/thumbnail/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a8ebec37b1cc8cfcf729c55463fd2df519f8f228bcf84cc1b0cc9439000b579"
+      }
+    },
+    {
+      "id": 639,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Burgundy Glow'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Burgundy Glow",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/639_ajuga_reptans_burgundy_glow/og/Ajuga_27Burgundy_Glow27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd2484bfc7b350cdc4f0caf60baf0480114fbc13f20c12112df04e427a6c179f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/639_ajuga_reptans_burgundy_glow/regular/Ajuga_27Burgundy_Glow27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dbfb48f0f65a9fff1f0dea1bd35f54ad0cb28a324a713bca0192e9ebd5007176",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/639_ajuga_reptans_burgundy_glow/medium/Ajuga_27Burgundy_Glow27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc4d5e12ed3909127a6f1ca773726f47d1d80f33de1f7ff6b4830b78eddae5fa",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/639_ajuga_reptans_burgundy_glow/small/Ajuga_27Burgundy_Glow27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60bf14b4e8c735f8440ac3d36be0b6dd42e6ab18a8e70b88a0d41bf1b8f478e5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/639_ajuga_reptans_burgundy_glow/thumbnail/Ajuga_27Burgundy_Glow27_01.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79998f3c20e3ea612df4e8016ef9de184569443f78b700c17437690aee428f3f"
+      }
+    },
+    {
+      "id": 640,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Catlin's Giant'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Catlin",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/640_ajuga_reptans_catlins_giant/og/17052157095_7cbeecd445_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70cf3d08a228d9f7836fd39803dd5edcb7df941d67107c298bbec2341c375dc7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/640_ajuga_reptans_catlins_giant/regular/17052157095_7cbeecd445_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=43d916b7a36f790f40b30982b53739b529f84ce2af67f4eb43677e414babd59c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/640_ajuga_reptans_catlins_giant/medium/17052157095_7cbeecd445_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a8397830d70254caab8ba949e7725b24a5b6b85b96b43c071da5a73707dfa311",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/640_ajuga_reptans_catlins_giant/small/17052157095_7cbeecd445_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0da0e4825f7bd46326539dba0c1682eed530d75d5c71dc4624dfcecf5ed36b05",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/640_ajuga_reptans_catlins_giant/thumbnail/17052157095_7cbeecd445_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77151d10be0ab1e64c116c7776a3eab7ec191cdb787125964432ab92885dc47d"
+      }
+    },
+    {
+      "id": 641,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Dixie Chip'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dixie Chip",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/641_ajuga_reptans_dixie_chip/og/Ajuga_reptans_27Chocolate_Chip27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c935eaff37f8e16acddb4b84a2ac580aa93c3410ec5d67919d9f35b14300ac7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/641_ajuga_reptans_dixie_chip/regular/Ajuga_reptans_27Chocolate_Chip27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=960f853c3f22b597013e5d10c0808218359d570d2dbd31b5b42a534736c6bdb0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/641_ajuga_reptans_dixie_chip/medium/Ajuga_reptans_27Chocolate_Chip27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1cd7136627983cde4c6e3b7b7d1b9608f799936768c793f068157a0f5a791656",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/641_ajuga_reptans_dixie_chip/small/Ajuga_reptans_27Chocolate_Chip27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e15a863d68c5b21ff1f8e778377d72341615fc94902a7bf6d356971bc47c87f0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/641_ajuga_reptans_dixie_chip/thumbnail/Ajuga_reptans_27Chocolate_Chip27_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f00f34fff6c8864ff6dd9c3474a8b0a7aabdd2cf52640ca3988b05041cbb7c68"
+      }
+    },
+    {
+      "id": 642,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Mahogany'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Mahogany",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/642_ajuga_reptans_mahogany/og/24264586983_18eb192a79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86ac86d077e3a0872b7a12a323fe31b6dff07aed95493696024654c1c6626cfa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/642_ajuga_reptans_mahogany/regular/24264586983_18eb192a79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15ffb7eacfc330ffafd3650424b43fe105aa6a09cecd2dc8361f7440bfb72ebf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/642_ajuga_reptans_mahogany/medium/24264586983_18eb192a79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ade14b16df6d6db65173c542816772ea9d23643eb3356ae24329deb637d3d8f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/642_ajuga_reptans_mahogany/small/24264586983_18eb192a79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f906004dc9ef90953a81e6651acdf9b23a4505272b537dd8068e1f3bdbdca11",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/642_ajuga_reptans_mahogany/thumbnail/24264586983_18eb192a79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=771813c5e303e25fed78d24bccdd0f8f84fbcfd1d43445e71fc18b9b3800eed9"
+      }
+    },
+    {
+      "id": 643,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Purple Brocade'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Brocade",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/643_ajuga_reptans_purple_brocade/og/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8a40731123aab39f9c54929603609f98e2c4da2706dd09bf865c73a85d42504e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/643_ajuga_reptans_purple_brocade/regular/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e4402eb1a4dc28f110165740d3d003194dae7328b8ae58ba189d87c4b40a26d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/643_ajuga_reptans_purple_brocade/medium/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e125b6f9a65241b1057db952f2b3e5c896e201f8439e4d1d3fb6f1866ccb74c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/643_ajuga_reptans_purple_brocade/small/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d43fdfeaf06ee0c696a099803016f3293ecd3dac29418dd28bf45295e10c945d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/643_ajuga_reptans_purple_brocade/thumbnail/Ajuga_reptans_27Chocolate_Chip27_kz04.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b28e214e6afa989e768ba70c1d1506c179305ec9d4e82299d57bef0ef44aead3"
+      }
+    },
+    {
+      "id": 644,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Purple Torch'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Purple Torch",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/644_ajuga_reptans_purple_torch/og/Ajuga_reptans_Purple_Torch_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e5a87d0ee8839a58a573334f01857d2ba020ddc13be6a777a88b06a54dbeb56",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/644_ajuga_reptans_purple_torch/regular/Ajuga_reptans_Purple_Torch_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a9a775fd05fc5ed19759dd14c1811acc97a87c7bbe5dd2c6c9a835b267dea0e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/644_ajuga_reptans_purple_torch/medium/Ajuga_reptans_Purple_Torch_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=183e9e36e4a5a56b570db5b1a5dc9d82506788957083c6e9195bfa1166695bc3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/644_ajuga_reptans_purple_torch/small/Ajuga_reptans_Purple_Torch_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fec26b4699d9ae6ec2437e8518dcd81ea7e762545b9cd1930909e37bfc3d38f2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/644_ajuga_reptans_purple_torch/thumbnail/Ajuga_reptans_Purple_Torch_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ce993689f790a37bc43c7cd38f95645e541e93a1e0d9aca87769d8468fbbaae"
+      }
+    },
+    {
+      "id": 645,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Silver Beauty'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver Beauty",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/645_ajuga_reptans_silver_beauty/og/Ajuga_reptans_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c24d73fc3371b99e0512419cef6417fac60b82b94915f3fe79fc55930edaa995",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/645_ajuga_reptans_silver_beauty/regular/Ajuga_reptans_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88329cea726158d9ede6f1d947a6cffe6862b499b224981e3ec2de5de26f0a66",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/645_ajuga_reptans_silver_beauty/medium/Ajuga_reptans_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0381b769f864b29171cd3f6a037efa6482d3efd585adb386042de24ae529a73",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/645_ajuga_reptans_silver_beauty/small/Ajuga_reptans_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=62b968dd549f1b87fd11cf9bd642d0ce39b2887600f902c332cb282563758c21",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/645_ajuga_reptans_silver_beauty/thumbnail/Ajuga_reptans_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90d2ce0dc294b67f8fe94ac8acfa17d13d166ff24f5db3efe09fc0b515851daf"
+      }
+    },
+    {
+      "id": 646,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Toffee Chip'"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Toffee Chip",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": null
+    },
+    {
+      "id": 647,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga reptans 'Valfredda' CHOCOLATE CHIP"
+      ],
+      "other_name": [
+        "carpet bugleweed",
+        "Bugleweed"
+      ],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Valfredda",
+      "variety": null,
+      "species_epithet": "reptans",
+      "genus": "Ajuga",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/647_ajuga_reptans_valfredda_chocolate_chip/og/Ajuga_reptans_valfredda_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e345087f5ee980b9ca10986c3d91d5a91d4cadcc7c3e65572f4a68be24843272",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/647_ajuga_reptans_valfredda_chocolate_chip/regular/Ajuga_reptans_valfredda_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11789b6238effcfb25e6a883089a245b394761b58eb5197893c3022ba6550c4a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/647_ajuga_reptans_valfredda_chocolate_chip/medium/Ajuga_reptans_valfredda_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d550ff91c74527ed1ed2d07ec068380a8f06690824f73bee0aa89f50396f6232",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/647_ajuga_reptans_valfredda_chocolate_chip/small/Ajuga_reptans_valfredda_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cff47a91601e4312ba754290de5319869eef1869cc1db4c3fee3ac9950a504ea",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/647_ajuga_reptans_valfredda_chocolate_chip/thumbnail/Ajuga_reptans_valfredda_002.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29e1570f1c9c50321db7551912091f829cfed03f9fe5330bffffc5cc0215adc3"
+      }
+    },
+    {
+      "id": 648,
+      "common_name": "bugleweed",
+      "scientific_name": [
+        "Ajuga 'Sparkler'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Sparkler",
+      "variety": null,
+      "species_epithet": "'Sparkler'",
+      "genus": "Ajuga",
+      "default_image": null
+    },
+    {
+      "id": 649,
+      "common_name": "chocolate vine",
+      "scientific_name": [
+        "Akebia quinata"
+      ],
+      "other_name": [],
+      "family": "Lardizabalaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "quinata",
+      "genus": "Akebia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/649_akebia_quinata/og/14766055561_6e9fcb386e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95f5ce5b2b3cc9045612073564eacf2d8d06c7f4891c264766ec352a0a341032",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/649_akebia_quinata/regular/14766055561_6e9fcb386e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd2aef29a043554ee0f4d4526d98acab9ab1aab2b5a2a9d5668804aaab76edc9",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/649_akebia_quinata/medium/14766055561_6e9fcb386e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fb8888abeb1cef673ca37c016c488d8dad85d0729372c5f72d72a3b1b7b7026",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/649_akebia_quinata/small/14766055561_6e9fcb386e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42aad5a3eea902c837a3d5345f83548d02c214d9f7653436e9aca3b34b15dd9e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/649_akebia_quinata/thumbnail/14766055561_6e9fcb386e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f1bca01ff357139e6c599e7ab1769992b956b6f369d25b870a76ece752ed9a9"
+      }
+    },
+    {
+      "id": 650,
+      "common_name": "alangium",
+      "scientific_name": [
+        "Alangium platanifolium"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "platanifolium",
+      "genus": "Alangium",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/650_alangium_platanifolium/og/50165791711_849d3d5107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=469d45fbafc0b217be34503f14ec79614ea151a8c7b1fcde625339ce346ed404",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/650_alangium_platanifolium/regular/50165791711_849d3d5107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6ac7e9ae59dee0e2e6674932610d685c7dceecb5702a1384c9cac5f1cad20508",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/650_alangium_platanifolium/medium/50165791711_849d3d5107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e2c0b58f063546bf7d49b913dd74ed03bff20365b88d86ac82dfc65515db3d3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/650_alangium_platanifolium/small/50165791711_849d3d5107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6127982e1ba2dbb4555d48a6cd974aac392da1664b79f1fdf35f3cea043ed209",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/650_alangium_platanifolium/thumbnail/50165791711_849d3d5107_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31cf6de614d451f8ceb3ee7c599a9af4c39917261871d1b4ae79dd58bb80f700"
+      }
+    },
+    {
+      "id": 651,
+      "common_name": "alangium",
+      "scientific_name": [
+        "Alangium platanifolium var. macrophyllum"
+      ],
+      "other_name": [],
+      "family": "Cornaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. macrophyllum",
+      "species_epithet": "platanifolium",
+      "genus": "Alangium",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/651_alangium_platanifolium_var_macrophyllum/og/Alangium_chinensis_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac0f86f76db1684243f3a9547ea51c4555ed3099180c758faa748815eb25c9d6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/651_alangium_platanifolium_var_macrophyllum/regular/Alangium_chinensis_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8856b1832051e0b51053c6c2bb08e80be74cfdb1f121ec3590aaff17c8ef0760",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/651_alangium_platanifolium_var_macrophyllum/medium/Alangium_chinensis_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=15c9af4da875f2944c501f9ceb7010f0ac0a71e52974dc5e0d426ee2654f6716",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/651_alangium_platanifolium_var_macrophyllum/small/Alangium_chinensis_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ddc34e2851f072035eeeade03b5b7491c2519e3de7d38610b1a7b1c451e29a3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/651_alangium_platanifolium_var_macrophyllum/thumbnail/Alangium_chinensis_floraison2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a774061268c3428ac2a60c5b43659f3cc2e130acd9b1bc80479e095f7605fa56"
+      }
+    },
+    {
+      "id": 652,
+      "common_name": "rain tree",
+      "scientific_name": [
+        "Albizia saman"
+      ],
+      "other_name": [],
+      "family": "Fabaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "saman",
+      "genus": "Albizia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/652_albizia_saman/og/48301317661_620fd032a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fb1b8d68563b281c1420fb9b5213bb8f548fcb08fa672fac04ac2fa505b10fd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/652_albizia_saman/regular/48301317661_620fd032a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7778888fb76a42863fb7e14e449bd28c6734f34af39b0bc71dc652971ccfea34",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/652_albizia_saman/medium/48301317661_620fd032a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ed84ea7304f7dc7953d74129ccc68b6f575810098b2054db97ec9a4cf9d7723b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/652_albizia_saman/small/48301317661_620fd032a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3d1e05ed8926b17f31bf90cc23cd68b9619e123559ed70accda7b6b7aa2ab27",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/652_albizia_saman/thumbnail/48301317661_620fd032a0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f95edf447f83798181536d3cd306f101694dd92fdc33377942a36474e43bcba"
+      }
+    },
+    {
+      "id": 653,
+      "common_name": "hollyhock",
+      "scientific_name": [
+        "Alcea rosea"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rosea",
+      "genus": "Alcea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/653_alcea_rosea/og/52177324906_3e75a503f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2d3d7efc11c32ae4a5c4cd45caa5941bd036e4ddd2ec19458f3c2a4ad7fe9c6f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/653_alcea_rosea/regular/52177324906_3e75a503f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f069da1c32b2a04e32b323e3c86fae01cac15d02c6f020cb6f750886ded4d37b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/653_alcea_rosea/medium/52177324906_3e75a503f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c18b18929ec19626003557aa3fc66041efe69070b08ec27e1b7722bab3b9c55",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/653_alcea_rosea/small/52177324906_3e75a503f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4abb16b5835d809ad9ff153839b1b8de933d063677f0842282d7ed541ba1c53",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/653_alcea_rosea/thumbnail/52177324906_3e75a503f7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b94068a84fdc94d84b307618c31eeab9296a4da5eefe725135826a4224e8cd1"
+      }
+    },
+    {
+      "id": 654,
+      "common_name": "hollyhock",
+      "scientific_name": [
+        "Alcea rosea 'Nigra'"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nigra",
+      "variety": null,
+      "species_epithet": "rosea",
+      "genus": "Alcea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/654_alcea_rosea_nigra/og/7972146336_7430b09f99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6178dfc87a8089d82d3a2816dba9f7ad6de753f16378d8491d89fc5167847350",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/654_alcea_rosea_nigra/regular/7972146336_7430b09f99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=edd736eb08ffd476d14cc0cb221b527037920e291601a5477e194fff5593e641",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/654_alcea_rosea_nigra/medium/7972146336_7430b09f99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8eaeb8fd249923a0843f21c6e925a7cb089563397dd4d26e21f02d3f3ce81b84",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/654_alcea_rosea_nigra/small/7972146336_7430b09f99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dae4905461b129e8324b86056f7f727837990eb48c4700792e60b7cbe08371f0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/654_alcea_rosea_nigra/thumbnail/7972146336_7430b09f99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df188311f6798b748cfea3129a7b9f83882a648d342b913c2b4b5bc5909454fa"
+      }
+    },
+    {
+      "id": 655,
+      "common_name": "hollyhock",
+      "scientific_name": [
+        "Alcea rosea (single)"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rosea",
+      "genus": "Alcea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/655_alcea_rosea_single/og/52177545349_06c3a75dcf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4468b9c1b95f2702b65ea245732f7284c3edc65850e0d7da3832ae3569a601ff",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/655_alcea_rosea_single/regular/52177545349_06c3a75dcf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0eb205e38bcd77d9e9d148c6e92dd02f3575acd8967109c89cb7d556e97eee4a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/655_alcea_rosea_single/medium/52177545349_06c3a75dcf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8ce0faa073c02f3309d013302b063c5fcd4430df8149e32230e02fd68c1fd4e2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/655_alcea_rosea_single/small/52177545349_06c3a75dcf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=689f73d5fef9e3fa8b89bfc251dbc32f545b43f9133a56ac23d8e550aefca2be",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/655_alcea_rosea_single/thumbnail/52177545349_06c3a75dcf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f752f45b29bda9bcce287a4e784b1fee847a4ae79de5f10f389942d9262a40c"
+      }
+    },
+    {
+      "id": 656,
+      "common_name": "hollyhock",
+      "scientific_name": [
+        "Alcea rugosa"
+      ],
+      "other_name": [],
+      "family": "Malvaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rugosa",
+      "genus": "Alcea",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/656_alcea_rugosa/og/7850732032_1e91b38508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d717485e89ad3c8b2f5d257dce56a7d785a2e9017ff2d1a98802b3854043920",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/656_alcea_rugosa/regular/7850732032_1e91b38508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8fd47775af296aef836bbe73a1e0fe7e62029b27b0ea54b50a741543d43f2d10",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/656_alcea_rugosa/medium/7850732032_1e91b38508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0cd24328b4be8d8b007a7d0800932bb92541a095c235bbe0726d3b8cac5161de",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/656_alcea_rugosa/small/7850732032_1e91b38508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9fc7385228d0d56fb20ea958eb8bd174c8d4a5c09dbae211271001edb266480",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/656_alcea_rugosa/thumbnail/7850732032_1e91b38508_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f448c31ff69de14f35141ee62240b46f31b3d8d876b13f15cc7623d4fcf97d2"
+      }
+    },
+    {
+      "id": 657,
+      "common_name": "lady's mantle",
+      "scientific_name": [
+        "Alchemilla mollis"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "mollis",
+      "genus": "Alchemilla",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/657_alchemilla_mollis/og/52123708969_7cab2fd287_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9d050f61b550656bf9ac990fe0a003cc0cb86f75eb2342c61a8a1ba29f2d55d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/657_alchemilla_mollis/regular/52123708969_7cab2fd287_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce4d9d10bc86529bfe2395991466abf1bc2971813cb444cb7fde4219e8d6d4c6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/657_alchemilla_mollis/medium/52123708969_7cab2fd287_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d08b51310f642b6b58f3cd81e48471aa96b9abb50a2891b8d4d265e1e467337",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/657_alchemilla_mollis/small/52123708969_7cab2fd287_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c859acaab607dc4caeca2cc4f722d40489394e34b44b23d42ba6582c5ca53a7a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/657_alchemilla_mollis/thumbnail/52123708969_7cab2fd287_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e50151f1a2db17b773003bdad552ce1039862843984146d5fc4827eeca032067"
+      }
+    },
+    {
+      "id": 658,
+      "common_name": "lady's mantle",
+      "scientific_name": [
+        "Alchemilla mollis 'Thriller'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Thriller",
+      "variety": null,
+      "species_epithet": "mollis",
+      "genus": "Alchemilla",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/658_alchemilla_mollis_thriller/og/6989599758_f6eacf968f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=54ea25f092b10211a074b3a9d77869e4ed2d3bf51796fb4a4d6eef840ccf7b35",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/658_alchemilla_mollis_thriller/regular/6989599758_f6eacf968f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf44738623f3c209cd164eb076427483fbe81183271fe432c9a2ad7d580a6bbd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/658_alchemilla_mollis_thriller/medium/6989599758_f6eacf968f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79f7c09ee93ed273da8b2b9addac92718c810cc8cd89814d92175b0e58945010",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/658_alchemilla_mollis_thriller/small/6989599758_f6eacf968f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3b5768f6d5a622df523fce57de6743a4a4bbd7eab44b0b82c98e104a420d057",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/658_alchemilla_mollis_thriller/thumbnail/6989599758_f6eacf968f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cf8ae4a3087fe16e91b45b878c448086324614946af0268e1f175e4dd890207"
+      }
+    },
+    {
+      "id": 659,
+      "common_name": "silky lady's mantle",
+      "scientific_name": [
+        "Alchemilla sericata 'Gold Strike'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Gold Strike",
+      "variety": null,
+      "species_epithet": "sericata",
+      "genus": "Alchemilla",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/659_alchemilla_sericata_gold_strike/og/Alchemilla_peristerica_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97dd4209ab0f794c648332a70a593bc84a127ebfa9a24ce4aab35b711176edc4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/659_alchemilla_sericata_gold_strike/regular/Alchemilla_peristerica_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=402c5879c66a289db35bfd8c07226ceca3ca9b937414b35225637aff8a48d1b1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/659_alchemilla_sericata_gold_strike/medium/Alchemilla_peristerica_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63387bf20a79e3b2262e59c7ace59af181105d56482a483c693cecf5d03839d4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/659_alchemilla_sericata_gold_strike/small/Alchemilla_peristerica_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfd3ad2a04578de01df6049894e934c935b4499caef8b043a7f8931e3d5d1f35",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/659_alchemilla_sericata_gold_strike/thumbnail/Alchemilla_peristerica_kz02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0af0f8dd9830d5685e1efa03263b3bb967c51e5d3bc01d31e9fdeb99114d5bdf"
+      }
+    },
+    {
+      "id": 660,
+      "common_name": "tung-oil tree",
+      "scientific_name": [
+        "Aleurites fordii"
+      ],
+      "other_name": [],
+      "family": "Euphorbiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "fordii",
+      "genus": "Aleurites",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/660_aleurites_fordii/og/2560px-Vernicia_fordii8.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=311769b7880cf3b0754e10c61164dc4a87200a7b387be251f37384380b43b3c1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/660_aleurites_fordii/regular/2560px-Vernicia_fordii8.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c4b488a959abd4ba0cc818d3cb3aed668f9c670ede26fcefc297d2683e549c1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/660_aleurites_fordii/medium/2560px-Vernicia_fordii8.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fa6b430dfcc09d0248b687b9e99e38f67cbd965b41af80ec017faa314e64bcb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/660_aleurites_fordii/small/2560px-Vernicia_fordii8.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74c1bef2e7d8f7f52e3526a965559633e8edfb1600369a80b52122cc9cb0486b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/660_aleurites_fordii/thumbnail/2560px-Vernicia_fordii8.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133256Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=216791a3a83a821b387e0bb066de4ffc4a7dd5f2b27335858edae3b347462e5e"
+      }
+    }
+  ],
+  "to": 660,
+  "per_page": 30,
+  "current_page": 22,
+  "from": 631,
+  "last_page": 337,
+  "total": 10102
+}

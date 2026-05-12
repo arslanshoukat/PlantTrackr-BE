@@ -1,0 +1,813 @@
+{
+  "data": [
+    {
+      "id": 181,
+      "common_name": "Marina Strawberry Tree",
+      "scientific_name": [
+        "Arbutus 'Marina'"
+      ],
+      "other_name": [],
+      "family": null,
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Marina",
+      "variety": null,
+      "species_epithet": "'Marina'",
+      "genus": "Arbutus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/181_arbutus_marina/og/50783640608_7dfdc41b15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=708bc70f25567424f3d5f55ee1bf128bf9fffcc0fa81d3e8876f3cd809dcda34",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/181_arbutus_marina/regular/50783640608_7dfdc41b15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=816cac8ef8902c91686b40d8eb365e3d93b65e2fdd58651ad041e3cb5f56d7ec",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/181_arbutus_marina/medium/50783640608_7dfdc41b15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=769044b34f93f44f96eb9e2e9217b3216aa20da2ed4619a6762d3947f1947289",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/181_arbutus_marina/small/50783640608_7dfdc41b15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4213213d446dbd9446ef392fab9fbf089db0d555e38c0bb82c12256fb960d2de",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/181_arbutus_marina/thumbnail/50783640608_7dfdc41b15_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4389a4c65df03745f5c32a58c518cb696cc841083a301b19eb753d5e5d1a30e2"
+      }
+    },
+    {
+      "id": 182,
+      "common_name": "Pacific Madrone*",
+      "scientific_name": [
+        "Arbutus menziesii"
+      ],
+      "other_name": [
+        "Madrona; Bearberry; Strawberry Tree",
+        "madrona"
+      ],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "menziesii",
+      "genus": "Arbutus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/og/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=865f3fa2b5448dccc84758994260564b5bb08a0c138199300c5f9a1f2f90bb5c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/regular/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=885da784d801e13eecd6d7cc96bad0b30299065fcde526bfbe3fba3fb4069e73",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/medium/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f99cffbfc35e0c90b41e855824057c95801fe8a9909013265adbcfaaacb9e1fb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/small/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7fa12731d217f037fd447e33aed98697d19c58979cdded7871533aa547d7560",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/thumbnail/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f29b6b70de1548d36304a04b1ea1ab5286e677f09a6b101851a5c124dd8ffcea"
+      }
+    },
+    {
+      "id": 183,
+      "common_name": "Strawberry Tree",
+      "scientific_name": [
+        "Arbutus unedo"
+      ],
+      "other_name": [
+        "Apple of Cain; Cane Apple"
+      ],
+      "family": "Ericaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "unedo",
+      "genus": "Arbutus",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/183_arbutus_unedo/og/50433219232_449b440340_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=797d9126cc07881add3f56f85b34a9708155554d527da1f935112d561f5a686e"
+      }
+    },
+    {
+      "id": 184,
+      "common_name": "Common Paw Paw",
+      "scientific_name": [
+        "Asimina triloba"
+      ],
+      "other_name": [
+        "Pawpaw Apple",
+        "False-Banana",
+        "Poor Man's Banana",
+        "Pawpaw",
+        "False Banana",
+        "Pawpaw Custardapple"
+      ],
+      "family": "Annonaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "triloba",
+      "genus": "Asimina",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/184_asimina_triloba/og/36488336082_9d0132fcd0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20eda7cb2dc703df6e05968c3a613bf723e829941835d56807a59249cf1d0618",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/184_asimina_triloba/regular/36488336082_9d0132fcd0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f80d2af2b2905c03989086ddc2ddcaf2a3d3bf7dc97abcc9449490c15975e13",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/184_asimina_triloba/medium/36488336082_9d0132fcd0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=409d92dd666418b25dcba4cb11c8e44e2b16d15a9676195b22656f0c7f8d7a6f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/184_asimina_triloba/small/36488336082_9d0132fcd0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cee1c6ec392780ca8e80c2e5a6fa004b3a260295612783a7fc6aa87a728ff47a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/184_asimina_triloba/thumbnail/36488336082_9d0132fcd0_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3712c063e85519bdb55e581ef82bd91808afe0037a7935377ef8b32a91d99d3d"
+      }
+    },
+    {
+      "id": 185,
+      "common_name": "Crimson Frost Birch",
+      "scientific_name": [
+        "Betula 'Crimson Frost'"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Crimson Frost",
+      "variety": null,
+      "species_epithet": "'Crimson",
+      "genus": "Betula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/185_betula_crimson_frost/og/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87664ce9e5d7d3704da2dc59f183ff0a3d6bf4d8e1da3e84f2e0124226f4a6de",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/185_betula_crimson_frost/regular/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e315289d34472c9453e460f5c0cdac7489333ae68a5c5bfc062fd2c63e2fa296",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/185_betula_crimson_frost/medium/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=330d23b696af5d497a8e3020fbf26e801380415945b682d37b5b091702e223fe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/185_betula_crimson_frost/small/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d2e4c7d1c7136b9794ac7139fc33a75b0c5496e19fcd8755bd8f70db6e23361",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/185_betula_crimson_frost/thumbnail/B._pubescens_f._rubra_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2600b6a71d0afe3c0a6e515258d469b60c9eee6210fec0747e6fb1ba602ff02a"
+      }
+    },
+    {
+      "id": 186,
+      "common_name": "River Birch",
+      "scientific_name": [
+        "Betula nigra"
+      ],
+      "other_name": [
+        "Red Birch"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nigra",
+      "genus": "Betula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/186_betula_nigra/og/38242143172_2670c4b8e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=986f010a79af32d375fb4372f0ac73a3804fc65f7d1225ed7c3ac4e72a7a5f31",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/186_betula_nigra/regular/38242143172_2670c4b8e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=29598626969bdfef4d2ff359900c29a4bb8844d2fde6477f4eae5073966f3988",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/186_betula_nigra/medium/38242143172_2670c4b8e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0868e0f6c81111d2b1e17b992eac63470e3f92e7a8b5db7d3ad877dc996dbff9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/186_betula_nigra/small/38242143172_2670c4b8e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b616c248727bae9ead7b43a3eecb0ab5fb960f52603f6143cc10b5c95c2bea7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/186_betula_nigra/thumbnail/38242143172_2670c4b8e2_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ff65e63f394acddcec64d1bfa754916c88058cf1aa58f4006e665b798f9182f"
+      }
+    },
+    {
+      "id": 187,
+      "common_name": "River Birch (clump)",
+      "scientific_name": [
+        "Betula nigra '(clump)'"
+      ],
+      "other_name": [
+        "Red Birch"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "(clump)",
+      "variety": null,
+      "species_epithet": "nigra",
+      "genus": "Betula",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/og/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99c0091cce5c7ea1c76cc9545edb88f4ec8e763ade4e9d6a47de0c39e0cfcfd9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/regular/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5784f14164dce4b514c9c6b5079b7347fa059d08557490cdba7b3eb2376d4565",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/medium/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=218f59fee9ccc4d3910d378c91279ec0b9f6747e48d23434f941bb0d4908b348",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/small/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0c54ca141de0d959a8705712b19b0f95872e1f422723f9efe3fc4e3082a5d98",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/thumbnail/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75f97e4917fcb46b60818a067605eb2fa8cc741aa9e9ca4601819626ef2843a7"
+      }
+    },
+    {
+      "id": 188,
+      "common_name": "Summer Cascade Weeping River Birch",
+      "scientific_name": [
+        "Betula nigra 'Summer Cascade'"
+      ],
+      "other_name": [
+        "Red Birch"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summer Cascade",
+      "variety": null,
+      "species_epithet": "nigra",
+      "genus": "Betula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/188_betula_nigra_summer_cascade/og/Betula_nigra_Summer_Cascade_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=463a33837c7e8ff6ef859d7494660f3d1bc55ac47d085d57a2198c27924b0539",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/188_betula_nigra_summer_cascade/regular/Betula_nigra_Summer_Cascade_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=039f0e47e87987b8176710e4405bc7563bd7b876fe831c4dea4804f3dbefa4e3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/188_betula_nigra_summer_cascade/medium/Betula_nigra_Summer_Cascade_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=433cc23a85d8eb37562f0cca9feb1bc919fe94c6450e3b0d739a0aae7daacf59",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/188_betula_nigra_summer_cascade/small/Betula_nigra_Summer_Cascade_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef0f429a3d5f952dedd98638a0a46ecf111afee3862d032b8d568c8f6be171af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/188_betula_nigra_summer_cascade/thumbnail/Betula_nigra_Summer_Cascade_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa596ee39000c400fe8a92f8d2c922f60c718bb49e626cb849bb4e03a4d5a266"
+      }
+    },
+    {
+      "id": 189,
+      "common_name": "Paper Birch",
+      "scientific_name": [
+        "Betula papyrifera"
+      ],
+      "other_name": [
+        "White Birch",
+        "Canoe Birch"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "papyrifera",
+      "genus": "Betula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/189_betula_papyrifera/og/29933086455_99ed2521e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df04199da85f584adffad4f8fa0e9b58c4707b79e1926fc0e31d770dfdb93daa",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/189_betula_papyrifera/regular/29933086455_99ed2521e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c753b4cb9ed009ec0039d4a2529c876bf988da9b39709e57a2a8ccbcf523d1fb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/189_betula_papyrifera/medium/29933086455_99ed2521e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f74f217ce1c0b6498257fb047484867560a8f6e306ae1badec04d158a0e5b6c2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/189_betula_papyrifera/small/29933086455_99ed2521e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9436d04f9125b50bde6f1b4f56da4e460a344140a82a01b881a71a7f15f52bc3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/189_betula_papyrifera/thumbnail/29933086455_99ed2521e9_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0997a38302e68d5e460551ff401d2ac20facb6ce11b0a7ee37be785b1d560970"
+      }
+    },
+    {
+      "id": 190,
+      "common_name": "Clump Paper Birch",
+      "scientific_name": [
+        "Betula papyrifera '(clump)'"
+      ],
+      "other_name": [
+        "White Birch",
+        "Canoe Birch"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "(clump)",
+      "variety": null,
+      "species_epithet": "papyrifera",
+      "genus": "Betula",
+      "default_image": {
+        "license": 9,
+        "license_name": "Public Domain Dedication (CC0)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/190_betula_papyrifera_clump/og/22580953798_d6404aaf4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=862c59f7eabb8f1f821f290aca8f8da07fa0fd4d795b3de49986d5641e42ea0b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/190_betula_papyrifera_clump/regular/22580953798_d6404aaf4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e3e735cd4289e5fba0a498f876519a13bc95a9c741dba5919258eacbca0f2b3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/190_betula_papyrifera_clump/medium/22580953798_d6404aaf4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4175e1910dd12a75c76a6efc6d4e2badbbf379e11d9a06343b279e44e226ef2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/190_betula_papyrifera_clump/small/22580953798_d6404aaf4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=867d0d87af769b78403f5cb7f4bf3d26d9e55b3df74a63481b5951a72b5d9423",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/190_betula_papyrifera_clump/thumbnail/22580953798_d6404aaf4f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=989b3fc977f7cfa94720e007d9038f283499a7f78225adaf278b7c2f108d872d"
+      }
+    },
+    {
+      "id": 191,
+      "common_name": "Whitespire Birch",
+      "scientific_name": [
+        "Betula populifolia 'Whitespire'"
+      ],
+      "other_name": [
+        "Betula platyphylla"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Whitespire",
+      "variety": null,
+      "species_epithet": "populifolia",
+      "genus": "Betula",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/og/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4b01043387b2968179ed17b32182efec5bc0cfa8e93cf52b46be6b9455c2f01",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/regular/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b825828b4cda95160db734395cc9c63931a27741e483519dae80aa24e652db91",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/medium/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7e08f57a3bbd8c42fc6d53e21892c3c2ff95f30adac13dffe35a08ab61e5722",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/small/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea4b4fbf546f713ce501d557d581e1320ebf486dd9db6d6d8ccd850df616cb94",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/thumbnail/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23a67dbabee641effbd32a9c0c4df1b4cf3b6e28a34782d1b28ab19a141c34cf"
+      }
+    },
+    {
+      "id": 192,
+      "common_name": "Whitebark Himalayan Birch",
+      "scientific_name": [
+        "Betula utilis 'var. jacquemontii'"
+      ],
+      "other_name": [
+        "White Bark Birch"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. jacquemontii",
+      "species_epithet": "utilis",
+      "genus": "Betula",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/og/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2938bf1ec081d6f4bdf3bca2aad7dc9bfd4456e7fec2c7d730e3ac518ad04361",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/regular/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66f47b46de8a73bf84444ee0a12b62fec201f58917a849354a1c240592b622d8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/medium/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c9029fe2024bc02183647d38b479c2cab66715d670b30524947e26724371cf9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/small/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d88291d404ccfc34d5d1b4b47805aab8d77fc59fa4962ae92d3b9bccc2d3014",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/thumbnail/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e56673c8280130ba77f8920577a5230c01298ed936bcdde41ba317e9e195a18"
+      }
+    },
+    {
+      "id": 193,
+      "common_name": "California Incense Cedar",
+      "scientific_name": [
+        "Calocedrus decurrens"
+      ],
+      "other_name": [
+        "Incensecedar"
+      ],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "decurrens",
+      "genus": "Calocedrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/193_calocedrus_decurrens/og/49153226872_1bf8feac75_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f678a2cfcd553091bf2ccfcf257947db1cfe9ec9553483d0e2fa5eb123346c39",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/193_calocedrus_decurrens/regular/49153226872_1bf8feac75_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42c32d37079cfa9541324af211a796a1b39964f1119529fb4cf24b82b77be78b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/193_calocedrus_decurrens/medium/49153226872_1bf8feac75_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d737b8840e6b2add841eb3453d688fca3d802ea610cbec974acab01aee23905",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/193_calocedrus_decurrens/small/49153226872_1bf8feac75_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8f7e003e13629a97ecfd6bb1dfc8c21678727204ff74960e1af8156fbd42e461",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/193_calocedrus_decurrens/thumbnail/49153226872_1bf8feac75_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c15d84c22adcc06ceddaddd91ddabf02eb5d334acd4beb6550a9bcac2645220"
+      }
+    },
+    {
+      "id": 194,
+      "common_name": "European Hornbeam",
+      "scientific_name": [
+        "Carpinus betulus"
+      ],
+      "other_name": [
+        "Common Hornbeam"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "betulus",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/194_carpinus_betulus/og/52308565694_a3de5a41fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5d6abef8f96837c1241489b5f9f439017757b22e92b725c5b1279e28bc1b2a17",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/194_carpinus_betulus/regular/52308565694_a3de5a41fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3d1e0e38a561dd984edae8a9d87f560a0f3b4b036c275ab9564596b49ca68d8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/194_carpinus_betulus/medium/52308565694_a3de5a41fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38709820e2d3b0dd47c55a3944bc886a4e0e9f3d331d22033d049dc346d4d5af",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/194_carpinus_betulus/small/52308565694_a3de5a41fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab406e7c4e63ef07921327688994b631d26a31bbe2a54397bc9b8dca08a88abb",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/194_carpinus_betulus/thumbnail/52308565694_a3de5a41fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2ce77b3c76342d8841f217024db548d9a9cf4cb1c811467d7c2e16c313d9347"
+      }
+    },
+    {
+      "id": 195,
+      "common_name": "Pyramidal European Hornbeam",
+      "scientific_name": [
+        "Carpinus betulus 'Fastigiata'"
+      ],
+      "other_name": [
+        "Common Hornbeam"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Fastigiata",
+      "variety": null,
+      "species_epithet": "betulus",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/195_carpinus_betulus_fastigiata/og/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=97b1ad499214c3478f055ae09c7f646c18c5c5e14efd94b564bb5c3b4d95fae4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/195_carpinus_betulus_fastigiata/regular/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e0e6f5f22d6981345be2985e6a23f57714db15932dd6c177562b47d64c88874",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/195_carpinus_betulus_fastigiata/medium/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca3ae5c6ae96d3320e5cdbe6b649c16847b30ffb9774646777deb6f81b627a4e",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/195_carpinus_betulus_fastigiata/small/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60864962006086222ca73af2329e25c86bf16d8dc8fe6454dd6528875c021e1a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/195_carpinus_betulus_fastigiata/thumbnail/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=419fcbff94b2ec7ba5bf93433519c3df0ead2e66a6c3c4a55f89c9acf8cdd118"
+      }
+    },
+    {
+      "id": 196,
+      "common_name": "Frans Fontaine Hornbeam",
+      "scientific_name": [
+        "Carpinus betulus 'Frans Fontaine'"
+      ],
+      "other_name": [
+        "Common Hornbeam"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Frans Fontaine",
+      "variety": null,
+      "species_epithet": "betulus",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/196_carpinus_betulus_frans_fontaine/og/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f49d4287775c0fbec9be0f52331fdd86c81dcd9e09bde4f5840d1364ba47ab47",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/196_carpinus_betulus_frans_fontaine/regular/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16a55e032f29ac53e0a5d40555ac381dc860e486aed7d9e7e21e8768b5c848b6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/196_carpinus_betulus_frans_fontaine/medium/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f97143662bfbfca849467da569ea547e9c66b9ffc575021483a938782530b761",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/196_carpinus_betulus_frans_fontaine/small/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dde57d467be17781fabf89b90fdb4e9252bb72aef07695cc1e10a45fa2bc04ca",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/196_carpinus_betulus_frans_fontaine/thumbnail/49080668718_25410417d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d9900250243774d323719a6926f6ce71e8f23e8388da84426a1f6239bfca6d7b"
+      }
+    },
+    {
+      "id": 197,
+      "common_name": "Weeping European Hornbeam",
+      "scientific_name": [
+        "Carpinus betulus 'Pendula'"
+      ],
+      "other_name": [
+        "Common Hornbeam"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pendula",
+      "variety": null,
+      "species_epithet": "betulus",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/197_carpinus_betulus_pendula/og/Carpinus_betulus_Pendula_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb0db15076741f94ab45db247c5d853355455b08addc91eb5b31e378e910234c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/197_carpinus_betulus_pendula/regular/Carpinus_betulus_Pendula_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2eda6a6c83abb3f4b91e5572088dddf954a5d379ec460508232f39be7a76ddf5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/197_carpinus_betulus_pendula/medium/Carpinus_betulus_Pendula_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3211650a19ac608fc10b6169a09aaab5b66d65ac4cf9c3497dd6308c9206414",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/197_carpinus_betulus_pendula/small/Carpinus_betulus_Pendula_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be1a7bdd12ac23f6a52ee3b29f8a4de0f5c2a19ace7f125982b0cfe9bc2e0da7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/197_carpinus_betulus_pendula/thumbnail/Carpinus_betulus_Pendula_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8103c015fda70a753af4e18facedf446f8acabe5e0cc44a1758ea1f8a5274fb"
+      }
+    },
+    {
+      "id": 198,
+      "common_name": "Japanese Hornbeam",
+      "scientific_name": [
+        "Carpinus japonica"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonica",
+      "genus": "Carpinus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/198_carpinus_japonica/og/21398773531_f81737abbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e45efbd675c89691c9583469d96f4b7eda1c436754ff08e100a276fdeae98355",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/198_carpinus_japonica/regular/21398773531_f81737abbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c03829d4c531f46807c35e08568c30e99df6825be06ac658fb226938476e2944",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/198_carpinus_japonica/medium/21398773531_f81737abbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce5e31f2a1dc77dfe2b52213405bcecb1f5c9d44a64f67228ae698db1c16a72a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/198_carpinus_japonica/small/21398773531_f81737abbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=acf054076808a9793004bd5add03750a300978c531083b74b4914caf34be7ce5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/198_carpinus_japonica/thumbnail/21398773531_f81737abbd_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0ca4dbe5458caba60dcdeaf4297b27967aade30ec28233c71ded5d24ac7e18b7"
+      }
+    },
+    {
+      "id": 199,
+      "common_name": "Golden Catalpa",
+      "scientific_name": [
+        "Catalpa bignonioides 'Aurea'"
+      ],
+      "other_name": [
+        "Southern Catalpa"
+      ],
+      "family": "Bignoniaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "bignonioides",
+      "genus": "Catalpa",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/199_catalpa_bignonioides_aurea/og/9207605354_43a5ee5982_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e42a556ce8d0f62efc4ae0630c39bde43d4e4dbb03291f5c72778223d7a156c5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/199_catalpa_bignonioides_aurea/regular/9207605354_43a5ee5982_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3ee5f664d4532c4b60fd500b95e2b2e323f121b3867b7af4ca1be713fe8cf8f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/199_catalpa_bignonioides_aurea/medium/9207605354_43a5ee5982_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04812e2578cbe4957822ff7fae873c884ac5fc1ac3f5e1580bd408c8027440e8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/199_catalpa_bignonioides_aurea/small/9207605354_43a5ee5982_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0895ddf6a9c4aa006065629e6879f799fe3a20ce59cbabf6b97f50045833cc3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/199_catalpa_bignonioides_aurea/thumbnail/9207605354_43a5ee5982_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2ec6a1aaebc44a71b13164d1d8ccd48f7cbab6ca56de3968d017d1ed6f95ff89"
+      }
+    },
+    {
+      "id": 200,
+      "common_name": "Blue Atlas Cedar",
+      "scientific_name": [
+        "Cedrus atlantica 'Glauca'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Glauca",
+      "variety": null,
+      "species_epithet": "atlantica",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/200_cedrus_atlantica_glauca/og/33077930105_cc2b0dac42_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f50ce033ae36cf5878ebba6db67ae292482f92f02d02dd7306436565809df7ee",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/200_cedrus_atlantica_glauca/regular/33077930105_cc2b0dac42_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec2ae8cdc57cae996fef686a126f5cefbb14da2cb6b0aa52ea0b09234a6532d7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/200_cedrus_atlantica_glauca/medium/33077930105_cc2b0dac42_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d92f61791a9ebefed0681aee96bdd35929b6314224ac91360dbe049e0305d1c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/200_cedrus_atlantica_glauca/small/33077930105_cc2b0dac42_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0689d475f3eaae8b73266c7beb28aeebf7e7d8e0db0770db55e23193cf357a4b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/200_cedrus_atlantica_glauca/thumbnail/33077930105_cc2b0dac42_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3db4aa2cef779e4f1b3fc0ecefe9fd700a1086512549ae312edb755a2e753c43"
+      }
+    },
+    {
+      "id": 201,
+      "common_name": "Deodar Cedar",
+      "scientific_name": [
+        "Cedrus deodara"
+      ],
+      "other_name": [
+        "Himalayan Cedar"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/201_cedrus_deodara/og/48834607038_84597f56f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16f03178a9a727dff82578de0d8fdb1fb597cc5b2a646d7cca62591801c262b0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/201_cedrus_deodara/regular/48834607038_84597f56f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e4889f66170dc69f1ba650838bd4d9a4440858fc8817e5c9df57ced75f24ecf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/201_cedrus_deodara/medium/48834607038_84597f56f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb2e80d3098d4fcbfea6e316418dcf5373f5756c3b77bf19030553833a8eaab5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/201_cedrus_deodara/small/48834607038_84597f56f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59d86b33354f86817f9c0e414c7be7bb2b43560630ceb13628de0ff60a8ae9b5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/201_cedrus_deodara/thumbnail/48834607038_84597f56f4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5b5c989a3c4c95e72563d079b371739208b9bb0714d12a566284b7adab8f7e0"
+      }
+    },
+    {
+      "id": 202,
+      "common_name": "Golden Deodar Cedar",
+      "scientific_name": [
+        "Cedrus deodara 'Aurea'"
+      ],
+      "other_name": [
+        "Himalayan Cedar"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Aurea",
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/202_cedrus_deodara_aurea/og/Cedrus_deodara_Aurea_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c12f7e9c12a66872f344b941cf6e11da254cf787fb8267abb1332988ae8d5a9d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/202_cedrus_deodara_aurea/regular/Cedrus_deodara_Aurea_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b86482af9f366548744602dc4b60b704601356e78d4ce9a2ddcd2313686f339f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/202_cedrus_deodara_aurea/medium/Cedrus_deodara_Aurea_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=27502417a4940e06bd3e84c684447c31ee69f93c97228c68f3ed37f93f408f1d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/202_cedrus_deodara_aurea/small/Cedrus_deodara_Aurea_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79ef9286b0ae5849e13edb6326e71448a02217704cff54b3340ce9594f5cea82",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/202_cedrus_deodara_aurea/thumbnail/Cedrus_deodara_Aurea_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=738cee55e95e5ea2ac1f210d038524759442041f0411fbac1d2fe552344fbecc"
+      }
+    },
+    {
+      "id": 203,
+      "common_name": "Bush's Electra Deodar Cedar",
+      "scientific_name": [
+        "Cedrus deodara 'Bush's Electra'"
+      ],
+      "other_name": [
+        "Himalayan Cedar"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bush",
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/203_cedrus_deodara_bushs_electra/og/Cedrus_deodara_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c13298698baa239bc5995a5b08d1923c96b0f49cb9433b04a2f1697703f7196",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/203_cedrus_deodara_bushs_electra/regular/Cedrus_deodara_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cea33c33060b93426031d5586c36e10685545ba727be6da06fa3ec2589b3bbfa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/203_cedrus_deodara_bushs_electra/medium/Cedrus_deodara_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbedf86dac4541396d341e8befec91e05a29cc05d800973d3b8f4c02642fde1b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/203_cedrus_deodara_bushs_electra/small/Cedrus_deodara_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7344c4d2a89920835a466ea79af18f2c168b1ba8b855e713705616edfbf599f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/203_cedrus_deodara_bushs_electra/thumbnail/Cedrus_deodara_11zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a3624a28019fed0e6a0fcca8fdf7ccb7b17bfc448ab92b45520352597e29f35"
+      }
+    },
+    {
+      "id": 204,
+      "common_name": "Electra Blue Deodar Cedar",
+      "scientific_name": [
+        "Cedrus deodara 'Electra Blue'"
+      ],
+      "other_name": [
+        "Himalayan Cedar"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Electra Blue",
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": null
+    },
+    {
+      "id": 205,
+      "common_name": "Karl Fuchs Deodar Cedar",
+      "scientific_name": [
+        "Cedrus deodara 'Karl Fuchs'"
+      ],
+      "other_name": [
+        "Himalayan Cedar"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Karl Fuchs",
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": null
+    },
+    {
+      "id": 206,
+      "common_name": "Kashmir Deodar Cedar",
+      "scientific_name": [
+        "Cedrus deodara 'Kashmir'"
+      ],
+      "other_name": [
+        "Himalayan Cedar"
+      ],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Kashmir",
+      "variety": null,
+      "species_epithet": "deodara",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/206_cedrus_deodara_kashmir/og/Cedrus_deodar_Kashmir_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33857bd8fa029d5f4fe2e2679c71b9ff2a0abda8552ea8a0f563da0aba27d034",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/206_cedrus_deodara_kashmir/regular/Cedrus_deodar_Kashmir_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06208cbb61210889f5c9b1549f10de79aa35975e077f6713616b99e0e0d58ae6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/206_cedrus_deodara_kashmir/medium/Cedrus_deodar_Kashmir_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef00faf23353484cd295541b753ceba6622d830dc0e689dda2064e13bb288897",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/206_cedrus_deodara_kashmir/small/Cedrus_deodar_Kashmir_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e70afcff6c239795a28deacc07684a4a072f283567c67b32670ed1561712739a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/206_cedrus_deodara_kashmir/thumbnail/Cedrus_deodar_Kashmir_1zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=914bc90ff8ee6d5e58b4908ec93a37e2e5894b9a5425548f0a5c02029937be7f"
+      }
+    },
+    {
+      "id": 207,
+      "common_name": "Cedar of Lebanon",
+      "scientific_name": [
+        "Cedrus libani"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "libani",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/207_cedrus_libani/og/52260831679_c28aa4f28b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ade3009aafd27b6f7d96cfa982b502fefb6a507852ab62dc17d7b22c4090a1f5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/207_cedrus_libani/regular/52260831679_c28aa4f28b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6b33d2edafb73cf6ac9582dfba425e1a40ab65d951b86ffeaf63b2556f829c79",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/207_cedrus_libani/medium/52260831679_c28aa4f28b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a043604eea96c9bf7a21f783c73adde51f609b06598c3a9736c47ce4f949879",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/207_cedrus_libani/small/52260831679_c28aa4f28b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fb087718adee8d53f68d8d83a3c160fb8a02af6a1fb6c9806fede093ff790e85",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/207_cedrus_libani/thumbnail/52260831679_c28aa4f28b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2dbc88b7a39b7cad1dfd81389c6b8f23decb1528d8ae8ea0e01ff05d62d8cb33"
+      }
+    },
+    {
+      "id": 208,
+      "common_name": "Green Prince Cedar of Lebanon",
+      "scientific_name": [
+        "Cedrus libani 'Green Prince'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Green Prince",
+      "variety": null,
+      "species_epithet": "libani",
+      "genus": "Cedrus",
+      "default_image": null
+    },
+    {
+      "id": 209,
+      "common_name": "Weeping Cedar of Lebanon",
+      "scientific_name": [
+        "Cedrus libani 'Pendula'"
+      ],
+      "other_name": [],
+      "family": "Pinaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pendula",
+      "variety": null,
+      "species_epithet": "libani",
+      "genus": "Cedrus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/209_cedrus_libani_pendula/og/Cedrus_libani_ssp._atlantica_27Glauca_Pendula27_01_by_Line1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c87f8516c1adc685d03a7ec388e8cbc00ee31bb42798e2757844c43ef70aa4a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/209_cedrus_libani_pendula/regular/Cedrus_libani_ssp._atlantica_27Glauca_Pendula27_01_by_Line1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7545cdbc9ece127370aa71b157a6fb30e65d451f1b7114cb3af831f6f0d02bf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/209_cedrus_libani_pendula/medium/Cedrus_libani_ssp._atlantica_27Glauca_Pendula27_01_by_Line1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=434cd3109254035ca694899d5c0436690f876961837cb9b8803b9e7f33133074",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/209_cedrus_libani_pendula/small/Cedrus_libani_ssp._atlantica_27Glauca_Pendula27_01_by_Line1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0a410351e9bc766189e955a661488425632277429243cf7e807c2b1e6e310162",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/209_cedrus_libani_pendula/thumbnail/Cedrus_libani_ssp._atlantica_27Glauca_Pendula27_01_by_Line1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4ec7b034c671beec4ed7ab745e6d876773d99991254e4b24e3ad6c203cc8ba0"
+      }
+    },
+    {
+      "id": 210,
+      "common_name": "Katsura Tree",
+      "scientific_name": [
+        "Cercidiphyllum japonicum"
+      ],
+      "other_name": [
+        "Japanese katsura tree"
+      ],
+      "family": "Cercidiphyllaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "japonicum",
+      "genus": "Cercidiphyllum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/210_cercidiphyllum_japonicum/og/50082930431_17615cde29_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=73013ff1a478ee0fd3ce58e517f0f683f8b9eee8606ee3cd5c08c3e6e5bb1fbe",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/210_cercidiphyllum_japonicum/regular/50082930431_17615cde29_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7466eba444e65a28e61b6b6a564eaf9f5daafabab4e2cc499f161bbfd381347e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/210_cercidiphyllum_japonicum/medium/50082930431_17615cde29_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cc8300f48719a12c6e956eb2c02d574e95bc4ba88ef55aacb00729538612223",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/210_cercidiphyllum_japonicum/small/50082930431_17615cde29_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aaa4797a024612797d82ba0f2bcde67b235b9063a3f5b31aad9a00aef0112f2f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/210_cercidiphyllum_japonicum/thumbnail/50082930431_17615cde29_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133214Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2bba67654d4488b64dcc28165e972d6dc8f4f79a011bcf3384fd7e0c9969c77"
+      }
+    }
+  ],
+  "to": 210,
+  "per_page": 30,
+  "current_page": 7,
+  "from": 181,
+  "last_page": 337,
+  "total": 10102
+}

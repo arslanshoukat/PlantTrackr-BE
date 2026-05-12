@@ -1,0 +1,783 @@
+{
+  "data": [
+    {
+      "id": 2251,
+      "common_name": "cucumber",
+      "scientific_name": [
+        "Cucumis sativus"
+      ],
+      "other_name": [
+        "European cucumber"
+      ],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sativus",
+      "genus": "Cucumis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2251_cucumis_sativus/og/Cucumis_sativus20090812_496.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=58b62ee86ee9c66f67f7663f3d082385b5680e3c229fff23234f0ca6fe0eaa08",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2251_cucumis_sativus/regular/Cucumis_sativus20090812_496.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=088ff2266249171971efab1014cfc84ca06bb98197d7da43db21c367719f20df",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2251_cucumis_sativus/medium/Cucumis_sativus20090812_496.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4b76119e99b8ff56e757e26503a7c6986207cfd09d8e59a72d6feb22c95f5693",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2251_cucumis_sativus/small/Cucumis_sativus20090812_496.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e733dec865a85e8e51cc3ba3ae82e503409866cd4a4ad33080d3cd548d0ab9c5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2251_cucumis_sativus/thumbnail/Cucumis_sativus20090812_496.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4ba1ed418c7c61792cf317224615d8b0f5245d5c58e04fe80c0895b27bc66bd6"
+      }
+    },
+    {
+      "id": 2252,
+      "common_name": "winter squash",
+      "scientific_name": [
+        "Cucurbita argyrosperma"
+      ],
+      "other_name": [],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "argyrosperma",
+      "genus": "Cucurbita",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2252_cucurbita_argyrosperma/og/Cucurbita_argyrosperma_mature_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e23d227f05c621f292f0cfb7fb9172885a127129126ca074553a37e0a6127a2f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2252_cucurbita_argyrosperma/regular/Cucurbita_argyrosperma_mature_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=049ea71ee05881bd497d77d5373c3b4ae9f1ea59d4c9cd8625855c59706af672",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2252_cucurbita_argyrosperma/medium/Cucurbita_argyrosperma_mature_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=571968e62eae61251a66b0d26399f60cf78fb77afdf502c7a00e438698982a29",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2252_cucurbita_argyrosperma/small/Cucurbita_argyrosperma_mature_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a77bca4960c45c857ec5b2f4f96389ce8b6e81e8b767bd10dff1fd9da0027f96",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2252_cucurbita_argyrosperma/thumbnail/Cucurbita_argyrosperma_mature_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e524541363cea4cb024eba841c8b3084ae7f72775cc1cff9bcf828c6c49facb9"
+      }
+    },
+    {
+      "id": 2253,
+      "common_name": "winter squash",
+      "scientific_name": [
+        "Cucurbita maxima"
+      ],
+      "other_name": [
+        "winter squash"
+      ],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maxima",
+      "genus": "Cucurbita",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2253_cucurbita_maxima/og/35821477330_688f30f50d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb4a18de73bd12a59bc5b2ce8e7a480e038c6b62644d72f5ab493045735fc6b7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2253_cucurbita_maxima/regular/35821477330_688f30f50d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4bf0a56748902ac374055778e9277ba057e242a63bb912de69f1260c19c8a09f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2253_cucurbita_maxima/medium/35821477330_688f30f50d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=022005f3dde1d5a7b1a88d00c2973f188e7319561e02648cebb51d1fa980b271",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2253_cucurbita_maxima/small/35821477330_688f30f50d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b905094f2ec4264aba39f7ed0e573710a81d9ca568155a933e10e23e632ea50e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2253_cucurbita_maxima/thumbnail/35821477330_688f30f50d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b5541d35c14800a0aed7b18406bfde5a281bd41e897cee7ff8a8008370bde0e"
+      }
+    },
+    {
+      "id": 2254,
+      "common_name": "winter squash",
+      "scientific_name": [
+        "Cucurbita moschata"
+      ],
+      "other_name": [],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "moschata",
+      "genus": "Cucurbita",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2254_cucurbita_moschata/og/24859608269_b96f74bc60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=05a63d664a777f308a1c6a5859340c55e0d1409bd38d8a97a90191b82930a65d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2254_cucurbita_moschata/regular/24859608269_b96f74bc60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2512d5dda3ad21323299a9fdfdb969784ef496e8f1613ae91efebd1bf801f995",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2254_cucurbita_moschata/medium/24859608269_b96f74bc60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a47cbdfa0bff956d352f2487b64b51a77d600027d050495f8dff3f07eab5e48d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2254_cucurbita_moschata/small/24859608269_b96f74bc60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b87110bd7bd385139aa25d2af57d9973a34c2e6e016de4bb9826e57949dccfe1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2254_cucurbita_moschata/thumbnail/24859608269_b96f74bc60_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ac8ff0b043c32305de60afd20849291edc40b3a802464ec00de520b2da533ed"
+      }
+    },
+    {
+      "id": 2255,
+      "common_name": "summer squash",
+      "scientific_name": [
+        "Cucurbita pepo"
+      ],
+      "other_name": [
+        "zucchini"
+      ],
+      "family": "Cucurbitaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "pepo",
+      "genus": "Cucurbita",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2255_cucurbita_pepo/og/30834361358_ce4119cf89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5be0d278ece7f8475e8c840b6d65dcbc663a992878e9ee611a58aec8541a2793",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2255_cucurbita_pepo/regular/30834361358_ce4119cf89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b4fc3cc9fb74e2d153b692da843c54ec8aceaddcdbb668dd87cfc137bfb97c5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2255_cucurbita_pepo/medium/30834361358_ce4119cf89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7c3a6f8c0057939a993d8a20f9e9f6e8506144be1c2d73f074e1646825f639b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2255_cucurbita_pepo/small/30834361358_ce4119cf89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1071b48807f0d17fbbe3301824627a570a3eb0a6c6c1f6e2876e4fa208f1ec2d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2255_cucurbita_pepo/thumbnail/30834361358_ce4119cf89_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=77df10b70712461672ae6f7915bd09d2a81a121fd4ab20de6b94d85f4b33b8d9"
+      }
+    },
+    {
+      "id": 2256,
+      "common_name": "common dittany",
+      "scientific_name": [
+        "Cunila origanoides"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "origanoides",
+      "genus": "Cunila",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2256_cunila_origanoides/og/9578954870_0aaf03af74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=795aa21c1487b2017c71226af777d06e596bb381857017c327e0e72400fa2743",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2256_cunila_origanoides/regular/9578954870_0aaf03af74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4656507e92cf20cf4a24c82ce20ee05988c55040a5abc2f37f67fc95d71fe69e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2256_cunila_origanoides/medium/9578954870_0aaf03af74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33826674f77e9bb92573b8006894cd9682118a7d2e2f32ee00f6b250c34c8e34",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2256_cunila_origanoides/small/9578954870_0aaf03af74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9f40f0705c20a75a895248ace3d954a83de7c874446c10591df6f8ae4be18fb3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2256_cunila_origanoides/thumbnail/9578954870_0aaf03af74_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c784f6b2be2fd6fe1d6267bde619571fa37e8d3100394bac5326a6cc235a8281"
+      }
+    },
+    {
+      "id": 2257,
+      "common_name": "China-fir",
+      "scientific_name": [
+        "Cunninghamia lanceolata"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "lanceolata",
+      "genus": "Cunninghamia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2257_cunninghamia_lanceolata/og/24628441741_28283850d5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0780570bdaaa81a735b651d3e5768de63b3a6170382f432bd5399a4d41a80f2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2257_cunninghamia_lanceolata/regular/24628441741_28283850d5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e897bc24012b126f7b01b1734c2940d6babb059791584e129c595462fb95378",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2257_cunninghamia_lanceolata/medium/24628441741_28283850d5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=32c40099e8dd3f187d45f78df915f45469b9cbdb557b1df6417b6ec6fdb60f56",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2257_cunninghamia_lanceolata/small/24628441741_28283850d5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c36c599086e697c179aa45cfb30eaf7eba0e70b0cb25390e4c45ac94c40ea9b",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2257_cunninghamia_lanceolata/thumbnail/24628441741_28283850d5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9fa5aecdc37e64dd2112bf0c8761a211af0609bf905a7977f4f7740c9f90e143"
+      }
+    },
+    {
+      "id": 2258,
+      "common_name": "cuphea",
+      "scientific_name": [
+        "Cuphea 'David Verity'"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "David Verity",
+      "variety": null,
+      "species_epithet": "'David",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2258_cuphea_david_verity/og/51854325106_33ed9ec628_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3a0dddb3cddfdabd9789afc98be95b76c469fc07b968c8a38af642b2edeec70e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2258_cuphea_david_verity/regular/51854325106_33ed9ec628_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e245e07fbd79c3b12b96b69ff662d409c2a9a4e2785a6de42b5f00af8380dd3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2258_cuphea_david_verity/medium/51854325106_33ed9ec628_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=208e52bb0a8d1e66b9d332a202faeaaf67847a5aedd7acfe6cd2e2484ed7dacb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2258_cuphea_david_verity/small/51854325106_33ed9ec628_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ca848db7390d4c7d0be677c598dccca04945def6fe7031e5240d789b8e4b44ec",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2258_cuphea_david_verity/thumbnail/51854325106_33ed9ec628_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=114a3d1eb79539c2ce3aabb3ba508d41afe037836a32e0226dc7bea55e82a3f3"
+      }
+    },
+    {
+      "id": 2259,
+      "common_name": "false heather",
+      "scientific_name": [
+        "Cuphea hyssopifolia"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hyssopifolia",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2259_cuphea_hyssopifolia/og/24865152956_a5ee722767_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=847ba8b4cc89140128bbe878d7aece0a6784c186a71d7687f6d4bc96e2fe97c2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2259_cuphea_hyssopifolia/regular/24865152956_a5ee722767_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d45ddfaeffec353bd56504ba2808bcc466e67b07f3f95a86d9ff5b4ace13bd54",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2259_cuphea_hyssopifolia/medium/24865152956_a5ee722767_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56a35f0f36d06c469661ca7ff8b473f74863089faddee94c1e0bbd754051962a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2259_cuphea_hyssopifolia/small/24865152956_a5ee722767_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b3b556d7662d95ee206f67f3fcaca1062370f546d3abb76902c2f884379738af",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2259_cuphea_hyssopifolia/thumbnail/24865152956_a5ee722767_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ff9d66ba844822d82e0f349bdaaf0b996a9763b57edafc42a48c1c22bc9c914d"
+      }
+    },
+    {
+      "id": 2260,
+      "common_name": "cigar flower",
+      "scientific_name": [
+        "Cuphea ignea"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ignea",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2260_cuphea_ignea/og/24218479610_62af710d52_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25f4ef5cbb9bf1e38dd96cf7855aa47b39d4f0a56dfe1de822092175ce4ccf3c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2260_cuphea_ignea/regular/24218479610_62af710d52_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5eba849710bbf0fbbdef4526281cc63dbb170513cdf50cfbd8fe36900ab2809b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2260_cuphea_ignea/medium/24218479610_62af710d52_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5156a8a2fcffce867cd34177560591ab844824a4ef34480a4944a25f0e3705b0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2260_cuphea_ignea/small/24218479610_62af710d52_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0638deb9a2f1b7dc4a08ad04ab1707081955a5f98d8b0568bcd952e762207a5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2260_cuphea_ignea/thumbnail/24218479610_62af710d52_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=59c7da6a4abbe0c27a9b75592d2b7e7474637491ee5d11c6146bbb369b047160"
+      }
+    },
+    {
+      "id": 2261,
+      "common_name": "cuphea",
+      "scientific_name": [
+        "Cuphea llavea"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "llavea",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2261_cuphea_llavea/og/24263208354_07ba6c4b14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ac10425896b4f0fde78a9da369737f41846086976e8cb3e003a13c4aebdd63c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2261_cuphea_llavea/regular/24263208354_07ba6c4b14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba46883af29a85ee86c2b3e10ebeea1fd6e65f084dd84d696509bc9e20951879",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2261_cuphea_llavea/medium/24263208354_07ba6c4b14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7230848347b9a5bb6574d11e6793285495207d714c6d711b048cde75eeb38b10",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2261_cuphea_llavea/small/24263208354_07ba6c4b14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcca560e18d2288013c2767bcb96add6efa20722a4e800e24f001deaca967b69",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2261_cuphea_llavea/thumbnail/24263208354_07ba6c4b14_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6847ae6719621eff001eecf4ac75d2c5f5337cc5a7ed71f3848e021b6157fde6"
+      }
+    },
+    {
+      "id": 2262,
+      "common_name": "bat-faced cuphea",
+      "scientific_name": [
+        "Cuphea purpurea"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "purpurea",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2262_cuphea_purpurea/og/24865061776_cd11e29ac7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d22d0ed35f940dd397e90f5af7247c378d774b8906dc2be6ed693913417a317d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2262_cuphea_purpurea/regular/24865061776_cd11e29ac7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c62a67142447fd7034529331d09bb56bdec6e33f6724ee4655ca365210af73ab",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2262_cuphea_purpurea/medium/24865061776_cd11e29ac7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1d62ed58d52a46f1ecde32cd328aaf134b97b5d4d9a20d639644e6dcd5b40213",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2262_cuphea_purpurea/small/24865061776_cd11e29ac7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d0eb700863a113299506b5048e2d7e06884d8c36dba4005440d7858c9bef0dad",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2262_cuphea_purpurea/thumbnail/24865061776_cd11e29ac7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abebbbc3286d6ec0125386f7afb0a8d0f887d1e2fe1a21910f4a411c8230e105"
+      }
+    },
+    {
+      "id": 2263,
+      "common_name": "cuphea",
+      "scientific_name": [
+        "Cuphea VERMILLIONAIRE"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "VERMILLIONAIRE",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2263_cuphea_vermillionaire/og/32464743934_597a0058bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7bda519b9fa8b6184547d17f6c3bdbc45afb4ca6216e7b5233be7377db14ed4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2263_cuphea_vermillionaire/regular/32464743934_597a0058bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f2f72aca6910bc36a8ba14bb12154cfa041c2cfcf919579ccb771fc3181c35a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2263_cuphea_vermillionaire/medium/32464743934_597a0058bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6095e6eac51b4ef44a8c3519cea9f68f200821f60ea63904a7d099d29a5fdcf5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2263_cuphea_vermillionaire/small/32464743934_597a0058bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22f484cd3e5327986d5592ea887dbb3764e7f2f62dc50a4372c6cf0d898ac585",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2263_cuphea_vermillionaire/thumbnail/32464743934_597a0058bf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07aa911c29cb00977c87b3190992320f3366df36a14256ff9ee94bbcc645f1ed"
+      }
+    },
+    {
+      "id": 2264,
+      "common_name": "blue waxweed",
+      "scientific_name": [
+        "Cuphea viscosissima"
+      ],
+      "other_name": [],
+      "family": "Lythraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "viscosissima",
+      "genus": "Cuphea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2264_cuphea_viscosissima/og/30040508631_acd1669836_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ed6ba20150cabc7f733285049ced560507e27fe2b9e8f51dc9938ba7eeebb54",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2264_cuphea_viscosissima/regular/30040508631_acd1669836_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0875ddd7a8aa4c171af2a72ea535813f854c461e5edd47e06d5f65b2a4b02901",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2264_cuphea_viscosissima/medium/30040508631_acd1669836_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef71bbf347b77297327f5ce250956213be8aaa292f5c224cd35b0099428de361",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2264_cuphea_viscosissima/small/30040508631_acd1669836_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a17c933b3f0bca077e4a60bca8426b55d0af9ed80c7ffe069fb9c92cb02e0d4c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2264_cuphea_viscosissima/thumbnail/30040508631_acd1669836_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e981f37026115fd9050ab427c8ca018c4dec250d890de0de7b5b525509225b21"
+      }
+    },
+    {
+      "id": 2265,
+      "common_name": "Kashmir cypress",
+      "scientific_name": [
+        "Cupressus cashmeriana"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cashmeriana",
+      "genus": "Cupressus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2265_cupressus_cashmeriana/og/8206347511_86896d966b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce0fa6a791f12fdfcba432d2eb3c41c5c51453df8d273e70fa26596795c320cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2265_cupressus_cashmeriana/regular/8206347511_86896d966b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc97bc6a9c82cfadda1e377f8eb90fd6fa0d203ec268e3abb53c3fa39e461f23",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2265_cupressus_cashmeriana/medium/8206347511_86896d966b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8e94e2f1eff7186f7f68203baf4b8ba781035af25e10cda7285d7976a6e91bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2265_cupressus_cashmeriana/small/8206347511_86896d966b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce6ae18ea417f14714ffba99b8d79c12bc9436849c0290f08cc9778cd3542ae3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2265_cupressus_cashmeriana/thumbnail/8206347511_86896d966b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3627be9d00e033555b2e8e4144c370ce839e0f4b87d32a6dcbecc935673484b6"
+      }
+    },
+    {
+      "id": 2266,
+      "common_name": "Italian cypress",
+      "scientific_name": [
+        "Cupressus sempervirens"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Cupressus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2266_cupressus_sempervirens/og/24533680609_353785430b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fcf0288adec0a6b1982a423c68459bfa4d67b82f58c55090b1e499ef1fa040d9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2266_cupressus_sempervirens/regular/24533680609_353785430b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=662cf9250d2abc9ce75d3153ba5b95f9eb7ac60f5b21821cca2e8ae542fec1e2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2266_cupressus_sempervirens/medium/24533680609_353785430b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d04c77f0307f47d41bc938fb64043e36d197229ad816ea6e1207b7bdba821b6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2266_cupressus_sempervirens/small/24533680609_353785430b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8bfb40608e32bc0b8e87e97c8b623feab7f68b0c814f793ae6b47b74d5b03de8",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2266_cupressus_sempervirens/thumbnail/24533680609_353785430b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0393ae565f056fce90dc98ac0acf975d5b8ae6073fc4d751057e64670b60c0c7"
+      }
+    },
+    {
+      "id": 2267,
+      "common_name": "Italian cypress",
+      "scientific_name": [
+        "Cupressus sempervirens 'Glauca'"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Glauca",
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Cupressus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2267_cupressus_sempervirens_glauca/og/cypress-lavender-field-lavender-lavender-cultivation.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c90bd45d44a644ca865a7c4dbc56076915bd1e9ebd7df8b0d9c394298c90491",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2267_cupressus_sempervirens_glauca/regular/cypress-lavender-field-lavender-lavender-cultivation.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e47fce6b53dec0603f3fc1f150323022cdcd24338d734a51c5278498bc172053",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2267_cupressus_sempervirens_glauca/medium/cypress-lavender-field-lavender-lavender-cultivation.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8113dbda2966c9aac3cb80421acf4f45f3b4e6bc185bfe9443855fe3d3835268",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2267_cupressus_sempervirens_glauca/small/cypress-lavender-field-lavender-lavender-cultivation.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a71c3c35840a9757dfcaaf0c335aae13481f1fde152daa5c578f8975abb4daf3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2267_cupressus_sempervirens_glauca/thumbnail/cypress-lavender-field-lavender-lavender-cultivation.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38228791430136acf38553a7b45a0a30014df69377757101bb9fbbbda8fee33b"
+      }
+    },
+    {
+      "id": 2268,
+      "common_name": "Italian cypress",
+      "scientific_name": [
+        "Cupressus sempervirens subsp. dupreziana"
+      ],
+      "other_name": [],
+      "family": "Cupressaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sempervirens",
+      "genus": "Cupressus",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2268_cupressus_sempervirens_subsp_dupreziana/og/cypress_mediterranean_cypress_cupressus_sempervirens_columnar_cypress_real_cypress_italian_cypress_mourning_cypress_tree-1337172.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8c121a984f63d503f709f7b9de586e27aa0bb047482aa426c44df4cb3f226a0d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2268_cupressus_sempervirens_subsp_dupreziana/regular/cypress_mediterranean_cypress_cupressus_sempervirens_columnar_cypress_real_cypress_italian_cypress_mourning_cypress_tree-1337172.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=992c8d5b73b466ae68e6f78ac0d784d2246e1994363d4676e260c096072874a7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2268_cupressus_sempervirens_subsp_dupreziana/medium/cypress_mediterranean_cypress_cupressus_sempervirens_columnar_cypress_real_cypress_italian_cypress_mourning_cypress_tree-1337172.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f2eaa384c22f23ef437f06c73a68118dae9597ca7835e2120f332d349a6eacc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2268_cupressus_sempervirens_subsp_dupreziana/small/cypress_mediterranean_cypress_cupressus_sempervirens_columnar_cypress_real_cypress_italian_cypress_mourning_cypress_tree-1337172.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=225bbf9b1b623fd4e5e63ee93b285b26720825198d7f357d9bc0ed6098ae29cc",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2268_cupressus_sempervirens_subsp_dupreziana/thumbnail/cypress_mediterranean_cypress_cupressus_sempervirens_columnar_cypress_real_cypress_italian_cypress_mourning_cypress_tree-1337172.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fc4f79de0543eb94fac5c5505e9aa950498104f8f71ad08e85fcf6e140b011a"
+      }
+    },
+    {
+      "id": 2269,
+      "common_name": "Siam tulip",
+      "scientific_name": [
+        "Curcuma alismatifolia 'Pink'"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pink",
+      "variety": null,
+      "species_epithet": "alismatifolia",
+      "genus": "Curcuma",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2269_curcuma_alismatifolia_pink/og/14756807415_eb959c5b10_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c3a50c1d1a8ec29cb5d634ed7dc750fb530bb7eea2c89f42fe3d7b71f1da861",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2269_curcuma_alismatifolia_pink/regular/14756807415_eb959c5b10_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d1a5a889d5c0c2a090c4c7c95dfdf64bfd8088b5801a70d2a58d58ca88e78603",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2269_curcuma_alismatifolia_pink/medium/14756807415_eb959c5b10_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=25677f97a92a46d53411fdae5780a38c156d37322c3dd9bb1eac886d4ee1620d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2269_curcuma_alismatifolia_pink/small/14756807415_eb959c5b10_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1b5ba16ed3d615e64bdc44dd12eb767479852be34cc20a986b1596edc7909a6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2269_curcuma_alismatifolia_pink/thumbnail/14756807415_eb959c5b10_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d98e765c8a8049074f09472c95af1c94424d75ddd4d47788bed227d8a8f7f31"
+      }
+    },
+    {
+      "id": 2270,
+      "common_name": "common turmeric",
+      "scientific_name": [
+        "Curcuma longa"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "longa",
+      "genus": "Curcuma",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2270_curcuma_longa/og/24615930674_282cb658e6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec360015466e87b25d50dae75d0455014f2cdbfbed79a065951b89a7a8cf22e9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2270_curcuma_longa/regular/24615930674_282cb658e6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a487a27465bd35b81788eff5407f0239105058609f21fb1bb00ae8ea10593aa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2270_curcuma_longa/medium/24615930674_282cb658e6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=49369ce123f60d8557f5fe88d2260b0956551cad7c97e01cd57760e4fb8cd2dd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2270_curcuma_longa/small/24615930674_282cb658e6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0eef223899a2f32bf2734a7657df77e5bf3cebbcfa6a07c59f7d03fd2c39b5c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2270_curcuma_longa/thumbnail/24615930674_282cb658e6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c78d8ce7908cf4dde81c94d8ba0789392d304e9577015ee71ed46cd87633156"
+      }
+    },
+    {
+      "id": 2271,
+      "common_name": "queen lily",
+      "scientific_name": [
+        "Curcuma petiolata"
+      ],
+      "other_name": [],
+      "family": "Zingiberaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "petiolata",
+      "genus": "Curcuma",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2271_curcuma_petiolata/og/9782467372_b9280c679c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a88adf6434b30770e6af1ec93e53992906b091ad5fd8de04cafb176f4b6b0652",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2271_curcuma_petiolata/regular/9782467372_b9280c679c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5113cc29de1d07b25f184b8a33ee6e518b6acad4cd5f0b013322f6f0fadcb5e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2271_curcuma_petiolata/medium/9782467372_b9280c679c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03b4c049c30a84a62b1e99a0ab2b8b4aff6c3744225d29299f99b51259e83f23",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2271_curcuma_petiolata/small/9782467372_b9280c679c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b00af4296c3483cdd953ca8191056109037440ec885436d08b7ee89dd5f2a80f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2271_curcuma_petiolata/thumbnail/9782467372_b9280c679c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41650015cddaa8b74f4b69e92f25122c3bd3f5b16c758a00df96cb2c940adf56"
+      }
+    },
+    {
+      "id": 2272,
+      "common_name": "Sago palm",
+      "scientific_name": [
+        "Cycas revoluta"
+      ],
+      "other_name": [],
+      "family": "Cycadaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "revoluta",
+      "genus": "Cycas",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2272_cycas_revoluta/og/26712271676_6dc6c5fabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=399a3b97ee8559acca63db09ceecad9775552c7050124aaf1dba08c0c006a4f2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2272_cycas_revoluta/regular/26712271676_6dc6c5fabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2dffb74187d9751c36c425ebaf7a2a41c12d3a85843c07be1616e4476c53ffda",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2272_cycas_revoluta/medium/26712271676_6dc6c5fabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2b7c4acca55a8ffea5d222adc02028c7e3553b84a9b7bdb8998a6e2dbdd3142",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2272_cycas_revoluta/small/26712271676_6dc6c5fabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b946c98518366be18c5286b2401ef978294fd60c649cd8142e90211e08106c1e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2272_cycas_revoluta/thumbnail/26712271676_6dc6c5fabc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c432f6afc123179f611033512be65944cdb41680a43ac07ba4e8e3848587a5e1"
+      }
+    },
+    {
+      "id": 2273,
+      "common_name": "cycad",
+      "scientific_name": [
+        "Cycas rumphii"
+      ],
+      "other_name": [],
+      "family": "Cycadaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rumphii",
+      "genus": "Cycas",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2273_cycas_rumphii/og/6273048921_8d7c24328c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8eaf169f168413796a85367252c116b20df7ececf0add5fd627beb39c97d4613",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2273_cycas_rumphii/regular/6273048921_8d7c24328c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd1f6324922578be4c827cc79f2dad8a5ead214bd9f8324cacc75531b5a18190",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2273_cycas_rumphii/medium/6273048921_8d7c24328c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=06269c5eb3a83b1524def693726c3962f92da9305aaba28e8bc9cd6daaa546c3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2273_cycas_rumphii/small/6273048921_8d7c24328c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0fa3cdff7a57690adbc23ab7f75e5e303f650da59f6ef2e068e7221a62db5a6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2273_cycas_rumphii/thumbnail/6273048921_8d7c24328c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=769c2af5a710012ac088bbc239a819d516c62300c3f31a718ae077d237eb6999"
+      }
+    },
+    {
+      "id": 2274,
+      "common_name": "Persian violet",
+      "scientific_name": [
+        "Cyclamen hederifolium"
+      ],
+      "other_name": [],
+      "family": "Primulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hederifolium",
+      "genus": "Cyclamen",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2274_cyclamen_hederifolium/og/5983579935_e7b1779710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=488b72b08ba6f7624f2395511375e110a5cb268621c505393ab3a9f797dbf6d6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2274_cyclamen_hederifolium/regular/5983579935_e7b1779710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=065af89a9923e7de570653d7b2fc3e6d95e09241ce37ab2e1707b63eaff305a8",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2274_cyclamen_hederifolium/medium/5983579935_e7b1779710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e1d9600a1f6a61b5fb740d24f9ecf025c7143f58e83659930b8e7312c5ebb396",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2274_cyclamen_hederifolium/small/5983579935_e7b1779710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75e26714f4cbb599fca966d0376c94b323bc7520bafa91f7b4b772fb27ff0f44",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2274_cyclamen_hederifolium/thumbnail/5983579935_e7b1779710_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=deee490272ccc67f968182ad7c11f0cf2bfcf96f9eddd904327af11a3778743e"
+      }
+    },
+    {
+      "id": 2275,
+      "common_name": "cyclamen",
+      "scientific_name": [
+        "Cyclamen persicum"
+      ],
+      "other_name": [],
+      "family": "Primulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "persicum",
+      "genus": "Cyclamen",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2275_cyclamen_persicum/og/40786856302_8145c0090b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7c5144736ed421e0c50734d399b27030d2963ce4213e1c807e6c35d49790ccfe",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2275_cyclamen_persicum/regular/40786856302_8145c0090b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ce94cf07872da0e922a596036adf443a15f54185372e954b5c53ebd839469b1d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2275_cyclamen_persicum/medium/40786856302_8145c0090b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7680bf1e016f8569b1d7c3a830bbfa03dca44845ab0a803a7eb410e6809eeec8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2275_cyclamen_persicum/small/40786856302_8145c0090b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd1657d8d1bb2e1794e55f801dacc73d55d5874ab6a7ea8edf753c9feb18a7b5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2275_cyclamen_persicum/thumbnail/40786856302_8145c0090b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6768583834fda484031c3f5a9d9549c7956930206b021a86950d945bdcfb178a"
+      }
+    },
+    {
+      "id": 2276,
+      "common_name": "quince",
+      "scientific_name": [
+        "Cydonia oblonga"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "oblonga",
+      "genus": "Cydonia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2276_cydonia_oblonga/og/51709597151_e111f71788_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=681a1294738cae3ad59e3063a6849200e45a1889fe2e0a2d16b4c590fb62c5ed",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2276_cydonia_oblonga/regular/51709597151_e111f71788_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4d583c45193a6a585fafd4e241fe4210706da27f1cbfc660489c7625e4c76da",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2276_cydonia_oblonga/medium/51709597151_e111f71788_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbe233a730553d763286a8b162bca2db3429a6b568d505a6965107f3b193c007",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2276_cydonia_oblonga/small/51709597151_e111f71788_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb36360163884facd9ce1d05d7223669d19d8931814a7bade6ba340b7c64cb18",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2276_cydonia_oblonga/thumbnail/51709597151_e111f71788_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=071e449bae80c18359595bfe76d353d227df77039012340f0fc52bca8e649a09"
+      }
+    },
+    {
+      "id": 2277,
+      "common_name": "cymbalaria",
+      "scientific_name": [
+        "Cymbalaria aequitriloba"
+      ],
+      "other_name": [],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "aequitriloba",
+      "genus": "Cymbalaria",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2277_cymbalaria_aequitriloba/og/2730359080_13a1753434_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=322dcb3f0799f3cf80e9c48d6a160ceae16a1fe30507ffd5ab14aa4e970140a3"
+      }
+    },
+    {
+      "id": 2278,
+      "common_name": "Kenilworth ivy",
+      "scientific_name": [
+        "Cymbalaria muralis"
+      ],
+      "other_name": [],
+      "family": "Plantaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "muralis",
+      "genus": "Cymbalaria",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2278_cymbalaria_muralis/og/25700823733_8aa332a835_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9a261fd26f4da3b616ea9af023a32eeb9058f82d3035188f45037489b0c1e002",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2278_cymbalaria_muralis/regular/25700823733_8aa332a835_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=971a676aee90fc22a78cbfaf7fad889096ec173974508cfa99fd51ce82a96b67",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2278_cymbalaria_muralis/medium/25700823733_8aa332a835_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c2c0d8db8bc07af467cf1ea4a8f3cf63a55b2521a53acdc6eb19735cf1e3e774",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2278_cymbalaria_muralis/small/25700823733_8aa332a835_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f41aab8756d4c3c014c817bb4ae6aef2d3882acba4eac0b1f3dca4340593e60a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2278_cymbalaria_muralis/thumbnail/25700823733_8aa332a835_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=431a7f3b9fc79bb7b5b53f3cd16aa4ab8cffdd9baf1e97470252efe88e8806ff"
+      }
+    },
+    {
+      "id": 2279,
+      "common_name": "orchid",
+      "scientific_name": [
+        "Cymbidium (group)"
+      ],
+      "other_name": [],
+      "family": "Orchidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "(group)",
+      "genus": "Cymbidium",
+      "default_image": null
+    },
+    {
+      "id": 2280,
+      "common_name": "lemon grass",
+      "scientific_name": [
+        "Cymbopogon citratus"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "citratus",
+      "genus": "Cymbopogon",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2280_cymbopogon_citratus/og/24450188904_50e0c258d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1411729bf125e0ddb71a6e818428ffb4df7b86a7e96fa344e6165b5f338d625c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2280_cymbopogon_citratus/regular/24450188904_50e0c258d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bff1fe93293e01b19116a9f84b5cbc451f20124984fa30bb16c0d015bd34491b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2280_cymbopogon_citratus/medium/24450188904_50e0c258d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2582b59ae8317786aa9699bc1c38bf91aaacd539d040148d84403092b2bb5a8b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2280_cymbopogon_citratus/small/24450188904_50e0c258d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df8c3bda6d517e56fe89849c570785ebf2165c531af2a78f4475181a8ff5e197",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2280_cymbopogon_citratus/thumbnail/24450188904_50e0c258d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133529Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1743fb44bf17102ddee5cc30e8defea5cea455d179187fece1af3c6b405fdef0"
+      }
+    }
+  ],
+  "to": 2280,
+  "per_page": 30,
+  "current_page": 76,
+  "from": 2251,
+  "last_page": 337,
+  "total": 10102
+}

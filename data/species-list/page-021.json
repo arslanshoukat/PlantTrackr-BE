@@ -1,0 +1,763 @@
+{
+  "data": [
+    {
+      "id": 601,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache SUMMER GLOW"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "SUMMER",
+      "genus": "Agastache",
+      "default_image": null
+    },
+    {
+      "id": 602,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Summer Love'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Summer Love",
+      "variety": null,
+      "species_epithet": "'Summer",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/602_agastache_summer_love/og/40915673283_014ab7eac4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a35b74ba86c0e4801fc6084e93459c115388d855f9de7284da59140d9406fb72",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/602_agastache_summer_love/regular/40915673283_014ab7eac4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c06eebfdb275a42b1beeb1048d2fcccac5e6161f03e243e59e8ebdf6931c4393",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/602_agastache_summer_love/medium/40915673283_014ab7eac4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aea4c1d216572852419e382fd37f1357d95829e2ed602dc85397e5a32b3abcf7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/602_agastache_summer_love/small/40915673283_014ab7eac4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e72cd21d5c5491c0697e937e63873555ea003badb39b605638862647b419e032",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/602_agastache_summer_love/thumbnail/40915673283_014ab7eac4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1c38d90234aab5a693b667f6992d2b5ba4372f8a91701d4203ac0bebb5d5c440"
+      }
+    },
+    {
+      "id": 603,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'TNAGAPBY' POQUITO BUTTER YELLOW"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "TNAGAPBY",
+      "variety": null,
+      "species_epithet": "'TNAGAPBY'",
+      "genus": "Agastache",
+      "default_image": null
+    },
+    {
+      "id": 604,
+      "common_name": "giant hyssop",
+      "scientific_name": [
+        "Agastache 'Tutti-frutti'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Tutti-frutti",
+      "variety": null,
+      "species_epithet": "'Tutti-frutti'",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/604_agastache_tutti-frutti/og/Agastache_barberi_Tutti_Frutti_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dad2131132765727ef8a4abd189da36c3c533ebc9eeb064323b5409e7e3d437f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/604_agastache_tutti-frutti/regular/Agastache_barberi_Tutti_Frutti_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88cd4ef1e40b11b5e4e1ffaaec64df4b848b233ead015b5e13f34fc956b3353a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/604_agastache_tutti-frutti/medium/Agastache_barberi_Tutti_Frutti_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f50881f5fd5fb9ba13755e2da33521abe0cc6e28eb2d59950d93ba378aab7333",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/604_agastache_tutti-frutti/small/Agastache_barberi_Tutti_Frutti_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d489e59fbc9d234fde6d0cd9aedf2dc394b9bfebd96e820c162fb42d557ab3d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/604_agastache_tutti-frutti/thumbnail/Agastache_barberi_Tutti_Frutti_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ede3fb011649bda26616073a2f42f65808ce650964efa1cb366af146e2b676f"
+      }
+    },
+    {
+      "id": 605,
+      "common_name": "hummingbird's mint",
+      "scientific_name": [
+        "Agastache 'Violet Vision'"
+      ],
+      "other_name": [],
+      "family": "Lamiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Violet Vision",
+      "variety": null,
+      "species_epithet": "'Violet",
+      "genus": "Agastache",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/605_agastache_violet_vision/og/Salvia_verticillata_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9e5fbde3ddb5aa306d618903c12c3ab88dbe47d8d62bc8e33e83ea3ca9d2876",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/605_agastache_violet_vision/regular/Salvia_verticillata_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=63e698e13075c142fc121af5a6763c8319173828dfd8123f6f593e522aa843b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/605_agastache_violet_vision/medium/Salvia_verticillata_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bcf3ceb695314fcc0c665cb78b84f54a3e23729594c549d28eacb8651ba9093b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/605_agastache_violet_vision/small/Salvia_verticillata_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28b87d1a945d72f5dfc707a889b6f500cc39fc08ed637825ffd773cdeaf73d57",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/605_agastache_violet_vision/thumbnail/Salvia_verticillata_2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5c71bdf74f8855ad5d7ca1e61d345ad1cb7a0c0e4ab04d46087524ea4d3f5d4"
+      }
+    },
+    {
+      "id": 606,
+      "common_name": "American century plant",
+      "scientific_name": [
+        "Agave americana"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americana",
+      "genus": "Agave",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/606_agave_americana/og/51350574500_deff0b0166_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=316a8307bf930606b3a7b55c8bb3c1d343c5b7db68c52640013ac6e1b48c60d1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/606_agave_americana/regular/51350574500_deff0b0166_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a3c9aa36735f37258b08d9d6456ebac2f539f4bb42ce03e25d1f6dc2a19ca0f7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/606_agave_americana/medium/51350574500_deff0b0166_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5911732480943e4059c9312d1afe10282f11601db9404820d6efa535ebcb86c5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/606_agave_americana/small/51350574500_deff0b0166_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f95ad89c4b0d8d38cfeb28cfaa0151dcd8cf2603331323ace26beb642cf17c1f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/606_agave_americana/thumbnail/51350574500_deff0b0166_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4e9ddc99ed16c962940a9a0f7ddfaedfdfe06400cac0e9861b0e38e6a1158da0"
+      }
+    },
+    {
+      "id": 607,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave attenuata"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "attenuata",
+      "genus": "Agave",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/607_agave_attenuata/og/51962911337_8de0a51422_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f4878553039f525107d0cfd075a360cbd6cf6862ce1d9cc658187d40aa93e0c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/607_agave_attenuata/regular/51962911337_8de0a51422_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c56e3b331fd4d61d8c4b027675fb4d2651a6d103dcebdd464a5f5a52cc53d0f3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/607_agave_attenuata/medium/51962911337_8de0a51422_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5206f61f568af510e72ddaf1694c2e802eed233e3eb2adbdaa3ab3ded991bfd0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/607_agave_attenuata/small/51962911337_8de0a51422_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=314e3782d627c8c6aa699699ccc774f4f9a25b4101396a91b2e9c971463491b7",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/607_agave_attenuata/thumbnail/51962911337_8de0a51422_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f04d6eb5c90e26d5e0dc41cca59233c2e84813cbd7c772054243699b1037c331"
+      }
+    },
+    {
+      "id": 608,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave 'Blue Glow'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Glow",
+      "variety": null,
+      "species_epithet": "'Blue",
+      "genus": "Agave",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/608_agave_blue_glow/og/50936460346_a8e544d18f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aac14967148a4baa0dd63f3ad8ed857661aed192e8598e61b90556c48375d88b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/608_agave_blue_glow/regular/50936460346_a8e544d18f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d61dbdbf580d556911fcabcf7c19141f0ceb9d8007288f50ff968d1b0e1924e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/608_agave_blue_glow/medium/50936460346_a8e544d18f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=20b0860f1db1b181ec7de1543541b66682344e65b55c582f398d227d9ed9b537",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/608_agave_blue_glow/small/50936460346_a8e544d18f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02c2601b0c2afff42a002765b0cfa525f6bd969dd5d437f91135d8121f95b7a3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/608_agave_blue_glow/thumbnail/50936460346_a8e544d18f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ddeb0dfd27bff9fd71e9ae1bd8bd878798be4c63d24766df7c789d6eeb299a89"
+      }
+    },
+    {
+      "id": 609,
+      "common_name": "spineless jade agave",
+      "scientific_name": [
+        "Agave desmetiana"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "desmetiana",
+      "genus": "Agave",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/609_agave_desmetiana/og/32890107377_b45716fb43_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=79b4d360dc6796ad52018630aaae7a3810662709f3bc39ac1fde54602c1d636e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/609_agave_desmetiana/regular/32890107377_b45716fb43_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=574581d692da09b7889dadbd8d6f1e97b31b4feda313061c2d4a546cf6b8ebce",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/609_agave_desmetiana/medium/32890107377_b45716fb43_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f6b718c1c180abf2a56262f304ab321e503c45cc98c7c3d572eaeff493b4427d",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/609_agave_desmetiana/small/32890107377_b45716fb43_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f17d21bcae4d8781fd757d060beac4eefe8f9f3552b8158595b4fa8ff818057",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/609_agave_desmetiana/thumbnail/32890107377_b45716fb43_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=99ffe96239fbcf0e6a7526857e0b115bcef3f9be963b6194fd2757ce5b51f96a"
+      }
+    },
+    {
+      "id": 610,
+      "common_name": "agave",
+      "scientific_name": [
+        "Agave geminiflora RASTA MAN"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "geminiflora",
+      "genus": "Agave",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/610_agave_geminiflora_rasta_man/og/52530443763_67d6cb9ebb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=16dda29d40b8f18296032b6fb9f4e9d0147682360c3890736ea2f0a107089b15",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/610_agave_geminiflora_rasta_man/regular/52530443763_67d6cb9ebb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0978c0b8e90042d3184cdf35e5f9eaf5e73dfce56441526a9e66b249add5a646",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/610_agave_geminiflora_rasta_man/medium/52530443763_67d6cb9ebb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10a101b37c38ea34a2dee1d3d517e354d94ad13e8575b1bc29fc119663740cf3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/610_agave_geminiflora_rasta_man/small/52530443763_67d6cb9ebb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eedb00e0315e32d1f9ffd240682cd63e4a1101bbb68856cef3f4230aa7bad7a9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/610_agave_geminiflora_rasta_man/thumbnail/52530443763_67d6cb9ebb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfea17f1b319e177f2943c612469383171dc3c5e142df71d4537373f7e03b241"
+      }
+    },
+    {
+      "id": 611,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave havardiana"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "havardiana",
+      "genus": "Agave",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/611_agave_havardiana/og/2560px-Agave_havardiana_.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=506bd034fd630cc886f6e1748bc568529671ba18644ff41036f2d37767370bd0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/611_agave_havardiana/regular/2560px-Agave_havardiana_.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aea057bd036ec4abe70334d13a11e8cc58089469df7625a5b0ac4bc917d6d158",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/611_agave_havardiana/medium/2560px-Agave_havardiana_.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f13d6755b751d7c8297c728b645d63d29583752adef3fbb3929d6fce306345e9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/611_agave_havardiana/small/2560px-Agave_havardiana_.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7bc8673d37035d2a3d7041b1f4b41056ce1584bfdcd9b953c1835780099f96f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/611_agave_havardiana/thumbnail/2560px-Agave_havardiana_.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e042fae9be6eca657212cd5b2cecb7a05f018dfdf4e1439e665cc69517c32df0"
+      }
+    },
+    {
+      "id": 612,
+      "common_name": "whale's tongue agave",
+      "scientific_name": [
+        "Agave ovatifolia"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ovatifolia",
+      "genus": "Agave",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/612_agave_ovatifolia/og/Agave_ovatifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c56acf4f65046b12c1119f6ad0f4102d96af5cd4eed2364bdaf5850b74838579",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/612_agave_ovatifolia/regular/Agave_ovatifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab044516241421ab925dfe07d357b2b125bf850d37338770710baa23065e02ae",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/612_agave_ovatifolia/medium/Agave_ovatifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28b53d9fb51c4c5b16172a3b986998c34da9d0f1fac736b0ff3e72ee8a1a19bb",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/612_agave_ovatifolia/small/Agave_ovatifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec2f8d29bd9e2a731b81ebe958c9b7bfee544651eb54f718bc8f364aebe6d275",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/612_agave_ovatifolia/thumbnail/Agave_ovatifolia.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70788e08c29b4c0b6c896bbe52b99f84bf8bfaf97cb74dbcb292e6a43244dddf"
+      }
+    },
+    {
+      "id": 613,
+      "common_name": "Parry's agave",
+      "scientific_name": [
+        "Agave parryi"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "parryi",
+      "genus": "Agave",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/613_agave_parryi/og/51853759307_703d562098_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b069528d3a6ae380ac74b0be79a2a661ff5694310935f681408951ce597d7fb1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/613_agave_parryi/regular/51853759307_703d562098_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52793c7844a2d13667b02712cd3c73f1d483cb0f45c8f0da9320d337bd3f19a4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/613_agave_parryi/medium/51853759307_703d562098_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7f05fa086cd739c3e22e97b2ee833c38433605f0f96f1fe19a95ca6d709ee82b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/613_agave_parryi/small/51853759307_703d562098_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ddc516a749c0ae671d98db5ab4384331b1439d8ee870d4b77e4c3bad28423477",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/613_agave_parryi/thumbnail/51853759307_703d562098_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef91ce26b049fe3d33d456296a66dd1ebe20ab5aca52779da8270fa2f1eb585d"
+      }
+    },
+    {
+      "id": 614,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave schidigera"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "schidigera",
+      "genus": "Agave",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/614_agave_schidigera/og/51852950940_ee9d405f2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fbc7322277136df0d4289a4d446fbd1882ddb34c2fc875d02fd2757576322eb8",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/614_agave_schidigera/regular/51852950940_ee9d405f2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e23c433bf24afcb8ca7581add692a363b37cee7932cfb50e01607f298ebbc96",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/614_agave_schidigera/medium/51852950940_ee9d405f2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a1bdba141ba7a88e7fde2b46884f216f26980fc30b2d70710a7c319a189d9b3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/614_agave_schidigera/small/51852950940_ee9d405f2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e8eae4e9d32ef55f73fc67baaa19d54c1569cc1aeae2239ae16b732c9efe9f29",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/614_agave_schidigera/thumbnail/51852950940_ee9d405f2b_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f3dba9a45daf18d08e2c18e4963a12c1e11421f818ddf05f7c9750ee3b51dd0"
+      }
+    },
+    {
+      "id": 615,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave schidigera 'Shira-ito-no-ohi'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Shira-ito-no-ohi",
+      "variety": null,
+      "species_epithet": "schidigera",
+      "genus": "Agave",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/615_agave_schidigera_shira-ito-no-ohi/og/Starr_071221-0080_Bromus_rubens.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=732946118e61445a267982b584c57b7b060db96fa7caf6d872fe75b0ff827dfc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/615_agave_schidigera_shira-ito-no-ohi/regular/Starr_071221-0080_Bromus_rubens.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7652fc72aeb5e1ad1debaed7e8b13a56ced9acdaa78b47b100e5e674375876a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/615_agave_schidigera_shira-ito-no-ohi/medium/Starr_071221-0080_Bromus_rubens.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f41f5d267dbebbc2984e6afe6e9b564c7fece995ee7e807abff19a79233c79d9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/615_agave_schidigera_shira-ito-no-ohi/small/Starr_071221-0080_Bromus_rubens.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e11675148df93314c6ab2f2a7e15bf24fb060cda2ed2c7cbce90d3d23f81ec4d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/615_agave_schidigera_shira-ito-no-ohi/thumbnail/Starr_071221-0080_Bromus_rubens.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9335e6f31a69ed855d202dbacba16565dd900b0ce47efad716c14b6649b29cf1"
+      }
+    },
+    {
+      "id": 616,
+      "common_name": "coastal agave",
+      "scientific_name": [
+        "Agave shawii"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "shawii",
+      "genus": "Agave",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/616_agave_shawii/og/36689783073_9767391d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ef0e77a5ae664b4d56e4920ad9278514ed9a24414a08d7e43f79d889abfa66d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/616_agave_shawii/regular/36689783073_9767391d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0605b3c19454c267d37b0a96a1bfb8160057a2ff6180edc9916bceac77e0b8a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/616_agave_shawii/medium/36689783073_9767391d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b8a4c7952f6de1a1a7755a12eb126b00cd9eb33d6a363499f0a41f241ec2be5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/616_agave_shawii/small/36689783073_9767391d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe7a9051242a99105512f7fe058c6217df0d104a06dbf8e9b995f1d44297e515",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/616_agave_shawii/thumbnail/36689783073_9767391d99_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7321a511eb339dc63638bd611071102b3aea90a491b1e98f0d8a0a982866a098"
+      }
+    },
+    {
+      "id": 617,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave univittata 'Splendida'"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Splendida",
+      "variety": null,
+      "species_epithet": "univittata",
+      "genus": "Agave",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/617_agave_univittata_splendida/og/A121_agave_univittata_-_Flickr_-_Juan_Ignacio_1976.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74997dcac585c0a1c33c1daa40b73a16b735d6f22a51f70ac1740c8f725c2df1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/617_agave_univittata_splendida/regular/A121_agave_univittata_-_Flickr_-_Juan_Ignacio_1976.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8739afd439e896caa3046be45e46bf97bfca345f609b278d9ec669e11e925d45",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/617_agave_univittata_splendida/medium/A121_agave_univittata_-_Flickr_-_Juan_Ignacio_1976.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab6ad884e2c183fad8b54af1df72c36bbadc9754eeff75e5dcb905e81a4ce7dc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/617_agave_univittata_splendida/small/A121_agave_univittata_-_Flickr_-_Juan_Ignacio_1976.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae18bdba05f1a04c7a93b0115d6f07def9ea7adb27927e63893decd91269514a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/617_agave_univittata_splendida/thumbnail/A121_agave_univittata_-_Flickr_-_Juan_Ignacio_1976.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=602da68f7c29b2042e51c69b1d297b44c46e1c25cda12a77b4f32ee36f034de0"
+      }
+    },
+    {
+      "id": 618,
+      "common_name": "century plant",
+      "scientific_name": [
+        "Agave victoriae-reginae"
+      ],
+      "other_name": [],
+      "family": "Asparagaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "victoriae-reginae",
+      "genus": "Agave",
+      "default_image": {
+        "license": 9,
+        "license_name": "Public Domain Dedication (CC0)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/618_agave_victoriae-reginae/og/38985921534_f46d227966_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fd1ec4b314e4e227a8c9910557b84fce22114005ed18f8649d3feaab9e4c06de",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/618_agave_victoriae-reginae/regular/38985921534_f46d227966_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=591671d0ee127fae46d9193232778b00135b2692f6d98666c820810725f1e9e1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/618_agave_victoriae-reginae/medium/38985921534_f46d227966_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5ca9579bbcf6e11d2ba69776445538f7c772b8c2138d405894565b5084a1cc2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/618_agave_victoriae-reginae/small/38985921534_f46d227966_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f0b8363bf2a7384d7e32ba5bc4052d70f91ff3f4d0cc970eb51e8d92db8c18f5",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/618_agave_victoriae-reginae/thumbnail/38985921534_f46d227966_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9f310fea51a524f07ca6af898e59d8a22c5a8ff40cc70202bc63c536918ee51"
+      }
+    },
+    {
+      "id": 619,
+      "common_name": "white snakeroot",
+      "scientific_name": [
+        "Ageratina altissima"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "altissima",
+      "genus": "Ageratina",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/619_ageratina_altissima/og/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0256e8d39e0d7abbf2a2f76550e0657a44c165f05df2aa66df9bcd537dfa121",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/619_ageratina_altissima/regular/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8d7e8775e1742c4e32c7c2cc9855f8f772b81c8ec4c31d7b14a995b8e4669ab",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/619_ageratina_altissima/medium/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3f8fd7247877d7057c1a65d8c821b46741265400a9f3635c0e4f953110b6d778",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/619_ageratina_altissima/small/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76b29bc458a023eb3f297c462592b977502680f80df777f81dd8e5540cfa699a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/619_ageratina_altissima/thumbnail/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a51bdc17a34f8133aa9a25f88db37127e503546333dcc8ed66ca2dd8c2ac159"
+      }
+    },
+    {
+      "id": 620,
+      "common_name": "white snakeroot",
+      "scientific_name": [
+        "Ageratina altissima 'Chocolate'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Chocolate",
+      "variety": null,
+      "species_epithet": "altissima",
+      "genus": "Ageratina",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/620_ageratina_altissima_chocolate/og/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c43eb75853f56ebbb2f8f08eaa04bcdcd98d36aa7e0f89e1dcc63b53fb0e73e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/620_ageratina_altissima_chocolate/regular/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75d838158af6decf39ef909e244fb7020f532e6d9d1726fbd4c7f41bc66da8fc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/620_ageratina_altissima_chocolate/medium/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5b842197926c24d605b4b3fe3aee9343c6a34a5facec984350454591ba104e6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/620_ageratina_altissima_chocolate/small/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ea30b0b6f69fbae5504b8959b98ad666357662f026a24bfa2f0cf05f067fe601",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/620_ageratina_altissima_chocolate/thumbnail/51543903434_138f246306_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=771b3ec4f06ec66f95ba074a10f03faacc83620d933f5829215ef06d7c5f1ece"
+      }
+    },
+    {
+      "id": 621,
+      "common_name": "floss flower",
+      "scientific_name": [
+        "Ageratum houstonianum"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "houstonianum",
+      "genus": "Ageratum",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/621_ageratum_houstonianum/og/51344979097_90743ec1fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8bc6e0d99ddc048475719b2b7eb846f15aa1862ea5120311c9c04b0678add8f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/621_ageratum_houstonianum/regular/51344979097_90743ec1fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=051a7d29a177f0d9c6c579ef62b709259d6de49f24f1b10cd40694f1421e03e1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/621_ageratum_houstonianum/medium/51344979097_90743ec1fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b4ac828a3cba9a060b56cfd61b30161c741cce358ef0bac0902c262e9c1f96d8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/621_ageratum_houstonianum/small/51344979097_90743ec1fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a8e336344eca8e350522ac537c853ba33030f1f4f4515001fd47d56adea208d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/621_ageratum_houstonianum/thumbnail/51344979097_90743ec1fc_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f8645d908aa879245f9888500c34ca2661c52ae222d70cc51b6e42c72e3518b"
+      }
+    },
+    {
+      "id": 622,
+      "common_name": "floss flower",
+      "scientific_name": [
+        "Ageratum houstonianum 'Blue Horizon'"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Blue Horizon",
+      "variety": null,
+      "species_epithet": "houstonianum",
+      "genus": "Ageratum",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/622_ageratum_houstonianum_blue_horizon/og/Ageratum_houstonianum_cv.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e0f47e09689d656580efb943bb4daa471a801da54d10066a075b36f99e6d3f6d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/622_ageratum_houstonianum_blue_horizon/regular/Ageratum_houstonianum_cv.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02961eefb521edae91ee7ccd874dc2657f26bea267f2f160ce7768282c1ffc6f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/622_ageratum_houstonianum_blue_horizon/medium/Ageratum_houstonianum_cv.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4cda8da2fc2ee007a9d2bd12fec58446a918719a430eb59709c804c34e36674",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/622_ageratum_houstonianum_blue_horizon/small/Ageratum_houstonianum_cv.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f3353a1dee02033a229251b9953d3154e174b81cb3e93cc01cb5f3e3a9373050",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/622_ageratum_houstonianum_blue_horizon/thumbnail/Ageratum_houstonianum_cv.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e2584061bfb94e8fd5b67b7262210c9bb8df8cb8f1897fe6811533a67c4c7ba"
+      }
+    },
+    {
+      "id": 623,
+      "common_name": "chu-lan tree",
+      "scientific_name": [
+        "Aglaia edulis"
+      ],
+      "other_name": [],
+      "family": "Meliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "edulis",
+      "genus": "Aglaia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/623_aglaia_edulis/og/726px-MeC3B1C3B1efum_tol.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7b82a9623c00674d66008b6c8ddf4309af6964ce959261ce48af282f964c053a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/623_aglaia_edulis/regular/726px-MeC3B1C3B1efum_tol.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e98ff00865e7fc09c862bcabfcc0fae4278d786a26d353c180573dd3a719b514",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/623_aglaia_edulis/medium/726px-MeC3B1C3B1efum_tol.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1754d45fcf85d785ebab0ab6b31be22a694e5724810c60d0155acdb6b30b25ef",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/623_aglaia_edulis/small/726px-MeC3B1C3B1efum_tol.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d48fdd97759e6ba53893e1adedb9f731b97f27e52ec2b12715d6f746a7213fa0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/623_aglaia_edulis/thumbnail/726px-MeC3B1C3B1efum_tol.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=034e9cbdd60fbd4afb193e4c146edf99f293d67625ac6240ce2b67719921a91c"
+      }
+    },
+    {
+      "id": 624,
+      "common_name": "chu-lan tree",
+      "scientific_name": [
+        "Aglaia odorata"
+      ],
+      "other_name": [],
+      "family": "Meliaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "odorata",
+      "genus": "Aglaia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/624_aglaia_odorata/og/51246982944_75e2fb8d88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2d47db31974af61ad6f1de4946df9f25e111726a0f968daa8f398ecbcefd80d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/624_aglaia_odorata/regular/51246982944_75e2fb8d88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=028154dfab4244f0b74c8da1d70d08a783a3056aa8c3372135f8aa86a7f76e85",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/624_aglaia_odorata/medium/51246982944_75e2fb8d88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=babedb192187a0f97f9829eadbb0d68125ceed45b2f36c74d418c17535935b13",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/624_aglaia_odorata/small/51246982944_75e2fb8d88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=152ca522369f05866a8f803434cfa99e784479e31114c3d9fc678a27b5bdba7a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/624_aglaia_odorata/thumbnail/51246982944_75e2fb8d88_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc69323713082f3e42cdceac9cc0bfc01fb1e83e8ae28e8372c01cf5ce462917"
+      }
+    },
+    {
+      "id": 625,
+      "common_name": "Philippine evergreen",
+      "scientific_name": [
+        "Aglaonema commutatum"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "commutatum",
+      "genus": "Aglaonema",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/625_aglaonema_commutatum/og/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e31fe59f6f72451d1a8979ffbcdbe4f13e12f975c10f5a006d0d30de404e7e41",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/625_aglaonema_commutatum/regular/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=696026af01395e7921040c165058fa477a87dd211d134f2aa8aeea33929fdcb0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/625_aglaonema_commutatum/medium/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=585f4cc48afa07b34f51bd255a00cb5478b175ffa42ddb9cd1f58dbd583ee9e6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/625_aglaonema_commutatum/small/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=953b7ecd445ecb41e57f66c4ec1639cc1ad1af99660eb364cf997186f320abb9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/625_aglaonema_commutatum/thumbnail/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=749aa768ad8fcd022857bcaf5e198972b1720d22e05048c02f3287ed27115952"
+      }
+    },
+    {
+      "id": 626,
+      "common_name": "Chinese evegreen",
+      "scientific_name": [
+        "Aglaonema 'Cutlass'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Cutlass",
+      "variety": null,
+      "species_epithet": "'Cutlass'",
+      "genus": "Aglaonema",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/626_aglaonema_cutlass/og/2560px-Chinese_Evergreen_28Aglaonema_nitidum_27Silver_Queen2729_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95e793cf05eac819f1cbed91c3afeb93efa337edc4a1b34038b61c174302c875",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/626_aglaonema_cutlass/regular/2560px-Chinese_Evergreen_28Aglaonema_nitidum_27Silver_Queen2729_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=050be9911b92d805f5bad0c9c7789cfb311712309bcf131980816c39ae839f4a",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/626_aglaonema_cutlass/medium/2560px-Chinese_Evergreen_28Aglaonema_nitidum_27Silver_Queen2729_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22f10348dfae288d76263e56ab57e427e36dddf416988f3d7cb9a57f647958c9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/626_aglaonema_cutlass/small/2560px-Chinese_Evergreen_28Aglaonema_nitidum_27Silver_Queen2729_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b71ec0e6c494176b57b479975d146f1fee3a4531f0527324c092aced9985916",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/626_aglaonema_cutlass/thumbnail/2560px-Chinese_Evergreen_28Aglaonema_nitidum_27Silver_Queen2729_1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4dd8ea27e0d9c9eab61680776f568d7bafdfaf9c57c90a1f96b44e1901e643bc"
+      }
+    },
+    {
+      "id": 627,
+      "common_name": "Chinese evergreen",
+      "scientific_name": [
+        "Aglaonema 'Red Gold'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Gold",
+      "variety": null,
+      "species_epithet": "'Red",
+      "genus": "Aglaonema",
+      "default_image": null
+    },
+    {
+      "id": 628,
+      "common_name": "Chinese evergreen",
+      "scientific_name": [
+        "Aglaonema 'Silver Queen'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver Queen",
+      "variety": null,
+      "species_epithet": "'Silver",
+      "genus": "Aglaonema",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/628_aglaonema_silver_queen/og/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f17cd4ebceb9eaca32f7ae3c3a747f3ac4098a2ac99428497ff76345a4e42daf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/628_aglaonema_silver_queen/regular/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b35016aa5d3c413f2f38a15de7ff9c303fd40adfa16e3eaf15e1565247649735",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/628_aglaonema_silver_queen/medium/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7a67ed7496671dcb9caa544246958331f04f29e28fff048e5d488e3014bdda8a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/628_aglaonema_silver_queen/small/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fbd9c1b5f9fc5f64b32e861c7c3f6716318fe5ac1a14115b35ce48117b8cba9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/628_aglaonema_silver_queen/thumbnail/24798632751_3a039ecbc6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ef521b702350fba2664e2df0d0a51299e47fc87263d0af7943daf230f0b95be9"
+      }
+    },
+    {
+      "id": 629,
+      "common_name": "creeping bent grass",
+      "scientific_name": [
+        "Agrostis palustris NO MOW"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "palustris",
+      "genus": "Agrostis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/629_agrostis_palustris_no_mow/og/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=657c1e6d8efcc5908b7702fed6db5b8f8e20919a4c5fafe5045a952e6764c2bd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/629_agrostis_palustris_no_mow/regular/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c35d22beadc63ef434a7f2acbf0747ecede2f23bf3ee14859735279120e64061",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/629_agrostis_palustris_no_mow/medium/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67fe643a682d35c252889d1bc1d402661c89d3a89605821209f257a79e17ede7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/629_agrostis_palustris_no_mow/small/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89012adcf3156f89252562323d7897dc0e17b840b774b1264cc16697ce72b6f9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/629_agrostis_palustris_no_mow/thumbnail/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f05f3a02d8e29b2cc7f797900b9f6244d4bbcecb57c383036f91cbd433a205d2"
+      }
+    },
+    {
+      "id": 630,
+      "common_name": "cloud grass",
+      "scientific_name": [
+        "Agrostis palustris 'Pennlinks'"
+      ],
+      "other_name": [],
+      "family": "Poaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Pennlinks",
+      "variety": null,
+      "species_epithet": "palustris",
+      "genus": "Agrostis",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/630_agrostis_palustris_pennlinks/og/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2c4b6b01d7a45362d30decbec926f48917056c6ccb430f574e304db817181e2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/630_agrostis_palustris_pennlinks/regular/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2bc553ed3c0b2df5943dddd8d139fb9518af0e4631a67bbadcbf2229aef80da6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/630_agrostis_palustris_pennlinks/medium/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=74c96e0273cf4ad85d0feb740a216e9455491ec0b9baa67dc45cdda7aaef3357",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/630_agrostis_palustris_pennlinks/small/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b0310de379e91536dfdcaaba94ea37c5f8e1dab5908f69d95f8215392c19ad3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/630_agrostis_palustris_pennlinks/thumbnail/Agrostis_Wuchs.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af3c71e5110c72739f83945ee7e5fc02147a2eeeca9fd2eb882b66f9ff5ae725"
+      }
+    }
+  ],
+  "to": 630,
+  "per_page": 30,
+  "current_page": 21,
+  "from": 601,
+  "last_page": 337,
+  "total": 10102
+}

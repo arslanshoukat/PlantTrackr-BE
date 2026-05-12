@@ -1,0 +1,774 @@
+{
+  "data": [
+    {
+      "id": 2161,
+      "common_name": "corydalis",
+      "scientific_name": [
+        "Corydalis ophiocarpa"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ophiocarpa",
+      "genus": "Corydalis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2161_corydalis_ophiocarpa/og/28212927655_858b407149_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0f8a9455b23ac6b0672a79eb2fb0563d794f2fe146eff5968c8bac3b401a17e7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2161_corydalis_ophiocarpa/regular/28212927655_858b407149_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2649c17e78ae459b7b8c80394dd67f63ffa777beaa6ca72852bcc4d1324e226",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2161_corydalis_ophiocarpa/medium/28212927655_858b407149_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=393891c5b96364e6e43123d38985e002a0593984287cf8cd7b296d7953f99f41",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2161_corydalis_ophiocarpa/small/28212927655_858b407149_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4bce8af6387dafd84b4fb7ae40eebabb26bef5778127faa178fa2c45148d7a4e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2161_corydalis_ophiocarpa/thumbnail/28212927655_858b407149_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d29a6291693959cc51af1cfb8de80e35d2b0c5d22cf8610b67b2918b906a70db"
+      }
+    },
+    {
+      "id": 2162,
+      "common_name": "fumewort",
+      "scientific_name": [
+        "Corydalis solida"
+      ],
+      "other_name": [],
+      "family": "Papaveraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "solida",
+      "genus": "Corydalis",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2162_corydalis_solida/og/51872388467_859494cc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b3a3f881b04fa70ffb88b46fad5ac7b2ca67939329657185e8f1bf318866fb2",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2162_corydalis_solida/regular/51872388467_859494cc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cb2fd2b4524854e932fcc762291cee6548f77cf9893ed99e2272666f5beab43",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2162_corydalis_solida/medium/51872388467_859494cc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a9ddb7dc3aef608807358019752abd629f75654c2f332f6818466f8bbbda3cd7",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2162_corydalis_solida/small/51872388467_859494cc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d13fe2bbc87ebbbfd56187800a3695d67ebf362316827c2ea69aff5ca85bb432",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2162_corydalis_solida/thumbnail/51872388467_859494cc79_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=82255db36a11fa17cf0ce092ecb53625069525c786e53d621ca3553435923aad"
+      }
+    },
+    {
+      "id": 2163,
+      "common_name": "winter hazel",
+      "scientific_name": [
+        "Corylopsis glabrescens"
+      ],
+      "other_name": [],
+      "family": "Hamamelidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glabrescens",
+      "genus": "Corylopsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2163_corylopsis_glabrescens/og/4850186427_00d9806684_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0587e96c4d07d08802002a5c61cbe91dbd6e51d336fbf869d3f09ae9b3654303",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2163_corylopsis_glabrescens/regular/4850186427_00d9806684_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0dc1013b39d3e9fc443285342670232da4e88ac8ade7cca34725347783328355",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2163_corylopsis_glabrescens/medium/4850186427_00d9806684_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=095d3f60e4df9982cc4e7500dbd13a1ca9bab2e0c599dde5fd13390f0eb3ebde",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2163_corylopsis_glabrescens/small/4850186427_00d9806684_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12087666ed12bb22402a30a6f6c12383e7463d49748ce86ca9da47c0aebb0812",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2163_corylopsis_glabrescens/thumbnail/4850186427_00d9806684_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37ba48c5b705d218e541653d1bc58695d2c35c997e8551c68021ea024e8725a8"
+      }
+    },
+    {
+      "id": 2164,
+      "common_name": "winter hazel",
+      "scientific_name": [
+        "Corylopsis glabrescens var. gotoana"
+      ],
+      "other_name": [],
+      "family": "Hamamelidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. gotoana",
+      "species_epithet": "glabrescens",
+      "genus": "Corylopsis",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2164_corylopsis_glabrescens_var_gotoana/og/52612512424_8095e37e32_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b0963783707796251ccaaf3a8d865046c4a7362f5ec09aa86f7ec0e55f966a0a",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2164_corylopsis_glabrescens_var_gotoana/regular/52612512424_8095e37e32_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3efc6cfcc595ac8b3c84cbe137d187c9a4659e55740fd6ae29f5948506568972",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2164_corylopsis_glabrescens_var_gotoana/medium/52612512424_8095e37e32_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abe10f015013be57bddb7d35ece7a03f632471eeb19cf2790958fe306bebe118",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2164_corylopsis_glabrescens_var_gotoana/small/52612512424_8095e37e32_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcb3289a47b31734e750843e16a060bf76951d3eabe18454b2fcd19f4120ddf0",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2164_corylopsis_glabrescens_var_gotoana/thumbnail/52612512424_8095e37e32_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5579747f693db3ab5f226306d4094a5acab9d78ef59191edc57d31361cfac32c"
+      }
+    },
+    {
+      "id": 2165,
+      "common_name": "winter hazel",
+      "scientific_name": [
+        "Corylopsis sinensis"
+      ],
+      "other_name": [],
+      "family": "Hamamelidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sinensis",
+      "genus": "Corylopsis",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2165_corylopsis_sinensis/og/33190482480_fef6664fd7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=89f2b8e3ef62e60b5c5c1700e9a1eb3bd51d32129be7720cd9103ddb5bcf4e13"
+      }
+    },
+    {
+      "id": 2166,
+      "common_name": "American hazelnut",
+      "scientific_name": [
+        "Corylus americana"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "americana",
+      "genus": "Corylus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2166_corylus_americana/og/14623759319_ea9914bbd5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8b1453d1b35dd94df6c50c7e2dec2d92901209c2344c1874e83620d385a832f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2166_corylus_americana/regular/14623759319_ea9914bbd5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=346f8e31825f9f5f9fddedff27dff460f6903341dfb0c66d6a3f7c0715ea2361",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2166_corylus_americana/medium/14623759319_ea9914bbd5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=293a0b645c5f6e1eae5aa416c74b3503f1e0ed1ee54a18c191a301ba02c8ed9b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2166_corylus_americana/small/14623759319_ea9914bbd5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c19a1fcc4823033828c8c2bb5f513294690a8583d2db1c37de32bbb863245521",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2166_corylus_americana/thumbnail/14623759319_ea9914bbd5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dec102eb261b9d40cc3ecb7b3021da94481315610766fc0583b0916b324fb4b8"
+      }
+    },
+    {
+      "id": 2167,
+      "common_name": "Harry Lauder's walking stick",
+      "scientific_name": [
+        "Corylus avellana 'Contorta'"
+      ],
+      "other_name": [
+        "Harry Lauder's walking stick",
+        "corkscrew hazel",
+        "corkscrew hazel"
+      ],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Contorta",
+      "variety": null,
+      "species_epithet": "avellana",
+      "genus": "Corylus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2167_corylus_avellana_contorta/og/16697391528_e2d0cd5488_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ed71e35dda99c1c41829470751b5012e1add67f10432de28ead52024b3dada6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2167_corylus_avellana_contorta/regular/16697391528_e2d0cd5488_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42c7df1f88246e9d58627747e1de7f8a9a6628539593680aa78450d9cacbbd6d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2167_corylus_avellana_contorta/medium/16697391528_e2d0cd5488_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83e4ab874a0b953e6532829c4e7d7a3124e0eb76b20e1c4f905d308c3d876990",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2167_corylus_avellana_contorta/small/16697391528_e2d0cd5488_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f1f8c11b10ec4478a2427b69e2dc197fed4b634bbf9727c66915dde77720df70",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2167_corylus_avellana_contorta/thumbnail/16697391528_e2d0cd5488_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3d6acccbd65bc454eed01250c3b62ec165584387d81d8c04b75ec3b1379632f7"
+      }
+    },
+    {
+      "id": 2168,
+      "common_name": "hazelnut",
+      "scientific_name": [
+        "Corylus avellana 'Red Dragon'"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Red Dragon",
+      "variety": null,
+      "species_epithet": "avellana",
+      "genus": "Corylus",
+      "default_image": null
+    },
+    {
+      "id": 2169,
+      "common_name": "large filbert",
+      "scientific_name": [
+        "Corylus maxima"
+      ],
+      "other_name": [],
+      "family": "Betulaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maxima",
+      "genus": "Corylus",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2169_corylus_maxima/og/Corylus_maxima_27Purpurea27_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d778aba0e21b0ad5438e3983dd1542d7af55dd84681cfc27948c6622661b96b3",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2169_corylus_maxima/regular/Corylus_maxima_27Purpurea27_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46226d1f5362ea3c6937ef7afa36f52cb5b6a84abb1c1b75e51496cdff7b92a6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2169_corylus_maxima/medium/Corylus_maxima_27Purpurea27_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ccab9cc3e840f04234c7ec019e8ad8dbab248fb7dc1e160d3e5654da8cd16239",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2169_corylus_maxima/small/Corylus_maxima_27Purpurea27_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be183c16146ae8b33143688a890530ac3c8766007f68e2bf88106e7bcf1716dd",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2169_corylus_maxima/thumbnail/Corylus_maxima_27Purpurea27_a1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d8d9ebe9c583714bde9ba5f38a3df2d3845deb68de1c89f15124eed640792e8"
+      }
+    },
+    {
+      "id": 2170,
+      "common_name": "lemon eucalyptus",
+      "scientific_name": [
+        "Corymbia citriodora"
+      ],
+      "other_name": [],
+      "family": "Myrtaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "citriodora",
+      "genus": "Corymbia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2170_corymbia_citriodora/og/45816284891_952529a7a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cdfdfefbd40419fe96a696b73782c217b030a1ed8c286cb1f7513416a57dee96",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2170_corymbia_citriodora/regular/45816284891_952529a7a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67e61a335f1c5f2041d0c0d89789ea236c78c24894981280d5dd18d0ca2d87cb",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2170_corymbia_citriodora/medium/45816284891_952529a7a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11d483f1b71c0ae3c262430d028afb58ac7c8f51efc704fa6cfeeb690a68eef3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2170_corymbia_citriodora/small/45816284891_952529a7a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b63a33d518e558aef6e04be8611e7abdad2b2bc26b42e77bdf9d539671950ba3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2170_corymbia_citriodora/thumbnail/45816284891_952529a7a3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=804655fb22f01865e40d595bf7b59144e5370a29341ff7081404cc79dadecffd"
+      }
+    },
+    {
+      "id": 2171,
+      "common_name": "chocolate cosmos",
+      "scientific_name": [
+        "Cosmos atrosanguineus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "atrosanguineus",
+      "genus": "Cosmos",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2171_cosmos_atrosanguineus/og/44624968742_654051fe38_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b898c892c87acd5143309437afa5c0fb17895e7f8c9602f91abfa967ec60260b",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2171_cosmos_atrosanguineus/regular/44624968742_654051fe38_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2f4bc2250bbb4fbd4862dba4f5496daa45dee4321b8281ab98a3ffbf18231506",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2171_cosmos_atrosanguineus/medium/44624968742_654051fe38_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57bc05cb6cb146ee9b4a6b8b8301545e9e61989e83e49b119a22945d65de4b72",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2171_cosmos_atrosanguineus/small/44624968742_654051fe38_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b89ff2df5181eb2b8ff662b2c57413340ab1f1136fbc317f15c9ea19f38e3d2f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2171_cosmos_atrosanguineus/thumbnail/44624968742_654051fe38_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b1f8a269087707d926116a05f47955a601a547361f690e91477fef9eace4930f"
+      }
+    },
+    {
+      "id": 2172,
+      "common_name": "cosmos",
+      "scientific_name": [
+        "Cosmos sulphureus"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "sulphureus",
+      "genus": "Cosmos",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2172_cosmos_sulphureus/og/9739651258_fe10d9d44f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7fc13795c97db3fb5d867e99464ca58f515d2de9cdacce968ce64f559eff10ec",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2172_cosmos_sulphureus/regular/9739651258_fe10d9d44f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c91a3117e77db8bbdf4b75f5bf4e6b21102422f14a917cdda5aacbb75c43b420",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2172_cosmos_sulphureus/medium/9739651258_fe10d9d44f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84e31900629949c9bdf84125c2e215bc20e50e71fc13bc89e78bf3e98eeca8cd",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2172_cosmos_sulphureus/small/9739651258_fe10d9d44f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=500f61aec1d587ca6de84962b03dc6de113f658f9483c5fa08e7600dfb0818b6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2172_cosmos_sulphureus/thumbnail/9739651258_fe10d9d44f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bbf641a707cc9530e239a09045928d39782d8533c7846ca635938b8a7e409c72"
+      }
+    },
+    {
+      "id": 2173,
+      "common_name": "smoketree",
+      "scientific_name": [
+        "Cotinus coggygria 'Ancot' GOLDEN SPIRIT"
+      ],
+      "other_name": [],
+      "family": "Anacardiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ancot",
+      "variety": null,
+      "species_epithet": "coggygria",
+      "genus": "Cotinus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2173_cotinus_coggygria_ancot_golden_spirit/og/19536441311_36fedc67df_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=00ecad9f449267c23e2a4d12d37ac7a03923ed985fbb59ed64ea9baf21f56a17",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2173_cotinus_coggygria_ancot_golden_spirit/regular/19536441311_36fedc67df_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a28209f9b1f2b7c50cc79dde1555a8a33929579e59a423d0129ac85638b4367c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2173_cotinus_coggygria_ancot_golden_spirit/medium/19536441311_36fedc67df_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7ecff6a064d7f3fba8660c1accf554ac5b586daf27a2ca6b37276e79f0479c8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2173_cotinus_coggygria_ancot_golden_spirit/small/19536441311_36fedc67df_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=325994f1c2c6a1b6ac83dbc8d1b75e9f0c83916712b24ecb35b288550133d06f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2173_cotinus_coggygria_ancot_golden_spirit/thumbnail/19536441311_36fedc67df_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1164433666496aa4cf55d541f041d541173903c78d2244cfd0d79304707abb68"
+      }
+    },
+    {
+      "id": 2174,
+      "common_name": "smoketree",
+      "scientific_name": [
+        "Cotinus coggygria 'Daydream'"
+      ],
+      "other_name": [],
+      "family": "Anacardiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Daydream",
+      "variety": null,
+      "species_epithet": "coggygria",
+      "genus": "Cotinus",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2174_cotinus_coggygria_daydream/og/28089229350_ef9ec8faed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8562ba55941653822dece002c19dd06e20c88fa68f4bdf3e9cd9e737d4b22772",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2174_cotinus_coggygria_daydream/regular/28089229350_ef9ec8faed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e4d25b6095e6b22bd18b834a620f736a714a459bbfee349c9510820a562784c5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2174_cotinus_coggygria_daydream/medium/28089229350_ef9ec8faed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33b9f78c42d1a3d1736eff2950d3da2a18c8acf794b07a3549cc5a641c4d0e53",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2174_cotinus_coggygria_daydream/small/28089229350_ef9ec8faed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fe8be9fbc30506fb47cde2688665062023498047329000dfb8e6672f5d620db6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2174_cotinus_coggygria_daydream/thumbnail/28089229350_ef9ec8faed_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=91eba97a9257a0a3805e55461e576efbbb531068da02aea96497bed4add6388a"
+      }
+    },
+    {
+      "id": 2175,
+      "common_name": "smoketree",
+      "scientific_name": [
+        "Cotinus coggygria 'Young Lady'"
+      ],
+      "other_name": [],
+      "family": "Anacardiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Young Lady",
+      "variety": null,
+      "species_epithet": "coggygria",
+      "genus": "Cotinus",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2175_cotinus_coggygria_young_lady/og/21989375238_2a599bbc68_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=594d73d4100658524556d1ff18de6cff46be45f89a095a1ee403339c8d08d824",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2175_cotinus_coggygria_young_lady/regular/21989375238_2a599bbc68_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18b4098f33d2b1dd5f01426ad39ec13bdb86abfe1367b27fad2bf95ab513fcee",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2175_cotinus_coggygria_young_lady/medium/21989375238_2a599bbc68_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42cc433355e2aa22c61d31bab7fec04bf5a09b5c7f24a3d98da1cac3404eeca6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2175_cotinus_coggygria_young_lady/small/21989375238_2a599bbc68_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c7bcb3dcb9c3d98fca85c4ec05665372b29dd8c14789ac5c90570eb503c15b1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2175_cotinus_coggygria_young_lady/thumbnail/21989375238_2a599bbc68_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31bc05873bede4de97bef8a077f876051d2ac1045cf90dad46472cbff627f307"
+      }
+    },
+    {
+      "id": 2176,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster acutifolius"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "acutifolius",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2176_cotoneaster_acutifolius/og/52610734791_1f4000770c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c17c2e94d07edf4534b264a5a55fd6926fe788ae1044b914f023736264e747cf",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2176_cotoneaster_acutifolius/regular/52610734791_1f4000770c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5deed1e6677fd8ec8f5088da118c15a24d8ce739edf500b50f2ca86b0b5d009d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2176_cotoneaster_acutifolius/medium/52610734791_1f4000770c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1b646754c3fc333488ae76bdf89498b161e3faa33e2298957b36f188117b2fb4",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2176_cotoneaster_acutifolius/small/52610734791_1f4000770c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7b15966962d0d154d8560593ecd68b99126c32795d3e33560c42b67ab80ddc1",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2176_cotoneaster_acutifolius/thumbnail/52610734791_1f4000770c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=61306863ef3131d9fec8c60cb0da99a7c4a8f7bb0d688a60d08f51ae43aec0a7"
+      }
+    },
+    {
+      "id": 2177,
+      "common_name": "rock cotoneaster",
+      "scientific_name": [
+        "Cotoneaster atropurpureus 'Variegatus'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Variegatus",
+      "variety": null,
+      "species_epithet": "atropurpureus",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2177_cotoneaster_atropurpureus_variegatus/og/4855156110_844ab3eb28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0b235049cdfceda1eaa281631dad4783b84678ffd62d65a8d86c993940464b27",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2177_cotoneaster_atropurpureus_variegatus/regular/4855156110_844ab3eb28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75ea435399cbd464ef14f36c90540b9ab70228cc66bed53e62f3db44e971dd70",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2177_cotoneaster_atropurpureus_variegatus/medium/4855156110_844ab3eb28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e08491167fe2d806436101687ee418f19a3bac784e8dbfb18714cc61948c7b4c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2177_cotoneaster_atropurpureus_variegatus/small/4855156110_844ab3eb28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f804fd321daf768f24feeca4ca720fa94b4c032a9496e82ff8875764d95d0c3f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2177_cotoneaster_atropurpureus_variegatus/thumbnail/4855156110_844ab3eb28_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcb43cb6f439d44705f2f12b459ac539470c1e3d7ceb17e6f3eed47514b7f7bf"
+      }
+    },
+    {
+      "id": 2178,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster cochleatus"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "cochleatus",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2178_cotoneaster_cochleatus/og/2560px-Cotoneaster_cochleatus_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fc63ced2e11ecdec68596fbc92a0acf8947d931e31482d60fc4d71aed40f58a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2178_cotoneaster_cochleatus/regular/2560px-Cotoneaster_cochleatus_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7127706b02241783e1834f546822795b665919746f219669ef0b6b3590d808d3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2178_cotoneaster_cochleatus/medium/2560px-Cotoneaster_cochleatus_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96fde3efd91e124785c471e2c8b1cc251da358d709daa35584fadd66103d4330",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2178_cotoneaster_cochleatus/small/2560px-Cotoneaster_cochleatus_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94e57b9739cb3363e681758cf20ad932581c47081de7c082ef73550062d26197",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2178_cotoneaster_cochleatus/thumbnail/2560px-Cotoneaster_cochleatus_kz2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55fa084f3fffb2f711fb59455ebeb8e9df388e98d6ed9c54d14c4fe5dee75fd5"
+      }
+    },
+    {
+      "id": 2179,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster divaricatus"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "divaricatus",
+      "genus": "Cotoneaster",
+      "default_image": null
+    },
+    {
+      "id": 2180,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster franchetii"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "franchetii",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2180_cotoneaster_franchetii/og/50573665537_89d8705157_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c406b48518ad60cc92416f66cd0235253b56b7397c10c0c831a86930855c9be",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2180_cotoneaster_franchetii/regular/50573665537_89d8705157_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d73963c2a3c9b0e321d372354a89a0c0bcc65f99af9b7e2dbaa777a234ca81be",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2180_cotoneaster_franchetii/medium/50573665537_89d8705157_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec703c5071e9afa3be0e7636c1d2182bc3f4cdba4ff97c8dd1eed90d437146e8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2180_cotoneaster_franchetii/small/50573665537_89d8705157_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9cff4d5dd2dc9500933fbb2c1eef992ae019946b6feac77453879dc06dfc702d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2180_cotoneaster_franchetii/thumbnail/50573665537_89d8705157_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b7062d8fbef981ef0a871bef14515b6ff4187a7f89021b8b6aa1b6cda7d0cb74"
+      }
+    },
+    {
+      "id": 2181,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster glaucophyllus"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "glaucophyllus",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2181_cotoneaster_glaucophyllus/og/3158831231_34be97b5e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7eb5580a9e7b55e92524c107d32c46a168c5d258f2725085c0014a52bb48281c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2181_cotoneaster_glaucophyllus/regular/3158831231_34be97b5e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88fde5f708f0529b4e81b1de9395faf03e307319eca22013aaeeecb535b44465",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2181_cotoneaster_glaucophyllus/medium/3158831231_34be97b5e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e026d0248b18c18b7b7ed91d1c485653aa2bf76d4fc94685c3be80b73dd424e8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2181_cotoneaster_glaucophyllus/small/3158831231_34be97b5e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9e1d518eb3d2b783918c2bcfbd29473bf9fd74ac4397ca214b4e4f077706914c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2181_cotoneaster_glaucophyllus/thumbnail/3158831231_34be97b5e5_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=361052c7b71bd3aa6ea0d0a5f0724117419807354f5bab63f12bee88df8ce813"
+      }
+    },
+    {
+      "id": 2182,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster hessei"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "hessei",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2182_cotoneaster_hessei/og/30243520567_f945ae7e18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=266836bc2176294f3fcfb6000a21161564420df6d1f7aa80ddcd0042eab65a07",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2182_cotoneaster_hessei/regular/30243520567_f945ae7e18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd408da8215aeae85b3bb39bb130f5348130e7b5f56fca68f7e1a93d8ad2a402",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2182_cotoneaster_hessei/medium/30243520567_f945ae7e18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a792bee4186d93a8e59b75ec679750ebee1985ce37d18ebdd79afb41e21acb84",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2182_cotoneaster_hessei/small/30243520567_f945ae7e18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b8e9f0ac5b2dbddc48a8713403f3570bda82c419fee232724f5e0e22642e6e82",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2182_cotoneaster_hessei/thumbnail/30243520567_f945ae7e18_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1516b68daad3408e78c663131a6e9de72842e36103730453025539733bf887da"
+      }
+    },
+    {
+      "id": 2183,
+      "common_name": "rock cotoneaster",
+      "scientific_name": [
+        "Cotoneaster horizontalis"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "horizontalis",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2183_cotoneaster_horizontalis/og/50890907213_2d34a7edcb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0d88215c34d4af7234ed9c2444e3350448303c6bec646738b3012a6b57f15156",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2183_cotoneaster_horizontalis/regular/50890907213_2d34a7edcb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cebcc40521f84024e7bdaf9f5557206aa58052b340808ee21dafb030910fa15",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2183_cotoneaster_horizontalis/medium/50890907213_2d34a7edcb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1cdc4d86cc7260a40b29434cec2b3d89391da3a9833ea2c52fae8723e8d9b8d5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2183_cotoneaster_horizontalis/small/50890907213_2d34a7edcb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c5e4d03d05864344c32bd2e18f911f43348f785fdc3319c50c6d4d0c3a733755",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2183_cotoneaster_horizontalis/thumbnail/50890907213_2d34a7edcb_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a8816583597e538c6afe33a6c35be63391e7cb63a0d1b1ca243f4fc40cf4cf8"
+      }
+    },
+    {
+      "id": 2184,
+      "common_name": "rock cotoneaster",
+      "scientific_name": [
+        "Cotoneaster horizontalis 'Robusta'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Robusta",
+      "variety": null,
+      "species_epithet": "horizontalis",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2184_cotoneaster_horizontalis_robusta/og/berries-red-green-nature-cotoneasters.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8e3c48c859f37a645bce2ad432d50caabed44497f705c8e873ae93e18bf9f3d5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2184_cotoneaster_horizontalis_robusta/regular/berries-red-green-nature-cotoneasters.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=149aacc785a560dc10629a259eda26f115cc9155d4fb19fc89a5222f2ead6918",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2184_cotoneaster_horizontalis_robusta/medium/berries-red-green-nature-cotoneasters.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6e36dbe8a147526a4badefee2385ea1678490ab6642e30bf26fa524fb1b05f9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2184_cotoneaster_horizontalis_robusta/small/berries-red-green-nature-cotoneasters.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b63a0f3408ad8c25c82c85fd493ed8d6653f80e5f4be9346b23ea0f0f7aa59a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2184_cotoneaster_horizontalis_robusta/thumbnail/berries-red-green-nature-cotoneasters.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2c8143a805b2936d99b8a6a94d135abe7df087e9c2e79ff6f117e3b2e659bebd"
+      }
+    },
+    {
+      "id": 2185,
+      "common_name": "rock cotoneaster",
+      "scientific_name": [
+        "Cotoneaster horizontalis var. perpusillus"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": "var. perpusillus",
+      "species_epithet": "horizontalis",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2185_cotoneaster_horizontalis_var_perpusillus/og/2560px-Cotoneaster_horizontalis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1585983d64bc3e49fa581e728d830f69ba3ff21ebcdd430562dd7a7daf620b25",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2185_cotoneaster_horizontalis_var_perpusillus/regular/2560px-Cotoneaster_horizontalis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=410d9773bc980d172a347df51de592e70e244285577d82c1476b4e9a81ff28a6",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2185_cotoneaster_horizontalis_var_perpusillus/medium/2560px-Cotoneaster_horizontalis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9918814cacf51e8008a039ece7730e77ef3353db1f8db0fdedaaddeddb709563",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2185_cotoneaster_horizontalis_var_perpusillus/small/2560px-Cotoneaster_horizontalis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0bb9b804597426994b887c6b0a3620259213309744b39fbb02657eca0cb7276f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2185_cotoneaster_horizontalis_var_perpusillus/thumbnail/2560px-Cotoneaster_horizontalis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba44d50f3a47f6863c2b6305b9a262f3cae5511a6d265e7c4f89272ef49068f6"
+      }
+    },
+    {
+      "id": 2186,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster integerrimus 'Centennial'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Centennial",
+      "variety": null,
+      "species_epithet": "integerrimus",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2186_cotoneaster_integerrimus_centennial/og/28ms29_Cotoneaster_integerrimus_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=952e5524dcb63b7b50b8a09a0c07493a06e882042d85a8e587ba74a83f98b552",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2186_cotoneaster_integerrimus_centennial/regular/28ms29_Cotoneaster_integerrimus_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfad5a366a8349cb9d8574a7866f23c2058afdc1494bd978e00525f06f87ceea",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2186_cotoneaster_integerrimus_centennial/medium/28ms29_Cotoneaster_integerrimus_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5ffb6d002f5cc2b7a6fa0e16553f7ec9042143cc519f13384b2a35ee31609e83",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2186_cotoneaster_integerrimus_centennial/small/28ms29_Cotoneaster_integerrimus_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=689b040b6521de9c2648d45384447621ade689ce013b24ae7358d6fe05da1c5f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2186_cotoneaster_integerrimus_centennial/thumbnail/28ms29_Cotoneaster_integerrimus_5.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3b5bdd51556330ad2906829cd23766942630badfdc7b0632d7858be2b1104aea"
+      }
+    },
+    {
+      "id": 2187,
+      "common_name": "small-leaved cotoneaster",
+      "scientific_name": [
+        "Cotoneaster microphyllus"
+      ],
+      "other_name": [
+        "thyme-leaf cotoneaster"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "microphyllus",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2187_cotoneaster_microphyllus/og/1536px-Cotoneaster_microphyllus_C396BG_2012-07-08_280129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bc82484682677c13d2d9cc4be9c688bf3e6c56228b79e6dbae0555023fb21ab1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2187_cotoneaster_microphyllus/regular/1536px-Cotoneaster_microphyllus_C396BG_2012-07-08_280129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abe5943d6c4fd314f606259fa2e62c77a65cf2df0e9c4c6c0e2da0ee92169ea0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2187_cotoneaster_microphyllus/medium/1536px-Cotoneaster_microphyllus_C396BG_2012-07-08_280129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e605b6ec16485332978462aa83ba7f3c5e3dd30b06db8ebb56e56a5a581c623",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2187_cotoneaster_microphyllus/small/1536px-Cotoneaster_microphyllus_C396BG_2012-07-08_280129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec618f3d1c40f381338fa016abe49af4eb5a9779881cac7027dfe241dc8415f6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2187_cotoneaster_microphyllus/thumbnail/1536px-Cotoneaster_microphyllus_C396BG_2012-07-08_280129.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a02985a1748d0994c6408a46402e282df63ef4f78653acda9bf2e997ad21184d"
+      }
+    },
+    {
+      "id": 2188,
+      "common_name": "creeping cotoneaster",
+      "scientific_name": [
+        "Cotoneaster nanshan"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "nanshan",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 44,
+        "license_name": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2188_cotoneaster_nanshan/og/07d4a4861c42edd00b41cb15d5918d9d1a2310a9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35c194530ca61c3e274f53060ba944cef7bbe23f2f568634d02adaf73414ac33",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2188_cotoneaster_nanshan/regular/07d4a4861c42edd00b41cb15d5918d9d1a2310a9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c964e4a6ae99004f4f6b8e0dcacdde251c1b81b55e9e7828dd0822fee93c17bc",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2188_cotoneaster_nanshan/medium/07d4a4861c42edd00b41cb15d5918d9d1a2310a9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ad6a3e7b248ef53609f2fd0b5ea5f40a77dfc5b39f18edefb7f36af5fa599d00",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2188_cotoneaster_nanshan/small/07d4a4861c42edd00b41cb15d5918d9d1a2310a9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d15d4ceba4cef52a8d4355ae7664086b079446ae70aa51854d32effdd9ba9da2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2188_cotoneaster_nanshan/thumbnail/07d4a4861c42edd00b41cb15d5918d9d1a2310a9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf9d8272851c0a25ede8aaa7966f53e9121285dbc36062649c580dcc782c40d7"
+      }
+    },
+    {
+      "id": 2189,
+      "common_name": "cotoneaster",
+      "scientific_name": [
+        "Cotoneaster suavis"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "suavis",
+      "genus": "Cotoneaster",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2189_cotoneaster_suavis/og/1280px-Cotoneaster_acuminatus_-_berries_28aka29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bfa4df5f0cc55f5877e2f79efaa696970f2c95421ddd09f3aa113192e38601a6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2189_cotoneaster_suavis/regular/1280px-Cotoneaster_acuminatus_-_berries_28aka29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=262795354b9c92484d9577af25539c13adad209e982e13a64424f8269e931355",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2189_cotoneaster_suavis/medium/1280px-Cotoneaster_acuminatus_-_berries_28aka29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f8e162b6f10e699923f0e7fb512d16b9da9306e3be6e73516c6eaf90f778d86b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2189_cotoneaster_suavis/small/1280px-Cotoneaster_acuminatus_-_berries_28aka29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d2f38921ee85499f378ade1182c3a2e97d4b3b91bdd8547c9c120f4c656be168",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2189_cotoneaster_suavis/thumbnail/1280px-Cotoneaster_acuminatus_-_berries_28aka29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=beedb7663c230d2192bddadc350f0b67e6917b22cf4f7acbece37318c97875a4"
+      }
+    },
+    {
+      "id": 2190,
+      "common_name": "cannonball tree",
+      "scientific_name": [
+        "Couroupita guianensis"
+      ],
+      "other_name": [],
+      "family": "Lecythidaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "guianensis",
+      "genus": "Couroupita",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2190_couroupita_guianensis/og/52334687103_098b65f052_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=494a2113329f48628cb9583932f9c84a064ffd4cf4383815316dc345d8a6c2dd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2190_couroupita_guianensis/regular/52334687103_098b65f052_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4428e51bb9cf8027105e0b99ed49f5cf13f0cf1a41ad1842d64f421341846c3c",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2190_couroupita_guianensis/medium/52334687103_098b65f052_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=513feb7bddae02ede2306203ec6219872cd68db57acf4095f826cd39cde19518",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2190_couroupita_guianensis/small/52334687103_098b65f052_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a7bbb341df482ad1ac19b954d0b31677da16fe3682821996108d980954134294",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/2190_couroupita_guianensis/thumbnail/52334687103_098b65f052_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133521Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=faf5dcff055e8407a77494138463de2f5d74944bf569597d7af975e4224880fc"
+      }
+    }
+  ],
+  "to": 2190,
+  "per_page": 30,
+  "current_page": 73,
+  "from": 2161,
+  "last_page": 337,
+  "total": 10102
+}

@@ -1,0 +1,792 @@
+{
+  "data": [
+    {
+      "id": 931,
+      "common_name": "Japanese cobra lily",
+      "scientific_name": [
+        "Arisaema kishidae 'Silver Pattern'"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Silver Pattern",
+      "variety": null,
+      "species_epithet": "kishidae",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/931_arisaema_kishidae_silver_pattern/og/2560px-Arisaema_kishidae_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=88ef3c16ba29f79396702f025223c72918ac9c69b6b73a1427d6cbc0b6ee314f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/931_arisaema_kishidae_silver_pattern/regular/2560px-Arisaema_kishidae_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fde310eaab6b1d8bb06d87690a93e85c4ad225ec9ac5056b2fb513aa0c63e6dd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/931_arisaema_kishidae_silver_pattern/medium/2560px-Arisaema_kishidae_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e500bfe8ff4e054a60040019c382333e6b75ab01b3d5718ac196f01569bb5bfe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/931_arisaema_kishidae_silver_pattern/small/2560px-Arisaema_kishidae_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcd00139eff47bd6bde6897eefb8a238ca6d3897baf69670ab3d49c5808f4e32",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/931_arisaema_kishidae_silver_pattern/thumbnail/2560px-Arisaema_kishidae_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5b2cf4a612938ad7009ac8ce43ff69ca3df9e56780b78ad8edcba3f9e81cc73e"
+      }
+    },
+    {
+      "id": 932,
+      "common_name": "arisaema",
+      "scientific_name": [
+        "Arisaema kiushianum"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "kiushianum",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/932_arisaema_kiushianum/og/52242031900_47f2992a51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31c144df195bb78c430a9a38a8cfd5211dd1ade7b9cbf06a0ee524db762334c6",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/932_arisaema_kiushianum/regular/52242031900_47f2992a51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=38f0dfa29bf7c08858e4117a7eaa437ab0f56f8fdcdefc397da2f002e36a70b4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/932_arisaema_kiushianum/medium/52242031900_47f2992a51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33ab31724ee53e0405dbb7f59522a343f161e3729ecfe44082ebacdcd3d9b806",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/932_arisaema_kiushianum/small/52242031900_47f2992a51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=722fc5ce8dfa8c8c6295883b37c9c93c356f51a8aa3ba998db59b9a91047725e",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/932_arisaema_kiushianum/thumbnail/52242031900_47f2992a51_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64000e13779c937a4b035fa62716ec80f00735ca19a661c9365ca879fb1fb4ae"
+      }
+    },
+    {
+      "id": 933,
+      "common_name": "arisaema",
+      "scientific_name": [
+        "Arisaema serratum"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "serratum",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/933_arisaema_serratum/og/8706847262_62a8dacfee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f99438c58a8d65029b86bebb9b232066f4bf191f6b53b4f8dd69a35078b5820c",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/933_arisaema_serratum/regular/8706847262_62a8dacfee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=08c0e06d6b2fd4f48dd02747ef92da3a59f16ebc083f08c66770c180c9989c35",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/933_arisaema_serratum/medium/8706847262_62a8dacfee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ebbd9f9624d645c52bebc1c3d205fa763242085a85dda25df9ea0a501e6134b1",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/933_arisaema_serratum/small/8706847262_62a8dacfee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c3cb3f44f562790f6f0d41dcb33e34374a66f1e0bcf8ab4356fc9fb57bd6b956",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/933_arisaema_serratum/thumbnail/8706847262_62a8dacfee_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a0184bc13714fb118f9a23820940ce61a8271817b4c7ea5938981a3b012352df"
+      }
+    },
+    {
+      "id": 934,
+      "common_name": "arisaema",
+      "scientific_name": [
+        "Arisaema ternatipartitum"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "ternatipartitum",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/934_arisaema_ternatipartitum/og/52073665938_73d7cb95d7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=10afed145a3ecb5e7c58aaa2396e4314d3d20d6d8a47374d8e9dc7d00bf79cda",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/934_arisaema_ternatipartitum/regular/52073665938_73d7cb95d7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=986ba7d67c6d043bc1109d993749090afd6e055fef8dfdf97ce99966435d02a0",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/934_arisaema_ternatipartitum/medium/52073665938_73d7cb95d7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e04070a38babcdab58243d5b068c7ad75412d5eb252489f0f6eebc3ba82b7619",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/934_arisaema_ternatipartitum/small/52073665938_73d7cb95d7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be8bd5e627b66e53a320f5a96a6e5e8b8fa1989389acf17de6f4284d0fafdf91",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/934_arisaema_ternatipartitum/thumbnail/52073665938_73d7cb95d7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=67dc9fb6b4c025ffeffe8f7c53e52e713e21584c40abfcc7a157fe73ca23cbea"
+      }
+    },
+    {
+      "id": 935,
+      "common_name": "arisaema",
+      "scientific_name": [
+        "Arisaema thunbergii"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "thunbergii",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/935_arisaema_thunbergii/og/Urashimasou.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9c2ca6638d7608bb3425a1329f4685cb6ce97b21b991c3f357fc4b8527dc451e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/935_arisaema_thunbergii/regular/Urashimasou.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ba86f70b3668dfddcd85708046dba7b11c63953b20f7455d891c4ad29873e515",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/935_arisaema_thunbergii/medium/Urashimasou.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e95fb1bbfff916e7366ecd6ea36298573b01854cd494f8b9996ce0372aeae71f",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/935_arisaema_thunbergii/small/Urashimasou.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ec4ab9cacedfdca773d71c5d2eb119b7de5e6da8c5616ec804cbfa7b5ae3a706",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/935_arisaema_thunbergii/thumbnail/Urashimasou.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=24fc78a06a7115f0118760f4e720bc988a69e095f06abfe657023ec75a4351e6"
+      }
+    },
+    {
+      "id": 936,
+      "common_name": "arisaema",
+      "scientific_name": [
+        "Arisaema thunbergii subsp. urashima"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "thunbergii",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/936_arisaema_thunbergii_subsp_urashima/og/Arisaema_thunbergii_subsp._urashima_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d3e086e700afcbfd7ed23c3e2f8fdd3137f7ef0518bca5b76ba7e95bcfd4e7a0",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/936_arisaema_thunbergii_subsp_urashima/regular/Arisaema_thunbergii_subsp._urashima_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7de44347cec9d68e70533b7f1f4a1a9497903da3ff5f196583e050063de4cad3",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/936_arisaema_thunbergii_subsp_urashima/medium/Arisaema_thunbergii_subsp._urashima_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5c4de093f13472ba4dc9b7606498ad2d3cf02c5a0466ace357383572ff002893",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/936_arisaema_thunbergii_subsp_urashima/small/Arisaema_thunbergii_subsp._urashima_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac536f4091490e86a2385dc180a6428ba22e3e1b40842192f7f535f791059f94",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/936_arisaema_thunbergii_subsp_urashima/thumbnail/Arisaema_thunbergii_subsp._urashima_4.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=28e62230b11bbbaec37442ab66dc57d4007c4cad684a8e1b62a752ab31873b1b"
+      }
+    },
+    {
+      "id": 937,
+      "common_name": "jack-in-the-pulpit",
+      "scientific_name": [
+        "Arisaema triphyllum"
+      ],
+      "other_name": [],
+      "family": "Araceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "triphyllum",
+      "genus": "Arisaema",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/937_arisaema_triphyllum/og/52073665971_07d62b3600_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57289bdabbb1cfd6f663a8fda4e29cae342c792e5c7003a194f5f66feca3a6ca",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/937_arisaema_triphyllum/regular/52073665971_07d62b3600_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=18c238ece836361bdb56d659d99df49e82ba18e53feeed37cca4dc7d9f26014e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/937_arisaema_triphyllum/medium/52073665971_07d62b3600_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5a7f52a265dbd7ef7bb1c7ce01e2f7724e220a5fc447fab2b799fa3c5d59cef0",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/937_arisaema_triphyllum/small/52073665971_07d62b3600_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7976f112d4591c2fb71450e8dfe5d437514f2ae40aa701b15d90611806d2c8d3",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/937_arisaema_triphyllum/thumbnail/52073665971_07d62b3600_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92a3e1342e96f5e6e70349126fc6d3897ecd8ea80d9469dd3213553afe39f071"
+      }
+    },
+    {
+      "id": 938,
+      "common_name": "aristea",
+      "scientific_name": [
+        "Aristea platycaulis"
+      ],
+      "other_name": [],
+      "family": "Iridaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "platycaulis",
+      "genus": "Aristea",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/938_aristea_platycaulis/og/11754805406_e5e971fe9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=87f4bb01448fa72495382bd3c60e980aeb133a75af77aad574aeee0edb854bbc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/938_aristea_platycaulis/regular/11754805406_e5e971fe9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dceb7c29f85939119a7f460d50cf84b63aa5d570ca331df49440809d43e6d3ba",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/938_aristea_platycaulis/medium/11754805406_e5e971fe9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=57ef03916956a987f157774594cadbdceeae959dfe03e5e14c83d4c7ed4d01a2",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/938_aristea_platycaulis/small/11754805406_e5e971fe9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d22eb78ca069f7799aae317aa3e0c379acf0b588bded3788d774289d830e1db",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/938_aristea_platycaulis/thumbnail/11754805406_e5e971fe9c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b5cfddacf49b9bda9136806702821d5cdc6a2484ba5cd572d54b25c2617229a7"
+      }
+    },
+    {
+      "id": 939,
+      "common_name": "birthwort",
+      "scientific_name": [
+        "Aristolochia clematitis"
+      ],
+      "other_name": [],
+      "family": "Aristolochiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "clematitis",
+      "genus": "Aristolochia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/939_aristolochia_clematitis/og/52149309863_1e7d80c1a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=336b072b43b4b43010af8ea3ebf16db264bd1e3c1cd0bd4ae828cba64d69a56f",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/939_aristolochia_clematitis/regular/52149309863_1e7d80c1a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=739b2a39dc2efd77a8ef421d73a7db5e2e5a07247496003f763d09a89de2f64d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/939_aristolochia_clematitis/medium/52149309863_1e7d80c1a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8de826e1746d667889ccd5dcdd2a2062beb1925181f88cc9235c884765a3be9a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/939_aristolochia_clematitis/small/52149309863_1e7d80c1a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=12aa82c533a64c49ad64a0c23c0c476664071a1ab5030d88da296eadfb8cd08a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/939_aristolochia_clematitis/thumbnail/52149309863_1e7d80c1a7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4a5b97ecaf863dff16875d0c931b9c7e9b39d73b5997bf2fdd198413f118deda"
+      }
+    },
+    {
+      "id": 940,
+      "common_name": "pelican flower",
+      "scientific_name": [
+        "Aristolochia gigantea"
+      ],
+      "other_name": [],
+      "family": "Aristolochiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "gigantea",
+      "genus": "Aristolochia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/940_aristolochia_gigantea/og/50858207652_bf39093230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6975dcd00f66f0c08941079c56e3fc2ed489c31cee15198464dec4341d717877",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/940_aristolochia_gigantea/regular/50858207652_bf39093230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9229c8689e93159d9882098a3e4809df22ccace05343fdb18a89015ecede6c47",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/940_aristolochia_gigantea/medium/50858207652_bf39093230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4fdabd60b28ba0bc6ad3cd0d9e81b68d2e42be2f32f171897558ca64cc2ba2b6",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/940_aristolochia_gigantea/small/50858207652_bf39093230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b911296f8ef4d48f9069bfd39d18a8c4d8ffadf0a641a12260939aba02ce4a7a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/940_aristolochia_gigantea/thumbnail/50858207652_bf39093230_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa4f27dc1cf4f6a52aa7ebc991cdf492da593cb08cf6aa4587ad4448395b118f"
+      }
+    },
+    {
+      "id": 941,
+      "common_name": "birthwort",
+      "scientific_name": [
+        "Aristolochia leuconeura"
+      ],
+      "other_name": [],
+      "family": "Aristolochiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "leuconeura",
+      "genus": "Aristolochia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/941_aristolochia_leuconeura/og/Aristolochia_leuconeura_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=febfb86bae5f2d1d68c3c744955af973a8cbc4dc0a659758d8a3ee2cd4e45210",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/941_aristolochia_leuconeura/regular/Aristolochia_leuconeura_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=654e7e1bc79bded8a1e217d26e902c9e6e0c5817fd6f641ad0425538a5692cd7",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/941_aristolochia_leuconeura/medium/Aristolochia_leuconeura_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d458adbccd3a24f4f6966961c2c6873a254a65f202be677b393d5e880525d703",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/941_aristolochia_leuconeura/small/Aristolochia_leuconeura_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cd995b3e8610ef722b9eb372c3d9c94542a8a9e02f14349d1b10db3ea5038b00",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/941_aristolochia_leuconeura/thumbnail/Aristolochia_leuconeura_2zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f97b5945eaee7197946972a747383c843052f027253ed8b58f0217511c20b76f"
+      }
+    },
+    {
+      "id": 942,
+      "common_name": "Dutchman's pipe",
+      "scientific_name": [
+        "Aristolochia macrophylla"
+      ],
+      "other_name": [],
+      "family": "Aristolochiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "macrophylla",
+      "genus": "Aristolochia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/942_aristolochia_macrophylla/og/40708715130_8a40176d0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9700c33ffbe2e83e3a79266af7bdc0c7fd6a45f64d5f4185fa422ab270d755f7",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/942_aristolochia_macrophylla/regular/40708715130_8a40176d0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1fbed2d7496925cb8ccd118a5bf3611ac3c3eaddba31de749ab80e09bbe0489f",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/942_aristolochia_macrophylla/medium/40708715130_8a40176d0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3eed52dcd333448c0de229ab2162540c5ba5a11af9156a7cc6e39fc40c6e748",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/942_aristolochia_macrophylla/small/40708715130_8a40176d0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f8b3d1ffe11456e8c01329a908c3e1e96b8720d67379dffbb3ccefa618865a6c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/942_aristolochia_macrophylla/thumbnail/40708715130_8a40176d0d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=317b97542d11f00c970e817328fde1d32f8ba839502e966842f45d39de8b69f6"
+      }
+    },
+    {
+      "id": 943,
+      "common_name": "birthwort",
+      "scientific_name": [
+        "Aristolochia manshuriensis"
+      ],
+      "other_name": [],
+      "family": "Aristolochiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "manshuriensis",
+      "genus": "Aristolochia",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/943_aristolochia_manshuriensis/og/2560px-Aristolochia_manshuriensis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=925ee651a5049ce75da6a852ec8e55cf33872b3ed73ad04aaa9db982d2274dbc",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/943_aristolochia_manshuriensis/regular/2560px-Aristolochia_manshuriensis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=56ed3fd79036c847048b116659ea9b7a6bccc30cb4368365f2f632564741e2bd",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/943_aristolochia_manshuriensis/medium/2560px-Aristolochia_manshuriensis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81a5e0a129a4abaec4c456aa5e9a00db111b2b43fc8b970a91ec84d1eced4c29",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/943_aristolochia_manshuriensis/small/2560px-Aristolochia_manshuriensis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5048f54606d254e57c02fe6f7e1c8c423a1de93b29ae0704aa90c1719a6819b2",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/943_aristolochia_manshuriensis/thumbnail/2560px-Aristolochia_manshuriensis_kz1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=01ac3d7aa6f74c36e380b8682fcb10f829f48a0ea447b9e7b45106fdda40d600"
+      }
+    },
+    {
+      "id": 944,
+      "common_name": "Dutchman's pipe",
+      "scientific_name": [
+        "Aristolochia tomentosa"
+      ],
+      "other_name": [],
+      "family": "Aristolochiaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "tomentosa",
+      "genus": "Aristolochia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/944_aristolochia_tomentosa/og/46904066822_917f0778b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=859c4b8471a523de2eeea9b61bbb4bee68d2411b14944871b27f8fa2d65d1955",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/944_aristolochia_tomentosa/regular/46904066822_917f0778b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b06bda554797b7a470efe51013755d7c145b65f12279f1705ac919acdeffca2d",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/944_aristolochia_tomentosa/medium/46904066822_917f0778b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81df2d53dd92d269214b8c5918bbbf056e36b8bdfd620a930e6abe9fc9977ebc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/944_aristolochia_tomentosa/small/46904066822_917f0778b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a98944981f004b80dd8eea82950022fb00c3fccafa72e6dfeda77e1b135ce11c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/944_aristolochia_tomentosa/thumbnail/46904066822_917f0778b7_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c8ebf30cd3a575384f8e774c0f714999d5d6d4d7b55c86f574c87bf22429b441"
+      }
+    },
+    {
+      "id": 945,
+      "common_name": "sea thrift",
+      "scientific_name": [
+        "Armeria maritima"
+      ],
+      "other_name": [
+        "Thrift Seapink"
+      ],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/945_armeria_maritima/og/52633125796_abb9f5911d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af38bcc2d4c0d1e07a11b0aa728988075d03742e639ddaac449bf146f791fdea",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/945_armeria_maritima/regular/52633125796_abb9f5911d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=55c8b464c56f37e229a7a9ee07264919ef816c0b7702687d09f8d653aeb88aad",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/945_armeria_maritima/medium/52633125796_abb9f5911d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52e767b306801b3ad15532c8199eab4dd50387fa7e6cfa5a1ef795e59872e804",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/945_armeria_maritima/small/52633125796_abb9f5911d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7602c690f04340b76500fad81562444f0dc254f7198c7db84c847eee7cc6c796",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/945_armeria_maritima/thumbnail/52633125796_abb9f5911d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96832b27d23bf5827d4dd2a2950a8cbfc7737b07ce00d4168b58f87fe65d6120"
+      }
+    },
+    {
+      "id": 946,
+      "common_name": "sea thrift",
+      "scientific_name": [
+        "Armeria maritima 'Bloodstone'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Bloodstone",
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/946_armeria_maritima_bloodstone/og/2560px-Armeria_maritima_Bloodstone_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=592e7799074723f83d1456dbc1af5028c63b609017a64b8e7977fa96524ec5a9",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/946_armeria_maritima_bloodstone/regular/2560px-Armeria_maritima_Bloodstone_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=64aa54fa197d68dce33ea449960e9f45d813cf1abd3e2c8fccf30a86dad66d60",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/946_armeria_maritima_bloodstone/medium/2560px-Armeria_maritima_Bloodstone_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d35f7bde275d3ead9bb414ca92f49fbeb1f1065c4fbfd68e80858c749fbf7f4b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/946_armeria_maritima_bloodstone/small/2560px-Armeria_maritima_Bloodstone_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e68931f453569f408c5700269e97f6a3185ceeffc59b81e6461e00dec941d44",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/946_armeria_maritima_bloodstone/thumbnail/2560px-Armeria_maritima_Bloodstone_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c33c5d628a8fef7126dd9727a4e62b5bd7af381fb1db93c50d1f9fce737eb921"
+      }
+    },
+    {
+      "id": 947,
+      "common_name": "thrift",
+      "scientific_name": [
+        "Armeria maritima 'Little Penny'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Little Penny",
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/947_armeria_maritima_little_penny/og/bullers-of-buchan-scotland-sea-lavender-landscape.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84d185a751c6d6cb5a9a2c96f2da00747e15b707e0b62e23dfb96a36014d0fe5",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/947_armeria_maritima_little_penny/regular/bullers-of-buchan-scotland-sea-lavender-landscape.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3e92b6cf2500ebc03a5f4f48cff5cd76a58e19dce884189f2d0bfa2b5f5910f4",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/947_armeria_maritima_little_penny/medium/bullers-of-buchan-scotland-sea-lavender-landscape.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3abdc3256caf71650d739b54d4704efdc099a36efa3238d6a09f1e925ade8a7a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/947_armeria_maritima_little_penny/small/bullers-of-buchan-scotland-sea-lavender-landscape.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=83077b330c54e0f31fd4f40247e418f77ffb047c788652ad457780651abfcdd9",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/947_armeria_maritima_little_penny/thumbnail/bullers-of-buchan-scotland-sea-lavender-landscape.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5f8da73bec860efb11a326fe501c36189e412215e9a2302bb58d624569996bbf"
+      }
+    },
+    {
+      "id": 948,
+      "common_name": "sea thrift",
+      "scientific_name": [
+        "Armeria maritima 'Morning Star White'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Morning Star White",
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 451,
+        "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/948_armeria_maritima_morning_star_white/og/flower-garden-armeria-pseudarmeria-blooms.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c6573ffbc70bfab5a04de8001b412b39942b96eb98a0121a1830f37eb9843b81",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/948_armeria_maritima_morning_star_white/regular/flower-garden-armeria-pseudarmeria-blooms.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f771c76622d244ac1b13ea7b467b8280dc5e0505f5aa565e9f2327f1cddad20e",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/948_armeria_maritima_morning_star_white/medium/flower-garden-armeria-pseudarmeria-blooms.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1ba010fbea78e5d41fc14bf124d5651a431a2d3a3d905426aefee80f2b2472b3",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/948_armeria_maritima_morning_star_white/small/flower-garden-armeria-pseudarmeria-blooms.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=de280bffe552dbf5a57625146e5286ad76989b06f0a7e83978e92bbeca642221",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/948_armeria_maritima_morning_star_white/thumbnail/flower-garden-armeria-pseudarmeria-blooms.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4e58f540dc1e299b928b6bfb3d7813c4c26226614f1eea344603d9a8be195ac"
+      }
+    },
+    {
+      "id": 949,
+      "common_name": "sea thrift",
+      "scientific_name": [
+        "Armeria maritima 'Rubrifolia'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Rubrifolia",
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/949_armeria_maritima_rubrifolia/og/22265552175_4cb03fac49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86d7e1eb81b4e4138198b69c9ff6ca679d25320eefc92749223c610dbd2751c4",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/949_armeria_maritima_rubrifolia/regular/22265552175_4cb03fac49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aec63d41d530377a7c10c682dd3519b9880a1c2994e446f3ea861185a34128d1",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/949_armeria_maritima_rubrifolia/medium/22265552175_4cb03fac49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=105ce5ee1f335a01ed28fe612938ee40a41daf59ee4df9d4ad47031d3e2a84f8",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/949_armeria_maritima_rubrifolia/small/22265552175_4cb03fac49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c22306a0059459d3fea8a518df8c36d000853ede8abb4051488a584eb547ca23",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/949_armeria_maritima_rubrifolia/thumbnail/22265552175_4cb03fac49_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=31644543d845e8b8af53807b7477c913e87b49a45b891c29f8d42e657e135dc7"
+      }
+    },
+    {
+      "id": 950,
+      "common_name": "thrift",
+      "scientific_name": [
+        "Armeria maritima 'Splendens'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Splendens",
+      "variety": null,
+      "species_epithet": "maritima",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/950_armeria_maritima_splendens/og/2560px-Armeria_maritima_Splendens_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b977176d76e63855f618dee6ee37570405e10ced76c86f028a6f2fdb03390f65",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/950_armeria_maritima_splendens/regular/2560px-Armeria_maritima_Splendens_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c59916311a3a3c16cf1975a56df769a4fe41141a9d6cc0444ea5264338dd4782",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/950_armeria_maritima_splendens/medium/2560px-Armeria_maritima_Splendens_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1332d3c6aa36abda75c0c9da95e82c80c5a2b41f109dd750abaaba1110f31dd5",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/950_armeria_maritima_splendens/small/2560px-Armeria_maritima_Splendens_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9849ed56c054609a3dad8f9ccf49e6eb84ce21bfdcd0d747752862cecba1bc15",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/950_armeria_maritima_splendens/thumbnail/2560px-Armeria_maritima_Splendens_4zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6a19c0b56ea24420682ea7ee5db263c56baa5c6eeb41ff9e24b39687954cca4c"
+      }
+    },
+    {
+      "id": 951,
+      "common_name": "sea thrift",
+      "scientific_name": [
+        "Armeria 'Nifty Thrifty'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Nifty Thrifty",
+      "variety": null,
+      "species_epithet": "'Nifty",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/951_armeria_nifty_thrifty/og/2560px-Armeria_maritima_Nifty_Thrifty_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=66c9aad1e7ff01ac806f392ea3cbeda40bd1f64b3e14b4868407d7bb5ca0f991",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/951_armeria_nifty_thrifty/regular/2560px-Armeria_maritima_Nifty_Thrifty_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3c50ce5080054c85c1824b3212f01954f3023d1d23ec45f25c927b8f14093aaa",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/951_armeria_nifty_thrifty/medium/2560px-Armeria_maritima_Nifty_Thrifty_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ecdc8247240a9b0c976f2efc4179f90d06a3af9531964805c60804eb973dae1b",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/951_armeria_nifty_thrifty/small/2560px-Armeria_maritima_Nifty_Thrifty_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6aafa53c46b7e2f67200c60e137567c9f5497627e78cd2f14b70ac90bf42776f",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/951_armeria_nifty_thrifty/thumbnail/2560px-Armeria_maritima_Nifty_Thrifty_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a64cc5bb7fbf2cda8e9c268087ca86a0b580dd74f4f70b9deba7c3d03de613d1"
+      }
+    },
+    {
+      "id": 952,
+      "common_name": "thrift",
+      "scientific_name": [
+        "Armeria pseudarmeria 'Ballerina Lilac'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Ballerina Lilac",
+      "variety": null,
+      "species_epithet": "pseudarmeria",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/952_armeria_pseudarmeria_ballerina_lilac/og/542px-Armeria_pseudarmeria_ballerina_lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=40a903db7793dd6f7479dea89d8108bd2695159c48d26de685f5131a8482df24",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/952_armeria_pseudarmeria_ballerina_lilac/regular/542px-Armeria_pseudarmeria_ballerina_lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ab72e57317fcd2a48a5ea7cba6d9a3dd02a412eead9ad481cb47b5dce4e898c5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/952_armeria_pseudarmeria_ballerina_lilac/medium/542px-Armeria_pseudarmeria_ballerina_lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5724c25f817a05beb431b2a653b94262d73abaeb570e9c3849eaa2e921372ec9",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/952_armeria_pseudarmeria_ballerina_lilac/small/542px-Armeria_pseudarmeria_ballerina_lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2709373ac60ccdf581e18884eb58c736d4fe699243031f47f743fd4f0e878a51",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/952_armeria_pseudarmeria_ballerina_lilac/thumbnail/542px-Armeria_pseudarmeria_ballerina_lilac.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c0b1f69a045c8e9e7bf656b57250c9d1bc3d16404865051c2a50b0e66d7ae62"
+      }
+    },
+    {
+      "id": 953,
+      "common_name": "thrift",
+      "scientific_name": [
+        "Armeria pseudarmeria 'Dream Weaver'"
+      ],
+      "other_name": [],
+      "family": "Plumbaginaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Dream Weaver",
+      "variety": null,
+      "species_epithet": "pseudarmeria",
+      "genus": "Armeria",
+      "default_image": {
+        "license": 45,
+        "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/953_armeria_pseudarmeria_dream_weaver/og/Armeria_rothmaleri.001_-_Serra_de_EnciC3B1a_de_Lastra.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=92902993e4cbb0ab60565ed8fb45ecdf513fe04f030e28916478431ba7322a4d",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/953_armeria_pseudarmeria_dream_weaver/regular/Armeria_rothmaleri.001_-_Serra_de_EnciC3B1a_de_Lastra.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8b8ddf6c9f391b1ba3fa61d50b8feddf4471a02b7ecff75e6019a59db0489aa2",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/953_armeria_pseudarmeria_dream_weaver/medium/Armeria_rothmaleri.001_-_Serra_de_EnciC3B1a_de_Lastra.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=abd3d7d27cb47e9296213de1d3dc1af6617b51914cd06f55ec970849a2937376",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/953_armeria_pseudarmeria_dream_weaver/small/Armeria_rothmaleri.001_-_Serra_de_EnciC3B1a_de_Lastra.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f7b534a9a09bec988bec3ee95cb0ce6d8f410570aa6f67e98f6166e01c5bb3d6",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/953_armeria_pseudarmeria_dream_weaver/thumbnail/Armeria_rothmaleri.001_-_Serra_de_EnciC3B1a_de_Lastra.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c0b35a82af11e721a3f5316dd909c9a22814299fa53d6b698174b75826f1aa7f"
+      }
+    },
+    {
+      "id": 954,
+      "common_name": "horseradish",
+      "scientific_name": [
+        "Armoracia rusticana"
+      ],
+      "other_name": [],
+      "family": "Brassicaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "rusticana",
+      "genus": "Armoracia",
+      "default_image": {
+        "license": 6,
+        "license_name": "Attribution-NoDerivs License",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/954_armoracia_rusticana/og/52242383797_8e201bc77e_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=07165df78aa3fcac8a7eead1869d78c84b8e993133a775a573bce6330cc7794f"
+      }
+    },
+    {
+      "id": 955,
+      "common_name": "pale Indian plantain",
+      "scientific_name": [
+        "Arnoglossum atriplicifolium"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "atriplicifolium",
+      "genus": "Arnoglossum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/955_arnoglossum_atriplicifolium/og/20292435404_1cc094815d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=963827e7dea0e5e83b24b31aaa3ab19f90644506547c896c6e1f5d23642ddd93",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/955_arnoglossum_atriplicifolium/regular/20292435404_1cc094815d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=825608ad20bfdae3edcb4b6532ca2199730e808c51e4d296ebe06a83270b2adf",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/955_arnoglossum_atriplicifolium/medium/20292435404_1cc094815d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dd6246dfc40b6daa225356d2e248806fa0d187ce64c857741cb65c19eb454366",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/955_arnoglossum_atriplicifolium/small/20292435404_1cc094815d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=857255b714bf3222ba98f5b149d6393762f6895f553226326a04e4076f26cc4c",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/955_arnoglossum_atriplicifolium/thumbnail/20292435404_1cc094815d_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cc9e10b439426ec0e01d7a26a1409b23e99b647e0ca4ece3ad3f012803924c4c"
+      }
+    },
+    {
+      "id": 956,
+      "common_name": "great Indian plantain",
+      "scientific_name": [
+        "Arnoglossum reniforme"
+      ],
+      "other_name": [],
+      "family": "Asteraceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "reniforme",
+      "genus": "Arnoglossum",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/956_arnoglossum_reniforme/og/3248063045_a4ea59d977_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be9d2642e65f4eb8fc5386369170a34b8de566b635faf75573b8f31191c82371",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/956_arnoglossum_reniforme/regular/3248063045_a4ea59d977_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aed99201971cfe1c2e24bc23d1a0abf18afecdc90e832ba1c67ae5b305fe0574",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/956_arnoglossum_reniforme/medium/3248063045_a4ea59d977_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=560e56a54c0d3e4cdc3b340209ee99b3e0ef620b29fe8fffb04a147e7d806dfc",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/956_arnoglossum_reniforme/small/3248063045_a4ea59d977_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cbcac750f7de522cd4c6282090d1ca9773219891a37aef27763ee42def543e80",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/956_arnoglossum_reniforme/thumbnail/3248063045_a4ea59d977_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=90ddfb73cb81c317282e5cf41139570ff1d1b45d760e48b88afc2a468643f63b"
+      }
+    },
+    {
+      "id": 957,
+      "common_name": "chokeberry",
+      "scientific_name": [
+        "Aronia arbutifolia"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "arbutifolia",
+      "genus": "Aronia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/957_aronia_arbutifolia/og/24298367308_97698a9858_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7da3155b02c9d83141e36520a6797733a839eff5d4f7a8da031864eade88f05e",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/957_aronia_arbutifolia/regular/24298367308_97698a9858_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=94ddeed3fc9ae082a003f821cdab8baa1ddee76cb33c0efa709a287ae969a78b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/957_aronia_arbutifolia/medium/24298367308_97698a9858_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cf9cfb300e83383474da199fed5c64a8587f2b497002d7b53a988dc8c688c39c",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/957_aronia_arbutifolia/small/24298367308_97698a9858_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=53e5f7651844dc74ff3396255edce4dd7443a871f4f855a77bf0c1d492847a43",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/957_aronia_arbutifolia/thumbnail/24298367308_97698a9858_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=75647d48ecc70a5ffdd4e6767279f6ed4fb728008b19cf94b2398d477bcea213"
+      }
+    },
+    {
+      "id": 958,
+      "common_name": "chokeberry",
+      "scientific_name": [
+        "Aronia arbutifolia 'Brilliantissima'"
+      ],
+      "other_name": [],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Brilliantissima",
+      "variety": null,
+      "species_epithet": "arbutifolia",
+      "genus": "Aronia",
+      "default_image": {
+        "license": 4,
+        "license_name": "Attribution License",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/958_aronia_arbutifolia_brilliantissima/og/5594457378_7d7d1237d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9819473dd6602ebec97e11a74a3cb7ac7de8c6b9c874ecfef93fd3738409fc48",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/958_aronia_arbutifolia_brilliantissima/regular/5594457378_7d7d1237d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0255b0319d88656f60ce5d81124c226301906fe5f0307e4199b90d95b4c89b21",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/958_aronia_arbutifolia_brilliantissima/medium/5594457378_7d7d1237d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e81b1e571fbae93e3bc098bf3a44262cd0b53cc75481d4ba79399d1274c64a50",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/958_aronia_arbutifolia_brilliantissima/small/5594457378_7d7d1237d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e2ea7c61d7cd770ac1bff87998bf7f3fbab7aa0adf0c6b9ff8c22e053fb2e17",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/958_aronia_arbutifolia_brilliantissima/thumbnail/5594457378_7d7d1237d6_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=21b15af4af0518330adb7c6e3300e46498b0a5670f4a9177397c14df92e6d21b"
+      }
+    },
+    {
+      "id": 959,
+      "common_name": "black chokeberry",
+      "scientific_name": [
+        "Aronia melanocarpa"
+      ],
+      "other_name": [
+        "Chokeberry"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": null,
+      "variety": null,
+      "species_epithet": "melanocarpa",
+      "genus": "Aronia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/959_aronia_melanocarpa/og/52081254678_796dc2a7a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1320af45aea1b4bbefa60b0144cbf505a73fb4e36143b33aa1d04c6c16fdcfbd",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/959_aronia_melanocarpa/regular/52081254678_796dc2a7a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1e4ddfb42e8cf7678c0a13254f47659555c994d1baed9eb0d46143561176627b",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/959_aronia_melanocarpa/medium/52081254678_796dc2a7a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dcebe136f9c67e82009f5f09c4336eab0d4590b6036344c6830c619c2934b1fe",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/959_aronia_melanocarpa/small/52081254678_796dc2a7a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=037b46edb871f2ea576d50ed6a5340c422ed10eac5b407733a274b18f5a83f8a",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/959_aronia_melanocarpa/thumbnail/52081254678_796dc2a7a1_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a5158fb73669f3bb5d9dc8e65410dff48a6f8dee6296229cdd9085cac4cbba5"
+      }
+    },
+    {
+      "id": 960,
+      "common_name": "black chokeberry",
+      "scientific_name": [
+        "Aronia melanocarpa 'Autumn Magic'"
+      ],
+      "other_name": [
+        "Chokeberry"
+      ],
+      "family": "Rosaceae",
+      "hybrid": null,
+      "authority": null,
+      "subspecies": null,
+      "cultivar": "Autumn Magic",
+      "variety": null,
+      "species_epithet": "melanocarpa",
+      "genus": "Aronia",
+      "default_image": {
+        "license": 5,
+        "license_name": "Attribution-ShareAlike License",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/960_aronia_melanocarpa_autumn_magic/og/52081730540_31bc452351_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bf41815ee0d1dc85707bbf4d9d780e777d04e4955e031b92341fb94dae7daca1",
+        "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/960_aronia_melanocarpa_autumn_magic/regular/52081730540_31bc452351_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70ef13dda30a34b0247caba76fa63f38085dfd410b7a8706a3d8688c686d8bb5",
+        "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/960_aronia_melanocarpa_autumn_magic/medium/52081730540_31bc452351_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a50ed24350027450fe28f16ee6baae28ac05ae77d1d59b65d37984027eef772a",
+        "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/960_aronia_melanocarpa_autumn_magic/small/52081730540_31bc452351_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f2f827756aa208a09a4e3123238be957487b0b879bdaab3cf13ba9d8f5d4611d",
+        "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/960_aronia_melanocarpa_autumn_magic/thumbnail/52081730540_31bc452351_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260501%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260501T133324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4afa7095118c2cced12a6a5bd7f338bb4b13239e6fb74037db560c48a8827da3"
+      }
+    }
+  ],
+  "to": 960,
+  "per_page": 30,
+  "current_page": 32,
+  "from": 931,
+  "last_page": 337,
+  "total": 10102
+}
