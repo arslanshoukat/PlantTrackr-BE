@@ -1,0 +1,136 @@
+{
+  "id": 192,
+  "common_name": "Whitebark Himalayan Birch",
+  "scientific_name": [
+    "Betula utilis 'var. jacquemontii'"
+  ],
+  "other_name": [
+    "White Bark Birch"
+  ],
+  "family": "Betulaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": null,
+  "variety": "var. jacquemontii",
+  "species_epithet": "utilis",
+  "genus": "Betula",
+  "origin": [
+    "Himalayas"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 30,
+      "max_value": 30,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Cutting",
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Stem Propagation",
+    "Root Cutting",
+    "Division",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=192&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=192&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "trunks",
+      "color": [
+        "gray-white"
+      ]
+    },
+    {
+      "part": "branches",
+      "color": [
+        "gray-white"
+      ]
+    },
+    {
+      "part": "trunk",
+      "color": [
+        "gray-white"
+      ]
+    },
+    {
+      "part": "leaves",
+      "color": [
+        "green"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun"
+  ],
+  "pruning_month": [
+    "May",
+    "June",
+    "July"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "High",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=192&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": true,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": true,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Whitebark Himalayan Birch (Betula utilis 'var. jacquemontii') is an amazing species due to its tough constitution and beautiful foliage. This species grows into a large tree with a thick trunk and up-to-30 meter-long branches, making it an ultimate addition to any landscape. It displays a stunning white bark that provides a great contrast with its green leaves and its ability to withstand high altitudes and cold climate allows it to thrive in mountains- its native habitat. Not only is this species beautiful, it is also highly beneficial as it provides excellent pollinator and wildlife habitat as well as erosion-protection.",
+  "default_image": {
+    "license": 4,
+    "license_name": "Attribution License",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/og/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204732Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=736687f5df93127c5609bcef7c634a805853d84b1a727ea3705041b7a48c1bbd",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/regular/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204732Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=744d0bf7d56bc5be26ec411b3beaff1c98a7dd16ce761fb4d34dd549cb8a9db4",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/medium/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204732Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c94e7f5992c26324a1ef0332f4854b6480439e4240de87df1dcfae24fe476cbb",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/small/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204732Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=78b7e625df88f8e955a544bad055f5bd33102712b70059e68e3a02154a433b5e",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/192_betula_utilis_var_jacquemontii/thumbnail/9020914937_f8664866cf_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204732Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=887babb120ed69c22e11bab9f6fd082d4c1c6480ba6e64a92e053e1c2bc6bb02"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

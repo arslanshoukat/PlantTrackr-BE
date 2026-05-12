@@ -1,0 +1,113 @@
+{
+  "id": 176,
+  "common_name": "Autumn Brilliance Serviceberry",
+  "scientific_name": [
+    "Amelanchier x grandiflora 'Autumn Brilliance (tree form)'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": "grandiflora",
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Autumn Brilliance (tree form)",
+  "variety": null,
+  "species_epithet": null,
+  "genus": "Amelanchier",
+  "origin": [
+    "North America",
+    "Canada",
+    "United States"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 25,
+      "max_value": 25,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Tissue Culture",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "3",
+    "max": "3"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=176&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=176&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Frequent",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "September",
+    "October",
+    "November",
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=176&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": null,
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": true,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": true,
+  "cuisine": true,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Autumn Brilliance Serviceberry (Amelanchier x grandiflora 'Autumn Brilliance (tree form)') is an amazing and beautiful species of tree that is sure to add to any landscape. It gives a stunning array of colors in the fall, with its foliage turning various shades of glorious reds and oranges. In the spring, lovely white flowers emerge, followed by attractive purple fruit that can be enjoyed by birds and wildlife. Aside from its beauty, this large multi-stemmed tree is also quite disease-resistant and can tolerate a variety of soil types. If you are looking for an elegant and eye-catching tree, the Autumn Brilliance Serviceberry is the perfect choice.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/176_amelanchier_x_grandiflora_autumn_brilliance_tree_form/og/Amelanchier_x_grandiflora_Autumn_Brilliance_12zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7965d9aa0995d0d412a81ac766cb9b39bc650d8137094c3c0bbc4ecdf92c369f",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/176_amelanchier_x_grandiflora_autumn_brilliance_tree_form/regular/Amelanchier_x_grandiflora_Autumn_Brilliance_12zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=572cb846514bd160337c2a1b9fe7385746e79bd9b5326307251374180bb1b8f2",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/176_amelanchier_x_grandiflora_autumn_brilliance_tree_form/medium/Amelanchier_x_grandiflora_Autumn_Brilliance_12zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=33428f207b86c7e07ab8cfa4c522f23d4e04ee7b4098adeb29e45fcc254123ab",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/176_amelanchier_x_grandiflora_autumn_brilliance_tree_form/small/Amelanchier_x_grandiflora_Autumn_Brilliance_12zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ed295c5931924a3631a7f0a35444b2dd23fec73379fe3c7f8b3edf636c849dd",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/176_amelanchier_x_grandiflora_autumn_brilliance_tree_form/thumbnail/Amelanchier_x_grandiflora_Autumn_Brilliance_12zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a17637a8aea53fd611e6b9dace9ef29b5063664f4e9f84263254f72af95104e6"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

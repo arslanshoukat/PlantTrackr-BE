@@ -1,0 +1,117 @@
+{
+  "id": 108,
+  "common_name": "Ruby Ridge Japanese Maple*",
+  "scientific_name": [
+    "Acer palmatum 'Ruby Ridge'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Ruby Ridge",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 12,
+      "max_value": 12,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "5",
+    "max": "5"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=108&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=108&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "May",
+    "June",
+    "July",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=108&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Ruby Ridge Japanese Maple (Acer palmatum 'Ruby Ridge') is an amazing plant species renowned for its exceptional foliage beauty. Its vibrant foliage spreads out in a shapely, broad and upright form. Averaging 8–10 feet tall and 9–11 feet wide, its crimson-red leaves are deeply divided, adding a unique texture and visual interest, perfect for any outdoor space. Through the summer the leaves deepen to a rich burgundy and then turn vibrant orange to fiery red shades in the fall. Not to mention, Ruby Ridge Japanese Maples are highly adaptable and easy to care for, making them a great choice for novice gardeners.",
+  "default_image": {
+    "license": 451,
+    "license_name": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/108_acer_palmatum_ruby_ridge/og/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204355Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4c5453dfbbf1d67d5304ceca2b39aa7387d68cfebd93f7cdef6ee8a45a4ccaeb",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/108_acer_palmatum_ruby_ridge/regular/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204355Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9250f2f7c4f8392ca35dfec87a97642d06e221767b5cb4d0055b930b75d6e66c",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/108_acer_palmatum_ruby_ridge/medium/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204355Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f97e276e7e208f923fc82ec5ece938801bc028d68d8b55a8faa6b74166d0abd",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/108_acer_palmatum_ruby_ridge/small/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204355Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b22884ba1f9691ddcf47c2c99e695ccdc50d43e230779080cafe5cb6329e93da",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/108_acer_palmatum_ruby_ridge/thumbnail/sk3776-image-kwvuoab1.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204355Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c697223c01c9e3dd89fada4180f65f0236d1e6afc7cbbea8d7fba63f4e79f06c"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

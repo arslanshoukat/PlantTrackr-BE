@@ -1,0 +1,152 @@
+{
+  "id": 111,
+  "common_name": "Ryusen Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Ryusen'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Ryusen",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 10,
+      "max_value": 10,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=111&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=111&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "leaves",
+      "color": [
+        "light-green",
+        "green",
+        "yellow-green"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "green",
+        "green-yellow",
+        "red-green"
+      ]
+    },
+    {
+      "part": "branches",
+      "color": [
+        "brown"
+      ]
+    },
+    {
+      "part": "buds",
+      "color": [
+        "red"
+      ]
+    },
+    {
+      "part": "stem",
+      "color": [
+        "golden"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "March",
+    "April",
+    "May",
+    "March",
+    "April",
+    "May",
+    "February",
+    "June",
+    "July",
+    "August"
+  ],
+  "pruning_count": {
+    "amount": 2,
+    "interval": "yearly"
+  },
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=111&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Ryusen Japanese Maple (Acer palmatum 'Ryusen') is an amazing tree that is perfect for adding beauty and interest to any garden. Its green and yellow coloration, together with its layered and lacy structure, create truly remarkable works of art-like scenery. This magnificent tree can tolerate both full and partial sun and does not need excessive watering or pruning to thrive. Its small size and fascinating foliage make this an ideal choice for small yards or patio containers. Ryusen Japanese Maple showcases year-round interest with its colorful foliage, delicate shape, and interesting texture. With its ancient charm, it is the perfect addition to a garden and sure to bring a lifetime of joy to the home.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/111_acer_palmatum_ryusen/og/26170793293_62330077e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204403Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a084ba496dbfbed3dceba23ac76bea0a8a5091b53f3a217185c7947720ecd262",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/111_acer_palmatum_ryusen/regular/26170793293_62330077e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204403Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=978d4e4d91fca6bd2be3024924ed4a43a9549ab2978e58cfbb210f290c55d9a4",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/111_acer_palmatum_ryusen/medium/26170793293_62330077e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204403Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fd521665150e42bc357059dcb24d13b360e0db1341d11333b4576b8d9cbb94b",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/111_acer_palmatum_ryusen/small/26170793293_62330077e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204403Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a88a713a57f6d43125c9c65bcf542c9a3fd57aea4c5c1bb4cf500a908c8e6992",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/111_acer_palmatum_ryusen/thumbnail/26170793293_62330077e4_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204403Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=fa22be836311b9d75590fecc78b904a3001cfd261d0b4f9aa6aba54f43092d89"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

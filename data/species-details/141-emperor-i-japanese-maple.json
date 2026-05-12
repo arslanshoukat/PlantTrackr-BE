@@ -1,0 +1,124 @@
+{
+  "id": 141,
+  "common_name": "Emperor I Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Wolff'"
+  ],
+  "other_name": [
+    "Emperor 1"
+  ],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Wolff",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "7",
+    "max": "7"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=141&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=141&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "leaves",
+      "color": [
+        "purple-red",
+        "purple"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "purple-brown",
+        "purple"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=141&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Emperor I Japanese Maple (Acer palmatum 'Wolff') is a very impressive tree valued for its beautiful colors and striking silhouette. Its foliage sets it apart with brilliant patterns of red, green, and brown throughout each season. In the autumn months, the colors glow with an intense oranges and reds creating a glorious display. They are also well suited for small gardens, as they only reach heights of 8 to 10 feet with a spread of just 6 to 8 feet. Their manageable size create the perfect backdrop for impressive displays of color and shape, adding an elegant touch of nature to your landscape.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/141_acer_palmatum_wolff/og/41561385154_d744c9f519_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204520Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5407db5db23b7ea8402ea3b363856d5be85686a90afdf1d70f7cb721917d205d",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/141_acer_palmatum_wolff/regular/41561385154_d744c9f519_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204520Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b2e645fa966967899a184c190a6107b2905e784d6789152d367a9d37341399c8",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/141_acer_palmatum_wolff/medium/41561385154_d744c9f519_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204520Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4d2eb1138554e0b17b943dd1ecb1393623e8ba7215852d1be408729468aef3a2",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/141_acer_palmatum_wolff/small/41561385154_d744c9f519_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204520Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6edb211294375893165e3d7d49b934c63ddd2dbe9693c35b596d75193744270",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/141_acer_palmatum_wolff/thumbnail/41561385154_d744c9f519_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204520Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35517f139adbb5501e36c8b29dc9f71e6fb94b110690205f1a1ad6b44cd9b3ff"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

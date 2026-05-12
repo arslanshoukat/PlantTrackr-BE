@@ -1,0 +1,114 @@
+{
+  "id": 118,
+  "common_name": "Shaina Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Shaina'"
+  ],
+  "other_name": [],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Shaina",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 7,
+      "max_value": 7,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=118&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=118&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "March",
+    "April",
+    "June",
+    "July",
+    "August",
+    "March",
+    "April",
+    "June",
+    "July",
+    "August"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=118&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": null,
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": "Spring",
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Shaina Japanese Maple (Acer palmatum 'Shaina') is an incredibly soothing and rewarding plant species to have in your garden. Not only will its lacy foliage, which is tinged with pink or purple in the spring, provide a gorgeous visual aesthetic, but it will also go through a variety of changes in the fall, ranging from yellow, to red, to orange! The best part about this species is the fact that it will thrive in the full sun and tolerate partial shade. The low and wide-spreading structure of the plant makes it an excellent choice for smaller areas, as it doesn't take up a huge amount of space. An incredibly stunning and hardy species, the Shaina Japanese Maple is definitely worth considering!",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/118_acer_palmatum_shaina/og/2560px-Acer_palmatum_27Shaina27_in_Christchurch_Botanic_Gardens_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204421Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86f865357217436052a6ac7d40559a1dba3c40c01cb3862194b23cb204af4ec7",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/118_acer_palmatum_shaina/regular/2560px-Acer_palmatum_27Shaina27_in_Christchurch_Botanic_Gardens_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204421Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=afa610c5982860ddfb72cd1cacc3fbcf79197e9bf92b87f9d3d9c0e29a2199a7",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/118_acer_palmatum_shaina/medium/2560px-Acer_palmatum_27Shaina27_in_Christchurch_Botanic_Gardens_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204421Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=52d4f6c4397fa630b7a18338ae233380e15938084e5623adc6f0a5308600c878",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/118_acer_palmatum_shaina/small/2560px-Acer_palmatum_27Shaina27_in_Christchurch_Botanic_Gardens_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204421Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac074963bc765bde996ad397b324835a6d0cc9ec6a38e8934c77f1669268536f",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/118_acer_palmatum_shaina/thumbnail/2560px-Acer_palmatum_27Shaina27_in_Christchurch_Botanic_Gardens_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204421Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=368cec59ec4865e84d9419259972fd6d722852b50d994b488789787c8a683322"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

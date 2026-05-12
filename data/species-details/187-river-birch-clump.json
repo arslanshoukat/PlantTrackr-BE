@@ -1,0 +1,119 @@
+{
+  "id": 187,
+  "common_name": "River Birch (clump)",
+  "scientific_name": [
+    "Betula nigra '(clump)'"
+  ],
+  "other_name": [
+    "Red Birch"
+  ],
+  "family": "Betulaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "(clump)",
+  "variety": null,
+  "species_epithet": "nigra",
+  "genus": "Betula",
+  "origin": [
+    "Eastern United States"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 60,
+      "max_value": 60,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [
+    "Birds"
+  ],
+  "propagation": [
+    "Seed Propagation",
+    "Greenwood Cuttings"
+  ],
+  "hardiness": {
+    "min": "3",
+    "max": "3"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=187&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=187&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "March",
+    "April",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=187&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Bog",
+    " Well-drained"
+  ],
+  "growth_rate": "High",
+  "drought_tolerant": true,
+  "salt_tolerant": true,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Anthracnose",
+    " Dieback",
+    " Fungal leaf spot",
+    " Leaf miner insect",
+    " Rust",
+    " Virus"
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The River Birch (clump) (Betula nigra '(clump)') is an amazing plant species due to its unique benefits. This striking, deciduous tree has lovely, silvery-white bark, adding a unique and attractive addition to any landscape throughout the year. Unlike single trunks, the clumped form multiplies, allowing the tree to grow a denser canopy. The River Birch prefers to live in moist and swampy areas, making it an ideal choice for drainage or wet areas. Best of all, it is among the most resistant tree species to insect infestations and diseases, which makes it a great choice for arborists and homeowners alike. Not only that, but it also shows great tolerance to urban sites.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/og/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f424584de8ed38eab28a91d3ac691d310f30c592f06e7c9a18e4c579ea4ac3ad",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/regular/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1869f87cf39c7730aa77748ca0fa623c0f3c823b2c36a3230bf7d74a9b9027b5",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/medium/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6572b9358257b052514cf62a181116e696e2b123850ac83ff5bbef3122ea3d5",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/small/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=60fc0913903daafcf5f7d63e4d5f89ef828b2ce91b1681976fae73ca40f50ce1",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/187_betula_nigra_clump/thumbnail/23420494494_ce4115fc2c_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=771d57b018c8a929671d9eb724c87925643dd96208f21ae7deeb759251126d62"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

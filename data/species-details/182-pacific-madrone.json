@@ -1,0 +1,141 @@
+{
+  "id": 182,
+  "common_name": "Pacific Madrone*",
+  "scientific_name": [
+    "Arbutus menziesii"
+  ],
+  "other_name": [
+    "Madrona; Bearberry; Strawberry Tree",
+    "madrona"
+  ],
+  "family": "Ericaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": null,
+  "variety": null,
+  "species_epithet": "menziesii",
+  "genus": "Arbutus",
+  "origin": [
+    "Western North America"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 70,
+      "max_value": 70,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [
+    "Birds"
+  ],
+  "propagation": [
+    "Seed Propagation",
+    "Greenwood Cuttings"
+  ],
+  "hardiness": {
+    "min": "9",
+    "max": "9"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=182&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=182&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Minimum",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "stems",
+      "color": [
+        "red-brown"
+      ]
+    },
+    {
+      "part": "leaves",
+      "color": [
+        "colored"
+      ]
+    },
+    {
+      "part": "fruits",
+      "color": [
+        "pink-red"
+      ]
+    }
+  ],
+  "sunlight": [
+    "sun"
+  ],
+  "pruning_month": [
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "February",
+    "June",
+    "December",
+    "January",
+    "February"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "Moderate",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=182&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Sandy Loamy Rocky"
+  ],
+  "growth_rate": "Low",
+  "drought_tolerant": true,
+  "salt_tolerant": true,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Fungal leaf spot",
+    " Root rot"
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": true,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": true,
+  "cuisine": false,
+  "medicinal": true,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Pacific Madrone (Arbutus menziesii) is an evergreen tree native to the West Coast of North America. It is an incredibly hardy and resilient species, with a brilliant natural range of color and texture that makes it stand out from other trees. The tree often has striking pale, orange-red bark that is dotted with patches of smooth, bronze-toned bark. In the summertime, its foliage is a bright green, making it a wonderfully cheerful sight. In the fall, the plant transitions to a yellow-brown color, adding to its stunning beauty. Those who grow Pacific Madrone benefit from its ability to thrive in diverse conditions and its tolerance of summer drought. Its showy and unique appearance makes it a great choice for gardens, landscaping, and other projects.",
+  "default_image": {
+    "license": 4,
+    "license_name": "Attribution License",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/og/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204707Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d36257ad2f25aa53dc3a37a56320582933f6ebf20309bf2d7d6e73bdd00f0aa",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/regular/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204707Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3ac33b6f05345550a801aac5e991551d5b8e012b43df5f81abd7b0fac31bebdd",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/medium/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204707Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=68bba2bef8efe5ddc7fd802d7dcc977977957bb8ad3bae06bcf5823381cd21b3",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/small/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204707Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=11d329bb8fef883998449189aa67d46113ac32d6259d1c8b3041a02601602224",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/182_arbutus_menziesii/thumbnail/22374647353_94489902ef_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204707Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6e0c1988e54e46fbb006d0c8d355d6116fac1a1b12ac68da3c59995d44d2209d"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

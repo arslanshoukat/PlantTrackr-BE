@@ -1,0 +1,132 @@
+{
+  "id": 151,
+  "common_name": "Nizetii Sycamore Maple",
+  "scientific_name": [
+    "Acer pseudoplatanus 'Nizetii'"
+  ],
+  "other_name": [
+    "Planetree Maple"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Nizetii",
+  "variety": null,
+  "species_epithet": "pseudoplatanus",
+  "genus": "Acer",
+  "origin": [
+    "Austria",
+    "Germany",
+    "Switzerland",
+    "Czech Republic",
+    "Slovakia",
+    "Hungary",
+    "Poland",
+    "Slovenia",
+    "Croatia",
+    "Bosnia and Herzegovina",
+    "Serbia",
+    "Montenegro",
+    "Albania",
+    "Bulgaria",
+    "Romania",
+    "Moldova",
+    "Ukraine",
+    "Belarus"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 30,
+      "max_value": 30,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Air Layering Propagation",
+    "Grafting Propagation",
+    "Cutting",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "5",
+    "max": "5"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=151&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=151&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "December",
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=151&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Nizetii Sycamore Maple (Acer pseudoplatanus 'Nizetii') is an amazing tree with its strong, vibrant leaves providing a striking effect in any garden. In the spring its luscious, deep green foliage emerges, creating a dome-shaped crown. The foliage of the tree turns bright yellow in fall, followed by vivid orange and scarlet shades in the winter months. This tree is extremely versatile; Its deep, strong roots make it ideal for locations prone to erosion while its dense foliage blocks sunlight to produce a cool, shaded area below. Nizetii Sycamore Maple is also a great alternative for allergy sufferers as it produces very few pollen grains. With its beautiful foliage and ease of maintenance, Nizetii Sycamore Maple is a fantastic choice for any garden.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/151_acer_pseudoplatanus_nizetii/og/800px-Acer_pseudoplatanus_Nizetii_2017-06-25_3000.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f36ec9ca10af3809140316e52f8671e9e45c64a5590ed424ec7a61d3864629b1",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/151_acer_pseudoplatanus_nizetii/regular/800px-Acer_pseudoplatanus_Nizetii_2017-06-25_3000.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f9b79523e9708166f4bb6116ccf7f839c01d506e9b96ca73d611cb2c98114b5f",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/151_acer_pseudoplatanus_nizetii/medium/800px-Acer_pseudoplatanus_Nizetii_2017-06-25_3000.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e3c1289fff13c4996cada4d8087d039bd2c3f4e76c9ef9ec143867a3d43d4789",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/151_acer_pseudoplatanus_nizetii/small/800px-Acer_pseudoplatanus_Nizetii_2017-06-25_3000.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2dd24ab5d347fd82e7573734955c5156fcd38521ebad9a4d1c17ac3e51e6c0e6",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/151_acer_pseudoplatanus_nizetii/thumbnail/800px-Acer_pseudoplatanus_Nizetii_2017-06-25_3000.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df068abeb5718c46859abf8cf5567bc1d9f1add91834668698c3aaa86515a6de"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

@@ -1,0 +1,109 @@
+{
+  "id": 177,
+  "common_name": "Ballerina Serviceberry",
+  "scientific_name": [
+    "Amelanchier x grandiflora 'Ballerina'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": "grandiflora",
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Ballerina",
+  "variety": null,
+  "species_epithet": null,
+  "genus": "Amelanchier",
+  "origin": [
+    "Canada",
+    "United States"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Layering Propagation",
+    "Grafting Propagation",
+    "Cutting",
+    "Division",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "4",
+    "max": "4"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=177&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=177&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Frequent",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=177&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": true,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": true,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Ballerina Serviceberry (Amelanchier x grandiflora 'Ballerina') is an amazing plant with plenty of reasons to admire it! It produces white, star-like flowers in the spring and purplish-black berries in the summer. The berries are edible and have a unique flavor. The foliage of this deciduous shrub features beautiful green leaves, which turn to a vibrant yellow and orange color in the fall for a stunning display. Ballerina Serviceberry is low-maintenance, easy to grow, and can tolerate a wide range of soils and climates. Its upright, well-rounded form grows up to 10 feet tall and wide and makes a great addition to your landscape. This is an ideal choice for adding four-season interest and beauty to your garden!",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/177_amelanchier_x_grandiflora_ballerina/og/Amelanchier_ovalis_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204654Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e2f9cceef14252dfab8b39a3c26e5616294f4a1d7ad77db39d154ef0e2ffe687",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/177_amelanchier_x_grandiflora_ballerina/regular/Amelanchier_ovalis_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204654Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7ea8ffc031859c659f6932b0465dfb42ea769c7ba455a119c52d42826a60b08e",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/177_amelanchier_x_grandiflora_ballerina/medium/Amelanchier_ovalis_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204654Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=42e73002265ecc9d33596cd16b3807511bd79d9c1286ddf766e613a3cb2fcbe5",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/177_amelanchier_x_grandiflora_ballerina/small/Amelanchier_ovalis_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204654Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d5ef63001d382b2bc4126e61d2c049fbb3bbacc48430c2e97afc7771d1cb00b2",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/177_amelanchier_x_grandiflora_ballerina/thumbnail/Amelanchier_ovalis_fruits.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204654Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8d319d9a8cbb3bff38b7b3dd8090b8a13456e452d2063dad2471714a86bee870"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

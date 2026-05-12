@@ -1,0 +1,130 @@
+{
+  "id": 170,
+  "common_name": "Armstrong Maple",
+  "scientific_name": [
+    "Acer x freemanii 'Armstrong'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": "freemanii",
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Armstrong",
+  "variety": null,
+  "species_epithet": null,
+  "genus": "Acer",
+  "origin": [
+    "United States"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 50,
+      "max_value": 50,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Cutting",
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Tissue Culture"
+  ],
+  "hardiness": {
+    "min": "4",
+    "max": "4"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=170&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=170&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "trunk",
+      "color": [
+        "brown-gray"
+      ]
+    },
+    {
+      "part": "branches",
+      "color": [
+        "brown"
+      ]
+    },
+    {
+      "part": "leaves",
+      "color": [
+        "yellow-green"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "June",
+    "July"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=170&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "High",
+  "drought_tolerant": true,
+  "salt_tolerant": true,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": true,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Armstrong Maple (Acer x freemanii 'Armstrong') is an extremely hardy and resilient tree, able to thrive and adapt in most soil conditions. It produces unique green foliage with yellow-orange tips throughout summer before turning a stunning orange-red hue in the fall. The Armstrong Maple is an excellent choice for homeowners looking to add beauty to their property as it grows quickly, reaching heights of up to 30 feet and with a wide, rounded canopy. To top it off, this type of maple is also resistant to most diseases, making it an ideal choice for those wanting a long-lasting and healthy tree in their yard.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/170_acer_x_freemanii_armstrong/og/10482927313_0306d993c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204636Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=add3025145358c6783bc6d18c7d39c4284c77506da440a6153c842fea132997e",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/170_acer_x_freemanii_armstrong/regular/10482927313_0306d993c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204636Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2cc4cd743d4fca93d9dc075252d25c691f866c9157cff4060d230b597b0d6c27",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/170_acer_x_freemanii_armstrong/medium/10482927313_0306d993c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204636Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=555fbdbcc2828a26b8ee5f79ca24c3229a5ff4249895f98efb4d85cf4db71a9a",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/170_acer_x_freemanii_armstrong/small/10482927313_0306d993c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204636Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d7942f131b95a49b9f9b54f4cc5c550a2be3814007c2793de7919ca99eba5b40",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/170_acer_x_freemanii_armstrong/thumbnail/10482927313_0306d993c3_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204636Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac6cdfedc65dccedb23578793297c77a4eb45309d45f82cba9f1d4cc43c4c8c6"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

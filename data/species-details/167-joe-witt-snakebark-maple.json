@@ -1,0 +1,118 @@
+{
+  "id": 167,
+  "common_name": "Joe Witt Snakebark Maple",
+  "scientific_name": [
+    "Acer tegmentosum 'Joe Witt'"
+  ],
+  "other_name": [
+    "Manchurian Striped Maple"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Joe Witt",
+  "variety": null,
+  "species_epithet": "tegmentosum",
+  "genus": "Acer",
+  "origin": [
+    "Garden origin (Manchuria",
+    "Korea)"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 35,
+      "max_value": 35,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "4",
+    "max": "4"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=167&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=167&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "filtered shade",
+    "full sun",
+    "part sun/part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "May",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "February"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=167&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Well-drained"
+  ],
+  "growth_rate": "Moderate",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": "Spring",
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Joe Witt Snakebark Maple (Acer tegmentosum 'Joe Witt') is an unforgettable sight with its bark of dramatic green and black patches that snake over richly colored, orange-red branches. This remarkable maple is an ideal specimen tree, growing up to 30 feet with a delicate oval shape. In the fall, its leaves transform from soft green to a spectacular yellow, complete with red tinges. Hardy and adaptable, this tough tree is a reliable addition to any landscape. Plus, it's tolerant of heat and humidity, so even warmer climates can appreciate it's majestic beauty. The Joe Witt Snakebark Maple is a truly amazing species.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/167_acer_tegmentosum_joe_witt/og/800px-Acer_tegmentosum_-_Morris_Arboretum_-_DSC00441.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204628Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=554a5f26f67a72933ee1c7ac373a997f449b3b4e7e716d4c7f49d6874b9b44f0",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/167_acer_tegmentosum_joe_witt/regular/800px-Acer_tegmentosum_-_Morris_Arboretum_-_DSC00441.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204628Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aad6b91bf897274072859be61f0f4663a71a60ec3bf82f98e4d2b41a51494553",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/167_acer_tegmentosum_joe_witt/medium/800px-Acer_tegmentosum_-_Morris_Arboretum_-_DSC00441.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204628Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d70fa97824356eeeba310f96ac1041ea63e7096898416ac86a5b5817b096a764",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/167_acer_tegmentosum_joe_witt/small/800px-Acer_tegmentosum_-_Morris_Arboretum_-_DSC00441.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204628Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3719cf25dea8ff26025be8536756a36435bd61c02d8f2d99cada6d3dff59ca5c",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/167_acer_tegmentosum_joe_witt/thumbnail/800px-Acer_tegmentosum_-_Morris_Arboretum_-_DSC00441.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204628Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d4aacbc993687e969e1e34c05e1451b3f4ec9c54d5811555d8f13c9819dff373"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

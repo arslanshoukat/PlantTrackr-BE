@@ -1,0 +1,110 @@
+{
+  "id": 128,
+  "common_name": "Tamukeyama Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Tamukeyama'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Tamukeyama",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 7,
+      "max_value": 7,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=128&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=128&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=128&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Tamukeyama Japanese Maple is an amazing plant species. Featuring dramatic red and purple foliage, the Tamukeyama is one of the most attractive maples around. It produces gorgeous foliage in the late spring and keeps its color throughout the summer months. In the autumn, the leaves turn a striking orange-yellow. Tamukeyama is also known for its full, dense canopy and compact form, making it an ideal choice for smaller gardens, courtyards, and containers. With minimal maintenance, this low-maintenance, moderate-growing maple can lend beauty and interest to the landscape for years to come.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/128_acer_palmatum_tamukeyama/og/Acer_palmatum_27Tamukeyama27_at_Coker_Arboretum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7576d19cd5e0c46f03434056a3aed1ea041049c1b94a6d1a096c2c3842f9712c",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/128_acer_palmatum_tamukeyama/regular/Acer_palmatum_27Tamukeyama27_at_Coker_Arboretum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=70e1bab2f855aacbde702620dac08bbe479302723859bce0370d715d11091c05",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/128_acer_palmatum_tamukeyama/medium/Acer_palmatum_27Tamukeyama27_at_Coker_Arboretum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=349880567271dc9d6ff2b4f324b51bf5e11fe3af7838e7ac876421b260fed0e8",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/128_acer_palmatum_tamukeyama/small/Acer_palmatum_27Tamukeyama27_at_Coker_Arboretum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6309daab1e544263ef8d9f12a936296ed1f7eb8733eacad08e7a8e7599d94c21",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/128_acer_palmatum_tamukeyama/thumbnail/Acer_palmatum_27Tamukeyama27_at_Coker_Arboretum.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=41c1fd9d00db39ee1b0364dc07ce16d01eb4e3470c71a313ffc1f80e719248a1"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

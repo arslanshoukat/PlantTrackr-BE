@@ -1,0 +1,124 @@
+{
+  "id": 149,
+  "common_name": "Princeton Gold Maple",
+  "scientific_name": [
+    "Acer platanoides 'Princeton Gold'"
+  ],
+  "other_name": [],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Princeton Gold",
+  "variety": null,
+  "species_epithet": "platanoides",
+  "genus": "Acer",
+  "origin": [
+    "Europe",
+    "Garden origin"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 50,
+      "max_value": 50,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Tissue Culture"
+  ],
+  "hardiness": {
+    "min": "4",
+    "max": "4"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=149&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=149&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part sun/part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=149&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Humus rich",
+    " Well-drained"
+  ],
+  "growth_rate": "High",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Aphids",
+    "adelgids",
+    " Canker",
+    "sap rot",
+    " Caterpillar",
+    "cutworm",
+    " Mildew",
+    " Wilt",
+    "  Drought resistant "
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": true,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Princeton Gold Maple (Acer platanoides 'Princeton Gold') is one of the most stunning trees around. This majestic tree is characterised by its golden foliage, which turns to a deep orange-red in autumn. Not only is this tree's deep hues eye catching, but it also has impressive drought and cold tolerance. It’s ideal for those looking for beauty and reliability — Princeton Gold Maple is the perfect choice for any landscape. Its moderate growth rate means that it won’t take up too much room and will become a stunning feature in next to no time.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/149_acer_platanoides_princeton_gold/og/Acer_27Golden_Globe27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204541Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=000a71002a5da4b34ce237b0577d16dc68b8c50caa6536165c885455e5e6863d",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/149_acer_platanoides_princeton_gold/regular/Acer_27Golden_Globe27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204541Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d24a75200297e0ed7244fcf577bccb9b3454ef017d607884b514c97d2efaa5bc",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/149_acer_platanoides_princeton_gold/medium/Acer_27Golden_Globe27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204541Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a17ef0b447102d7dd58e47c6d0fc7a511c796721fc380c754f2264f34d7162e",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/149_acer_platanoides_princeton_gold/small/Acer_27Golden_Globe27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204541Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f06512ec507e4bc625b4a6b21e810bee66d4cd9fd16a3aa70c8174c984bd6221",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/149_acer_platanoides_princeton_gold/thumbnail/Acer_27Golden_Globe27_02.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204541Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96a6cde9813e9ca2def936b6eb4fc6f0c44eea66b459f1ce7e8ef739947031fa"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

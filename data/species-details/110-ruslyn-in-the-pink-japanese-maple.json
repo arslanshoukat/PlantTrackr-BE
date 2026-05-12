@@ -1,0 +1,110 @@
+{
+  "id": 110,
+  "common_name": "Ruslyn In The Pink Japanese Maple",
+  "scientific_name": [
+    "Acer palmatum 'Ruslyn In The Pink'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Ruslyn In The Pink",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 10,
+      "max_value": 10,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "5",
+    "max": "5"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=110&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=110&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Frequent",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "part sun/part shade",
+    "part shade"
+  ],
+  "pruning_month": [
+    "March",
+    "April",
+    "August",
+    "December",
+    "January",
+    "February"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=110&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Ruslyn In The Pink Japanese Maple is an absolutely stunning tree with its vibrant hues of deep greens and vibrant pinks. It's an ideal choice for landscape planters and gardeners who are looking for a beautiful tree that will add a colorful accent to any outdoor space. Its leaves change color throughout the season, from dark greens during the summer months to yellows and pinks as the season progresses. In the fall and winter, the tree's leaves become dark red, giving any landscape an interesting contrast of colors. This variety of Japanese Maple tree is easy to care for, and its unique and vibrant foliage is a perfect delight for any garden.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/110_acer_palmatum_ruslyn_in_the_pink/og/Acer_palmatum_var_amoenum_cv_Sanguineum2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204400Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=04a25ed0bb0849ae942b13d6f926b40af25be9c8c9a949d60a36b130438ad669",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/110_acer_palmatum_ruslyn_in_the_pink/regular/Acer_palmatum_var_amoenum_cv_Sanguineum2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204400Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=df3fe330fe4f808e85af28c1e488b4ee95059f00ce9a145bae410a80b3067f73",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/110_acer_palmatum_ruslyn_in_the_pink/medium/Acer_palmatum_var_amoenum_cv_Sanguineum2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204400Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5e66dc400ac8e56c4ef2ee94984f14b928a0055430f8349ebaf55ae87a2a3679",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/110_acer_palmatum_ruslyn_in_the_pink/small/Acer_palmatum_var_amoenum_cv_Sanguineum2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204400Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=dc29e6461f74129030db6cfb424d8ae932fe11055ce4c1c734568fad8ad50b93",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/110_acer_palmatum_ruslyn_in_the_pink/thumbnail/Acer_palmatum_var_amoenum_cv_Sanguineum2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204400Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eea2519ca35b7f32f7987d2cc75491cbf84bc4fcee6646785a58af8b721c21c4"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

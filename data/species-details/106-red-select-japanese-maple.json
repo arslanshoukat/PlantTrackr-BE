@@ -1,0 +1,107 @@
+{
+  "id": 106,
+  "common_name": "Red Select Japanese Maple*",
+  "scientific_name": [
+    "Acer palmatum 'Red Select'"
+  ],
+  "other_name": [],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Red Select",
+  "variety": null,
+  "species_epithet": "palmatum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Cutting",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=106&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=106&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Frequent",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=106&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "High",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": "Spring",
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Red Select Japanese Maple is an amazing species! It features a beautiful dense-spreading canopy with deep red-purple foliage, making it both a vibrant and attractive addition to any landscape. It is a low maintenance tree with minimal pruning or care needs. It can be grown in full sun or part shade, and prefers well-drained soil with some moisture. When its foliage changes from spring to summer, it’s a true delight. This versatile tree is an ideal choice for small gardens and makes a great specimen tree or container plant. Add a Red Select Japanese Maple to your landscape and enjoy its colorful beauty for years to come.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/106_acer_palmatum_red_select/og/Acer_palmatum_27Burgundy_lace_JPG1A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c901f04242efde2acb162e963bdefea8f3d353383caaddcc1ae8f03477609e58",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/106_acer_palmatum_red_select/regular/Acer_palmatum_27Burgundy_lace_JPG1A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=37ed0cfca173b62ed7f50346fcd92840307d2a7df883f6da8911292b487acfa9",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/106_acer_palmatum_red_select/medium/Acer_palmatum_27Burgundy_lace_JPG1A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1eefbb0105df6c18d8ad469b58b3c63cf99de8646c72931ea53e7dc8b32bfe47",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/106_acer_palmatum_red_select/small/Acer_palmatum_27Burgundy_lace_JPG1A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=af42b50d0d41420af50d67cc0a722009896ec3f7a7b0070e7a7493bcb71d2584",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/106_acer_palmatum_red_select/thumbnail/Acer_palmatum_27Burgundy_lace_JPG1A.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204350Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c94b4ac992b3766acd11d9b504a9c163fa45d51f2b4e96fbfc8893a834b36bed"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

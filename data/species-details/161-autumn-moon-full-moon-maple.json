@@ -1,0 +1,133 @@
+{
+  "id": 161,
+  "common_name": "Autumn Moon Full Moon Maple",
+  "scientific_name": [
+    "Acer shirasawanum 'Autumn Moon'"
+  ],
+  "other_name": [],
+  "family": null,
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Autumn Moon",
+  "variety": null,
+  "species_epithet": "shirasawanum",
+  "genus": "Acer",
+  "origin": [
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Air Layering Propagation",
+    "Grafting Propagation",
+    "Cutting",
+    "Division",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "5",
+    "max": "5"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=161&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=161&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "leaves",
+      "color": [
+        "green-pink",
+        "yellow-green-pink",
+        "green-pink-yellow"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "green-colored",
+        "green",
+        "red-green"
+      ]
+    },
+    {
+      "part": "veins",
+      "color": [
+        "green"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "September",
+    "October",
+    "November",
+    "March",
+    "April",
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=161&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Low",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": false,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": false,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Autumn Moon Full Moon Maple is an amazing species of maple tree, with light-green leaves that become yellow and orange in autumn. It has a round, dome-shaped canopy and its branches form an elegant, spreading shape. The stunning foliage makes it a sight to behold in autumn, with its brightly-colored leaves creating a vivid canvas. In addition, this hardy tree will grow in most climates and it's easy to care for. It can also be used a specimen tree or planted near a pond or stream to add a splash of color to the landscape. The Autumn Moon Full Moon Maple truly is a unique, beautiful tree.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/161_acer_shirasawanum_autumn_moon/og/4846304086_2ff780588a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d6aa36f3add82f30dae1382501b8758a9652d416445eb3f030beaebb706e51dd",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/161_acer_shirasawanum_autumn_moon/regular/4846304086_2ff780588a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a21efde29489e1e4b63b7f08dc0273aa5e40324238dd76b5ea4da7b2fe475473",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/161_acer_shirasawanum_autumn_moon/medium/4846304086_2ff780588a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4f41987ad0db62fd90a690a35a041c71b7ecd83c41dca7f083a07c8a13dcb4d7",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/161_acer_shirasawanum_autumn_moon/small/4846304086_2ff780588a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=46025af01e4f6d1a7129044da15fb5bf0a9e6ebce0a2ca700c1be24492ebb540",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/161_acer_shirasawanum_autumn_moon/thumbnail/4846304086_2ff780588a_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204612Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=48cf846d3a93cf56dc41bdf0f3b1a1da787acd3b319e697defd54aa0d41babb6"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

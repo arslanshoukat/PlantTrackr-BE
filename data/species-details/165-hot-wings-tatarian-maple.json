@@ -1,0 +1,110 @@
+{
+  "id": 165,
+  "common_name": "Hot Wings Tatarian Maple",
+  "scientific_name": [
+    "Acer tataricum 'GarAnn'"
+  ],
+  "other_name": [],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "GarAnn",
+  "variety": null,
+  "species_epithet": "tataricum",
+  "genus": "Acer",
+  "origin": [
+    "Russia",
+    "Kazakhstan",
+    "Mongolia",
+    "China"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 25,
+      "max_value": 25,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Grafting Propagation",
+    "Cutting",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Root Division"
+  ],
+  "hardiness": {
+    "min": "3",
+    "max": "3"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=165&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=165&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": null,
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": null,
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=165&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [],
+  "growth_rate": "Moderate",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Hot Wings Tatarian Maple (Acer tataricum 'GarAnn') is an amazing plant species. Its lush foliage displays a striking blend of greens, oranges, and yellows with bright red samaras in early summer. It reaches 10-15 feet in height and is suited to full sun to partial shade locations, making it an ideal landscaping choice. This hardy species is known for its resistance to drought, and its unique winged bark provides winter interest to the landscape. Deer and other pests will not damage this attractive, low-maintenance species, so it is an ideal choice for gardens of all sizes.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/165_acer_tataricum_garann/og/Acer_tataricum_28fruits29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204622Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=35419a24c8311b99780581a9f4ec7d667f3c6598c75026777d72337058dba114",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/165_acer_tataricum_garann/regular/Acer_tataricum_28fruits29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204622Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1df0338b18b6057049ed993af5cef9c225b98b94955884cfccdc3b7a4abd530c",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/165_acer_tataricum_garann/medium/Acer_tataricum_28fruits29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204622Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c10e6b0694e04accd697a66af2e240d6aea962a452a6ef52b88e899083e98e67",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/165_acer_tataricum_garann/small/Acer_tataricum_28fruits29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204622Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3fbee77c111c082c7ec5aa9895c90a5dc4623dc1fa30fa7967c25063b9d2c5d5",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/165_acer_tataricum_garann/thumbnail/Acer_tataricum_28fruits29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204622Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0c5da380acc0b917285afd635c364d2b0d3bbc55d17be0c13b3dad09623aa9a8"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

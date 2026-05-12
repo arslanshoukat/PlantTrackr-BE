@@ -1,0 +1,125 @@
+{
+  "id": 155,
+  "common_name": "Bowhall Red Maple",
+  "scientific_name": [
+    "Acer rubrum 'Bowhall'"
+  ],
+  "other_name": [
+    "Swamp Maple",
+    "Scarlet Maple"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Bowhall",
+  "variety": null,
+  "species_epithet": "rubrum",
+  "genus": "Acer",
+  "origin": [
+    "Eastern and central North America"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 50,
+      "max_value": 50,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [
+    "Squirrels",
+    " Birds",
+    " Bees",
+    " Other Showy Insects"
+  ],
+  "propagation": [
+    "Seed Propagation",
+    "Greenwood Cuttings",
+    "Grafting Propagation"
+  ],
+  "hardiness": {
+    "min": "3",
+    "max": "3"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=155&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=155&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "May"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=155&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Sandy Loamy Clay"
+  ],
+  "growth_rate": "Moderate",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Heteroptera - true bugs",
+    " Mites",
+    " Stem borer insects",
+    " Wilt",
+    "  Drought resistant "
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Bowhall Red Maple is an amazing plant species for many reasons. Its distinctive feature is its vibrant red foliage. The tree produces dark green leaves in the summer that take on a bright red hue during the fall months. It is a hardy tree, able to tolerate a range of soil types, from acidic to alkaline. Its versatility means it can be planted in both rural and urban environments. It can reach heights of up to 30 feet, and its deep root system makes it resistant to storms and other harsh weather conditions. Its beautiful, fall foliage makes it an excellent choice for gardens, landscaping, and parks.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/155_acer_rubrum_bowhall/og/Acer_rubrum_28summertime29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204557Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2b2c6675db3122c59fb7d8deba4b1b201efc9e19ec13672802998b2ec65321aa",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/155_acer_rubrum_bowhall/regular/Acer_rubrum_28summertime29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204557Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6682fc9c9393ca5c130b0e0d248db37b4eef9df482eebc6b92970deb6c8fd056",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/155_acer_rubrum_bowhall/medium/Acer_rubrum_28summertime29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204557Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=02bf18b2ba0d551282a3e62d106017b0354ea47b9b3a5cf2c7d24e3ad11425dd",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/155_acer_rubrum_bowhall/small/Acer_rubrum_28summertime29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204557Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a333c0cde20738527a2675ad92f451633e7c2628d9d355f26a957ba36524390f",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/155_acer_rubrum_bowhall/thumbnail/Acer_rubrum_28summertime29.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204557Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=185772f2b39d93b58a6edae289b8b69854324e9602c7395f54ac92816014fafd"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

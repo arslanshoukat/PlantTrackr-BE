@@ -1,0 +1,151 @@
+{
+  "id": 179,
+  "common_name": "Variegated Japanese Angelica Tree",
+  "scientific_name": [
+    "Aralia elata 'Variegata'"
+  ],
+  "other_name": [],
+  "family": "Araliaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Variegata",
+  "variety": null,
+  "species_epithet": "elata",
+  "genus": "Aralia",
+  "origin": [
+    "Eastern temperate Asia"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 20,
+      "max_value": 20,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Cutting",
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Division",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=179&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=179&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "trunk",
+      "color": [
+        "brown"
+      ]
+    },
+    {
+      "part": "branches",
+      "color": [
+        "brown"
+      ]
+    },
+    {
+      "part": "leaves",
+      "color": [
+        "green-white",
+        "green-white-pink"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "green",
+        "pink-brown"
+      ]
+    },
+    {
+      "part": "blooms",
+      "color": [
+        "red-white"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April",
+    "February",
+    "March"
+  ],
+  "pruning_count": [],
+  "seeds": false,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=179&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Humus rich"
+  ],
+  "growth_rate": "Moderate",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Aphids",
+    "adelgids",
+    " Bacterial leaf spot",
+    " Mites",
+    "  Deer resistant "
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": null,
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": true,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Variegated Japanese Angelica Tree (Aralia elata 'Variegata') is something special. Its bold variegated leaves of yellow, green, and white make it an eye catching feature in any landscape. It is an easy to care for tree, growing to heights of 10 feet or more with a spread of around 6-8 feet. The leaves and stems provide texture and year-round interest, making it a great addition to any garden or yard. Pest and disease resistant, this tree also produces fragrant white flowers in the summer, followed by blue-black berries in the fall. Perfect for small gardens, it's a great way to add a unique and beautiful touch to any outdoor space.",
+  "default_image": {
+    "license": 4,
+    "license_name": "Attribution License",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/179_aralia_elata_variegata/og/25613108958_842b5c1a23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=be40281e0f11451f64b7a9ca8c73f72d039da7b3de635caaa9e7e4c1ff23ff16",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/179_aralia_elata_variegata/regular/25613108958_842b5c1a23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=03d0cc867bf83e5326ffd38b546d9cdfbdef795db93ffcf190c5ecd1c6663880",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/179_aralia_elata_variegata/medium/25613108958_842b5c1a23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f5895c93d1ca895df88d6bfa82234979ecf5cae3e243a93a3883cc1474fbce54",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/179_aralia_elata_variegata/small/25613108958_842b5c1a23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b38aaf14a61747ea2c284f302c22113c97f15da6d497aa1b9d3ee188706aeee3",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/179_aralia_elata_variegata/thumbnail/25613108958_842b5c1a23_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9d936c85ebb0a00934102ffe035f83d0c2c69c536d56cf88a8fd73aeb28585a6"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

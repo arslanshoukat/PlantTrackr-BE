@@ -1,0 +1,119 @@
+{
+  "id": 173,
+  "common_name": "Ombrella™ Mimosa",
+  "scientific_name": [
+    "Albizia julibrissin 'Boubri'"
+  ],
+  "other_name": [
+    "Silktree"
+  ],
+  "family": "Fabaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Boubri",
+  "variety": null,
+  "species_epithet": "julibrissin",
+  "genus": "Albizia",
+  "origin": [
+    "Iran",
+    "Japan"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 35,
+      "max_value": 35,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [
+    "Butterflies"
+  ],
+  "propagation": [
+    "Air Layering Propagation",
+    "Grafting Propagation",
+    "Cutting",
+    "Division",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "6",
+    "max": "6"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=173&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=173&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": {
+    "amount": 1,
+    "interval": "yearly"
+  },
+  "seeds": false,
+  "maintenance": "High",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=173&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Well-drained"
+  ],
+  "growth_rate": "Moderate",
+  "drought_tolerant": true,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": true,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [
+    "Deer resistant",
+    " Drought resistant"
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Summer",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": true,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Ombrella™ Mimosa is the perfect tree for any garden. It's beautiful, easy to care for and drought tolerant. With its eye-catching cascading foliage, it provides a dramatic night-time show when lit up, creating a dreamy romantic evening. Furthermore, the butterfly-shaped pink flowers give it a unique look, making it a desirable ornamental for a garden. During bloom, it provides food and shelter for hummingbirds, bees and other native wildlife. The moisture-retention feature of the leaves that fold at night makes it an effective water-saving tree. Honestly, Ombrella™ Mimosa is too good to be real!",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/173_albizia_julibrissin_boubri/og/Albizia_julibrissin_boubri.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204643Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=22c0f0f4ab2fae60e47b722326d44f08a6ca3cfae1ed4b4241c968f44121a7ea",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/173_albizia_julibrissin_boubri/regular/Albizia_julibrissin_boubri.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204643Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c76dcc7812213669a82ebc50785d6747ebaabe19b46e9a3905d3205f69979c5c",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/173_albizia_julibrissin_boubri/medium/Albizia_julibrissin_boubri.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204643Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c9498fcd9074fea821a078f4976f5305fbac2d531ff0650dece52cfd139373b2",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/173_albizia_julibrissin_boubri/small/Albizia_julibrissin_boubri.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204643Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=7d1af536a8e83d9dbc9b2edc0757ca1e63b914298a337c66330879b086991329",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/173_albizia_julibrissin_boubri/thumbnail/Albizia_julibrissin_boubri.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204643Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=1a541761d48cbc5560d08f917a0ab614c28c340cedd6892e0a827471a9441d6d"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

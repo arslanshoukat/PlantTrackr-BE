@@ -1,0 +1,145 @@
+{
+  "id": 153,
+  "common_name": "Red Maple",
+  "scientific_name": [
+    "Acer rubrum"
+  ],
+  "other_name": [
+    "Swamp Maple",
+    "Scarlet Maple"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": null,
+  "variety": null,
+  "species_epithet": "rubrum",
+  "genus": "Acer",
+  "origin": [
+    "Eastern and central North America"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 50,
+      "max_value": 50,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [
+    "Squirrels",
+    " Birds",
+    " Bees",
+    " Other Showy Insects"
+  ],
+  "propagation": [
+    "Seed Propagation",
+    "Greenwood Cuttings",
+    "Grafting Propagation"
+  ],
+  "hardiness": {
+    "min": "3",
+    "max": "3"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=153&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=153&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"2-3\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [
+    {
+      "part": "trunk",
+      "color": [
+        "brown"
+      ]
+    },
+    {
+      "part": "branches",
+      "color": [
+        "brown"
+      ]
+    },
+    {
+      "part": "leaves",
+      "color": [
+        "orange-red-green"
+      ]
+    },
+    {
+      "part": "stems",
+      "color": [
+        "green"
+      ]
+    }
+  ],
+  "sunlight": [
+    "full sun"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=153&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Sandy Loamy Clay"
+  ],
+  "growth_rate": "Moderate",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": true,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Heteroptera - true bugs",
+    " Mites",
+    " Stem borer insects",
+    " Wilt",
+    "  Drought resistant "
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": true,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "The Red Maple (Acer rubrum) is an amazing tree that is native to North America. It has bright, red flowers in the spring as well as stunning foliage colors in autumn, producing wonderful colors of orange, yellow, and red. It is known to be very tough, tolerating a wide range of temperatures, freezing cold, and extreme wind. It is also very fast growing, up to two feet per year under good conditions. Red Maple is a great choice for landscaping, being well adapted to many soils, easy to care for, and it is a very valuable source of food and shelter for wildlife.",
+  "default_image": {
+    "license": 5,
+    "license_name": "Attribution-ShareAlike License",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/153_acer_rubrum/og/10482675495_e8b601445f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204551Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=96cfce2186bf87b04381d7253a7b21fee22c0209c140c152004cc8f8434d2043",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/153_acer_rubrum/regular/10482675495_e8b601445f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204551Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=76b3877993aec3dfdf0400d2eae11b5e8ba5adfd1589991c8be7a1daa91425e7",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/153_acer_rubrum/medium/10482675495_e8b601445f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204551Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=8987880f701a79e4c738d0e290f9ecd2122f16319379eb46a0b49688cd1e03e8",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/153_acer_rubrum/small/10482675495_e8b601445f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204551Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=879d846324eae8d7df6b057cbfdf1b3c2dce7ab131066e655f1a2d0b196a3957",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/153_acer_rubrum/thumbnail/10482675495_e8b601445f_b.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204551Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d255fa54b71531f5bbb7a508dea767d198d2aaedc3afcaa896d8aa917909cd79"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

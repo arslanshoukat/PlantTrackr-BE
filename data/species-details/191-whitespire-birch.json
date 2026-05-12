@@ -1,0 +1,111 @@
+{
+  "id": 191,
+  "common_name": "Whitespire Birch",
+  "scientific_name": [
+    "Betula populifolia 'Whitespire'"
+  ],
+  "other_name": [
+    "Betula platyphylla"
+  ],
+  "family": "Betulaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Whitespire",
+  "variety": null,
+  "species_epithet": "populifolia",
+  "genus": "Betula",
+  "origin": [
+    "Eastern North America"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 40,
+      "max_value": 40,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [],
+  "propagation": [
+    "Cutting",
+    "Grafting Propagation",
+    "Layering Propagation",
+    "Air Layering Propagation",
+    "Seed Propagation"
+  ],
+  "hardiness": {
+    "min": "4",
+    "max": "4"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=191&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=191&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Average",
+  "watering_general_benchmark": {
+    "value": "\"7-10\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "part sun/part shade",
+    "full sun"
+  ],
+  "pruning_month": [
+    "February",
+    "March",
+    "April"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "High",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=191&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Sand"
+  ],
+  "growth_rate": "Low",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Moderate",
+  "pest_susceptibility": [],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "Whitespire Birch (Betula populifolia 'Whitespire') is a stunning deciduous tree with a truly stunning white bark. It is native to eastern North America and is a great choice for landscaping due to its size and graceful structure. In addition to its attractive exterior, Whitespire Birch is also known for its tolerance to drought and it is relatively pest and disease-resistant. The leaves of this tree are also admired for its blue-green color and its serrated shape that becomes yellow in the fall. For those looking to liven up a space, Whitespire Birch is a great option that offers both ecological benefits and beauty.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/og/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f4aa3373581c0ace92bc132dc6bec6736d301707fc36458a63355537d6cdc229",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/regular/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e63b52838791a248b5d81ce993462eae3aee86f09ba344737e87bed32edd4017",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/medium/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=818a0212411878a679470b8c24272823dead69187e13516a29f9fbfd14dc7305",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/small/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6f2d95bb712421d8a308a2d27ca97298deadcac0f97dfb76969e6f4f0cc6a63a",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/191_betula_populifolia_whitespire/thumbnail/Betula_populifolia_leaves.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bad5a7bee2939442e83e20d474afff39c5ba20a87b1d3ce899f1310e09cced80"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}

@@ -1,0 +1,141 @@
+{
+  "id": 154,
+  "common_name": "Autumn Flame Red Maple",
+  "scientific_name": [
+    "Acer rubrum 'Autumn Flame'"
+  ],
+  "other_name": [
+    "Swamp Maple",
+    "Scarlet Maple"
+  ],
+  "family": "Sapindaceae",
+  "hybrid": null,
+  "authority": null,
+  "subspecies": null,
+  "cultivar": "Autumn Flame",
+  "variety": null,
+  "species_epithet": "rubrum",
+  "genus": "Acer",
+  "origin": [
+    "Eastern and central North America"
+  ],
+  "type": "tree",
+  "dimensions": [
+    {
+      "type": "Height",
+      "min_value": 50,
+      "max_value": 50,
+      "unit": "feet"
+    }
+  ],
+  "cycle": "Perennial",
+  "attracts": [
+    "Squirrels",
+    " Birds",
+    " Bees",
+    " Other Showy Insects"
+  ],
+  "propagation": [
+    "Seed Propagation",
+    "Greenwood Cuttings",
+    "Grafting Propagation"
+  ],
+  "hardiness": {
+    "min": "3",
+    "max": "3"
+  },
+  "hardiness_location": {
+    "full_url": "https://perenual.com/api/hardiness-map?species_id=154&size=og&key=sk-rcEk69f4a2c99b23516905",
+    "full_iframe": "<iframe frameborder=0 scrolling=yes seamless=seamless width=1000 height=550 style='margin:auto;' src='https://perenual.com/api/hardiness-map?species_id=154&size=og&key=sk-rcEk69f4a2c99b23516905'></iframe>"
+  },
+  "watering": "Frequent",
+  "watering_general_benchmark": {
+    "value": "\"3-4\"",
+    "unit": "days"
+  },
+  "plant_anatomy": [],
+  "sunlight": [
+    "full sun",
+    "part shade"
+  ],
+  "pruning_month": [
+    "September",
+    "October",
+    "November",
+    "September",
+    "October",
+    "November",
+    "March",
+    "April",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "June",
+    "July",
+    "August",
+    "June",
+    "July",
+    "August",
+    "August",
+    "May"
+  ],
+  "pruning_count": [],
+  "seeds": true,
+  "maintenance": "Low",
+  "care_guides": "http://perenual.com/api/species-care-guide-list?species_id=154&key=sk-rcEk69f4a2c99b23516905",
+  "soil": [
+    "Sandy Loamy Clay"
+  ],
+  "growth_rate": "Moderate",
+  "drought_tolerant": false,
+  "salt_tolerant": false,
+  "thorny": false,
+  "invasive": false,
+  "tropical": false,
+  "indoor": false,
+  "care_level": "Medium",
+  "pest_susceptibility": [
+    "Heteroptera - true bugs",
+    " Mites",
+    " Stem borer insects",
+    " Wilt",
+    "  Drought resistant "
+  ],
+  "flowers": true,
+  "flowering_season": null,
+  "cones": false,
+  "fruits": true,
+  "edible_fruit": false,
+  "harvest_season": "Fall",
+  "leaf": true,
+  "edible_leaf": false,
+  "cuisine": false,
+  "medicinal": false,
+  "poisonous_to_humans": false,
+  "poisonous_to_pets": false,
+  "description": "This beautiful autumn flame red maple tree (Acer rubrum 'Autumn Flame') is a show-stopping centerpiece in any landscape. In autumn, its foliage turns vibrant shades of red, orange, and yellow. It’s perfect for providing backdrop to your outdoor spaces with its colorful foliage, and its height and spread, reaching up to 50 feet high and 45 feet wide. The tree also bears small red flowers in spring, adding beauty all year long. Durable and versatile, this tree can withstand strong winds, drought, and air pollution, making it perfect for almost any environment. Its root system is shallow, so it’s easy to maintain and great for tight spaces. Its beauty, resilience, and elegant spread make the autumn flame red maple tree an amazing addition to any yard.",
+  "default_image": {
+    "license": 45,
+    "license_name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "original_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/154_acer_rubrum_autumn_flame/og/Acer_rubrum_Autumn_Flame_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204554Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3caa701f21d23bd20fc164c0d1d3470319a694d53febc4a41dc49891b6af2602",
+    "regular_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/154_acer_rubrum_autumn_flame/regular/Acer_rubrum_Autumn_Flame_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204554Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5cb8aa7ad172d75ab0ccb68b6a01b0f59f88588f2321aaef906349e6cfa75d48",
+    "medium_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/154_acer_rubrum_autumn_flame/medium/Acer_rubrum_Autumn_Flame_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204554Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=23d8aaad6c1a9a1772d7e771484ef9d8c5a9259b9cc76dc0b85b92bc5ee4066b",
+    "small_url": "https://s3.us-central-1.wasabisys.com/perenual/species_image/154_acer_rubrum_autumn_flame/small/Acer_rubrum_Autumn_Flame_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204554Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=81d2ab15cf261d5607a34a5aed652d226e78eed814e06a41d98c87e4abdeb136",
+    "thumbnail": "https://s3.us-central-1.wasabisys.com/perenual/species_image/154_acer_rubrum_autumn_flame/thumbnail/Acer_rubrum_Autumn_Flame_0zz.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0MPGHU7CIPXNPMVWMXUW%2F20260512%2Fus-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260512T204554Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2fcd7161d3fc0b5e8ebf5ea3dbffbbb8efa279b132bd8d9ad47803a20d6fa2fa"
+  },
+  "other_images": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringQuality": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPeriod": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringAvgVolumeRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringDepthRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringBasedTemperature": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xWateringPhLevel": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xSunlightDuration": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xTemperatureTolence": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry",
+  "xPlantSpacingRequirement": "Upgrade Plan To Supreme For Access https://perenual.com/subscription-api-pricing. Im sorry"
+}
